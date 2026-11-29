@@ -289,3 +289,4 @@
 2026-11-28 06:13 | 10. Historique | ok, 13 lignes ajoutées
 2026-11-29 05:54 | 1 historique | ok
 2026-11-29 05:57 | 2 veille | ok, veille de 17 h et WebFetch refusé sur presse et Wikimedia : contenu par WebSearch extended
+2026-11-29 05:57 | 3 pistes | ok
