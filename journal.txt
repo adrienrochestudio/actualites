@@ -291,3 +291,4 @@
 2026-11-29 05:57 | 2 veille | ok, veille de 17 h et WebFetch refusé sur presse et Wikimedia : contenu par WebSearch extended
 2026-11-29 05:57 | 3 pistes | ok
 2026-11-29 06:03 | 4 rédaction | ok
+2026-11-29 06:06 | 5 contrôle FR | ok, audit 97/100
