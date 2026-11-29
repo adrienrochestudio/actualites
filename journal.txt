@@ -299,3 +299,4 @@
 2026-11-29 06:09 | 10 historique | ok
 2026-11-29 06:20 | hebdo 7 contrôle FR | ok
 2026-11-29 06:24 | hebdo 8 traduction et contrôle PT | ok
+2026-11-29 06:25 | hebdo 9 publication | ok, fr et pt
