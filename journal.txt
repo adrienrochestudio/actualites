@@ -288,3 +288,4 @@
 2026-11-28 06:13 | 9. Publication | ok, fr et pt du 2026-11-28 publiés en un envoi (06:13 Paris)
 2026-11-28 06:13 | 10. Historique | ok, 13 lignes ajoutées
 2026-11-29 05:54 | 1 historique | ok
+2026-11-29 05:57 | 2 veille | ok, veille de 17 h et WebFetch refusé sur presse et Wikimedia : contenu par WebSearch extended
