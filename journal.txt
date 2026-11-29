@@ -295,3 +295,4 @@
 2026-11-29 06:06 | 6 préparer | ok, 178 textes
 2026-11-29 06:08 | 7 traduction | ok
 2026-11-29 06:09 | 8 contrôle PT | ok, restent 6 alertes sur le nom propre Pilar
+2026-11-29 06:09 | 9 publication | ok, fr et pt en ligne
