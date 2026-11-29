@@ -37,3 +37,10 @@ date | etiquette | sujet
 2026-11-22 | IA et technologie | Armes autonomes : à Genève, 128 États se donnent deux ans, et la France défend sa ligne de partage
 2026-11-22 | Architecture | ANRU 3 : la France relance la rénovation de ses grands ensembles, vingt ans après les premières démolitions
 2026-11-22 | Politique du Brésil | Aliénation parentale : la loi de 2010 part au Sénat pour être abrogée, et ce qu'elle a changé dans les gardes d'enfants
+2026-11-29 | Géopolitique | L'Europe signe avec l'Indonésie, le pays qui refuse de lui vendre son nickel brut
+2026-11-29 | Environnement | La Nouvelle-Zélande renonce à taxer le méthane de ses vaches et parie tout sur une pilule dans l'estomac
+2026-11-29 | Société | Au Bangladesh, le salaire minimum du textile monte de 36 %, et reste à la moitié d'un salaire décent
+2026-11-29 | Finance | Qui possède les logements loués en France, et comment l'impôt traite leurs loyers
+2026-11-29 | IA et technologie | La mémoire devient la pièce rare des serveurs d'IA, et les prix changent après la signature
+2026-11-29 | Architecture | Des arbres sur les tours : ce que coûtent et ce que rapportent les forêts verticales
+2026-11-29 | Politique du Brésil | Enamed : comment un article ajouté sans bruit à une loi épargne 99 cursus de médecine mal notés
