@@ -473,3 +473,17 @@
 2026-11-29 | Cinéma | Nabil Djedouani retrouve les films algériens oubliés, bobine par bobine | Béjaïa
 2026-11-29 | Environnement | L'usine marémotrice de la Rance a 60 ans, et toujours pas d'héritière | 
 2026-11-29 | Carte expliquée | Les heures de travail par an : environ 2 200 au Mexique, 1 500 en France, 1 340 en Allemagne | 
+2026-11-30 | une | L'Espagne a basculé à droite dimanche. Avec 99,97 % des bulletins dépouillés, le Parti populaire d'Alberto Núñez Feijóo  |
+2026-11-30 | Monde | Le Nigeria a fait voter des électeurs pour rien, pour tester ses machines avant janvier | 
+2026-11-30 | France | Le 1er janvier, 15 000 personnes handicapées perdent le droit de cumuler l'AAH et l'ASS | 
+2026-11-30 | Brésil | Le Pará et l'Amapá comptent leurs pires feux de novembre depuis au moins dix ans | Macapá
+2026-11-30 | Politique du Brésil | Le commerce et l'agriculture demandent au STF de retarder la nouvelle TVA brésilienne | 
+2026-11-30 | Le chiffre du jour | 4,0 % | 
+2026-11-30 | Comprendre | Comment les États-Unis ferment une banque le vendredi et la rouvrent le lundi | 
+2026-11-30 | Finance | Wall Street reprend 5,6 % en une semaine, le taux à dix ans monte à 4,94 % | 
+2026-11-30 | Intelligence artificielle | La Wallonie arrête le chantier du data center de Google à Farciennes | Farciennes
+2026-11-30 | IA, technique | L'injection de prompt, ou comment un courriel peut donner des ordres à votre assistant d'IA | 
+2026-11-30 | Architecture | À Nuuk, un aéroport international au bout d'une piste taillée dans la roche | 
+2026-11-30 | Cinéma | En Indonésie, les sociétés de cinéma cotées chutent plus vite que la Bourse | 
+2026-11-30 | Environnement | Le Tribunal du droit de la mer laisse avancer le pétrole au nord des Malouines | Stanley
+2026-11-30 | Carte expliquée | Mourir avant 5 ans : moins d'un enfant sur 300 en Europe du Nord, plus d'un sur dix au Sahel | 
