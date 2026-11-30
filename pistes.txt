@@ -1,8 +1,5 @@
 # Sujets de fond repérés pendant la semaine, pour l'édition du dimanche (14 jours)
 # Format : AAAA-MM-JJ | thème | piste | url
-2026-11-15 | Environnement | Brésil : le coût du capital, frein principal à la sortie des énergies fossiles selon les auteurs de la feuille de route de transition | https://www1.folha.uol.com.br/ambiente/2026/11/custo-de-capital-e-desafio-para-reduzir-dependencia-de-combustivel-fossil-diz-coautora-de-mapa-para-transicao.shtml
-2026-11-15 | IA | Espagne : la bataille de la régulation des data centers (eau, réseau électrique, lobbies) | https://reporterre.net/Data-centers-en-Espagne-la-droite-et-les-lobbies-tentent-d-empecher-leur-regulation
-2026-11-15 | Société | Baltimore : comment la ville a fait baisser la criminalité après la mort de Freddie Gray | https://www.lemonde.fr/m-le-mag/article/2026/11/14/a-baltimore-la-formule-gagnante-pour-faire-chuter-la-criminalite-apres-les-evenements-entourant-la-mort-de-freddie-gray-il-a-fallu-passer-d-une-culture-de-la-force-a-une-culture-de-la-protection_6809587_4500055.html
 2026-11-16 | Environnement | Guyane : l'ONF veut ouvrir 20 000 hectares de forêt primaire à l'exploitation | https://reporterre.net/
 2026-11-16 | Politique du Brésil | Caso Master : le Banco Central au plus grand nombre de liquidations depuis 2002 | https://c-level.folha.uol.com.br/financas/2026/11/caso-master-leva-banco-central-ao-maior-numero-de-liquidacoes-desde-2002.shtml
 2026-11-16 | IA | Comment Huawei est devenu le navire amiral de la Chine dans la bataille des puces | https://www.lemonde.fr/economie/
@@ -41,3 +38,5 @@
 2026-11-29 | Environnement | Naufrage du Med Emre au large d'Ibiza : pourquoi la Méditerranée concentre les risques de marée noire | https://www.euronews.com/2026/11/26/vulnerable-waters-spain-scrambles-to-stop-huge-oil-spill-after-ship-sinks-near-ibiza
 2026-11-29 | Société | Hong Kong, un an après Wang Fuk Court : 168 morts, 120 recommandations et des règles qui reprennent un audit de 2013 | https://news.tvb.com/sc/1208657-WangFukCourtfireoneyearonGovtfirerulesecho2013audit
 2026-11-29 | IA | Data centers au Brésil : ressources locales et retombées, selon Nina da Hora | https://c-level.folha.uol.com.br/ia/2026/11/data-centers-usam-recursos-brasileiros-sem-contribuir-para-desenvolvimento-do-pais-diz-nina-da-hora.shtml
+2026-11-30 | Finance | Faillite de United Fidelity Bank (Evansville) : la septième de l'année aux États-Unis, ce que révèle le crédit des banques régionales | https://finance.yahoo.com/economy/policy/articles/federal-regulators-shut-6-billion-021546864.html
+2026-11-30 | IA | Google à Farciennes : l'eau de la Sambre, le permis annulé et la bataille wallonne des data centers | https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row
