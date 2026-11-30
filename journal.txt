@@ -297,3 +297,4 @@
 2026-11-30 05:54 | 2. Veille | branche veille du 29/11 12h46, plus de 12 h : recherche WebSearch extended en complément
 2026-11-30 05:58 | 3. Pistes | ok (WebFetch bloqué sur tous les sites : contenu tiré de WebSearch extended, 21 recherches)
 2026-11-30 06:05 | 4-5. Rédaction et contrôle FR | ok, plus de MANQUES, audit sans rouge
+2026-11-30 06:07 | 6-7. Préparation et traduction | ok
