@@ -1,13 +1,5 @@
 # Journal d'exécution de la tâche Actualités (30 jours)
 # Format : AAAA-MM-JJ HH:MM (Paris) | étape | état ou cause
-2026-10-30 05:54 | 1. Historique | ok
-2026-10-30 05:54 | 2. Veille | branche veille datée du 29/10 10h47 (plus de 12 h) : passage en recherche WebSearch
-2026-10-30 05:59 | 3. Pistes | ok
-2026-10-30 06:05 | 4-5. Rédaction et contrôle FR | ok, audit rouge 0
-2026-10-30 06:07 | 6-7. Préparation et traduction | ok
-2026-10-30 06:07 | 8. Assemblage pt et audit | ok, audit rouge 0
-2026-10-30 06:08 | 9. Publication | ok, fr et pt du 2026-10-30 publiés
-2026-10-30 06:08 | 10. Historique | ok
 2026-10-31 05:54 | 0. accès | ok
 2026-10-31 05:54 | 1. historique | ok
 2026-10-31 05:54 | 2. veille | veille du 30/10 10h51, plus de 12 h : recherche WebSearch extended en complément
@@ -301,3 +293,4 @@
 2026-11-29 06:24 | hebdo 8 traduction et contrôle PT | ok
 2026-11-29 06:25 | hebdo 9 publication | ok, fr et pt
 2026-11-29 06:25 | hebdo 10 historique | ok
+2026-11-30 05:54 | 1. Historique | ok
