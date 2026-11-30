@@ -294,3 +294,4 @@
 2026-11-29 06:25 | hebdo 9 publication | ok, fr et pt
 2026-11-29 06:25 | hebdo 10 historique | ok
 2026-11-30 05:54 | 1. Historique | ok
+2026-11-30 05:54 | 2. Veille | branche veille du 29/11 12h46, plus de 12 h : recherche WebSearch extended en complément
