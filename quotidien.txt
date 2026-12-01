@@ -487,3 +487,17 @@
 2026-11-30 | Cinéma | En Indonésie, les sociétés de cinéma cotées chutent plus vite que la Bourse | 
 2026-11-30 | Environnement | Le Tribunal du droit de la mer laisse avancer le pétrole au nord des Malouines | Stanley
 2026-11-30 | Carte expliquée | Mourir avant 5 ans : moins d'un enfant sur 300 en Europe du Nord, plus d'un sur dix au Sahel | 
+2026-12-01 | une | Au Sénégal, le président Bassirou Diomaye Faye obtient demain, mercredi 2 décembre, le pouvoir constitutionnel de dissou |
+2026-12-01 | Monde | Au Ghana, la banque centrale plafonne les retraits après une cyberattaque contre les banques | 
+2026-12-01 | France | Les négociations sur les prix alimentaires s'ouvrent avec une date avancée pour les petits fournisseurs | 
+2026-12-01 | Brésil | Entre São Paulo et la côte, le péage sans barrière remplace les cabines | Cubatão
+2026-12-01 | Politique du Brésil | La PEC de la sécurité publique attend sa promulgation : ce que le Congrès inscrit dans la Constitution | 
+2026-12-01 | Le chiffre du jour | 7,9 % | 
+2026-12-01 | Comprendre | Le carry trade du yen, ou pourquoi une phrase du gouverneur de la Banque du Japon fait bouger Wall Street | 
+2026-12-01 | Finance | Les valeurs de l'IA relancent Wall Street, le dollar finit novembre en hausse | 
+2026-12-01 | Intelligence artificielle | Amazon lance son traitement de texte et son tableur, avec des agents qui écrivent dans le fichier | 
+2026-12-01 | IA, technique | Le traitement par lots, ou pourquoi une IA coûte moitié moins cher quand on accepte d'attendre | 
+2026-12-01 | Architecture | À Turku, la salle de concert Fuuga donne à l'orchestre le plus ancien de Finlande une maison sur la rivière | Turku
+2026-12-01 | Cinéma | Le collectif qui a sauvé le Cinema America de Rome reçoit le prix de l'entrepreneur d'Europa Cinemas | Trastevere
+2026-12-01 | Environnement | Alexandrie et Lagos s'enfoncent plus vite que ne le prévoit le GIEC | Lagos
+2026-12-01 | Carte expliquée | L'éolien dans l'électricité : environ 8 % du courant mondial, plus de la moitié au Danemark | 

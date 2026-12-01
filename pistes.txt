@@ -1,8 +1,5 @@
 # Sujets de fond repérés pendant la semaine, pour l'édition du dimanche (14 jours)
 # Format : AAAA-MM-JJ | thème | piste | url
-2026-11-16 | Environnement | Guyane : l'ONF veut ouvrir 20 000 hectares de forêt primaire à l'exploitation | https://reporterre.net/
-2026-11-16 | Politique du Brésil | Caso Master : le Banco Central au plus grand nombre de liquidations depuis 2002 | https://c-level.folha.uol.com.br/financas/2026/11/caso-master-leva-banco-central-ao-maior-numero-de-liquidacoes-desde-2002.shtml
-2026-11-16 | IA | Comment Huawei est devenu le navire amiral de la Chine dans la bataille des puces | https://www.lemonde.fr/economie/
 2026-11-17 | Finance | Transferts de risque des banques européennes (SRT) : le boom qui expose au désendettement forcé | https://www.ft.com/content/3b6cccb1-cac2-4e64-a2c2-3b3801f9a5fb
 2026-11-17 | Société | ANRU 3 : les maires demandent un nouveau plan de rénovation des quartiers populaires | https://www.lemonde.fr/societe/article/2026/11/16/loi-relance-du-logement-des-maires-rappellent-l-urgence-d-un-anru-3-pour-resorber-les-trappes-a-pauvrete-dans-les-quartiers-populaires_6811677_3224.html
 2026-11-17 | IA | IA militaire : comment la France tente d'ouvrir la porte à une régulation | https://www.lemonde.fr/international/article/2026/11/16/ia-militaire-comment-la-france-tente-d-entrouvrir-la-porte-a-une-regulation_6811534_3210.html
@@ -40,3 +37,6 @@
 2026-11-29 | IA | Data centers au Brésil : ressources locales et retombées, selon Nina da Hora | https://c-level.folha.uol.com.br/ia/2026/11/data-centers-usam-recursos-brasileiros-sem-contribuir-para-desenvolvimento-do-pais-diz-nina-da-hora.shtml
 2026-11-30 | Finance | Faillite de United Fidelity Bank (Evansville) : la septième de l'année aux États-Unis, ce que révèle le crédit des banques régionales | https://finance.yahoo.com/economy/policy/articles/federal-regulators-shut-6-billion-021546864.html
 2026-11-30 | IA | Google à Farciennes : l'eau de la Sambre, le permis annulé et la bataille wallonne des data centers | https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row
+2026-12-01 | Géopolitique | Sénégal : dissolution possible de l'Assemblée et programme FMI de 2,2 milliards de dollars | https://bloomberg.com/news/articles/2026-11-30/senegal-s-faye-leaves-snap-election-on-table-in-budget-standoff
+2026-12-01 | Environnement | Les data centers d'Île-de-France face au réseau électrique | https://www.lemonde.fr/economie/article/2026/11/30/ia-comment-l-essor-exponentiel-des-data-centers-en-ile-de-france-devient-un-enjeu-energetique-et-environnemental-majeur_6816599_3234.html
+2026-12-01 | Politique du Brésil | Dette brute du Brésil à 83,7 % du PIB, plus haut niveau en cinq ans | https://www1.folha.uol.com.br/mercado/2026/11/divida-bruta-do-brasil-sobe-a-837-do-pib-em-outubro-nivel-mais-alto-em-cinco-anos-mostra-bc.shtml
