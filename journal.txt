@@ -1,15 +1,5 @@
 # Journal d'exécution de la tâche Actualités (30 jours)
 # Format : AAAA-MM-JJ HH:MM (Paris) | étape | état ou cause
-2026-10-31 05:54 | 0. accès | ok
-2026-10-31 05:54 | 1. historique | ok
-2026-10-31 05:54 | 2. veille | veille du 30/10 10h51, plus de 12 h : recherche WebSearch extended en complément
-2026-10-31 05:59 | 3. pistes | ok (2 pistes)
-2026-10-31 06:05 | 4. rédaction | ok (WebFetch refusé sur tous les domaines : rédaction sur 18 recherches WebSearch ; Architecture sans photo, cartes à la place)
-2026-10-31 06:05 | 5. contrôle FR | ok, audit 0 rouge
-2026-10-31 06:06 | 6-7. préparation et traduction | ok, 195 textes
-2026-10-31 06:07 | 8. contrôle PT | ok, audit 0 rouge
-2026-10-31 06:08 | 9. publication | ok, fr et pt en ligne
-2026-10-31 06:08 | 10. historique | ok
 2026-11-01 05:53 | 1 historique | ok
 2026-11-01 05:54 | 2 veille | veille du 31/10 10h30, plus de 12 h : recherches web en complément
 2026-11-01 05:59 | 3 pistes | ok, 2 pistes; WebFetch refusé sur presque tous les sites, lecture par WebSearch extended (24 recherches)
@@ -300,3 +290,4 @@
 2026-11-30 06:07 | 6-7. Préparation et traduction | ok
 2026-11-30 06:08 | 9. Publication | ok, fr et pt publiés sur pages (script lancé depuis une copie avec auteur git générique)
 2026-11-30 06:08 | 10. Historique | ok
+2026-12-01 05:54 | 1. Historique | ok
