@@ -78,7 +78,7 @@ choroplethe : une donnée par pays, données en ligne (le shell de la tâche n'a
   {"valeurs": {"France": 12.3, "Denmark": 57, ...}, "classes"?: [seuils croissants, 4 au plus],
    "cadrage"?: "monde" | "europe" | "afrique" | "asie" | "moyen_orient" | "amerique_nord" | "amerique_sud"
                | "amerique_latine" | "oceanie" | [lon_min, lat_min, lon_max, lat_max],
-   "annotations"?: [{"pays", "texte"}] (4 au plus), "lien"?: "https://ourworldindata.org/..."}
+   "annotations"?: [{"pays", "texte"}] (4 au plus ; le nom du pays est ajouté devant texte, ne pas le répéter), "lien"?: "https://ourworldindata.org/..."}
   Noms de pays : nom anglais de geo/pays.geojson (ADMIN ou NAME) ou nom français. Cinq paliers d'une seule
   teinte, du gris au bordeaux ; pays sans donnée hachurés.
 

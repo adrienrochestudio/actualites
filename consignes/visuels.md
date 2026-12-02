@@ -65,7 +65,7 @@ IA
 
 ## Données d'Our World in Data
 
-- Our World in Data sert de source de données, pas d'image : récupérer les valeurs dans le CSV (`https://ourworldindata.org/grapher/<graphique>.csv`) par WebFetch ou `python3 outils/veille.py demander`, puis dessiner `choroplethe` ou `courbe`. Chercher le graphique sur `https://ourworldindata.org/search?q=<sujet>`. Crédit « Our World in Data, CC BY » et `lien` vers la version interactive.
+- Our World in Data sert de source de données, pas d'image : récupérer les valeurs dans le CSV filtré (`https://ourworldindata.org/grapher/<graphique>.csv?csvType=filtered&time=2015..latest`, le CSV complet est tronqué) par WebFetch ou `python3 outils/veille.py demander`, puis dessiner `choroplethe` ou `courbe`. Chercher le graphique sur `https://ourworldindata.org/search?q=<sujet>`. Crédit « Our World in Data, CC BY » et `lien` vers la version interactive.
 
 ## Photos, portraits, logos
 
@@ -73,4 +73,4 @@ IA
 - Portrait (`"largeur": 360`) : une personne importante pour le sujet et peu médiatisée (un ministre des Finances africain, un juge, une chercheuse). Jamais Trump, Bolsonaro, Lula, Macron ni une figure vue partout. Légende : nom, fonction, pourquoi elle compte aujourd'hui.
 - Logo (`"largeur": 240`) : seulement pour une organisation peu connue dont le nom revient dans tout l'article.
 - Photo pleine largeur (`"largeur": 1100`) : un lieu, un bâtiment, un objet technique (data center, puce, port, mine).
-- Recherche sur Commons avec WebFetch (pas curl) : `https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=NOM&srnamespace=6&srlimit=5&format=json`, puis `https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1100&format=json&titles=File:...` ; utiliser `thumburl` (`iiurlwidth=500` pour un portrait ou un logo), auteur et licence dans `credit`. Si Commons ne répond pas, passer : pas plus de deux tentatives par image.
+- Recherche sur Commons avec WebFetch (pas curl) : `https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=NOM&srnamespace=6&srlimit=5&format=json`, puis `https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1100&format=json&titles=File:...` ; utiliser `thumburl` (`iiurlwidth=500` pour un portrait ou un logo), auteur et licence dans `credit`. Si Commons ne répond pas, la page Wikipédia du sujet (WebFetch) donne le nom du fichier de son illustration. `veille.py demander` ne marche pas sur l'API Commons (robots.txt). Pas plus de deux tentatives par image.

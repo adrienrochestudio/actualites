@@ -96,12 +96,21 @@ def erreur(msg):
     sys.exit(f"ERREUR : {msg}")
 
 
+JOURS = {
+    "fr": ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"],
+    "pt": ["segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-feira", "sábado", "domingo"],
+}
+
+
 def date_iso(date_texte, langue="fr"):
-    m = re.fullmatch(r"\s*[\w-]+,?\s+(\d{1,2})(?:er|º)?\s+(?:de\s+)?(\w+)\s+(?:de\s+)?(\d{4})\s*", date_texte.lower())
-    if not m or m.group(2) not in MOIS[langue]:
+    m = re.fullmatch(r"\s*([\w-]+),?\s+(\d{1,2})(?:er|º)?\s+(?:de\s+)?(\w+)\s+(?:de\s+)?(\d{4})\s*", date_texte.lower())
+    if not m or m.group(3) not in MOIS[langue]:
         erreur(f"date_texte illisible : {date_texte!r} (attendu : 'Lundi 19 octobre 2026' "
                f"ou 'Segunda-feira, 19 de outubro de 2026')")
-    return dt.date(int(m.group(3)), MOIS[langue].index(m.group(2)) + 1, int(m.group(1))).isoformat()
+    d = dt.date(int(m.group(4)), MOIS[langue].index(m.group(3)) + 1, int(m.group(2)))
+    if m.group(1) != JOURS[langue][d.weekday()]:
+        erreur(f"date_texte : le {d.isoformat()} est un {JOURS[langue][d.weekday()]}, pas un {m.group(1)} ({date_texte!r})")
+    return d.isoformat()
 
 
 def articles(ed, genre):
