@@ -299,3 +299,4 @@
 2026-12-02 06:06 | 9 publication | ok, fr et pt publiés sur pages
 2026-12-02 06:06 | 10 historique | ok
 2026-12-02 22:37 | jour | 1. historique | ok (fetch avec refspec explicite : clone --depth 1 n'a pas de refs/remotes/origin/historique)
+2026-12-02 22:37 | jour | 2. veille | ok, veille du 01/12 21h48
