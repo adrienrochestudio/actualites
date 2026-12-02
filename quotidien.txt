@@ -501,17 +501,15 @@
 2026-12-01 | Cinéma | Le collectif qui a sauvé le Cinema America de Rome reçoit le prix de l'entrepreneur d'Europa Cinemas | Trastevere
 2026-12-01 | Environnement | Alexandrie et Lagos s'enfoncent plus vite que ne le prévoit le GIEC | Lagos
 2026-12-01 | Carte expliquée | L'éolien dans l'électricité : environ 8 % du courant mondial, plus de la moitié au Danemark | 
-2026-12-02 | une | Une pirogue partie du Sénégal avec environ 300 personnes à bord a chaviré près de Nouadhibou, au nord de la Mauritanie.  |
-2026-12-02 | Monde | L'Inde vote l'agrandissement de son Parlement, de 550 à 850 sièges | 
-2026-12-02 | France | Le Smic passe à 1 501,94 euros nets, un mois avant la date prévue | 
-2026-12-02 | Brésil | Le Brésil achète cette semaine ses premières batteries géantes pour le réseau électrique | 
-2026-12-02 | Politique du Brésil | Le siège de Barroso au STF vide depuis plus de 400 jours, et le Sénat compte les réunions | 
-2026-12-02 | Le chiffre du jour | 811 millions | 
-2026-12-02 | Comprendre | L'obligation convertible, ou pourquoi Amazon emprunte 13 milliards de dollars à prix réduit | 
-2026-12-02 | Finance | Wall Street monte malgré un dix ans à 5,05 %, et le baril de WTI prend 4,5 % | 
-2026-12-02 | Intelligence artificielle | Un modèle d'Anthropic trouve une faille théorique dans le chiffrement post-quantique | 
-2026-12-02 | IA, technique | Comment une IA lit une page scannée : des tuiles, des patchs et des jetons | 
-2026-12-02 | Architecture | À la Barbade, Adjaye plante une forêt de teck sur un cimetière d'esclaves | Newton, Ghana
-2026-12-02 | Cinéma | Michael Caine, l'accent ouvrier qui a changé le cinéma britannique, est mort à 93 ans | Southwark
-2026-12-02 | Environnement | L'Amazonie brésilienne a connu son mois de novembre le plus brûlant depuis 2004 | Pará
-2026-12-02 | Carte expliquée | Le tabac : un adulte sur cinq dans le monde, 24,1 % en Europe | 
+2026-12-02 | une | Au moins 224 personnes sont mortes dans le naufrage d'une pirogue partie de Bargny, au Sénégal, qui a chaviré près de No |  | bargny, senegal, nouadhibou, mauritanie, bbc, canaries | 8200
+2026-12-02 | Monde | L'Inde fait passer sa chambre basse de 543 à 824 députés sans toucher au poids de chaque État |  | bill, constitution, delimitation, etat, etats, justice, lok sabha, parlement, prs, second | 37,5;22%;15%;50%;32%
+2026-12-02 | France | Le Smic passe à 12,51 euros brut de l'heure, un mois avant la date habituelle |  | code, journal, legisocial, mayotte, paris, premier, service-public, smic | 1501,94€;1897,35€;1472,68€;512,28€;12,51€;12,31€;30,33€;24,01€;9,56€;4,39€;9,71€;4,35€;2,41%;4,0%;1,6%
+2026-12-02 | Brésil | Le Brésil achète ce mercredi ses premières batteries pour le réseau, avec 6 091 projets en lice |  | abeeolica, agencia brasil, aneel, bresil, ccee, cemig, chambre, etat, paulista, sao paulo | 10,848;6091;3716
+2026-12-02 | Politique du Brésil | Lula repousse à 2027 le choix d'un ministre du STF, sept mois après le rejet de Jorge Messias |  | cour, estado, folha, jorge messias, luiz inacio lula, lula, senat, silva, stf, tribunal | 1894
+2026-12-02 | Le chiffre du jour | 6,6 % : C'est le taux de chômage de la zone euro en octobre 2026, corrigé des variations saisonnières, publié par Eurostat le 2 décembre. |  | allemagne, banque, bureau, etats-unis, eurostat, france, italie, union | 11,632M;13,870M;207000;130000;507000;15,7%;88000;4,1%;6,3%;6,6%;3,7%;6,2%;6,5%
+2026-12-02 | Comprendre | L'obligation convertible, ou pourquoi Amazon emprunte 13 milliards de dollars à taux réduit |  | alphabet, amazon, andy jassy, bourse, new york, oracle, yahoo finance | 262,48$;201,9Md;42,4Md;14,8Md;28,1Md;2840Md;13,7%;1,45%;500M;19Md;80Md;690M;0,5%;13Md;12%
+2026-12-02 | Finance | Le taux américain à dix ans repasse au-dessus de 5 % après un indice ISM de 55,4 |  | capp notes, cme, composite, etat, fed, fedwatch, ism, reserve, s&p, saint-louis | 24800,05;3600,40$;60355,85;7404,20;94,79$;104,74;648,76;0,81%;4,93%;5,06%;1,31%;11,4%;1,03%;4,81%;0,47%
+2026-12-02 | Cinéma | Avec 165,55 millions d'entrées fin novembre, les salles françaises dépassent déjà toute l'année 2025 |  | centre, cnc, games, karma, moulin, noel, scrooge | 165,55M;13,35M;13,62M;42,0%;16,7%;41,3%;22,4%;2,0%;2,8%
+2026-12-02 | Environnement | Le réchauffement a rendu le super El Niño de 2026-2027 6,5 fois plus probable, selon une étude |  | aditya sengupta, carbon brief, cmip5, cmip6, el nino, environmental research letters, giec, la nina, nino, pacifique | 3,23;17,8;0,61;1400;2,5;3,4;6,5;3,2
+2026-12-02 | Architecture | David Adjaye ouvre à la Barbade un mémorial de 570 piliers pour les esclaves enterrés à Newton |  | adjaye, adjaye associates, barbade, bridgetown, building design, david adjaye, formwork, mia amor mottley, newton, premiere | 7738;3600
+2026-12-02 | Carte expliquée | Vivre avec moins de 3 dollars par jour : 85,3 % des habitants en RD Congo, 0,1 % en France |  | afrique, banque, burundi, congo, data, france, mozambique, our world, rd congo, republique | 85,3%;11,5%;23,0%;45,5%;17,9%;17,4%;81,4%;38,6%;5,9%;3,7%;5,1%;0,0%;0,1%;8,5%;60%
