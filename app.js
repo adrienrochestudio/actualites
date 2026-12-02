@@ -22,6 +22,8 @@ const vide = () => ({ jour: null, semaine: null, ia: null });
 let contenus = vide(); // { donnees, source: "reseau" | "cache" } par vue
 let affiche = vide(); // date du contenu affiché, par vue
 let derniereVerif = 0;
+// Vues sans contenu publié (ex. onglet IA avant la première édition) : onglet masqué.
+let vuesVides = new Set();
 let vue = "jour";
 try {
   const retenue = localStorage.getItem("vue");
@@ -153,6 +155,7 @@ function choisirProfil(p) {
   traduirePage();
   contenus = vide();
   affiche = vide();
+  vuesVides = new Set();
   if (!vuesDuProfil(p).includes(vue) && vue !== "gardes") vue = "jour";
   message(journal, t("chargement"));
   barre.hidden = true;
@@ -171,7 +174,7 @@ const etiqueterGarde = (b) => {
 function majEntete() {
   const vues = vuesDuProfil(profilActuel());
   for (const b of boutonsVue) {
-    b.hidden = !vues.includes(b.dataset.vue);
+    b.hidden = !vues.includes(b.dataset.vue) || vuesVides.has(b.dataset.vue);
     b.setAttribute("aria-pressed", String(b.dataset.vue === vue));
   }
   boutonGardes.setAttribute("aria-pressed", String(vue === "gardes"));
@@ -186,6 +189,7 @@ function texteDate(d) {
 }
 
 function dessiner() {
+  if (vuesVides.has(vue)) vue = "jour";
   majEntete();
   const d = donneesVue();
   const profil = profilActuel();
@@ -258,6 +262,7 @@ async function afficher({ silencieux = false } = {}) {
   const nouveauJour = affiche.jour && affiche.jour !== dates.jour;
   contenus = nouveaux;
   affiche = dates;
+  vuesVides = new Set(vues.filter((v) => v !== "jour" && !nouveaux[v]));
 
   dessiner();
   for (const id of ouverts) document.getElementById(id)?.setAttribute("open", "");

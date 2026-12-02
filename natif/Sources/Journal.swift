@@ -54,7 +54,7 @@ struct Journal: View {
     private var t: Textes { depot.profil.textes }
 
     /// Vue affichée : l'onglet IA n'existe pas pour un profil sans veille IA, le Quotidien le remplace.
-    private var vueCourante: Vue { vue == .ia && !depot.profil.aVeilleIA ? .jour : vue }
+    private var vueCourante: Vue { vue == .ia && (!depot.profil.aVeilleIA || depot.ia == nil) ? .jour : vue }
 
     var body: some View {
         lecture
@@ -349,7 +349,7 @@ struct Journal: View {
             HStack(spacing: 32) {
                 onglet(t.quotidien, .jour)
                 onglet(t.hebdomadaire, .semaine)
-                if depot.profil.aVeilleIA { onglet(t.ia, .ia) }
+                if depot.profil.aVeilleIA, depot.ia != nil { onglet(t.ia, .ia) }
             }
             .padding(.top, 16)
             Rectangle().fill(Color(white: 0.89)).frame(height: 1)
