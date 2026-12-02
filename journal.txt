@@ -307,3 +307,4 @@
 2026-12-02 22:52 | jour | 6. contrôle FR | ok, zéro MANQUES, audit sans alerte rouge (de plus en comparaison chiffrée acceptés)
 2026-12-02 22:53 | jour | 7. relecture des faits | ok, formulations corrigées (PRS Tamil Nadu, Smic juin, FORMwork)
 2026-12-02 22:56 | jour | 8. traduction pt | ok, zéro MANQUES pt, audit pt sans alerte
+2026-12-02 22:57 | jour | 9. publication | ok, fr 9 articles 7 visuels, pt 9 articles 6 visuels ; photo Commons laissée distante (HTTPError 429 côté shell)
