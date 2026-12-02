@@ -1,7 +1,7 @@
 name: Veille
 # Le shell des tâches planifiées Claude n'atteint que GitHub : la veille (flux RSS et texte intégral des articles)
 # tourne ici et sa sortie est publiée sur la branche `veille` (un seul commit, réécrit à chaque passage).
-# Tâches servies (heure de Paris) : jour 5h53 tous les jours, IA samedi 6h43, semaine dimanche 6h43.
+# Tâche servie (heure de Paris) : « Actualités » à 5h53 tous les jours, qui enchaîne l'IA le samedi et la semaine le dimanche.
 # Les horaires cron sont en UTC et GitHub les retarde souvent : plusieurs passages, le dernier avant la tâche fait foi.
 #   UTC        hiver (UTC+1)   été (UTC+2)
 #   02:41      3h41            4h41

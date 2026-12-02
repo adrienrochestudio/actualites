@@ -1,6 +1,6 @@
 # Édition IA : consignes
 
-Tâche « Actualités IA », chaque samedi à 6h43, heure de Paris : la veille IA de la semaine, en français, profil `fr` seulement, affichée jusqu'au samedi suivant dans l'onglet IA. Environ 5 000 mots, 25 minutes de lecture.
+Tâche « Actualités », le samedi, une fois l'édition du jour en ligne : la veille IA de la semaine, en français, profil `fr` seulement, affichée jusqu'au samedi suivant dans l'onglet IA. Environ 5 000 mots, 25 minutes de lecture.
 
 Fichiers à lire : celui-ci, `consignes/ecriture.md`, `consignes/visuels.md`, `consignes/voix.txt`. Ne charger aucun skill. Format du JSON : `FORMAT.md` (ia.json).
 

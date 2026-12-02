@@ -1,6 +1,9 @@
 # Édition du jour : consignes
 
-Tâche « Actualités », chaque jour à 5h53, heure de Paris : l'édition du jour des deux profils, rien d'autre. L'édition de la semaine (dimanche) et l'édition IA (samedi) ont leurs propres tâches.
+Tâche « Actualités », chaque jour à 5h53, heure de Paris : d'abord l'édition du jour des deux profils (ce fichier). Puis, une fois l'édition du jour en ligne et l'historique envoyé :
+- le samedi, l'édition IA selon `consignes/ia.md` ;
+- le dimanche, l'édition de la semaine selon `consignes/hebdo.md`.
+Ces deux éditions restent séparées : un échec de l'une ne remet pas en cause l'édition du jour déjà publiée.
 
 Fichiers à lire : celui-ci, `consignes/ecriture.md`, `consignes/visuels.md`. Ne charger aucun skill. Format du JSON : `FORMAT.md`.
 

@@ -1,6 +1,6 @@
 # Édition de la semaine : consignes
 
-Tâche « Actualités semaine », chaque dimanche à 6h43, heure de Paris, après l'édition du jour : cinq dossiers de fond par profil, affichés jusqu'au dimanche suivant dans l'onglet Hebdomadaire. Le lecteur les ouvre quand il a le temps : ce sont des articles longs, qui expliquent un sujet complexe jusqu'au bout.
+Tâche « Actualités », le dimanche, une fois l'édition du jour en ligne : cinq dossiers de fond par profil, affichés jusqu'au dimanche suivant dans l'onglet Hebdomadaire. Le lecteur les ouvre quand il a le temps : ce sont des articles longs, qui expliquent un sujet complexe jusqu'au bout.
 
 Fichiers à lire : celui-ci, `consignes/ecriture.md`, `consignes/visuels.md`. Ne charger aucun skill. Format du JSON : `FORMAT.md` (hebdo.json).
 
