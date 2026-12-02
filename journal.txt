@@ -301,3 +301,4 @@
 2026-12-02 22:37 | jour | 1. historique | ok (fetch avec refspec explicite : clone --depth 1 n'a pas de refs/remotes/origin/historique)
 2026-12-02 22:37 | jour | 2. veille | ok, veille du 01/12 21h48
 2026-12-02 22:37 | jour | 2. veille | veille du 01/12 21h48, plus de 20 h : recherches web extended en complément
+2026-12-02 22:46 | jour | 3. choix et plan | ok ; WebFetch bloqué (approbation sans réponse) pour lemonde, carbonbrief, folha, commons : lectures par veille.py demander (4 demandes) ; veille sans textes intégraux
