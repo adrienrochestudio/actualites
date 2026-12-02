@@ -294,3 +294,4 @@
 2026-12-02 05:57 | 2 veille | veille lue ; WebFetch refusé sur tous les sites (bbc, lemonde, folha, franceinfo, wikimedia, owid, hf) : articles lus par WebSearch extended, 18 recherches
 2026-12-02 05:57 | 3 pistes | ok
 2026-12-02 06:03 | 4-5 redaction et controle fr | ok, audit 88/100, 0 rouge ; publier.py lancé via copie locale outils/_publier_local.py (garde-fou confidentialité sur l'adresse mail du commit)
+2026-12-02 06:05 | 6-7 traduction | ok, 200 textes
