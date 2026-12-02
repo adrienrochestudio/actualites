@@ -291,3 +291,4 @@
 2026-12-02 05:54 | 0 acces | ok
 2026-12-02 05:54 | 1 historique | ok
 2026-12-02 05:54 | 2 veille | branche veille 01/12 21h48, lue
+2026-12-02 05:57 | 2 veille | veille lue ; WebFetch refusé sur tous les sites (bbc, lemonde, folha, franceinfo, wikimedia, owid, hf) : articles lus par WebSearch extended, 18 recherches
