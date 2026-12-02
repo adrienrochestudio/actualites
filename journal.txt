@@ -306,3 +306,4 @@
 2026-12-02 22:51 | jour | 5. rédaction | ok, verifier : PROCHE sur titres sans doublon réel (cinéma de novembre, El Niño avec étude nouvelle, dix ans avec ISM)
 2026-12-02 22:52 | jour | 6. contrôle FR | ok, zéro MANQUES, audit sans alerte rouge (de plus en comparaison chiffrée acceptés)
 2026-12-02 22:53 | jour | 7. relecture des faits | ok, formulations corrigées (PRS Tamil Nadu, Smic juin, FORMwork)
+2026-12-02 22:56 | jour | 8. traduction pt | ok, zéro MANQUES pt, audit pt sans alerte
