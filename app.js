@@ -1,4 +1,4 @@
-import { charger, enregistrer, vuesDuProfil } from "./edition.js";
+import { charger, enregistrer, vuesDuProfil, avantPremiereIa } from "./edition.js";
 import { rendre, message, activerZoom, ancres, sansJour } from "./rendu.js";
 import { t, PROFILS, profilActuel, changerProfil, nomLangue, codeLangue, retirerParametreLangue } from "./textes.js";
 import { globe, pendantChargement } from "./globe.js";
@@ -9,12 +9,10 @@ const barre = document.getElementById("barre");
 const listeBarre = barre.querySelector("ol");
 const ligneDate = document.getElementById("date");
 const boutonsVue = [...document.querySelectorAll(".onglets [data-vue]")];
-const boutonGardes = document.getElementById("voir-gardes");
 const groupeLangues = document.getElementById("langues");
 const zoom = document.getElementById("zoom");
 
 const RELECTURE_MIN_MS = 10 * 60 * 1000;
-const VUES_LISIBLES = ["jour", "semaine", "ia"];
 const reduit = matchMedia("(prefers-reduced-motion: reduce)");
 const installee = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
 
@@ -22,14 +20,11 @@ const vide = () => ({ jour: null, semaine: null, ia: null });
 let contenus = vide(); // { donnees, source: "reseau" | "cache" } par vue
 let affiche = vide(); // date du contenu affiché, par vue
 let derniereVerif = 0;
-// Vues sans contenu publié (ex. onglet IA avant la première édition) : onglet masqué.
-let vuesVides = new Set();
 let vue = "jour";
 try {
   const retenue = localStorage.getItem("vue");
-  if (VUES_LISIBLES.includes(retenue)) vue = retenue;
+  if (vuesDuProfil(profilActuel()).includes(retenue)) vue = retenue;
 } catch {}
-if (!vuesDuProfil(profilActuel()).includes(vue)) vue = "jour";
 
 // Textes fixes de la page (attributs data-t et data-t-label), dans la langue du profil.
 function traduirePage() {
@@ -38,7 +33,7 @@ function traduirePage() {
   for (const n of document.querySelectorAll("[data-t-label]")) n.setAttribute("aria-label", t(n.dataset.tLabel));
 }
 
-const donneesVue = () => (vue === "gardes" ? null : contenus[vue]?.donnees ?? null);
+const donneesVue = () => contenus[vue]?.donnees ?? null;
 
 // Rubriques lues de la vue affichée.
 // Une rubrique est lue quand sa fin (élément data-fin : sources, dernière brève, score du quiz) est passée à l'écran.
@@ -70,7 +65,7 @@ function suivreLecture() {
 let courante = null;
 
 function remplirBarre() {
-  const liste = ancres(vue, donneesVue(), suivi.gardes(profilActuel()));
+  const liste = ancres(vue, donneesVue());
   const lues = lecture?.ids ?? new Set();
   listeBarre.replaceChildren(...liste.map(({ id, nom }) => {
     const li = document.createElement("li");
@@ -155,8 +150,7 @@ function choisirProfil(p) {
   traduirePage();
   contenus = vide();
   affiche = vide();
-  vuesVides = new Set();
-  if (!vuesDuProfil(p).includes(vue) && vue !== "gardes") vue = "jour";
+  if (!vuesDuProfil(p).includes(vue)) vue = "jour";
   message(journal, t("chargement"));
   barre.hidden = true;
   ligneDate.textContent = "";
@@ -165,39 +159,28 @@ function choisirProfil(p) {
   afficher();
 }
 
-const etiqueterGarde = (b) => {
-  const garde = suivi.estGarde(profilActuel(), b.dataset.garder);
-  b.textContent = garde ? t("retirerGarde") : t("garder");
-  b.setAttribute("aria-pressed", String(garde));
-};
-
 function majEntete() {
   const vues = vuesDuProfil(profilActuel());
   for (const b of boutonsVue) {
-    b.hidden = !vues.includes(b.dataset.vue) || vuesVides.has(b.dataset.vue);
+    b.hidden = !vues.includes(b.dataset.vue);
     b.setAttribute("aria-pressed", String(b.dataset.vue === vue));
   }
-  boutonGardes.setAttribute("aria-pressed", String(vue === "gardes"));
   remplirLangues();
 }
 
 function texteDate(d) {
-  if (vue === "gardes") return t("articlesGardes");
   if (vue === "semaine") return d?.date_texte_semaine ?? d?.date_texte ?? "";
   if (vue === "ia") return d?.semaine_texte ?? d?.date_texte ?? "";
   return d?.date_texte ?? "";
 }
 
 function dessiner() {
-  if (vuesVides.has(vue)) vue = "jour";
   majEntete();
   const d = donneesVue();
   const profil = profilActuel();
   ligneDate.textContent = texteDate(d);
   rendre(journal, vue, d, {
-    garder: { etiqueter: etiqueterGarde },
-    cle: (id) => suivi.cleGarde(vue, d?.date, id),
-    gardes: suivi.gardes(profil),
+    videIa: avantPremiereIa() ? "premiereIa" : "videIa",
     quiz: d?.quiz?.length && d.date ? suivi.reponsesQuiz(vue, profil, d, sansJour(d.date_texte)) : null,
   });
   suivreLecture();
@@ -206,37 +189,15 @@ function dessiner() {
   document.title = { semaine: t("titreSemaine"), ia: t("titreIa") }[vue] ?? "Actualités";
 }
 
-// Garder ou retirer un article (bouton en fin de rubrique ou de dossier).
-journal.addEventListener("click", async (e) => {
-  const b = e.target.closest?.("button[data-garder]");
-  if (!b) return;
-  const cle = b.dataset.garder;
-  const profil = profilActuel();
-  if (suivi.estGarde(profil, cle)) {
-    await suivi.retirer(profil, cle);
-    if (vue === "gardes") return dessiner();
-  } else {
-    const c = suivi.lireCleGarde(cle);
-    const source = c && contenus[c.vue]?.donnees;
-    if (!source || source.date !== c.date) return;
-    const liste = c.vue === "semaine" ? source.sujets : source.rubriques;
-    const article = liste?.[Number(c.id.slice(1)) - 1];
-    if (!article) return;
-    await suivi.garder(profil, cle, source, article);
-  }
-  etiqueterGarde(b);
-});
-
 function changerVue(v) {
   if (v === vue) return;
   vue = v;
-  try { if (VUES_LISIBLES.includes(v)) localStorage.setItem("vue", v); } catch {}
+  try { localStorage.setItem("vue", v); } catch {}
   dessiner();
   scrollTo(0, 0);
 }
 
 for (const b of boutonsVue) b.addEventListener("click", () => changerVue(b.dataset.vue));
-boutonGardes.addEventListener("click", () => changerVue(vue === "gardes" ? "jour" : "gardes"));
 
 // Charge les contenus du profil. silencieux : ne redessine que si un contenu a changé.
 // Renvoie true si l'affichage a changé.
@@ -262,7 +223,6 @@ async function afficher({ silencieux = false } = {}) {
   const nouveauJour = affiche.jour && affiche.jour !== dates.jour;
   contenus = nouveaux;
   affiche = dates;
-  vuesVides = new Set(vues.filter((v) => v !== "jour" && !nouveaux[v]));
 
   dessiner();
   for (const id of ouverts) document.getElementById(id)?.setAttribute("open", "");

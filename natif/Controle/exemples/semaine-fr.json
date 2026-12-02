@@ -61,75 +61,61 @@
      "texte": "Cette domination vient d'une décision politique. En janvier 2020, l'Indonésie a interdit à nouveau l'exportation de minerai de nickel brut, après une première interdiction en 2014, assouplie en 2017. Le principe est simple : un acheteur étranger qui veut du nickel indonésien doit le prendre déjà transformé. Les usines de traitement, les fonderies, doivent donc s'installer en Indonésie."
     },
     {
-     "type": "schema",
-     "titre": "Du minerai indonésien à la batterie européenne",
-     "noeuds": [
-      {
-       "id": "mine",
-       "texte": "Mines de Sulawesi et des Moluques",
-       "detail": "2,6 millions de tonnes en 2025"
+     "type": "matrice",
+     "titre": "Morowali produit 60 % du nickel indonésien, Weda Bay croît de 40 % par an",
+     "axes": {
+      "x": {
+       "nom": "Croissance de la production en 2025",
+       "unite": "%",
+       "seuil": 10
       },
+      "y": {
+       "nom": "Part de la production nationale",
+       "unite": "%",
+       "seuil": 20,
+       "min": 0
+      }
+     },
+     "quadrants": [
+      "Pôles établis",
+      "Pôles en essor",
+      "Petits sites",
+      "Nouveaux venus"
+     ],
+     "points": [
       {
-       "id": "ban",
-       "texte": "Interdiction d'exporter le minerai brut",
-       "detail": "depuis janvier 2020",
+       "nom": "Morowali",
+       "x": 6,
+       "y": 60,
+       "taille": 1560,
        "accent": true
       },
       {
-       "id": "fonte",
-       "texte": "Fonderies de Morowali et Weda Bay",
-       "detail": "capitaux chinois à 75 %"
+       "nom": "Weda Bay",
+       "x": 40,
+       "y": 25,
+       "taille": 650
       },
       {
-       "id": "inox",
-       "texte": "Fonte de nickel",
-       "detail": "pour l'acier inoxydable"
+       "nom": "Pomalaa",
+       "x": 12,
+       "y": 8,
+       "taille": 210
       },
       {
-       "id": "mhp",
-       "texte": "Produits intermédiaires et sulfate",
-       "detail": "exportés depuis 2023"
-      },
-      {
-       "id": "batt",
-       "texte": "Cathodes de batteries",
-       "detail": "Chine, Corée, Europe"
+       "nom": "Sorowako",
+       "x": -3,
+       "y": 7,
+       "taille": 180
       }
      ],
-     "liens": [
-      {
-       "de": "mine",
-       "vers": "ban",
-       "texte": "minerai retenu dans le pays"
-      },
-      {
-       "de": "ban",
-       "vers": "fonte",
-       "texte": "transformation obligatoire sur place"
-      },
-      {
-       "de": "fonte",
-       "vers": "inox",
-       "texte": "voie de l'acier"
-      },
-      {
-       "de": "fonte",
-       "vers": "mhp",
-       "texte": "voie des batteries"
-      },
-      {
-       "de": "mhp",
-       "vers": "batt",
-       "texte": "exportation transformée"
-      }
-     ],
-     "legende": "L'interdiction oblige tout le minerai à passer par les fonderies indonésiennes. De là partent deux voies : l'acier inoxydable, qui absorbe la plus grande part, et la chaîne des batteries.",
-     "credit": {
-      "titre": "LSE, IISD et C4ADS",
-      "url": "https://researchonline.lse.ac.uk/id/eprint/137796/7/Indonesia_Ban_on_Exports_of_Raw_Nickel.pdf"
+     "taille": {
+      "nom": "Production",
+      "unite": "kt"
      },
-     "src": "fr/hebdo/img/sch-fafc40adf2.png",
-     "src_large": "fr/hebdo/img/sch-fafc40adf2-large.png",
+     "legende": "Weda Bay rattrape Morowali : c'est là que vont les nouveaux fours pour les batteries.",
+     "src": "fr/hebdo/img/mat-fafc40adf2.png",
+     "src_large": "fr/hebdo/img/mat-fafc40adf2-large.png",
      "ratio": 0.6,
      "ratio_tel": 0.85,
      "sources": [
@@ -147,22 +133,46 @@
      "type": "duo",
      "elements": [
       {
+       "src": "fr/hebdo/img/loc-morowali.png",
        "type": "carte",
-       "ville": "Morowali",
-       "lat": -2.82,
-       "lon": 122.15,
-       "pays": "Indonesia",
-       "legende": "Morowali, dans le centre de Sulawesi, siège du parc industriel IMIP.",
-       "src": "fr/hebdo/img/loc-morowali.png"
+       "titre": "Les deux fonderies sont à 700 km l'une de l'autre, sur deux îles",
+       "lieux": [
+        {
+         "nom": "Morowali",
+         "lat": -2.82,
+         "lon": 122.15,
+         "accent": true
+        },
+        {
+         "nom": "Weda Bay",
+         "lat": 0.45,
+         "lon": 127.95
+        }
+       ],
+       "src_large": "fr/img/exemple-large.png",
+       "ratio": 0.6,
+       "ratio_tel": 0.85
       },
       {
+       "src": "fr/hebdo/img/loc-weda-bay.png",
        "type": "carte",
-       "ville": "Weda Bay",
-       "lat": 0.45,
-       "lon": 127.95,
-       "pays": "Indonesia",
-       "legende": "Weda Bay, sur l'île d'Halmahera, au nord des Moluques.",
-       "src": "fr/hebdo/img/loc-weda-bay.png"
+       "titre": "Les deux fonderies sont à 700 km l'une de l'autre, sur deux îles",
+       "lieux": [
+        {
+         "nom": "Morowali",
+         "lat": -2.82,
+         "lon": 122.15,
+         "accent": true
+        },
+        {
+         "nom": "Weda Bay",
+         "lat": 0.45,
+         "lon": 127.95
+        }
+       ],
+       "src_large": "fr/img/exemple-large.png",
+       "ratio": 0.6,
+       "ratio_tel": 0.85
       }
      ]
     },
@@ -223,22 +233,6 @@
      "texte": "Pour les constructeurs automobiles européens, l'enjeu se résume simplement. Ils peuvent acheter des cathodes déjà fabriquées en Chine avec du nickel indonésien, investir eux-mêmes en Indonésie, ou payer plus cher un nickel extrait ailleurs, au Canada, en Australie ou en Nouvelle-Calédonie, où les mines ferment les unes après les autres faute de rentabilité face aux prix tirés par l'offre indonésienne."
     },
     {
-     "type": "ecart",
-     "titre": "L'écart passe de 2 à 5 points en dix ans.",
-     "unite": "points",
-     "items": [
-      {
-       "texte": "2016",
-       "a": 10,
-       "b": 12
-      },
-      {
-       "texte": "2026",
-       "a": 9,
-       "b": 14
-      }
-     ],
-     "legende": "Chaque ligne relie les deux valeurs d'une même année.",
      "src": "fr/hebdo/img/s0-28-ecart.png",
      "src_large": "fr/hebdo/img/s0-28-ecart-large.png",
      "ratio": 0.6,
@@ -247,6 +241,36 @@
       {
        "titre": "Exemple",
        "url": "https://example.org/source"
+      }
+     ],
+     "type": "ecart",
+     "titre": "Le GIEC sous-estime de 6 mm par an l'affaissement d'Alexandrie",
+     "unite": "mm/an",
+     "colonnes": [
+      "Projection du GIEC",
+      "Mesure satellite"
+     ],
+     "items": [
+      {
+       "nom": "Alexandrie",
+       "de": 0.3,
+       "a": 6.4,
+       "accent": true
+      },
+      {
+       "nom": "Lagos",
+       "de": 0.5,
+       "a": 5.1
+      },
+      {
+       "nom": "Luanda",
+       "de": 0.4,
+       "a": 4.2
+      },
+      {
+       "nom": "Jakarta",
+       "de": 0.6,
+       "a": 3.3
       }
      ]
     }
@@ -329,12 +353,6 @@
      "texte": "La Nouvelle-Zélande a déclaré en 2024 des émissions brutes de 75,8 millions de tonnes d'équivalent CO2, en baisse de 0,1 % sur un an, selon son inventaire national publié en 2026. L'agriculture en représente 53 % et l'énergie, qui comprend les transports et l'électricité, 38 %. Dans la plupart des pays riches, c'est l'inverse."
     },
     {
-     "type": "carte",
-     "ville": "Hamilton",
-     "lat": -37.79,
-     "lon": 175.28,
-     "pays": "New Zealand",
-     "legende": "Hamilton, au centre du Waikato, la principale région d'élevage laitier de l'île du Nord, où les vaches pâturent dehors toute l'année.",
      "src": "fr/hebdo/img/loc-hamilton.png",
      "src_large": "fr/hebdo/img/loc-hamilton-large.png",
      "ratio": 0.6,
@@ -343,6 +361,21 @@
       {
        "titre": "Exemple",
        "url": "https://example.org/source"
+      }
+     ],
+     "type": "carte",
+     "titre": "Les deux fonderies sont à 700 km l'une de l'autre, sur deux îles",
+     "lieux": [
+      {
+       "nom": "Morowali",
+       "lat": -2.82,
+       "lon": 122.15,
+       "accent": true
+      },
+      {
+       "nom": "Weda Bay",
+       "lat": 0.45,
+       "lon": 127.95
       }
      ]
     },
@@ -375,75 +408,56 @@
      "texte": "Une vache digère l'herbe grâce à son rumen, le premier compartiment de son estomac, qui contient jusqu'à une centaine de litres. Des milliards de micro-organismes y décomposent la cellulose. Cette fermentation libère de l'hydrogène et du CO2. Un groupe de micro-organismes, les archées méthanogènes, combine ces deux gaz pour fabriquer du méthane, que l'animal rejette surtout par la bouche, en rotant."
     },
     {
-     "type": "schema",
-     "titre": "Les trois manières de couper le méthane dans le rumen",
-     "noeuds": [
+     "type": "empile",
+     "titre": "Le bolus réduit de 75 % le méthane d'une vache, le vaccin de 30 %",
+     "unite": "%",
+     "barres": [
       {
-       "id": "herbe",
-       "texte": "Herbe",
-       "detail": "cellulose difficile à digérer"
+       "nom": "Bolus",
+       "parts": [
+        {
+         "nom": "Méthane évité",
+         "valeur": 75,
+         "accent": true
+        },
+        {
+         "nom": "Méthane restant",
+         "valeur": 25
+        }
+       ]
       },
       {
-       "id": "rumen",
-       "texte": "Rumen",
-       "detail": "fermentation par des microbes"
+       "nom": "Vaccin",
+       "parts": [
+        {
+         "nom": "Méthane évité",
+         "valeur": 30,
+         "accent": true
+        },
+        {
+         "nom": "Méthane restant",
+         "valeur": 70
+        }
+       ]
       },
       {
-       "id": "gaz",
-       "texte": "Hydrogène et CO2",
-       "detail": "produits de la fermentation"
-      },
-      {
-       "id": "arch",
-       "texte": "Archées méthanogènes",
-       "detail": "fabriquent le méthane",
-       "accent": true
-      },
-      {
-       "id": "outils",
-       "texte": "Bolus, vaccin, additifs",
-       "detail": "bloquent ou réduisent les archées"
-      },
-      {
-       "id": "rot",
-       "texte": "Méthane rejeté",
-       "detail": "surtout par les rots"
+       "nom": "Additif alimentaire",
+       "parts": [
+        {
+         "nom": "Méthane évité",
+         "valeur": 45,
+         "accent": true
+        },
+        {
+         "nom": "Méthane restant",
+         "valeur": 55
+        }
+       ]
       }
      ],
-     "liens": [
-      {
-       "de": "herbe",
-       "vers": "rumen",
-       "texte": "broutée puis ruminée"
-      },
-      {
-       "de": "rumen",
-       "vers": "gaz",
-       "texte": "décomposition"
-      },
-      {
-       "de": "gaz",
-       "vers": "arch",
-       "texte": "matière première"
-      },
-      {
-       "de": "outils",
-       "vers": "arch",
-       "texte": "jusqu'à 75 % de méthane en moins"
-      },
-      {
-       "de": "arch",
-       "vers": "rot",
-       "texte": "méthane"
-      }
-     ],
-     "legende": "Toutes les technologies visent le même maillon, les archées. La différence est la façon de les atteindre chez un animal qui vit dehors : une capsule une fois, une injection, ou un additif à chaque repas.",
-     "credit": {
-      "titre": "AgriZeroNZ, Rural News",
-      "url": "https://ruralnewsgroup.co.nz/dairy-news/dairy-general-news/methane-reducing-bolus-agirzeronz-beef?print=1&tmpl=component"
-     },
-     "src": "fr/hebdo/img/sch-3173d8a86a.png",
-     "src_large": "fr/hebdo/img/sch-3173d8a86a-large.png",
+     "legende": "Le bolus agit le plus, mais il faut le renouveler tous les six mois.",
+     "src": "fr/hebdo/img/emp-3173d8a86a.png",
+     "src_large": "fr/hebdo/img/emp-3173d8a86a-large.png",
      "ratio": 0.6,
      "ratio_tel": 0.85,
      "sources": [
@@ -510,22 +524,6 @@
      "texte": "La revue scientifique de l'objectif méthane, publiée par le ministère en novembre 2024, porte sur le niveau de la cible, pas sur les moyens de l'atteindre. Sans produit autorisé, sans prix du carbone et sans paiement aux éleveurs, la cible de 14 à 24 % repose pour l'instant sur des technologies qui ne sont pas encore sur le marché."
     },
     {
-     "type": "ecart",
-     "titre": "L'écart passe de 2 à 5 points en dix ans.",
-     "unite": "points",
-     "items": [
-      {
-       "texte": "2016",
-       "a": 10,
-       "b": 12
-      },
-      {
-       "texte": "2026",
-       "a": 9,
-       "b": 14
-      }
-     ],
-     "legende": "Chaque ligne relie les deux valeurs d'une même année.",
      "src": "fr/hebdo/img/s1-28-ecart.png",
      "src_large": "fr/hebdo/img/s1-28-ecart-large.png",
      "ratio": 0.6,
@@ -534,6 +532,36 @@
       {
        "titre": "Exemple",
        "url": "https://example.org/source"
+      }
+     ],
+     "type": "ecart",
+     "titre": "Le GIEC sous-estime de 6 mm par an l'affaissement d'Alexandrie",
+     "unite": "mm/an",
+     "colonnes": [
+      "Projection du GIEC",
+      "Mesure satellite"
+     ],
+     "items": [
+      {
+       "nom": "Alexandrie",
+       "de": 0.3,
+       "a": 6.4,
+       "accent": true
+      },
+      {
+       "nom": "Lagos",
+       "de": 0.5,
+       "a": 5.1
+      },
+      {
+       "nom": "Luanda",
+       "de": 0.4,
+       "a": 4.2
+      },
+      {
+       "nom": "Jakarta",
+       "de": 0.6,
+       "a": 3.3
       }
      ]
     }

@@ -74,7 +74,7 @@ def selection(base, profil):
 
 # Dans un visuel de données, textes affichés dans l'image (les noms de pays d'une choroplèthe viennent de
 # geo/pays-noms.json, déjà traduits) ; l'unité n'est traduite que si c'est un mot (« yens pour 1 $ », pas « MW »).
-CLES_VISUEL = ("titre", "legende", "nom", "texte", "detail", "valeur", "reste")
+CLES_VISUEL = ("titre", "legende", "nom", "texte", "detail", "valeur", "reste", "entete")
 HORS_TRADUCTION = ("sources", "credit", "type", "id", "de", "vers", "date", "lien", "valeurs", "src", "src_large")
 
 
@@ -85,9 +85,12 @@ def champs_visuel(o):
                 continue
             if isinstance(v, str) and (k in CLES_VISUEL or (k == "unite" and len(v) > 4)):
                 yield o, k
-            elif k == "colonnes" and isinstance(v, list):
-                for i in range(len(v)):
-                    yield v, i
+            elif k in ("colonnes", "quadrants") and isinstance(v, list):  # listes de libellés (ecart, matrice)
+                for i, x in enumerate(v):
+                    if isinstance(x, str):
+                        yield v, i
+                    else:  # colonnes d'un tableau : {"nom", "unite"}
+                        yield from champs_visuel(x)
             elif isinstance(v, (dict, list)):
                 yield from champs_visuel(v)
     elif isinstance(o, list):

@@ -83,11 +83,11 @@ def verticale(b, t, evs):
         h = t.mesure(lignes, T_AXE, "italique")[1]
         milieu = (Y(lire_date(p["de"])) + Y(lire_date(p["a"]))) / 2
         blocs.append({"p": p, "lignes": lignes, "h": h, "cible": milieu - h / 2, "periode": True})
-        t.ligne([(x_axe, Y(lire_date(p["de"]))), (x_axe, Y(lire_date(p["a"])))], CONTEXTE, 7, z=2)
+        t.ligne([(x_axe, Y(lire_date(p["de"]))), (x_axe, Y(lire_date(p["a"])))], "#e4e4e4", 9, z=1)
     blocs.sort(key=lambda bl: bl["cible"])
     positions = repartir([bl["cible"] for bl in blocs], [bl["h"] for bl in blocs], MARGE_Y, 8)
     bas = y1
-    t.ligne([(x_axe, y0), (x_axe, y1)], ENCRE, 1.0, z=1)
+    t.ligne([(x_axe, y0), (x_axe, y1)], ENCRE, 1.0, z=2)
     for bl, haut in zip(blocs, positions):
         if bl["periode"]:
             r = t.texte(x_texte, haut, bl["lignes"], T_AXE, "italique", NOTE)
@@ -154,8 +154,8 @@ def horizontale(b, t, evs):
     y_axe = MARGE_Y + dessus * h_niveau + 10
     for p in periodes:
         xa, xb = X(lire_date(p["de"])), X(lire_date(p["a"]))
-        t.ligne([(xa, y_axe), (xb, y_axe)], CONTEXTE, 7, z=2)
-    t.ligne([(x0, y_axe), (x1, y_axe)], ENCRE, 1.0, z=1)
+        t.ligne([(xa, y_axe), (xb, y_axe)], "#e4e4e4", 9, z=1)
+    t.ligne([(x0, y_axe), (x1, y_axe)], ENCRE, 1.0, z=2)
     for bl in blocs:
         e = bl["e"]
         if bl["niveau"] >= 0:

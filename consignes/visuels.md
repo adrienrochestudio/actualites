@@ -12,6 +12,7 @@ Un visuel prouve quelque chose que le texte ne montre pas : une série, une réf
 - Toutes ses valeurs sont déjà dans les deux paragraphes voisins et il n'ajoute ni référence ni historique.
 - Moins de 3 valeurs comparables et aucune référence extérieure ; une courbe de moins de 5 points.
 - Le mécanisme est une suite linéaire : bloc `etapes` en texte, pas d'image.
+- Jamais de cases reliées par des flèches : le type `schema` n'existe plus et `publier.py` le refuse. Une décomposition (« d'où viennent les 1,6 % ») se dessine en `cascade` (du montant de départ au montant d'arrivée, chaque contribution signée) ou en `empile` (parts d'un total).
 - Carte d'une capitale seule, d'un pays connu ou d'un quartier (pour un site précis : une photo, ou rien).
 - Logo d'une organisation connue, ou logo qui n'apprend rien (FMI, AWS, ESA).
 
@@ -25,8 +26,13 @@ Un visuel prouve quelque chose que le texte ne montre pas : une série, une réf
 
 ## Variété
 
-- Par édition (jour, semaine ou IA) : au moins 4 types différents parmi les visuels dessinés, 2 du même type au plus (cartes exceptées), 2 `schema` au plus.
+- Par édition (jour, semaine ou IA) : au moins 4 types différents parmi les visuels dessinés, 2 du même type au plus (cartes exceptées).
 - Une même rubrique ne reprend pas le type de visuel de la veille quand un autre convient.
+
+## Les deux types de rapport de conseil
+
+- `tableau` : quand le lecteur doit comparer plusieurs lignes sur plusieurs mesures. 2 à 10 lignes, 4 colonnes de valeurs au plus pour le téléphone (`colonnes_tel` au-delà). Une seule ligne ou colonne en avant, celle dont parle l'article. `echelle` sur une colonne seulement si l'ordre des valeurs compte. Pas de tableau pour une seule mesure : c'est un `barres`.
+- `matrice` : quand la position sur deux critères chiffrés dit quelque chose (forte croissance et petite part, gros et lent). 3 à 12 points, un seul en accent, `seuil` de chaque axe placé à une valeur qui a un sens (moyenne, zéro, objectif). Noms de quadrants de deux ou trois mots, ou aucun.
 
 ## Type adapté à chaque rubrique
 
@@ -34,7 +40,7 @@ Jour
 - Une : une image seulement si elle nomme une personne ou une organisation peu connue (portrait, logo).
 - Monde, France, Brésil, Politique du Brésil : `carte` des lieux peu connus, `courbe` ou `barres` avec référence pour un indicateur, `chronologie` quand l'intervalle entre les dates compte, portrait d'une personne importante peu médiatisée.
 - Le chiffre du jour : `echelle`, `points` ou `ecart` ; `barres` seulement avec une référence.
-- Comprendre : `cascade` pour un montant qui se décompose, `courbe` pour un prix ou un taux, `schema` seulement pour un circuit fermé chiffré (carry trade, boucle de crédit).
+- Comprendre : `cascade` pour un montant qui se décompose, `courbe` pour un prix ou un taux, `tableau` pour comparer plusieurs pays ou acteurs sur deux à quatre mesures (taux, inflation, change pour un carry trade), `matrice` pour situer des acteurs sur deux critères chiffrés.
 - Finance : toujours une `courbe` (au moins 5 points, annotation sur l'événement du jour).
 - Cinéma : `courbe` (fréquentation, production), `cascade` (plan de financement d'un film), `empile` (parts de marché).
 - Environnement : `courbe`, `ecart` (prévu contre mesuré), `echelle`, `carte`.
@@ -48,8 +54,8 @@ Semaine
 IA
 - Environnement : `echelle` (un campus en MW contre un réacteur ou une ville), `courbe` (consommation des data centers, prix de l'électricité), `ecart` (déclaré contre estimé, prévu contre mesuré), `barres` avec référence, `carte` des sites.
 - Prospective : `barres` avec référence (offres d'emploi, salaires, postes), `ecart` (avant et après un accord), `points` (« 1 sur 41 »), `cascade` (un devis).
-- Finance : `courbe` (dépenses d'investissement, prix par million de jetons), `empile` (parts de marché).
-- Fonctionnement : `etapes` en texte pour un déroulé ; `echelle` (mémoire, watts, jetons) ; `surfaces` pour un rapport de 10 ou plus ; `schema` seulement pour une boucle.
+- Finance : `courbe` (dépenses d'investissement, prix par million de jetons), `empile` (parts de marché), `matrice` (valorisation contre croissance des revenus).
+- Fonctionnement : `etapes` en texte pour un déroulé ; `echelle` (mémoire, watts, jetons) ; `surfaces` pour un rapport de 10 ou plus ; `cascade` pour ce qui reste d'un volume après filtres (« sur 2 millions de réponses, 1,6 million gardées ») ; `tableau` pour comparer des modèles sur plusieurs mesures.
 - La voix de la semaine : portrait de la personne.
 
 ## Cartes

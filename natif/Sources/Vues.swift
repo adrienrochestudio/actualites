@@ -367,30 +367,6 @@ struct VueSuite: View {
     }
 }
 
-/// Ancien schéma en boîtes et flèches, sans image : articles gardés avant le dessin des schémas en PNG.
-struct SchemaAncien: View {
-    @Environment(\.textes) var t
-    let b: Bloc
-
-    var body: some View {
-        VStack(spacing: 5) {
-            ForEach(Array((b.etapes ?? []).enumerated()), id: \.offset) { _, e in
-                if let boite = e.boite {
-                    Text(boite).font(Style.serif(16)).foregroundStyle(Style.encre)
-                        .multilineTextAlignment(.center).lineSpacing(4)
-                        .frame(maxWidth: .infinity).padding(.vertical, 10).padding(.horizontal, 12)
-                        .overlay(Rectangle().stroke(Style.encre, lineWidth: 1))
-                } else if let f = e.fleche {
-                    Note(f, italique: true).multilineTextAlignment(.center)
-                }
-            }
-            if let l = legende(b.commeElement, t) { Note(attribue: l, italique: true).frame(maxWidth: .infinity, alignment: .leading) }
-        }
-        .frame(maxWidth: Style.visuel)
-        .padding(.vertical, 8)
-    }
-}
-
 /// Un bloc du contrat (FORMAT.md). Chaque type de Bloc.typesAffiches a son case ; outils/verifier_app.py le vérifie.
 struct VueBloc: View {
     @Environment(\.grandEcran) var grandEcran
@@ -428,14 +404,10 @@ struct VueBloc: View {
         case "suite":
             VueSuite(b: b)
         case "courbe", "barres", "ecart", "cascade", "points", "echelle", "surfaces", "empile",
-             "chronologie", "carte", "choroplethe", "schema":
-            if b.cheminVisuel == nil, !(b.etapes ?? []).isEmpty {
-                SchemaAncien(b: b)
-            } else {
-                VueVisuel(b: b)
-            }
+             "chronologie", "carte", "choroplethe", "matrice", "tableau":
+            VueVisuel(b: b)
         default:
-            // Type inconnu de cette version : rien n'est affiché (le contrôle de la CI l'aurait signalé).
+            // Type retiré (Bloc.typesRetires, ancienne édition) ou inconnu de cette version : rien n'est affiché.
             EmptyView()
         }
     }
@@ -446,10 +418,6 @@ struct CorpsArticle: View {
     @Environment(\.grandEcran) var grandEcran
     @Environment(\.textes) var t
     let a: Article
-    /// Édition d'origine : présente, elle affiche le bouton Garder sous les sources.
-    var provenance: Provenance? = nil
-    /// Vue des articles gardés : seulement "Retirer".
-    var seulRetirer = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
@@ -461,38 +429,7 @@ struct CorpsArticle: View {
                 Paragraphe(t: r, taille: 16)
             }
             if let s = ligneSources(a.sources, t, apres: a.note_sources) { Note(attribue: s).padding(.top, 6) }
-            if let p = provenance { BoutonGarder(article: a, provenance: p, seulRetirer: seulRetirer) }
         }
-    }
-}
-
-/// "Garder", puis "Gardé  Retirer" : petit bouton texte en fin d'article.
-struct BoutonGarder: View {
-    @EnvironmentObject var depot: Depot
-    @Environment(\.textes) var t
-    let article: Article
-    let provenance: Provenance
-    var seulRetirer = false
-
-    var body: some View {
-        let garde = seulRetirer || depot.estGarde(article, date: provenance.date)
-        Button {
-            withAnimation(.easeInOut(duration: 0.2)) {
-                if garde { depot.retirer(article, date: provenance.date) } else { depot.garder(article, provenance) }
-            }
-        } label: {
-            libelle(garde)
-                .font(Style.petit())
-                .foregroundStyle(Style.note)
-                .contentShape(Rectangle())
-        }
-        .buttonStyle(.plain)
-    }
-
-    private func libelle(_ garde: Bool) -> Text {
-        if seulRetirer { return Text(t.retirer).underline() }
-        if garde { return Text(t.garde + "   ") + Text(t.retirer).underline() }
-        return Text(t.garder).underline()
     }
 }
 
@@ -500,7 +437,6 @@ struct VueRubrique: View {
     @Environment(\.grandEcran) var grandEcran
     @Environment(\.textes) var t
     let r: Article
-    var provenance: Provenance? = nil
     var body: some View {
         Group {
             if r.estChiffreDuJour {
@@ -510,7 +446,7 @@ struct VueRubrique: View {
                         NomRubrique(t: r.etiquette)
                         Text(r.titre).font(Style.titre(grandEcran ? 40 : 34)).foregroundStyle(Style.encre).fixedSize(horizontal: false, vertical: true)
                     }
-                    CorpsArticle(a: r, provenance: provenance)
+                    CorpsArticle(a: r)
                 }
                 .encart()
             } else {
@@ -521,33 +457,9 @@ struct VueRubrique: View {
                         if let ch = r.chapo, !ch.isEmpty { Paragraphe(t: ch, italique: true) }
                         if let m = r.minutes, m > 0 { Note(t.dureeLecture(m)) }
                     }
-                    CorpsArticle(a: r, provenance: provenance)
+                    CorpsArticle(a: r)
                 }
             }
-        }
-        .padding(.top, grandEcran ? 80 : 64)
-    }
-}
-
-/// Article gardé : nom de rubrique suivi de la date de son édition, et bouton Retirer.
-struct VueGarde: View {
-    @Environment(\.grandEcran) var grandEcran
-    @Environment(\.textes) var t
-    let g: ArticleGarde
-
-    var body: some View {
-        let a = g.article
-        VStack(alignment: .leading, spacing: 16) {
-            VStack(alignment: .leading, spacing: 6) {
-                HStack(alignment: .firstTextBaseline, spacing: 14) {
-                    if !a.etiquette.isEmpty { NomRubrique(t: a.etiquette) }
-                    Note(g.dateCourte)
-                }
-                Text(a.titre).font(Style.titre(grandEcran ? 28 : 26)).foregroundStyle(Style.encre).fixedSize(horizontal: false, vertical: true)
-                if let ch = a.chapo { Paragraphe(t: ch, italique: true) }
-            }
-            if let c = a.couverture { Figure(element: c) }
-            CorpsArticle(a: a, provenance: Provenance(date: g.date, dateTexte: g.date_texte), seulRetirer: true)
         }
         .padding(.top, grandEcran ? 80 : 64)
     }
@@ -750,7 +662,7 @@ struct VueSemaine: View {
 
             if ouvert {
                 if let c = s.couverture, let l = legende(c, t) { Note(attribue: l, italique: true) }
-                CorpsArticle(a: s, provenance: Provenance(date: semaine.date, dateTexte: semaine.date_texte))
+                CorpsArticle(a: s)
             }
         }
         .padding(.vertical, 24)

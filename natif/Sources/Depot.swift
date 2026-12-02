@@ -7,7 +7,6 @@ import SwiftUI
 /// Sur l'appareil : Application Support/Actualites/{profil}/{edition,hebdo,ia}/ (fichier JSON + img/).
 /// Un seul exemplaire de chaque, pour le seul profil choisi. L'édition s'affiche dès que son JSON est reçu,
 /// les images arrivent ensuite : changer de langue ne fait attendre qu'un fichier de quelques dizaines de Ko.
-/// Articles gardés : Application Support/Actualites/gardes/{profil}/ (gardes.json + img/), conservés d'une édition à l'autre.
 /// Rubriques lues et réponses au quiz : UserDefaults, par contenu (jour, IA), profil et date (quiz gardés 30 jours).
 @MainActor
 final class Depot: ObservableObject {
@@ -27,8 +26,6 @@ final class Depot: ObservableObject {
     @Published private(set) var etat: Etat = .vide
     /// Vrai pendant une vérification réseau (le globe du logo accélère).
     @Published private(set) var enChargement = false
-    /// Articles gardés du profil affiché, le plus récent en premier.
-    @Published private(set) var gardes: [ArticleGarde] = []
     /// Rubriques lues et quiz de l'édition du jour, et de la veille IA : états séparés.
     @Published private(set) var suiviJour = EtatSuivi()
     @Published private(set) var suiviIA = EtatSuivi()
@@ -55,16 +52,16 @@ final class Depot: ObservableObject {
     init() {
         let p = Profil(rawValue: UserDefaults.standard.string(forKey: Self.cleProfil) ?? "") ?? .fr
         profil = p
-        // Ancienne organisation (un seul profil, sans sous-dossier) : supprimée au premier lancement.
+        // Ancienne organisation (un seul profil, sans sous-dossier) et articles gardés (fonction retirée) :
+        // supprimés au lancement.
         let fm = FileManager.default
-        for ancien in ["edition", "hebdo", "edition-tmp", "hebdo-tmp"] {
+        for ancien in ["edition", "hebdo", "edition-tmp", "hebdo-tmp", "gardes"] {
             let u = racine.appendingPathComponent(ancien, isDirectory: true)
             if fm.fileExists(atPath: u.path) { try? fm.removeItem(at: u) }
         }
         edition = lire(Edition.self, p, "edition", "edition.json")
         semaine = lire(Semaine.self, p, "hebdo", "hebdo.json")
         ia = p.aVeilleIA ? lire(Edition.self, p, "ia", "ia.json") : nil
-        gardes = lireGardes(p)
         if edition != nil || semaine != nil || ia != nil { etat = .horsLigne }
         // Les observateurs de propriété ne sont pas appelés dans init.
         chargerEtats(.jour)
@@ -81,7 +78,6 @@ final class Depot: ObservableObject {
             edition = lire(Edition.self, p, "edition", "edition.json")
             semaine = lire(Semaine.self, p, "hebdo", "hebdo.json")
             ia = p.aVeilleIA ? lire(Edition.self, p, "ia", "ia.json") : nil
-            gardes = lireGardes(p)
             // Dans la même transaction : la page bascule directement sur le signe de chargement, sans état intermédiaire.
             etat = (edition == nil && semaine == nil) ? .chargement : .horsLigne
         }
@@ -95,63 +91,7 @@ final class Depot: ObservableObject {
             let u = dossierProfil(profil).appendingPathComponent(dossier).appendingPathComponent("img").appendingPathComponent(nom)
             if FileManager.default.fileExists(atPath: u.path) { return u }
         }
-        let g = dossierGardes(profil).appendingPathComponent("img").appendingPathComponent(nom)
-        return FileManager.default.fileExists(atPath: g.path) ? g : nil
-    }
-
-    // MARK: - Articles gardés
-
-    func estGarde(_ a: Article, date: String) -> Bool {
-        let id = ArticleGarde.cle(profil.rawValue, date, a)
-        return gardes.contains { $0.id == id }
-    }
-
-    /// Enregistre l'article complet et copie ses images, pour qu'il reste lisible après le remplacement de l'édition.
-    func garder(_ a: Article, _ p: Provenance) {
-        guard !estGarde(a, date: p.date) else { return }
-        let fm = FileManager.default
-        let img = dossierGardes(profil).appendingPathComponent("img", isDirectory: true)
-        try? fm.createDirectory(at: img, withIntermediateDirectories: true)
-        for chemin in a.images {
-            let dest = img.appendingPathComponent(Self.nomLocal(chemin))
-            if fm.fileExists(atPath: dest.path) { continue }
-            if let src = imageLocale(chemin) { try? fm.copyItem(at: src, to: dest) }
-        }
-        gardes.insert(ArticleGarde(article: a, date: p.date, date_texte: p.dateTexte, profil: profil.rawValue), at: 0)
-        enregistrerGardes()
-    }
-
-    func retirer(_ a: Article, date: String) {
-        retirer(id: ArticleGarde.cle(profil.rawValue, date, a))
-    }
-
-    /// Retire un article gardé et les images qu'aucun autre article gardé n'utilise.
-    func retirer(id: String) {
-        guard let i = gardes.firstIndex(where: { $0.id == id }) else { return }
-        let ancien = gardes.remove(at: i)
-        let encore = Set(gardes.flatMap { $0.article.images })
-        let img = dossierGardes(profil).appendingPathComponent("img", isDirectory: true)
-        for chemin in ancien.article.images where !encore.contains(chemin) {
-            try? FileManager.default.removeItem(at: img.appendingPathComponent(Self.nomLocal(chemin)))
-        }
-        enregistrerGardes()
-    }
-
-    private func dossierGardes(_ p: Profil) -> URL {
-        racine.appendingPathComponent("gardes", isDirectory: true).appendingPathComponent(p.rawValue, isDirectory: true)
-    }
-
-    private func lireGardes(_ p: Profil) -> [ArticleGarde] {
-        let u = dossierGardes(p).appendingPathComponent("gardes.json")
-        guard let data = try? Data(contentsOf: u) else { return [] }
-        return (try? JSONDecoder().decode([ArticleGarde].self, from: data)) ?? []
-    }
-
-    private func enregistrerGardes() {
-        let dossier = dossierGardes(profil)
-        try? FileManager.default.createDirectory(at: dossier, withIntermediateDirectories: true)
-        guard let data = try? JSONEncoder().encode(gardes) else { return }
-        try? data.write(to: dossier.appendingPathComponent("gardes.json"), options: .atomic)
+        return nil
     }
 
     // MARK: - Rubriques lues et quiz (édition du jour, veille IA)
@@ -314,7 +254,6 @@ final class Depot: ObservableObject {
     }
 
     /// On ne garde hors ligne que les éditions du profil choisi.
-    /// Seuls les dossiers d'édition de l'autre profil sont supprimés : gardes/ reste intact.
     private func supprimerAutresProfils(que p: Profil) {
         let fm = FileManager.default
         for autre in Profil.allCases where autre != p {

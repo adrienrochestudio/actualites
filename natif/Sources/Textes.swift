@@ -6,7 +6,7 @@ enum Profil: String, CaseIterable, Identifiable {
     case fr, pt
     var id: String { rawValue }
     var textes: Textes { self == .pt ? .pt : .fr }
-    /// La veille IA est publiée en français seulement : l'onglet IA n'apparaît pas pour pt.
+    /// La veille IA est publiée en français seulement : l'onglet IA n'apparaît pas pour pt, il est toujours là pour fr.
     var aVeilleIA: Bool { self == .fr }
 }
 
@@ -44,16 +44,12 @@ struct Textes {
     let piedSemaine: String
     let videJour: String
     let videSemaine: String
+    /// Onglet IA sans édition, avant la première (premiereIA) ou ensuite (videIA).
+    let premiereIA: String
     let videIA: String
     let rien: String
     let horsLigne: String
     let enregistrees: String
-    let garder: String
-    let garde: String
-    let retirer: String
-    let gardes: String
-    let articlesGardes: String
-    let aucunGarde: String
     let quiz: String
     let exact: String
     let non: String
@@ -98,16 +94,11 @@ struct Textes {
         piedSemaine: "Dossiers rédigés par Claude à partir de sources publiques, publiés chaque dimanche.",
         videJour: "Pas encore d'édition du jour sur cet appareil.",
         videSemaine: "Pas encore d'édition de la semaine sur cet appareil.",
-        videIA: "Pas encore de veille IA sur cet appareil. Elle paraît le samedi.",
+        premiereIA: "La première édition IA paraît le samedi.",
+        videIA: "Pas d'édition IA disponible.",
         rien: "Aucune édition enregistrée sur cet appareil. Ouvrir l'app une fois avec une connexion.",
         horsLigne: "Hors ligne : dernières éditions enregistrées.",
         enregistrees: "Éditions enregistrées pour la lecture hors ligne.",
-        garder: "Garder",
-        garde: "Gardé",
-        retirer: "Retirer",
-        gardes: "Gardés",
-        articlesGardes: "Articles gardés",
-        aucunGarde: "Aucun article gardé.",
         quiz: "Quiz",
         exact: "Exact.",
         non: "Non.",
@@ -145,16 +136,11 @@ struct Textes {
         piedSemaine: "Dossiês escritos por Claude a partir de fontes públicas, publicados todo domingo.",
         videJour: "Ainda não há edição do dia neste aparelho.",
         videSemaine: "Ainda não há edição da semana neste aparelho.",
-        videIA: "Ainda não há panorama de IA neste aparelho. Ele sai aos sábados.",
+        premiereIA: "A primeira edição de IA sai no sábado.",
+        videIA: "Nenhuma edição de IA disponível.",
         rien: "Nenhuma edição salva neste aparelho. Abra o app uma vez com conexão.",
         horsLigne: "Sem conexão: últimas edições salvas.",
         enregistrees: "Edições salvas para leitura sem conexão.",
-        garder: "Guardar",
-        garde: "Guardado",
-        retirer: "Remover",
-        gardes: "Guardados",
-        articlesGardes: "Artigos guardados",
-        aucunGarde: "Nenhum artigo guardado.",
         quiz: "Quiz",
         exact: "Certo.",
         non: "Não.",

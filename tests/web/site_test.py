@@ -2,7 +2,8 @@
 
 Code de l'app : copié depuis la racine du dépôt (toujours la version de travail).
 Contenus : ceux d'un site déjà construit par outils/publier.py (option --contenus, dossiers fr/ et pt/),
-sinon les exemples de natif/Controle/exemples/ (jour, semaine, IA).
+sinon les exemples de natif/Controle/exemples/ (jour, semaine, IA ; sans_ia : sans fr/ia/ia.json, comme avant
+la première édition IA, et avec un bloc "schema" retiré du contrat dans l'édition du jour, qui doit être ignoré).
 
 Pour que le test ne dépende pas d'internet :
 - chaque PNG cité (src, src_large) absent du disque est remplacé par une image factice aux bonnes dimensions ;
@@ -75,7 +76,7 @@ def _completer_images(site: Path, donnees: dict, profil: str) -> dict:
     return donnees
 
 
-def construire(dest: Path, contenus: Path | None = None) -> dict:
+def construire(dest: Path, contenus: Path | None = None, sans_ia: bool = False) -> dict:
     """Construit le site dans dest. Renvoie {chemin relatif du JSON: données publiées}."""
     if dest.exists():
         shutil.rmtree(dest)
@@ -103,7 +104,13 @@ def construire(dest: Path, contenus: Path | None = None) -> dict:
         ia["date"] = jour["date"]
         brut[chemin_contenu("fr", "jour")] = jour
         brut[chemin_contenu("fr", "semaine")] = semaine
-        brut[chemin_contenu("fr", "ia")] = ia
+        if sans_ia:
+            jour = copy.deepcopy(jour)
+            jour["rubriques"][0]["blocs"].append({"type": "schema", "titre": "Ancien schéma", "src": "fr/visuels/schema.png",
+                                                  "ratio": 0.6, "etapes": [{"boite": "A"}, {"fleche": "vers"}]})
+            brut[chemin_contenu("fr", "jour")] = jour
+        else:
+            brut[chemin_contenu("fr", "ia")] = ia
         brut[chemin_contenu("pt", "jour")] = {**jour, "langue": "pt"}
         brut[chemin_contenu("pt", "semaine")] = {**semaine, "langue": "pt"}
 

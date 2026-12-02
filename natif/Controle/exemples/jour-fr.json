@@ -65,71 +65,51 @@
      "texte": "Le plafond limite ce qu'un compte piraté peut perdre en une journée. Un attaquant qui a pris la main sur un accès ne peut vider qu'une petite somme par jour, et les gros mouvements passent par un guichet où un employé contrôle la personne. Le système reste ouvert pour les petites dépenses, celles dont dépendent la plupart des ménages. La Banque du Ghana a aussi ordonné aux établissements d'installer des outils de surveillance capables de repérer et de bloquer sur le moment les transactions suspectes."
     },
     {
-     "type": "schema",
-     "titre": "La riposte de la Banque du Ghana",
-     "noeuds": [
+     "type": "tableau",
+     "titre": "Le plafond de retrait par mobile money passe de 20 000 à 5 000 cedis",
+     "entete": "Plafond quotidien, en cedis",
+     "colonnes": [
       {
-       "id": "a",
-       "texte": "Cyberattaques",
-       "detail": "week-end des 28 et 29 novembre"
+       "nom": "Avant le 29 novembre"
       },
       {
-       "id": "b",
-       "texte": "Banques et mobile money",
-       "detail": "applications et virements en panne"
-      },
-      {
-       "id": "c",
-       "texte": "Banque du Ghana",
-       "detail": "communiqué du 29 novembre",
+       "nom": "Depuis",
        "accent": true
       },
       {
-       "id": "d",
-       "texte": "Plafonds quotidiens abaissés",
-       "detail": "comptes, portefeuilles, agents"
-      },
-      {
-       "id": "e",
-       "texte": "Détection de fraude",
-       "detail": "blocage immédiat des opérations suspectes"
-      },
-      {
-       "id": "f",
-       "texte": "Vérification en agence",
-       "detail": "au-delà du plafond"
+       "nom": "Baisse",
+       "unite": "%"
       }
      ],
-     "liens": [
+     "lignes": [
       {
-       "de": "a",
-       "vers": "b",
-       "texte": "pannes"
+       "nom": "Compte bancaire",
+       "valeurs": [
+        50000,
+        20000,
+        -60
+       ]
       },
       {
-       "de": "b",
-       "vers": "c",
-       "texte": "signalements"
+       "nom": "Portefeuille mobile",
+       "valeurs": [
+        20000,
+        5000,
+        -75
+       ]
       },
       {
-       "de": "c",
-       "vers": "d",
-       "texte": "décision temporaire"
-      },
-      {
-       "de": "c",
-       "vers": "e",
-       "texte": "ordre aux banques"
-      },
-      {
-       "de": "d",
-       "vers": "f",
-       "texte": "gros retraits"
+       "nom": "Agent de mobile money",
+       "valeurs": [
+        10000,
+        3000,
+        -70
+       ]
       }
      ],
-     "legende": "Deux mesures partent de la banque centrale : limiter ce qui sort des comptes, et filtrer les opérations en temps réel.",
-     "src": "fr/edition/img/sch-601fa99369.png",
-     "src_large": "fr/edition/img/sch-601fa99369-large.png",
+     "legende": "Le portefeuille mobile, le plus visé par les fraudes, perd les trois quarts de son plafond.",
+     "src": "fr/edition/img/tab-601fa99369.png",
+     "src_large": "fr/edition/img/tab-601fa99369-large.png",
      "ratio": 0.6,
      "ratio_tel": 0.85,
      "sources": [
@@ -192,61 +172,34 @@
      "texte": "Les négociations de 2026 se sont conclues sur une quasi-stabilité des prix en rayon. Selon l'Observatoire des négociations cité par Moneyvox, les industriels ont obtenu en moyenne une hausse de 0,05 %, alors qu'ils demandaient 3,5 %. Certains fournisseurs réclament déjà de rouvrir les discussions, parce que le conflit au Moyen-Orient a fait monter leurs coûts depuis."
     },
     {
-     "type": "schema",
-     "titre": "Qui négocie quoi d'ici au 1er mars",
-     "noeuds": [
+     "type": "cascade",
+     "titre": "Sur un litre de lait à 1,15 €, l'éleveur touche 0,48 €",
+     "unite": "€",
+     "exemple": true,
+     "depart": {
+      "nom": "Prix payé en rayon",
+      "valeur": 1.15
+     },
+     "etapes": [
       {
-       "id": "a",
-       "texte": "Agriculteurs",
-       "detail": "lait, blé, viande"
+       "nom": "Marge du distributeur",
+       "valeur": -0.21
       },
       {
-       "id": "b",
-       "texte": "Industriels",
-       "detail": "PME et grands groupes"
+       "nom": "Transformation et emballage",
+       "valeur": -0.33
       },
       {
-       "id": "c",
-       "texte": "Distributeurs",
-       "detail": "centrales d'achat",
-       "accent": true
-      },
-      {
-       "id": "d",
-       "texte": "Consommateurs",
-       "detail": "prix en rayon"
-      },
-      {
-       "id": "e",
-       "texte": "État",
-       "detail": "lois Egalim, contrôles"
+       "nom": "Transport et logistique",
+       "valeur": -0.13
       }
      ],
-     "liens": [
-      {
-       "de": "a",
-       "vers": "b",
-       "texte": "contrats, prix protégé"
-      },
-      {
-       "de": "b",
-       "vers": "c",
-       "texte": "tarif négocié avant le 1er mars"
-      },
-      {
-       "de": "c",
-       "vers": "d",
-       "texte": "prix de vente"
-      },
-      {
-       "de": "e",
-       "vers": "c",
-       "texte": "menace de sanctions"
-      }
-     ],
-     "legende": "Les lois Egalim protègent la part de la matière agricole dans le prix payé à l'industriel ; la bataille porte sur le reste.",
-     "src": "fr/edition/img/sch-9c86af7ad9.png",
-     "src_large": "fr/edition/img/sch-9c86af7ad9-large.png",
+     "arrivee": {
+      "nom": "Part de l'éleveur"
+     },
+     "legende": "La négociation d'ici au 1er mars porte sur la marge de l'industriel, pas sur la part agricole.",
+     "src": "fr/edition/img/cas-9c86af7ad9.png",
+     "src_large": "fr/edition/img/cas-9c86af7ad9-large.png",
      "ratio": 0.6,
      "ratio_tel": 0.85,
      "sources": [
@@ -281,20 +234,6 @@
        "texte": "Paragraphe d'approfondissement replié derrière le bouton."
       },
       {
-       "type": "courbe",
-       "titre": "La série monte de 68 à 114 en six ans.",
-       "unite": "TWh",
-       "points": [
-        {
-         "repere": "2024",
-         "valeur": 68
-        },
-        {
-         "repere": "2030",
-         "valeur": 114
-        }
-       ],
-       "legende": "Projection pour la dernière valeur.",
        "src": "fr/edition/img/j1-8-2-courbe.png",
        "src_large": "fr/edition/img/j1-8-2-courbe-large.png",
        "ratio": 0.6,
@@ -304,7 +243,81 @@
          "titre": "Exemple",
          "url": "https://example.org/source"
         }
-       ]
+       ],
+       "type": "courbe",
+       "titre": "Le yen a perdu 9 % face au dollar depuis juin",
+       "unite": "yens pour 1 $",
+       "series": [
+        {
+         "nom": "USD/JPY",
+         "points": [
+          [
+           "2026-06-01",
+           142.1
+          ],
+          [
+           "2026-06-15",
+           142.8
+          ],
+          [
+           "2026-07-01",
+           143.0
+          ],
+          [
+           "2026-07-15",
+           144.2
+          ],
+          [
+           "2026-08-01",
+           146.5
+          ],
+          [
+           "2026-08-15",
+           147.1
+          ],
+          [
+           "2026-09-01",
+           148.9
+          ],
+          [
+           "2026-09-15",
+           147.6
+          ],
+          [
+           "2026-10-01",
+           149.8
+          ],
+          [
+           "2026-10-15",
+           151.2
+          ],
+          [
+           "2026-10-30",
+           152.4
+          ],
+          [
+           "2026-11-15",
+           154.9
+          ],
+          [
+           "2026-12-01",
+           156.2
+          ]
+         ],
+         "accent": true
+        }
+       ],
+       "reperes": [
+        {
+         "date": "2026-10-30",
+         "texte": "La Banque du Japon maintient son taux"
+        }
+       ],
+       "reference": {
+        "valeur": 150,
+        "texte": "seuil d'intervention supposé"
+       },
+       "legende": "Regarder le passage du seuil, début octobre, sans réaction de Tokyo."
       },
       {
        "type": "liste",
@@ -352,12 +365,6 @@
      "texte": "Le prix ne change pas, mais il est coupé en deux. Une voiture payait 40,60 reais en une fois. Elle paie désormais 20,30 reais à la descente vers le littoral et 20,30 reais à la montée vers la capitale. Les portiques sont posés sur l'Imigrantes aux kilomètres 29 et 37, et sur l'Anchieta au kilomètre 33, dans les deux sens."
     },
     {
-     "type": "carte",
-     "ville": "Cubatão",
-     "lat": -23.89,
-     "lon": -46.42,
-     "pays": "Brazil",
-     "legende": "Cubatão, au pied de la Serra do Mar : les deux autoroutes y descendent de 700 mètres d'altitude vers le port de Santos.",
      "src": "fr/edition/img/loc-cubat-o.png",
      "src_large": "fr/edition/img/loc-cubat-o-large.png",
      "ratio": 0.6,
@@ -366,6 +373,21 @@
       {
        "titre": "Exemple",
        "url": "https://example.org/source"
+      }
+     ],
+     "type": "carte",
+     "titre": "Les deux fonderies sont à 700 km l'une de l'autre, sur deux îles",
+     "lieux": [
+      {
+       "nom": "Morowali",
+       "lat": -2.82,
+       "lon": 122.15,
+       "accent": true
+      },
+      {
+       "nom": "Weda Bay",
+       "lat": 0.45,
+       "lon": 127.95
       }
      ]
     },
@@ -561,12 +583,6 @@
      "texte": "Europa Cinemas, le réseau européen de salles indépendantes créé en 1992 et installé à Paris, a remis son prix de l'entrepreneur de l'année 2026 à Valerio Carocci. Le prix a été remis à Barcelone, lors de la conférence annuelle du réseau, du 26 au 29 novembre. Carocci préside la Fondazione Piccolo America, une fondation romaine sans but lucratif. Les deux autres prix d'Europa Cinemas sont allés à des exploitants de Slovaquie et d'Espagne."
     },
     {
-     "type": "carte",
-     "ville": "Trastevere",
-     "lat": 41.889,
-     "lon": 12.469,
-     "pays": "Italy",
-     "legende": "Le Trastevere, sur la rive ouest du Tibre : c'est là que le Cinema America devait être démoli.",
      "src": "fr/edition/img/loc-trastevere.png",
      "src_large": "fr/edition/img/loc-trastevere-large.png",
      "ratio": 0.6,
@@ -575,6 +591,21 @@
       {
        "titre": "Exemple",
        "url": "https://example.org/source"
+      }
+     ],
+     "type": "carte",
+     "titre": "Les deux fonderies sont à 700 km l'une de l'autre, sur deux îles",
+     "lieux": [
+      {
+       "nom": "Morowali",
+       "lat": -2.82,
+       "lon": 122.15,
+       "accent": true
+      },
+      {
+       "nom": "Weda Bay",
+       "lat": 0.45,
+       "lon": 127.95
       }
      ]
     },

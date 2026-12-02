@@ -7,7 +7,7 @@ Usage : python3 outils/tests/test_publication.py [--exporter DOSSIER]
 Aucun réseau : les images d'essai sont locales, le dépôt `pages` est un dépôt nu dans un dossier temporaire.
 
 1. Visuels : chaque type des fixtures est dessiné en tel (1050 px) et large (1360 px) ; les contrôles de
-   rendu détectent chevauchement, texte hors cadre, texte trop petit, lien de schéma qui traverse une boîte.
+   rendu détectent chevauchement, texte hors cadre, texte trop petit.
 2. Contrôles de publier.py : les fixtures passent sans manque ; des fautes connues sont refusées.
 3. Construction de _site sans pousser, src et src_large présents, profils.py (préparer, assembler).
 4. Dépôt `pages` simulé : jour, semaine et IA publiés ; republier un contenu laisse les autres intacts.
@@ -106,15 +106,24 @@ def test_visuels(dossier):
     verifier("se chevauchent" in problemes, "contrôle : chevauchement de deux textes détecté")
     verifier("hors du cadre" in problemes, "contrôle : texte hors du cadre détecté")
     verifier("10.0 pt" in problemes, "contrôle : texte sous 12 pt détecté")
-    traverse = {"type": "schema", "forme": "ligne", "titre": "x", "sources": [],
-                "noeuds": [{"id": "a", "texte": "A"}, {"id": "b", "texte": "B"}, {"id": "c", "texte": "C"}],
-                "liens": [{"de": "a", "vers": "b", "valeur": "1"}, {"de": "b", "vers": "c", "valeur": "2"},
-                          {"de": "a", "vers": "c", "valeur": "3"}]}
+    large_tableau = {"type": "tableau", "titre": "6 colonnes", "sources": [],
+                     "colonnes": [{"nom": f"C{i}"} for i in range(6)],
+                     "lignes": [{"nom": "A", "valeurs": [1] * 6}, {"nom": "B", "valeurs": [2] * 6}]}
     try:
-        visuels.dessiner(traverse, dossier, "traverse")
-        verifier(False, "contrôle : lien de schéma qui traverse une boîte détecté")
+        visuels.verifier(large_tableau)
+        verifier(False, "tableau de 6 colonnes sans colonnes_tel refusé")
     except visuels.VisuelIllisible as exc:
-        verifier("traverse" in str(exc), "contrôle : lien de schéma qui traverse une boîte détecté")
+        verifier("colonnes_tel" in str(exc), "tableau de 6 colonnes sans colonnes_tel refusé")
+    rendus = visuels.dessiner(dict(large_tableau, colonnes_tel=[0, 1, 2, 3]), dossier, "tableau-6")
+    verifier(rendus["tel"]["ratio"] > 0, "tableau de 6 colonnes dessiné avec 4 colonnes sur téléphone")
+    deux_accents = {"type": "matrice", "titre": "x", "sources": [], "axes": {"x": {"nom": "X"}, "y": {"nom": "Y"}},
+                    "points": [{"nom": "A", "x": 1, "y": 1, "accent": True}, {"nom": "B", "x": 2, "y": 2, "accent": True},
+                               {"nom": "C", "x": 3, "y": 1}]}
+    try:
+        visuels.verifier(deux_accents)
+        verifier(False, "matrice à deux accents refusée")
+    except visuels.VisuelIllisible:
+        verifier(True, "matrice à deux accents refusée")
     for cible in (TEL, LARGE):  # le pas affiché correspond à l'échelle de la cible
         t = Toile(cible)
         verifier(abs(t.mesure("Abc", 14)[1] - Toile(TEL).mesure("Abc", 14)[1]) < 0.5,
@@ -178,22 +187,16 @@ def test_controles():
     deux_barres = {"type": "barres", "titre": "A fait 2 fois B", "sources": courbe["sources"],
                    "items": [{"nom": "A", "valeur": 2}, {"nom": "B", "valeur": 1}]}
     verifier("référence" in manques_avec(deux_barres), "barres de 2 items sans référence refusées")
-    ligne = {"type": "schema", "titre": "3 étapes", "sources": courbe["sources"],
-             "noeuds": [{"id": "a", "texte": "A"}, {"id": "b", "texte": "B"}, {"id": "c", "texte": "C"}],
-             "liens": [{"de": "a", "vers": "b", "valeur": "1 %"}, {"de": "b", "vers": "c"}]}
-    verifier("linéaire" in manques_avec(ligne), "schéma en chaîne linéaire refusé")
-    verifier("moitié des liens" in manques_avec(dict(ligne, liens=[{"de": "a", "vers": "b"}, {"de": "b", "vers": "c"},
-                                                                   {"de": "a", "vers": "c", "valeur": "3"}])),
-             "schéma sans quantité sur la moitié des liens refusé")
+    ancien_schema = {"type": "schema", "titre": "D'où viennent les 1,6 %", "sources": courbe["sources"],
+                     "noeuds": [{"id": "a", "texte": "A"}, {"id": "b", "texte": "B"}],
+                     "liens": [{"de": "a", "vers": "b", "valeur": "1 %"}]}
     ed = copy.deepcopy(jour)
-    schema = next(b for b, _ in publier.visuels_de(copy.deepcopy(jour), "jour") if b["type"] == "schema")
-    for r in ed["rubriques"][:2]:
-        r["blocs"].append(copy.deepcopy(schema))
-    verifier(any("schémas" in x for x in publier.controler(ed, "jour")), "trois schémas dans une édition refusés")
+    ed["rubriques"][1]["blocs"].append(ancien_schema)
+    verifier(refuse(ed, "jour", "cascade"), "type schema refusé, avec renvoi vers cascade, empile, tableau, matrice")
     ed = copy.deepcopy(jour)
     for r in ed["rubriques"]:
         r["blocs"] = [b for b in r["blocs"] if b["type"] not in ("courbe", "empile", "ecart", "echelle", "cascade",
-                                                                 "points", "barres", "choroplethe", "suite")]
+                                                                 "points", "barres", "choroplethe", "suite", "tableau")]
     verifier(any("type(s) différent(s)" in x for x in publier.controler(ed, "jour")),
              "moins de 4 types de visuels dans l'édition du jour refusé")
     p_voisin = {"type": "p", "texte": "Alexandrie s'enfonce de 6,4 mm par an, Lagos de 5,1 et Luanda de 4,2."}

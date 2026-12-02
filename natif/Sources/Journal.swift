@@ -1,7 +1,7 @@
 import SwiftUI
 
-/// Quotidien, Hebdomadaire, IA, ou articles gardés (aucun onglet actif).
-enum Vue: String { case jour, semaine, ia, gardes }
+/// Quotidien, Hebdomadaire, IA (profil avec veille IA).
+enum Vue: String { case jour, semaine, ia }
 
 /// Entrée de la barre de rubriques ; `id` est l'ancre de défilement dans la colonne de lecture.
 struct Rubrique: Identifiable, Hashable {
@@ -40,7 +40,7 @@ extension View {
 }
 
 /// Fenêtre de lecture : manchette (globe, titre, onglets, date), puis barre de rubriques collée en haut
-/// pendant la lecture (rubrique en cours en bordeaux, rubriques lues en gris, Gardés et langue à droite),
+/// pendant la lecture (rubrique en cours en bordeaux, rubriques lues en gris, langue à droite),
 /// puis le contenu sur presque toute la largeur.
 struct Journal: View {
     @EnvironmentObject var depot: Depot
@@ -54,7 +54,18 @@ struct Journal: View {
     private var t: Textes { depot.profil.textes }
 
     /// Vue affichée : l'onglet IA n'existe pas pour un profil sans veille IA, le Quotidien le remplace.
-    private var vueCourante: Vue { vue == .ia && (!depot.profil.aVeilleIA || depot.ia == nil) ? .jour : vue }
+    private var vueCourante: Vue { vue == .ia && !depot.profil.aVeilleIA ? .jour : vue }
+
+    /// Première édition IA : jusqu'à cette date incluse, l'onglet IA sans édition l'annonce.
+    private static let premiereIA = "2026-12-05"
+
+    private var texteSansIA: String {
+        let f = DateFormatter()
+        f.calendar = Calendar(identifier: .gregorian)
+        f.locale = Locale(identifier: "en_US_POSIX")
+        f.dateFormat = "yyyy-MM-dd"
+        return f.string(from: Date()) <= Self.premiereIA ? t.premiereIA : t.videIA
+    }
 
     var body: some View {
         lecture
@@ -95,8 +106,6 @@ struct Journal: View {
         active = nil
     }
 
-    private func ancreGarde(_ g: ArticleGarde) -> String { "g|" + g.id }
-
     /// Rubriques de la vue en cours, dans l'ordre de lecture.
     private var rubriques: [Rubrique] {
         switch vueCourante {
@@ -110,11 +119,6 @@ struct Journal: View {
             guard let s = depot.semaine else { return [] }
             return s.sujets.enumerated().map { i, sujet in
                 Rubrique(id: "s\(i + 1)", nom: sujet.etiquette.isEmpty ? sujet.titre : sujet.etiquette)
-            }
-        case .gardes:
-            return depot.gardes.map { g in
-                let nom = g.article.titre.count > 42 ? String(g.article.titre.prefix(40)) + "…" : g.article.titre
-                return Rubrique(id: ancreGarde(g), nom: nom)
             }
         }
     }
@@ -133,7 +137,7 @@ struct Journal: View {
         switch vueCourante {
         case .jour: return .jour
         case .ia: return .ia
-        case .semaine, .gardes: return nil
+        case .semaine: return nil
         }
     }
 
@@ -162,7 +166,7 @@ struct Journal: View {
 
     // MARK: - Barre de rubriques
 
-    /// Barre collée en haut de la lecture : rubriques défilant à l'horizontale, Gardés et langue à droite.
+    /// Barre collée en haut de la lecture : rubriques défilant à l'horizontale, langue à droite.
     private var barre: some View {
         VStack(spacing: 0) {
             HStack(alignment: .center, spacing: 24) {
@@ -209,29 +213,15 @@ struct Journal: View {
         .accessibilityAddTraits(actif ? .isSelected : [])
     }
 
-    /// Gardés et choix de la langue : petits libellés discrets.
+    /// Choix de la langue : petits libellés discrets.
     private var reglages: some View {
-        HStack(spacing: 20) {
-            if !depot.gardes.isEmpty || vueCourante == .gardes {
-                let actif = vueCourante == .gardes
-                Button { changerVue(.gardes) } label: {
-                    Text(t.gardes)
-                        .font(Style.serif(14, gras: actif))
-                        .foregroundStyle(actif ? Style.encre : Style.note)
-                        .contentShape(Rectangle())
-                }
-                .buttonStyle(.plain)
-                .help(t.articlesGardes)
-                .accessibilityAddTraits(actif ? .isSelected : [])
+        HStack(spacing: 10) {
+            ForEach(Profil.allCases) { p in
+                boutonLangue(p)
             }
-            HStack(spacing: 10) {
-                ForEach(Profil.allCases) { p in
-                    boutonLangue(p)
-                }
-            }
-            .accessibilityElement(children: .contain)
-            .accessibilityLabel(t.langue)
         }
+        .accessibilityElement(children: .contain)
+        .accessibilityLabel(t.langue)
         .fixedSize()
     }
 
@@ -266,7 +256,6 @@ struct Journal: View {
         case .jour: return "jour|\(p)|\(depot.edition?.version ?? "")"
         case .semaine: return "semaine|\(p)|\(depot.semaine?.version ?? "")"
         case .ia: return "ia|\(p)|\(depot.ia?.version ?? "")"
-        case .gardes: return "gardes|\(p)"
         }
     }
 
@@ -349,7 +338,7 @@ struct Journal: View {
             HStack(spacing: 32) {
                 onglet(t.quotidien, .jour)
                 onglet(t.hebdomadaire, .semaine)
-                if depot.profil.aVeilleIA, depot.ia != nil { onglet(t.ia, .ia) }
+                if depot.profil.aVeilleIA { onglet(t.ia, .ia) }
             }
             .padding(.top, 16)
             Rectangle().fill(Color(white: 0.89)).frame(height: 1)
@@ -377,7 +366,6 @@ struct Journal: View {
         case .jour: return depot.edition?.date_texte ?? ""
         case .semaine: return depot.semaine?.date_texte_semaine ?? depot.semaine?.date_texte ?? ""
         case .ia: return depot.ia?.semaine_texte ?? depot.ia?.date_texte ?? ""
-        case .gardes: return t.articlesGardes
         }
     }
 
@@ -394,21 +382,13 @@ struct Journal: View {
             if let ed = depot.ia {
                 edition(ed, nomUne: t.aLaUne, suivi: .ia)
             } else {
-                vide(t.videIA)
+                vide(texteSansIA)
             }
         case .semaine:
             if let s = depot.semaine, !s.sujets.isEmpty {
                 VueSemaine(semaine: s)
             } else {
                 vide(t.videSemaine)
-            }
-        case .gardes:
-            if depot.gardes.isEmpty {
-                Note(t.aucunGarde).padding(.top, 28)
-            } else {
-                ForEach(depot.gardes) { g in
-                    VueGarde(g: g).ancre(ancreGarde(g))
-                }
             }
         }
     }
@@ -435,7 +415,7 @@ struct Journal: View {
             .ancre("une")
         }
         ForEach(Array(ed.rubriques.enumerated()), id: \.offset) { i, r in
-            VueRubrique(r: r, provenance: Provenance(date: ed.date, dateTexte: ed.date_texte)).ancre("r\(i + 1)")
+            VueRubrique(r: r).ancre("r\(i + 1)")
         }
         if let b = ed.breves, !b.isEmpty { VueBreves(breves: b).ancre("breves") }
         if let q = ed.quiz, !q.isEmpty { VueQuiz(questions: q, contenu: suivi).ancre("quiz") }

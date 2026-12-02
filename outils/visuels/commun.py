@@ -15,7 +15,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib import patheffects as effets  # noqa: E402
 from matplotlib.font_manager import FontProperties  # noqa: E402
-from matplotlib.patches import Polygon, Rectangle  # noqa: E402
+from matplotlib.patches import Rectangle  # noqa: E402
 from PIL import Image  # noqa: E402
 
 RACINE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -148,18 +148,6 @@ def segment_coupe_rect(p, q, r, marge=0.0):
                 return False
             t1 = min(t1, t)
     return t1 - t0 > 1e-9
-
-
-def bord_rect(r, cible):
-    """Point du bord de r sur la droite qui va de son centre vers `cible`."""
-    cx, cy = r.cx, r.cy
-    dx, dy = cible[0] - cx, cible[1] - cy
-    if dx == 0 and dy == 0:
-        return cx, cy
-    tx = (r.l / 2) / abs(dx) if dx else math.inf
-    ty = (r.h / 2) / abs(dy) if dy else math.inf
-    t = min(tx, ty)
-    return cx + dx * t, cy + dy * t
 
 
 # ---------------------------------------------------------------- nombres, unités, dates
@@ -319,7 +307,6 @@ class Toile:
         self.places = []      # rectangles des textes posés, pour le placement
         self.obstacles = []   # (Rect, propriétaire, nom) : boîtes et barres qu'aucun texte étranger ne touche
         self.traits = []      # (points, propriétaire) : lignes de données qu'aucun texte étranger ne coupe
-        self.liens = []       # (p, q, de, vers) : liens de schéma, qui ne traversent aucune boîte étrangère
 
     # -- mesure
 
@@ -467,18 +454,6 @@ class Toile:
         self.ax.scatter([x], [y], s=diametre ** 2, c=couleur, edgecolors=bord or "none",
                         linewidths=1.2 if bord else 0, zorder=z, marker="o")
 
-    def fleche(self, p, q, couleur=ENCRE, epaisseur=1.2, tete=7.0, z=3):
-        """Trait de p à q terminé par une pointe triangulaire pleine (sans arrondi)."""
-        dx, dy = q[0] - p[0], q[1] - p[1]
-        n = math.hypot(dx, dy) or 1
-        ux, uy = dx / n, dy / n
-        base = (q[0] - ux * tete, q[1] - uy * tete)
-        demi = tete * 0.42
-        self.ligne([p, base], couleur, epaisseur, z=z)
-        self.ax.add_patch(Polygon([q, (base[0] - uy * demi, base[1] + ux * demi),
-                                   (base[0] + uy * demi, base[1] - ux * demi)],
-                                  closed=True, facecolor=couleur, edgecolor="none", zorder=z))
-
     # -- fin
 
     def terminer(self, hauteur):
@@ -529,10 +504,6 @@ class Toile:
                 if any(segment_coupe_rect(p, q, a, marge=0.5) for p, q in zip(pts, pts[1:])):
                     problemes.append(f"un trait coupe le texte « {na} »")
                     break
-        for p, q, de, vers in self.liens:
-            for o, po, no in self.obstacles:
-                if po not in (de, vers) and segment_coupe_rect(p, q, o, marge=0.5):
-                    problemes.append(f"le lien {de} vers {vers} traverse {no or 'une boîte'}")
         return problemes
 
     def enregistrer(self, chemin, couleurs=64):

@@ -227,7 +227,8 @@ function construireBloc(b, { dansSuite }) {
       return d;
     }
     case "courbe": case "barres": case "ecart": case "cascade": case "points": case "echelle":
-    case "surfaces": case "empile": case "chronologie": case "carte": case "choroplethe": case "schema":
+    case "surfaces": case "empile": case "chronologie": case "carte": case "choroplethe": case "matrice":
+    case "tableau":
       return visuel(b);
     default:
       return null;
@@ -241,19 +242,7 @@ function bloc(b, options = {}) {
   return n;
 }
 
-// Bouton "Garder" en fin d'article ; app.js en gère l'état (cle : voir suivi.cleGarde).
-function actions(cle, options) {
-  const p = el("p", "note actions");
-  if (!cle || !options.garder) return p;
-  const b = el("button", "action-garder");
-  b.type = "button";
-  b.dataset.garder = cle;
-  options.garder.etiqueter(b);
-  p.append(b);
-  return p;
-}
-
-function corps(r, cle, options = {}) {
+function corps(r) {
   const frag = document.createDocumentFragment();
   for (const b of Array.isArray(r.blocs) ? r.blocs : []) {
     const n = bloc(b);
@@ -263,7 +252,7 @@ function corps(r, cle, options = {}) {
   if (r.a_retenir) frag.append(el("h3", "sous-titre", t("aRetenir")), el("p", "texte", r.a_retenir));
   const fin = ligneSources(r.sources, r.note_sources);
   fin.classList.add("sources");
-  frag.append(fin, actions(cle, options));
+  frag.append(fin);
   return frag;
 }
 
@@ -285,20 +274,20 @@ function une(u, ia) {
 
 const CHIFFRE = new Set(["Le chiffre du jour", "O número do dia", "Le chiffre", "O número"]);
 
-function entete(r, nom) {
+function entete(r) {
   const frag = document.createDocumentFragment();
-  frag.append(el("p", "rubrique-nom", nom), el("h2", "titre", r.titre));
+  frag.append(el("p", "rubrique-nom", r.etiquette), el("h2", "titre", r.titre));
   if (r.chapo) frag.append(el("p", "chapo", r.chapo));
   if (Number.isFinite(r.minutes) && r.minutes > 0) frag.append(el("p", "note minutes", t("minutes")(r.minutes)));
   return frag;
 }
 
-function rubrique(r, id, cle, options, nom = r.etiquette) {
+function rubrique(r, id) {
   const chiffre = CHIFFRE.has(r.etiquette);
   const s = el("article", ["rubrique", chiffre && "chiffre", r.id === "voix" && "voix"].filter(Boolean).join(" "));
   s.id = id;
-  const contenu = entete(r, nom);
-  contenu.append(corps(r, cle, options));
+  const contenu = entete(r);
+  contenu.append(corps(r));
   if (chiffre) {
     // Le chiffre du jour : encart grisé, le chiffre en grand.
     const e = el("div", "encart");
@@ -308,7 +297,7 @@ function rubrique(r, id, cle, options, nom = r.etiquette) {
   } else {
     s.append(contenu);
   }
-  s.querySelector(".actions").dataset.fin = id;
+  s.querySelector(".sources").dataset.fin = id;
   return s;
 }
 
@@ -360,7 +349,7 @@ function quiz(questions, etat) {
     montrer();
   });
   // Historique : scores des 30 derniers jours, dépliés sous le score du jour.
-  const voir = el("button", "action-garder", t("historiqueQuiz"));
+  const voir = el("button", "action-discrete", t("historiqueQuiz"));
   voir.type = "button";
   voir.setAttribute("aria-expanded", "false");
   const liste = el("div", "quiz-historique");
@@ -397,7 +386,7 @@ function breves(liste) {
 }
 
 // Dossiers de la semaine : repliés, représentés par leur image, ouverts au toucher.
-function semaine(heb, options) {
+function semaine(heb) {
   const s = el("section", "semaine");
   s.append(el("h2", "titre semaine-entete", t("dossiersSemaine")));
   heb.sujets.forEach((sujet, i) => {
@@ -420,7 +409,7 @@ function semaine(heb, options) {
     const contenu = el("div", "dossier-corps");
     const l = sujet.couverture ? legende(sujet.couverture) : null;
     if (l) contenu.append(l);
-    contenu.append(corps(sujet, options.cle?.(id), options));
+    contenu.append(corps(sujet));
     contenu.lastElementChild.dataset.fin = id;
     d.append(resume, contenu);
     d.addEventListener("toggle", (e) => {
@@ -436,33 +425,28 @@ export function sansJour(dateTexte) {
   return (dateTexte || "").replace(/^[^\s,]+,?\s+/, "");
 }
 
-// Affiche une vue : "jour", "semaine", "ia" ou "gardes".
-// donnees : contenu publié de la vue (null pour "gardes").
-// options : { garder: { etiqueter(bouton) }, cle(id), gardes: [{ cle, date_texte, article }], quiz: { reponses, enregistrer, historique } }
+// Affiche une vue : "jour", "semaine" ou "ia".
+// donnees : contenu publié de la vue, ou null s'il n'y en a pas.
+// options : { quiz: { reponses, enregistrer, historique }, videIa: clé du texte affiché sans édition IA }
 export function rendre(conteneur, vue, donnees, options = {}) {
   const frag = document.createDocumentFragment();
   const ed = donnees;
   if ((vue === "jour" || vue === "ia") && ed && (ed.une || ed.rubriques?.length)) {
     if (ed.une) frag.append(une(ed.une, vue === "ia"));
-    (ed.rubriques ?? []).forEach((r, i) => frag.append(rubrique(r, `r${i + 1}`, options.cle?.(`r${i + 1}`), options)));
+    (ed.rubriques ?? []).forEach((r, i) => frag.append(rubrique(r, `r${i + 1}`)));
     if (vue === "jour" && ed.breves?.length) frag.append(breves(ed.breves));
     if (ed.quiz?.length && options.quiz) frag.append(quiz(ed.quiz, options.quiz));
   } else if (vue === "semaine" && ed?.sujets?.length) {
-    frag.append(semaine(ed, options));
-  } else if (vue === "gardes") {
-    const liste = options.gardes ?? [];
-    if (!liste.length) frag.append(el("p", "note vide", t("aucunGarde")));
-    liste.forEach((g, i) => frag.append(rubrique(g.article, `g${i + 1}`, g.cle, options,
-      `${g.article.etiquette}, ${sansJour(g.date_texte)}`)));
+    frag.append(semaine(ed));
   } else {
-    frag.append(el("p", "note vide", t({ jour: "videJour", semaine: "videSemaine", ia: "videIa" }[vue] ?? "videJour")));
+    frag.append(el("p", "note vide", t({ jour: "videJour", semaine: "videSemaine", ia: options.videIa ?? "videIa" }[vue] ?? "videJour")));
   }
   frag.append(el("footer", "pied"));
   conteneur.replaceChildren(frag);
 }
 
 // Entrées de la barre de rubriques pour la vue affichée : { id, nom } dans l'ordre de lecture.
-export function ancres(vue, donnees, gardes = []) {
+export function ancres(vue, donnees) {
   const ed = donnees;
   if ((vue === "jour" || vue === "ia") && ed) {
     return [
@@ -475,7 +459,6 @@ export function ancres(vue, donnees, gardes = []) {
   if (vue === "semaine" && ed?.sujets) {
     return ed.sujets.map((s, i) => ({ id: `s${i + 1}`, nom: s.etiquette || s.titre }));
   }
-  if (vue === "gardes") return gardes.map((g, i) => ({ id: `g${i + 1}`, nom: g.article.etiquette || g.article.titre }));
   return [];
 }
 

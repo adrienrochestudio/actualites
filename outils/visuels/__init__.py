@@ -8,8 +8,13 @@ Chaque visuel est dessiné deux fois :
 - `large` : affiché à 680 pt de large au plus, PNG de 1360 px (échelle 2).
 Les tailles sont fixées en points affichés : graduations et notes 13 pt, étiquettes 14 pt, valeur mise en
 avant 17 pt, rien sous 12 pt. Après dessin, le rendu est refusé (VisuelIllisible) si deux textes se
-chevauchent, si un texte sort du cadre ou passe sous 12 pt, si un trait de donnée coupe un texte, si un
-texte est posé sur une marque étrangère ou si un lien de schéma traverse une boîte.
+chevauchent, si un texte sort du cadre ou passe sous 12 pt, si un trait de donnée coupe un texte ou si un
+texte est posé sur une marque étrangère.
+
+Codes graphiques (rapports Deloitte, PwC, EY, KPMG, McKinsey) : le titre natif dit le message, le dessin le
+prouve. Étiquettes directes plutôt que légende, valeur mise en avant en gras et plus grande, grille absente ou
+en filets très clairs, ligne de base nette, gris pour le contexte et un seul accent fort, noms alignés à gauche
+sur une même verticale, valeurs alignées, annotations courtes reliées par un trait fin, ni cadre ni ombre.
 
 Charte : fond blanc, encre #1a1a1a pour les données, gris #c8c8c8 pour le contexte, gris #666 pour les
 notes, bordeaux #6b1d2a pour l'élément dont parle l'article. Un seul accent par visuel. Ni dégradé, ni
@@ -40,6 +45,8 @@ ecart : deux valeurs par ligne (avant et après, prévu et observé), 8 lignes a
 cascade : un montant qui se décompose par étapes, 6 étapes au plus.
   {"depart": {"nom", "valeur"}, "etapes": [{"nom", "valeur" (signée), "accent"?}], "arrivee": {"nom", "accent"?},
    "exemple"?: true}  (exemple : affiche « Exemple chiffré » quand les chiffres sont illustratifs)
+  Pont de A vers B : noms alignés à gauche, valeurs dans une colonne alignée à droite, raccords fins, trait de
+  somme au-dessus de l'arrivée, arrivée en bordeaux si aucun autre élément n'est en accent.
 
 points : une proportion en grille de points (10 à 200), groupes remplis dans l'ordre.
   {"total": 100, "groupes": [{"nom", "nombre" (fraction permise), "accent"?}] (1 à 3), "colonnes"?: 10 | 20,
@@ -75,11 +82,26 @@ choroplethe : une donnée par pays, données en ligne (le shell de la tâche n'a
   Noms de pays : nom anglais de geo/pays.geojson (ADMIN ou NAME) ou nom français. Cinq paliers d'une seule
   teinte, du gris au bordeaux ; pays sans donnée hachurés.
 
-schema : réservé à un circuit fermé ou un rapport de force chiffré, 6 nœuds au plus.
-  {"forme"?: "boucle" | "etoile" | "ligne", "noeuds": [{"id", "texte", "valeur"?, "detail"?, "accent"?}],
-   "liens": [{"de", "vers", "valeur"?, "texte"?}]}
-  Une quantité sur la moitié des liens au moins, pas de chaîne linéaire (bloc `etapes` en texte à la
-  place) : contrôles de publier.py.
+matrice : positionner 3 à 12 éléments sur deux axes chiffrés (nuage 2x2 de rapport de conseil).
+  {"axes": {"x": {"nom", "unite"?, "seuil"?, "min"?, "max"?}, "y": {...}},
+   "points": [{"nom", "x", "y", "taille"?, "accent"?}],
+   "quadrants"?: ["haut gauche", "haut droite", "bas gauche", "bas droite"] (noms courts, en gris dans les coins),
+   "taille"?: {"nom", "unite"} (légende de la bulle quand les points ont une taille)}
+  Partage des quadrants au seuil de chaque axe (milieu de l'axe sans seuil). Taille : aire proportionnelle, sur
+  tous les points ou sur aucun. Titre d'axe vertical en haut à gauche, horizontal en bas à droite.
+
+tableau : comparer 2 à 10 lignes sur 1 à 6 colonnes chiffrées (tableau de rapport de conseil).
+  {"colonnes": [{"nom", "unite"?, "accent"?, "echelle"?: true, "sens"?: "haut" | "bas", "decimales"?}],
+   "lignes": [{"nom", "valeurs": [nombre | "texte court" | null], "accent"?}],
+   "entete"?: "titre de la colonne des noms", "colonnes_tel"?: [indices]}
+  Une seule ligne ou colonne en avant (fond teinté, gras). `echelle` : fond de cellule en quatre teintes
+  claires selon la valeur (`sens` "bas" : plus foncé pour les plus petites). Unité « % » répétée après chaque
+  valeur, les autres en italique sous le nom de colonne. null s'écrit « n.d. ». Téléphone : 4 colonnes au plus,
+  `colonnes_tel` obligatoire au-delà.
+
+Plus de type `schema` (rectangles et flèches) : publier.py le refuse. Une décomposition (« d'où viennent les
+1,6 % ») est une `cascade` ou un `empile`, une comparaison un `tableau`, un positionnement une `matrice`, un
+déroulé un bloc `etapes` en texte.
 
 Usage en ligne de commande (mise au point) :
   python3 outils/visuels bloc.json dossier/ [--langue pt]
@@ -91,7 +113,7 @@ import os
 from .commun import CIBLES, Toile, VisuelIllisible
 
 TYPES = ("courbe", "barres", "ecart", "cascade", "points", "echelle", "surfaces", "empile", "chronologie",
-         "carte", "choroplethe", "schema")
+         "carte", "choroplethe", "matrice", "tableau")
 
 __all__ = ["TYPES", "VisuelIllisible", "dessiner", "verifier"]
 

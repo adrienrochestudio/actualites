@@ -1,4 +1,8 @@
-"""Barres horizontales comparées, avec valeur de référence facultative."""
+"""Barres horizontales comparées, avec valeur de référence facultative.
+
+Noms alignés à gauche sur une même verticale, valeur au bout de chaque barre, ligne de base nette au zéro,
+référence en trait fin continu sur toute la hauteur, libellé au-dessus.
+"""
 from .commun import (ACCENT, CONTEXTE, ENCRE, MARGE_X, MARGE_Y, NOTE, T_AXE, T_ETIQUETTE, T_FORT, TEL, Rect,
                      exiger, nombre_valide, un_seul_accent, valeur)
 
@@ -52,8 +56,8 @@ def dessiner(b, t):
     l_val = max(t.largeur(e, s, "gras") for e, s in zip(etiquettes, tailles)) + 8
 
     noms_largeur = max(t.largeur(it["nom"], T_ETIQUETTE) for it in items)
-    a_gauche = not negatif and noms_largeur <= t.L * (0.32 if tel else 0.34)
-    x_barres = MARGE_X + (noms_largeur + 10 if a_gauche else 0)
+    a_gauche = noms_largeur <= t.L * (0.32 if tel else 0.34)
+    x_barres = MARGE_X + (noms_largeur + 12 if a_gauche else 0)
     x_fin = t.L - MARGE_X
     utile = x_fin - x_barres - l_val * (2 if negatif else 1)
     echelle = utile / ((vmax - vmin) or 1)
@@ -81,8 +85,8 @@ def dessiner(b, t):
         couleur = ACCENT if it["accent"] else (CONTEXTE if accent else ENCRE)
         if a_gauche:
             yb = y
-            t.texte(x_barres - 10, yb + epaisseur / 2, it["nom"], T_ETIQUETTE, "gras" if it["accent"] else "texte",
-                    ENCRE, ha="right", va="center")
+            t.texte(MARGE_X, yb + epaisseur / 2, it["nom"], T_ETIQUETTE, "gras" if it["accent"] else "texte",
+                    ACCENT if it["accent"] else ENCRE, va="center")
         else:
             lignes = "\n".join(t.couper(it["nom"], T_ETIQUETTE, "texte", t.L - 2 * MARGE_X))
             r = t.texte(MARGE_X, y, lignes, T_ETIQUETTE, "gras" if it["accent"] else "texte", ENCRE)
@@ -92,8 +96,6 @@ def dessiner(b, t):
         x1 = max(x1, x0 + 1.5)
         barre = Rect(x0, yb, x1, yb + epaisseur)
         t.rect(barre, couleur, proprietaire=f"b{i}", obstacle=True, nom="une barre")
-        if negatif or vmin == 0:  # zéro marqué à hauteur de barre, sans couper les noms
-            t.ligne([(zero, yb - 3), (zero, yb + epaisseur + 3)], ENCRE, 0.9, z=3)
         coul_val = ACCENT if it["accent"] else ENCRE
         yc = yb + epaisseur / 2
         if v >= 0:
@@ -108,7 +110,8 @@ def dessiner(b, t):
         y = yb + epaisseur + (10 if a_gauche else 12)
     fin_lignes = y - (10 if a_gauche else 12)
 
+    t.ligne([(zero, debut_lignes - 4), (zero, fin_lignes + 4)], ENCRE, 1.0, z=3)  # ligne de base
     if ref:
         xr = X(float(ref["valeur"]))
-        t.ligne([(xr, debut_lignes - 4), (xr, fin_lignes + 4)], NOTE, 1.0, tirets=(3, 2.5), z=4)
+        t.ligne([(xr, debut_lignes - 4), (xr, fin_lignes + 4)], NOTE, 1.0, z=4)
     return fin_lignes + 4 + MARGE_Y

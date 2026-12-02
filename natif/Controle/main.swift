@@ -4,7 +4,7 @@ import Foundation
 // - le fichier ne se décode pas ;
 // - une rubrique, un bloc (blocs repliés d'une suite compris), un élément de duo, un pas d'etapes ou une question
 //   est ignoré au décodage, signe que le modèle n'a pas suivi le format ;
-// - un bloc a un type que l'app n'affiche pas (hors Bloc.typesAffiches) ;
+// - un bloc a un type que l'app n'affiche pas (hors Bloc.typesAffiches et Bloc.typesRetires, ignorés sans erreur) ;
 // - un visuel n'a pas d'image (src ou src_large), ou une suite en contient une autre.
 // Usage : controle fichier.json ...   (edition.json, hebdo.json, ia.json, exemples de natif/Controle/exemples/)
 // Le genre est lu dans le contenu : "sujets" pour la semaine, "rubriques" pour le jour et la veille IA.
@@ -47,10 +47,11 @@ struct Bilan {
 
     private mutating func controler(_ b: Bloc, _ o: Objet, _ ou: String) {
         types.insert(b.type)
+        if Bloc.typesRetires.contains(b.type) { return }
         if !Bloc.typesAffiches.contains(b.type) {
             erreurs.append("\(ou) : type \"\(b.type)\" non affiché par l'app")
         }
-        if b.estVisuel && b.cheminVisuel == nil && (b.etapes ?? []).isEmpty {
+        if b.estVisuel && b.cheminVisuel == nil {
             erreurs.append("\(ou) : visuel \"\(b.type)\" sans image (src ou src_large)")
         }
         if b.type == "duo", (b.elements ?? []).count != tableau(o, "elements").count {

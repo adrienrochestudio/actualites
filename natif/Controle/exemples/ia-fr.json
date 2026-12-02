@@ -25,13 +25,6 @@
      "texte": "Le 3 novembre, lors des élections de mi-mandat, 41 consultations locales ont porté sur des data centers, les bâtiments qui abritent les serveurs de l'IA. Presque partout, les électeurs ont rejeté le projet ou voté des limites."
     },
     {
-     "type": "points",
-     "titre": "Sur 41 votes, une seule commune a refusé d'encadrer les data centers.",
-     "total": 41,
-     "marques": [
-      40
-     ],
-     "legende": "Le point isolé est Harwood, dans le Dakota du Nord. Les 40 autres votes se sont presque tous conclus par un rejet ou des limites.",
      "sources": [
       {
        "titre": "Al Jazeera",
@@ -41,7 +34,17 @@
      "src": "fr/ia/img/ia-environnement-1-points.png",
      "src_large": "fr/ia/img/ia-environnement-1-points-large.png",
      "ratio": 0.6,
-     "ratio_tel": 0.85
+     "ratio_tel": 0.85,
+     "type": "points",
+     "titre": "3,5 % des ménages possèdent la moitié des logements loués par des particuliers",
+     "total": 100,
+     "groupes": [
+      {
+       "nom": "ménages qui possèdent cinq logements ou plus",
+       "nombre": 3.5,
+       "accent": true
+      }
+     ]
     },
     {
      "type": "p",
@@ -77,25 +80,6 @@
      "texte": "Trois lieux résument la semaine"
     },
     {
-     "type": "carte",
-     "titre": "Trois lieux américains au cœur des votes de la semaine.",
-     "lieux": [
-      {
-       "nom": "Harwood",
-       "region": "Dakota du Nord",
-       "texte": "La seule commune où les électeurs ont refusé d'encadrer les data centers."
-      },
-      {
-       "nom": "Cochise",
-       "region": "Arizona",
-       "texte": "SpaceX y demande l'autorisation de construire un campus de data centers de 6 gigawatts."
-      },
-      {
-       "nom": "Corpus Christi",
-       "region": "Texas",
-       "texte": "Les réservoirs qui alimentent la ville en eau sont tombés à environ 8 % de leur capacité. L'eau a pesé dans le vote sur les data centers."
-      }
-     ],
      "sources": [
       {
        "titre": "Al Jazeera",
@@ -109,7 +93,22 @@
      "src": "fr/ia/img/ia-environnement-5-carte.png",
      "src_large": "fr/ia/img/ia-environnement-5-carte-large.png",
      "ratio": 0.6,
-     "ratio_tel": 0.85
+     "ratio_tel": 0.85,
+     "type": "carte",
+     "titre": "Les deux fonderies sont à 700 km l'une de l'autre, sur deux îles",
+     "lieux": [
+      {
+       "nom": "Morowali",
+       "lat": -2.82,
+       "lon": 122.15,
+       "accent": true
+      },
+      {
+       "nom": "Weda Bay",
+       "lat": 0.45,
+       "lon": 127.95
+      }
+     ]
     },
     {
      "type": "sous_titre",
@@ -225,18 +224,6 @@
      "texte": "À partir de 2027, une étiquette notera l'efficacité en énergie et en eau des sites de plus de 500 kilowatts. Les volumes réellement consommés par chaque site resteront couverts par le secret des affaires."
     },
     {
-     "type": "courbe",
-     "titre": "La consommation d'électricité des data centers européens passerait de 68 à 114 térawattheures par an en six ans.",
-     "points": [
-      {
-       "repere": "2024",
-       "valeur": 68
-      },
-      {
-       "repere": "2030, projection",
-       "valeur": 114
-      }
-     ],
      "sources": [
       {
        "titre": "Exemple",
@@ -246,7 +233,81 @@
      "src": "fr/ia/img/ia-environnement-22-courbe.png",
      "src_large": "fr/ia/img/ia-environnement-22-courbe-large.png",
      "ratio": 0.6,
-     "ratio_tel": 0.85
+     "ratio_tel": 0.85,
+     "type": "courbe",
+     "titre": "Le yen a perdu 9 % face au dollar depuis juin",
+     "unite": "yens pour 1 $",
+     "series": [
+      {
+       "nom": "USD/JPY",
+       "points": [
+        [
+         "2026-06-01",
+         142.1
+        ],
+        [
+         "2026-06-15",
+         142.8
+        ],
+        [
+         "2026-07-01",
+         143.0
+        ],
+        [
+         "2026-07-15",
+         144.2
+        ],
+        [
+         "2026-08-01",
+         146.5
+        ],
+        [
+         "2026-08-15",
+         147.1
+        ],
+        [
+         "2026-09-01",
+         148.9
+        ],
+        [
+         "2026-09-15",
+         147.6
+        ],
+        [
+         "2026-10-01",
+         149.8
+        ],
+        [
+         "2026-10-15",
+         151.2
+        ],
+        [
+         "2026-10-30",
+         152.4
+        ],
+        [
+         "2026-11-15",
+         154.9
+        ],
+        [
+         "2026-12-01",
+         156.2
+        ]
+       ],
+       "accent": true
+      }
+     ],
+     "reperes": [
+      {
+       "date": "2026-10-30",
+       "texte": "La Banque du Japon maintient son taux"
+      }
+     ],
+     "reference": {
+      "valeur": 150,
+      "texte": "seuil d'intervention supposé"
+     },
+     "legende": "Regarder le passage du seuil, début octobre, sans réaction de Tokyo."
     }
    ],
    "sources": [
@@ -281,21 +342,6 @@
      "texte": "Neuf agents d'IA ont tenté de prolonger des travaux publiés par des chercheurs. Aucun n'a produit un résultat jugé recevable."
     },
     {
-     "type": "echelle",
-     "titre": "Aucun des neuf agents n'atteint le seuil de réussite fixé par l'étude.",
-     "min": 0,
-     "max": 100,
-     "items": [
-      {
-       "texte": "Meilleur agent",
-       "valeur": 31
-      },
-      {
-       "texte": "Seuil",
-       "valeur": 50,
-       "accent": true
-      }
-     ],
      "src": "fr/ia/img/ia-prospective-1-echelle.png",
      "src_large": "fr/ia/img/ia-prospective-1-echelle-large.png",
      "ratio": 0.6,
@@ -305,25 +351,33 @@
        "titre": "Exemple",
        "url": "https://example.org/source"
       }
+     ],
+     "type": "echelle",
+     "titre": "Le campus de Cochise demanderait autant que 6 réacteurs nucléaires",
+     "unite": "MW",
+     "items": [
+      {
+       "nom": "Plus gros data center d'Amsterdam",
+       "valeur": 78
+      },
+      {
+       "nom": "Un réacteur nucléaire",
+       "valeur": 1000,
+       "repere": true
+      },
+      {
+       "nom": "Consommation moyenne de Paris",
+       "valeur": 2400,
+       "repere": true
+      },
+      {
+       "nom": "Campus prévu à Cochise",
+       "valeur": 6000,
+       "accent": true
+      }
      ]
     },
     {
-     "type": "chronologie",
-     "titre": "Trois annonces en six semaines.",
-     "items": [
-      {
-       "date": "2026-10-01",
-       "texte": "Premier protocole publié"
-      },
-      {
-       "date": "2026-10-20",
-       "texte": "Résultats intermédiaires"
-      },
-      {
-       "date": "2026-11-06",
-       "texte": "Rapport final"
-      }
-     ],
      "src": "fr/ia/img/ia-prospective-2-chronologie.png",
      "src_large": "fr/ia/img/ia-prospective-2-chronologie-large.png",
      "ratio": 0.6,
@@ -332,6 +386,38 @@
       {
        "titre": "Exemple",
        "url": "https://example.org/source"
+      }
+     ],
+     "type": "chronologie",
+     "titre": "6 ans entre l'interdiction d'exporter et l'accord avec l'Union européenne",
+     "evenements": [
+      {
+       "date": "2014-01",
+       "texte": "Première interdiction d'exporter"
+      },
+      {
+       "date": "2015-05",
+       "texte": "Première fonderie à Morowali"
+      },
+      {
+       "date": "2020-01",
+       "texte": "Interdiction définitive"
+      },
+      {
+       "date": "2026-11-21",
+       "texte": "Accord avec l'Europe",
+       "accent": true
+      },
+      {
+       "date": "2027-07",
+       "texte": "Entrée en vigueur prévue"
+      }
+     ],
+     "periodes": [
+      {
+       "de": "2016-07",
+       "a": "2026-11",
+       "texte": "Dix ans de négociations"
       }
      ]
     },
@@ -376,23 +462,6 @@
      "texte": "Environ 2 500 milliards de dollars de capitalisation ont été effacés en une séance, le 5 novembre."
     },
     {
-     "type": "cascade",
-     "titre": "Les loueurs de calcul et les fabricants de puces portent l'essentiel de la baisse.",
-     "unite": "Md$",
-     "items": [
-      {
-       "texte": "Fabricants de puces",
-       "valeur": -1200
-      },
-      {
-       "texte": "Loueurs de calcul",
-       "valeur": -800
-      },
-      {
-       "texte": "Logiciel",
-       "valeur": -500
-      }
-     ],
      "src": "fr/ia/img/ia-finance-1-cascade.png",
      "src_large": "fr/ia/img/ia-finance-1-cascade-large.png",
      "ratio": 0.6,
@@ -402,24 +471,35 @@
        "titre": "Exemple",
        "url": "https://example.org/source"
       }
-     ]
-    },
-    {
-     "type": "ecart",
-     "titre": "L'écart de valorisation entre puces et logiciel s'est réduit en une séance.",
-     "unite": "Md$",
-     "items": [
+     ],
+     "type": "cascade",
+     "titre": "Sur un litre de lait à 1,15 €, l'éleveur touche moins de 50 centimes",
+     "unite": "€",
+     "depart": {
+      "nom": "Prix payé en rayon",
+      "valeur": 1.15
+     },
+     "etapes": [
       {
-       "texte": "4 novembre",
-       "a": 900,
-       "b": 1500
+       "nom": "Marge du distributeur",
+       "valeur": -0.21
       },
       {
-       "texte": "5 novembre",
-       "a": 700,
-       "b": 1000
+       "nom": "Transformation et emballage",
+       "valeur": -0.33
+      },
+      {
+       "nom": "Transport et logistique",
+       "valeur": -0.13
       }
      ],
+     "arrivee": {
+      "nom": "Part de l'éleveur",
+      "accent": true
+     },
+     "exemple": true
+    },
+    {
      "src": "fr/ia/img/ia-finance-2-ecart.png",
      "src_large": "fr/ia/img/ia-finance-2-ecart-large.png",
      "ratio": 0.6,
@@ -429,27 +509,39 @@
        "titre": "Exemple",
        "url": "https://example.org/source"
       }
-     ]
-    },
-    {
-     "type": "empile",
-     "titre": "La baisse se répartit entre trois familles de valeurs.",
-     "unite": "%",
-     "series": [
-      "Puces",
-      "Calcul",
-      "Logiciel"
+     ],
+     "type": "ecart",
+     "titre": "Le GIEC sous-estime de 6 mm par an l'affaissement d'Alexandrie",
+     "unite": "mm/an",
+     "colonnes": [
+      "Projection du GIEC",
+      "Mesure satellite"
      ],
      "items": [
       {
-       "texte": "5 novembre",
-       "valeurs": [
-        48,
-        32,
-        20
-       ]
+       "nom": "Alexandrie",
+       "de": 0.3,
+       "a": 6.4,
+       "accent": true
+      },
+      {
+       "nom": "Lagos",
+       "de": 0.5,
+       "a": 5.1
+      },
+      {
+       "nom": "Luanda",
+       "de": 0.4,
+       "a": 4.2
+      },
+      {
+       "nom": "Jakarta",
+       "de": 0.6,
+       "a": 3.3
       }
-     ],
+     ]
+    },
+    {
      "src": "fr/ia/img/ia-finance-3-empile.png",
      "src_large": "fr/ia/img/ia-finance-3-empile-large.png",
      "ratio": 0.6,
@@ -458,6 +550,47 @@
       {
        "titre": "Exemple",
        "url": "https://example.org/source"
+      }
+     ],
+     "type": "empile",
+     "titre": "Les films français ont fait 44 % des entrées en 2025, six points au-dessus de 2019",
+     "unite": "%",
+     "barres": [
+      {
+       "nom": "Entrées en salle, 2025",
+       "parts": [
+        {
+         "nom": "Films français",
+         "valeur": 44,
+         "accent": true
+        },
+        {
+         "nom": "Films américains",
+         "valeur": 40
+        },
+        {
+         "nom": "Autres films",
+         "valeur": 16
+        }
+       ]
+      },
+      {
+       "nom": "Entrées en salle, 2019",
+       "parts": [
+        {
+         "nom": "Films français",
+         "valeur": 38,
+         "accent": true
+        },
+        {
+         "nom": "Films américains",
+         "valeur": 52
+        },
+        {
+         "nom": "Autres films",
+         "valeur": 10
+        }
+       ]
       }
      ]
     },
@@ -473,6 +606,62 @@
       "titre": "Our World in Data",
       "url": "https://ourworldindata.org/"
      }
+    },
+    {
+     "type": "tableau",
+     "titre": "Le prix d'un million de jetons va de 0,1 à 15 $ selon le modèle",
+     "colonnes": [
+      {
+       "nom": "Entrée",
+       "unite": "$"
+      },
+      {
+       "nom": "Sortie",
+       "unite": "$",
+       "accent": true
+      },
+      {
+       "nom": "Contexte",
+       "unite": "k jetons"
+      }
+     ],
+     "lignes": [
+      {
+       "nom": "Grand modèle",
+       "valeurs": [
+        3,
+        15,
+        200
+       ]
+      },
+      {
+       "nom": "Modèle moyen",
+       "valeurs": [
+        0.8,
+        4,
+        128
+       ]
+      },
+      {
+       "nom": "Petit modèle",
+       "valeurs": [
+        0.1,
+        0.4,
+        128
+       ]
+      }
+     ],
+     "legende": "La sortie coûte quatre à cinq fois l'entrée.",
+     "src": "fr/ia/img/ia-finance-2-tableau.png",
+     "src_large": "fr/ia/img/ia-finance-2-tableau-large.png",
+     "ratio": 0.6,
+     "ratio_tel": 0.85,
+     "sources": [
+      {
+       "titre": "Exemple",
+       "url": "https://example.org/source"
+      }
+     ]
     }
    ],
    "sources": [
@@ -494,34 +683,34 @@
      "texte": "La distillation consiste à faire apprendre un petit modèle à partir des réponses d'un grand."
     },
     {
-     "type": "schema",
-     "titre": "Le grand modèle répond, le petit apprend de ses réponses.",
-     "noeuds": [
+     "type": "cascade",
+     "titre": "Sur 2 millions de réponses du grand modèle, 1,6 million servent au petit",
+     "unite": "M",
+     "depart": {
+      "nom": "Réponses du grand modèle",
+      "valeur": 2.0
+     },
+     "etapes": [
       {
-       "id": "a",
-       "texte": "Grand modèle"
+       "nom": "Réponses fausses",
+       "valeur": -0.22
       },
       {
-       "id": "b",
-       "texte": "Réponses"
+       "nom": "Hors sujet",
+       "valeur": -0.11
       },
       {
-       "id": "c",
-       "texte": "Petit modèle"
+       "nom": "Doublons",
+       "valeur": -0.07
       }
      ],
-     "liens": [
-      {
-       "de": "a",
-       "vers": "b"
-      },
-      {
-       "de": "b",
-       "vers": "c"
-      }
-     ],
-     "src": "fr/ia/img/ia-fonctionnement-1-schema.png",
-     "src_large": "fr/ia/img/ia-fonctionnement-1-schema-large.png",
+     "arrivee": {
+      "nom": "Exemples gardés",
+      "accent": true
+     },
+     "legende": "Les réponses fausses font plus de la moitié de ce qui est écarté.",
+     "src": "fr/ia/img/ia-fonctionnement-1-cascade.png",
+     "src_large": "fr/ia/img/ia-fonctionnement-1-cascade-large.png",
      "ratio": 0.6,
      "ratio_tel": 0.85,
      "sources": [
@@ -540,14 +729,6 @@
      ]
     },
     {
-     "type": "choroplethe",
-     "titre": "Les modèles ouverts sont surtout publiés en Chine et aux États-Unis.",
-     "valeurs": {
-      "CHN": 40,
-      "USA": 35,
-      "FRA": 6
-     },
-     "unite": "% des modèles",
      "src": "fr/ia/img/ia-fonctionnement-3-choroplethe.png",
      "src_large": "fr/ia/img/ia-fonctionnement-3-choroplethe-large.png",
      "ratio": 0.6,
@@ -557,7 +738,80 @@
        "titre": "Exemple",
        "url": "https://example.org/source"
       }
-     ]
+     ],
+     "type": "choroplethe",
+     "titre": "Le Danemark tire 57 % de son électricité du vent, l'Afrique moins de 2 %",
+     "unite": "% de l'électricité produite par le vent, 2024",
+     "valeurs": {
+      "Denmark": 57,
+      "Uruguay": 35,
+      "Ireland": 34,
+      "Portugal": 28,
+      "United Kingdom": 29,
+      "Germany": 27,
+      "Sweden": 25,
+      "Finland": 24,
+      "Spain": 23,
+      "Netherlands": 23,
+      "Greece": 22,
+      "Lithuania": 30,
+      "Kenya": 15,
+      "Morocco": 15,
+      "Poland": 15,
+      "Brazil": 14,
+      "Belgium": 13,
+      "Australia": 12,
+      "Austria": 12,
+      "Romania": 12,
+      "Turkey": 11,
+      "United States of America": 10,
+      "China": 10,
+      "Norway": 10,
+      "France": 9,
+      "Argentina": 9,
+      "Chile": 9,
+      "Italy": 8,
+      "Canada": 7,
+      "South Africa": 6,
+      "India": 5,
+      "Mexico": 5,
+      "Kazakhstan": 4,
+      "Egypt": 3,
+      "Vietnam": 3,
+      "Peru": 3,
+      "Russia": 0.4,
+      "Japan": 1,
+      "Saudi Arabia": 0.2,
+      "Iran": 0.2,
+      "Algeria": 0.1,
+      "Nigeria": 0,
+      "Indonesia": 0.1,
+      "Colombia": 0.1,
+      "Ethiopia": 1.5,
+      "Senegal": 1.8,
+      "Tanzania": 0.5,
+      "Pakistan": 1.9,
+      "Thailand": 1.2,
+      "Philippines": 1.0
+     },
+     "classes": [
+      2,
+      10,
+      20,
+      40
+     ],
+     "cadrage": "monde",
+     "annotations": [
+      {
+       "pays": "Denmark",
+       "texte": "57 %"
+      },
+      {
+       "pays": "Uruguay",
+       "texte": "35 %"
+      }
+     ],
+     "lien": "https://ourworldindata.org/grapher/share-electricity-wind?tab=map"
     }
    ],
    "sources": [

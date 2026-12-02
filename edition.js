@@ -12,6 +12,15 @@ export function vuesDuProfil(profil) {
   return profil === "fr" ? ["jour", "semaine", "ia"] : ["jour", "semaine"];
 }
 
+// Première édition IA : avant cette date (incluse), l'onglet IA vide l'annonce.
+const PREMIERE_IA = "2026-12-05";
+
+export function avantPremiereIa(maintenant = new Date()) {
+  const j = (n) => String(n).padStart(2, "0");
+  const aujourdhui = `${maintenant.getFullYear()}-${j(maintenant.getMonth() + 1)}-${j(maintenant.getDate())}`;
+  return aujourdhui <= PREMIERE_IA;
+}
+
 function contenu(cle, profil) {
   const [dossier, fichier] = CHEMINS[cle];
   return {
@@ -53,7 +62,7 @@ export async function charger(cle, profil) {
 
 // Toutes les images citées : blocs (y compris dans les blocs "suite"), éléments de duo,
 // couvertures des sujets de la semaine, et les deux tailles des visuels dessinés.
-export function imagesDe(donnees) {
+function imagesDe(donnees) {
   const urls = new Set();
   const visiter = (bloc) => {
     if (!bloc || typeof bloc !== "object") return;

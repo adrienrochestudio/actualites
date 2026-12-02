@@ -229,17 +229,18 @@ def v_points(langue="fr"):
             "sources": [S_INSEE]}
 
 
-def v_schema_boucle():
-    return {"type": "schema", "titre": "Emprunter à 0,5 % au Japon pour placer à 4,5 % aux États-Unis",
-            "forme": "boucle",
-            "noeuds": [{"id": "boj", "texte": "Banques japonaises", "valeur": "0,5 %", "detail": "taux d'emprunt en yens"},
-                       {"id": "fonds", "texte": "Fonds spéculatifs", "valeur": "+4 points", "accent": True},
-                       {"id": "tresor", "texte": "Bons du Trésor américain", "valeur": "4,5 %"},
-                       {"id": "change", "texte": "Marché des changes"}],
-            "liens": [{"de": "boj", "vers": "fonds", "valeur": "1 000 Md$", "texte": "prêts en yens"},
-                      {"de": "fonds", "vers": "tresor", "valeur": "4,5 %", "texte": "placements en dollars"},
-                      {"de": "tresor", "vers": "change", "valeur": "−9 %", "texte": "si le yen remonte"},
-                      {"de": "change", "vers": "boj", "valeur": "x 1,1", "texte": "remboursement en yens"}],
+def v_tableau_taux():
+    return {"type": "tableau", "titre": "Emprunter en yens coûte 4 points de moins qu'en dollars",
+            "entete": "Fin novembre 2026",
+            "colonnes": [{"nom": "Taux directeur", "unite": "%", "accent": True},
+                         {"nom": "Taux à 10 ans", "unite": "%"},
+                         {"nom": "Inflation sur un an", "unite": "%", "echelle": True},
+                         {"nom": "Monnaie face au dollar", "unite": "%"}],
+            "lignes": [{"nom": "Japon", "valeurs": [0.5, 1.1, 2.9, -9.0]},
+                       {"nom": "États-Unis", "valeurs": [4.5, 4.3, 3.1, None]},
+                       {"nom": "Zone euro", "valeurs": [2.0, 2.6, 2.2, 1.8]},
+                       {"nom": "Suisse", "valeurs": [0.25, 0.7, 0.6, 3.4]},
+                       {"nom": "Royaume-Uni", "valeurs": [4.0, 4.4, 3.8, 0.9]}],
             "sources": [S_BCE]}
 
 
@@ -280,7 +281,7 @@ def jour_fr():
               "sources": [S_AIE, src("Arizona Corporation Commission", "https://azcc.gov/")]})
     r.append({"etiquette": "Comprendre", "titre": "Le carry trade, ou comment le yen finance les marchés",
               "blocs": [p("Emprunter là où l'argent est bon marché et placer là où il rapporte : le principe tient en "
-                          "une phrase, le risque en une autre."), v_schema_boucle(),
+                          "une phrase, le risque en une autre."), v_tableau_taux(),
                         p("Tant que le yen reste faible, l'opération rapporte la différence de taux.")]
               + remplir("fr", 620),
               "sources": [S_BCE, src("Banque des règlements internationaux", "https://www.bis.org/publ/qtrpdf/")]})
@@ -420,16 +421,19 @@ def semaine_fr():
                                           ["2026-07", 124], ["2026-09", 131], ["2026-11", 140]]}],
                    "reperes": [{"date": "2026-03", "texte": "Commandes géantes des centres de données"}],
                    "sources": [src("TrendForce", "https://www.trendforce.com/price")]}
-    schema_etoile = {"type": "schema", "titre": "Un fabricant, quatre clients : 70 % de la mémoire va à l'IA",
-                     "forme": "etoile",
-                     "noeuds": [{"id": "sk", "texte": "Fabricant de mémoire", "valeur": "120 Md$", "accent": True},
-                                {"id": "nv", "texte": "Puces d'IA", "valeur": "70 %"},
-                                {"id": "pc", "texte": "Ordinateurs", "valeur": "12 %"},
-                                {"id": "tel", "texte": "Téléphones", "valeur": "10 %"},
-                                {"id": "auto", "texte": "Automobile", "valeur": "8 %"}],
-                     "liens": [{"de": "sk", "vers": "nv", "valeur": "84 Md$"}, {"de": "sk", "vers": "pc", "valeur": "14 Md$"},
-                               {"de": "sk", "vers": "tel", "valeur": "12 Md$"}, {"de": "sk", "vers": "auto", "valeur": "10 Md$"}],
-                     "sources": [src("TrendForce", "https://www.trendforce.com/price")]}
+    matrice_clients = {"type": "matrice",
+                       "titre": "Les puces d'IA rapportent 70 % de marge aux fabricants de mémoire et croissent de 85 %",
+                       "axes": {"x": {"nom": "Croissance de la demande en 2026", "unite": "%", "seuil": 10},
+                                "y": {"nom": "Marge brute des fabricants", "unite": "%", "seuil": 30, "min": 0}},
+                       "quadrants": ["Rentables et calmes", "Moteurs", "Marchés mûrs", "Volumes sans marge"],
+                       "points": [{"nom": "Puces d'IA", "x": 85, "y": 70, "taille": 84, "accent": True},
+                                  {"nom": "Ordinateurs", "x": 5, "y": 34, "taille": 14},
+                                  {"nom": "Téléphones", "x": -4, "y": 21, "taille": 12},
+                                  {"nom": "Automobile", "x": 18, "y": 12, "taille": 10},
+                                  {"nom": "Serveurs classiques", "x": 34, "y": 46, "taille": 7},
+                                  {"nom": "Consoles", "x": -12, "y": 8, "taille": 2.5}],
+                       "taille": {"nom": "Ventes", "unite": "Md$"},
+                       "sources": [src("TrendForce", "https://www.trendforce.com/price")]}
     surfaces = {"type": "surfaces", "titre": "Le méthane des vaches pèse 40 fois les émissions des vols intérieurs",
                 "unite": "kt CO2e",
                 "items": [{"nom": "Fermentation dans l'estomac du bétail", "valeur": 32000, "accent": True},
@@ -441,7 +445,7 @@ def semaine_fr():
                          "titre": "Icheon, où se fabrique un tiers de la mémoire du monde"},
           "blocs": [p("Le marché de la mémoire vit une hausse sans précédent depuis un an."), courbe_dram,
                     p("Les contrats à long terme se négocient désormais à l'année.")]
-          + remplir("fr", 600) + [schema_etoile, p("Les fabricants de téléphones réduisent la mémoire de leurs modèles.")]
+          + remplir("fr", 600) + [matrice_clients, p("Les fabricants de téléphones réduisent la mémoire de leurs modèles.")]
           + remplir("fr", 600),
           "sources": [src("TrendForce", "https://www.trendforce.com/price"), S_REUTERS]}
     s1["couverture"]["sources"] = [src("Natural Earth", "https://www.naturalearthdata.com/")]
@@ -516,18 +520,14 @@ def ia_fr():
                         "items": [{"nom": "Modèle en 16 bits", "valeur": 140, "accent": True},
                                   {"nom": "Mémoire d'un téléphone récent", "valeur": 8}],
                         "sources": [S_EPOCH]}
-    schema_ligne = {"type": "schema", "titre": "Sur 2 millions de réponses du grand modèle, 1,6 million servent au petit",
-                    "forme": "ligne",
-                    "noeuds": [{"id": "q", "texte": "Questions", "valeur": "2 M"},
-                               {"id": "g", "texte": "Grand modèle", "valeur": "400 Md", "detail": "paramètres"},
-                               {"id": "ok", "texte": "Réponses gardées", "valeur": "1,6 M"},
-                               {"id": "non", "texte": "Réponses écartées", "valeur": "0,4 M"},
-                               {"id": "p", "texte": "Petit modèle", "valeur": "8 Md", "accent": True}],
-                    "liens": [{"de": "q", "vers": "g", "valeur": "2 M", "texte": "questions"},
-                              {"de": "g", "vers": "ok", "valeur": "80 %"},
-                              {"de": "g", "vers": "non", "valeur": "20 %", "texte": "fausses ou hors sujet"},
-                              {"de": "ok", "vers": "p", "valeur": "1,6 M", "texte": "exemples"}],
-                    "sources": [src("arXiv", "https://arxiv.org/abs/2402.13116")]}
+    cascade_tri = {"type": "cascade", "titre": "Sur 2 millions de réponses du grand modèle, 1,6 million servent au petit",
+                   "unite": "M",
+                   "depart": {"nom": "Réponses du grand modèle", "valeur": 2.0},
+                   "etapes": [{"nom": "Réponses fausses", "valeur": -0.22},
+                              {"nom": "Hors sujet", "valeur": -0.11},
+                              {"nom": "Doublons", "valeur": -0.07}],
+                   "arrivee": {"nom": "Exemples gardés", "accent": True},
+                   "sources": [src("arXiv", "https://arxiv.org/abs/2402.13116")]}
     r = [
         {"id": "environnement", "etiquette": "Environnement",
          "titre": "Aux États-Unis, les data centers se décident désormais dans les urnes",
@@ -562,7 +562,7 @@ def ia_fr():
          "titre": "La distillation, ou comment un petit modèle apprend d'un grand",
          "chapo": "Un grand modèle répond, un petit apprend ses réponses. Le procédé explique la baisse des coûts.",
          "blocs": [p("La distillation consiste à faire apprendre à un petit modèle les réponses d'un grand."),
-                   schema_ligne, p("Le filtre écarte les réponses fausses avant l'apprentissage."),
+                   cascade_tri, p("Le filtre écarte les réponses fausses avant l'apprentissage."),
                    {"type": "etapes", "titre": "Les quatre temps de l'apprentissage",
                     "pas": [{"titre": "Collecte", "detail": "On rassemble des questions variées."},
                             {"titre": "Réponses", "detail": "Le grand modèle répond à chacune."},

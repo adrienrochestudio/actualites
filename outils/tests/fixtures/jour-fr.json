@@ -389,56 +389,74 @@
      "texte": "Emprunter là où l'argent est bon marché et placer là où il rapporte : le principe tient en une phrase, le risque en une autre."
     },
     {
-     "type": "schema",
-     "titre": "Emprunter à 0,5 % au Japon pour placer à 4,5 % aux États-Unis",
-     "forme": "boucle",
-     "noeuds": [
+     "type": "tableau",
+     "titre": "Emprunter en yens coûte 4 points de moins qu'en dollars",
+     "entete": "Fin novembre 2026",
+     "colonnes": [
       {
-       "id": "boj",
-       "texte": "Banques japonaises",
-       "valeur": "0,5 %",
-       "detail": "taux d'emprunt en yens"
-      },
-      {
-       "id": "fonds",
-       "texte": "Fonds spéculatifs",
-       "valeur": "+4 points",
+       "nom": "Taux directeur",
+       "unite": "%",
        "accent": true
       },
       {
-       "id": "tresor",
-       "texte": "Bons du Trésor américain",
-       "valeur": "4,5 %"
+       "nom": "Taux à 10 ans",
+       "unite": "%"
       },
       {
-       "id": "change",
-       "texte": "Marché des changes"
+       "nom": "Inflation sur un an",
+       "unite": "%",
+       "echelle": true
+      },
+      {
+       "nom": "Monnaie face au dollar",
+       "unite": "%"
       }
      ],
-     "liens": [
+     "lignes": [
       {
-       "de": "boj",
-       "vers": "fonds",
-       "valeur": "1 000 Md$",
-       "texte": "prêts en yens"
+       "nom": "Japon",
+       "valeurs": [
+        0.5,
+        1.1,
+        2.9,
+        -9.0
+       ]
       },
       {
-       "de": "fonds",
-       "vers": "tresor",
-       "valeur": "4,5 %",
-       "texte": "placements en dollars"
+       "nom": "États-Unis",
+       "valeurs": [
+        4.5,
+        4.3,
+        3.1,
+        null
+       ]
       },
       {
-       "de": "tresor",
-       "vers": "change",
-       "valeur": "−9 %",
-       "texte": "si le yen remonte"
+       "nom": "Zone euro",
+       "valeurs": [
+        2.0,
+        2.6,
+        2.2,
+        1.8
+       ]
       },
       {
-       "de": "change",
-       "vers": "boj",
-       "valeur": "x 1,1",
-       "texte": "remboursement en yens"
+       "nom": "Suisse",
+       "valeurs": [
+        0.25,
+        0.7,
+        0.6,
+        3.4
+       ]
+      },
+      {
+       "nom": "Royaume-Uni",
+       "valeurs": [
+        4.0,
+        4.4,
+        3.8,
+        0.9
+       ]
       }
      ],
      "sources": [

@@ -17,8 +17,9 @@ outils/visuels/__init__.py. En bref :
 - ia      : {langue "fr", date_texte, semaine_texte, une {titre, texte, sources}, rubriques [{id, etiquette, titre,
              chapo, minutes, blocs, sources}] (environnement, prospective, finance, fonctionnement, voix), quiz [5]}
 Blocs : p, sous_titre, liste, etapes, suite (conteneur replié), image, duo, et les visuels de données
-(courbe, barres, ecart, cascade, points, echelle, surfaces, empile, chronologie, carte, choroplethe, schema).
-Refusés : `**` dans un texte, une source sans URL https, `a_retenir`, un ancien schéma à `etapes`.
+(courbe, barres, ecart, cascade, points, echelle, surfaces, empile, chronologie, carte, choroplethe, matrice,
+tableau).
+Refusés : `**` dans un texte, une source sans URL https, `a_retenir`, le type `schema` (supprimé).
 
 Le dépôt garde ses branches :
 - main       : le code de l'app et ces outils.
@@ -63,6 +64,9 @@ BLOCS_TEXTE = {"p", "sous_titre", "liste", "etapes", "suite"}
 BLOCS_IMAGE = {"image", "duo"}
 VISUELS = set(visuels.TYPES)
 TYPES = BLOCS_TEXTE | BLOCS_IMAGE | VISUELS
+SCHEMA_SUPPRIME = ("type schema supprimé (rectangles et flèches) : une décomposition s'écrit en cascade (de A vers B, "
+                   "contributions positives et négatives) ou en empile (parts d'un total), une comparaison en tableau, "
+                   "un positionnement sur deux axes en matrice, un déroulé en etapes (texte)")
 MOIS = {
     "fr": ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
            "septembre", "octobre", "novembre", "décembre"],
@@ -202,6 +206,8 @@ def convertir_carte(b):
 
 def verifier_bloc(b, ou, dans_suite=False):
     t = b.get("type")
+    if t == "schema":
+        erreur(f"{ou} : {SCHEMA_SUPPRIME}")
     if t not in TYPES:
         erreur(f"type de bloc inconnu : {t} ({ou})")
     if t == "suite":
@@ -223,8 +229,6 @@ def verifier_bloc(b, ou, dans_suite=False):
             if e.get("type", "image") != "image" or "ville" in e or "lieux" in e:
                 erreur(f"{ou} : un duo ne contient que deux images (pas de carte)")
     elif t in VISUELS:
-        if t == "schema" and b.get("etapes") and not b.get("noeuds"):
-            erreur(f"{ou} : schéma à l'ancien format (etapes) : bloc etapes en texte, ou schéma à noeuds et liens")
         if t == "carte" and "ville" in b:
             convertir_carte(b)
         verifier_sources(b.get("sources"), f"{ou}, visuel {t}")
@@ -266,7 +270,7 @@ def verifier(ed, genre):
                 erreur(f"sujet sans couverture : {r['titre']}")
             if "ville" in couv:
                 convertir_carte(couv)
-            if couv.get("type") in VISUELS:
+            if couv.get("type") in VISUELS or couv.get("type") == "schema":
                 verifier_bloc(couv, f"{ou} (couverture)")
             n = mots_corps(r)
             if n < MOTS_DOSSIER:
@@ -490,7 +494,6 @@ TOLERANCE_LONGUEUR = 0.9  # sous 90 % du bas de la fourchette : manque
 # Visuels (audit C, 7.4).
 TITRE_MAX = 90
 MIN_TYPES_JOUR = 4
-MAX_SCHEMAS = 2
 MAX_MEME_TYPE = 2
 TAUX_RECOUVREMENT = 0.6
 MIN_POINTS_COURBE = 5
@@ -527,7 +530,8 @@ def nombres_texte(texte):
     return sortie
 
 
-CLES_SANS_NOMBRE = {"lat", "lon", "total", "colonnes", "ratio", "ratio_tel"}
+CLES_SANS_NOMBRE = {"lat", "lon", "total", "colonnes", "ratio", "ratio_tel", "min", "max", "seuil", "decimales",
+                    "colonnes_tel"}
 DATE = re.compile(r"\d{4}(-\d{2})?(-\d{2})?")
 
 
@@ -553,16 +557,6 @@ def nombres_visuel(b):
             sortie.update(nombres_texte(o))
     visiter(b)
     return sortie
-
-
-def est_lineaire(b):
-    """Chaîne linéaire : chaque nœud a une entrée et une sortie au plus, sans boucle."""
-    ids = [n["id"] for n in b.get("noeuds", [])]
-    entrees = {i: sum(1 for l in b.get("liens", []) if l["vers"] == i) for i in ids}
-    sorties = {i: sum(1 for l in b.get("liens", []) if l["de"] == i) for i in ids}
-    if any(entrees[i] > 1 or sorties[i] > 1 for i in ids):
-        return False
-    return any(entrees[i] == 0 for i in ids)  # une source et pas de cycle : c'est une ligne
 
 
 def capitale_proche(lat, lon):
@@ -599,13 +593,6 @@ def controler_visuel(b, ou, titre_article, voisins):
         m.append(f"{nom} : {MIN_POINTS_COURBE} points réels au moins")
     if t == "barres" and len(b.get("items", [])) < MIN_BARRES_SANS_REFERENCE and not b.get("reference"):
         m.append(f"{nom} : {MIN_BARRES_SANS_REFERENCE} barres au moins, ou une référence")
-    if t == "schema":
-        liens = b.get("liens", [])
-        chiffres = sum(1 for l in liens if re.search(r"\d", f"{l.get('valeur', '')} {l.get('texte', '')}"))
-        if chiffres * 2 < len(liens):
-            m.append(f"{nom} : une quantité sur la moitié des liens au moins ({chiffres} sur {len(liens)})")
-        if est_lineaire(b):
-            m.append(f"{nom} : chaîne linéaire, à écrire en bloc etapes (texte) plutôt qu'en schéma")
     if t == "carte" and len(b.get("lieux", [])) == 1:
         lieu = b["lieux"][0]
         capitale = capitale_proche(float(lieu["lat"]), float(lieu["lon"]))
@@ -632,9 +619,7 @@ def controler_visuels(ed, genre):
                 apres = next((x for x in liste[i + 1:] if x.get("type") == "p"), None)
                 m += controler_visuel(b, ou, r.get("titre"), [x for x in (avant, apres) if x])
                 types.append(b["type"])
-    if types.count("schema") > MAX_SCHEMAS:
-        m.append(f"visuels : {types.count('schema')} schémas, {MAX_SCHEMAS} au plus par édition")
-    for t in sorted(set(types) - {"carte", "schema"}):
+    for t in sorted(set(types) - {"carte"}):
         if types.count(t) > MAX_MEME_TYPE:
             m.append(f"visuels : {types.count(t)} visuels {t}, {MAX_MEME_TYPE} du même type au plus (cartes exceptées)")
     if genre == "jour" and len(set(types)) < MIN_TYPES_JOUR:
@@ -741,7 +726,7 @@ def alertes(ed, genre):
 
 # ---------------------------------------------------------------- texte brut pour l'audit
 
-CHAMPS_VISUEL = {"titre", "legende", "nom", "texte", "detail", "valeur", "unite", "colonnes"}
+CHAMPS_VISUEL = {"titre", "legende", "nom", "texte", "detail", "valeur", "unite", "colonnes", "quadrants", "entete"}
 
 
 def textes_visuel(o, cle=None):

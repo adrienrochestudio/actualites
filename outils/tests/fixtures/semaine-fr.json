@@ -159,59 +159,70 @@
      "texte": "Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme. Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage."
     },
     {
-     "type": "schema",
-     "titre": "Un fabricant, quatre clients : 70 % de la mémoire va à l'IA",
-     "forme": "etoile",
-     "noeuds": [
+     "type": "matrice",
+     "titre": "Les puces d'IA rapportent 70 % de marge aux fabricants de mémoire et croissent de 85 %",
+     "axes": {
+      "x": {
+       "nom": "Croissance de la demande en 2026",
+       "unite": "%",
+       "seuil": 10
+      },
+      "y": {
+       "nom": "Marge brute des fabricants",
+       "unite": "%",
+       "seuil": 30,
+       "min": 0
+      }
+     },
+     "quadrants": [
+      "Rentables et calmes",
+      "Moteurs",
+      "Marchés mûrs",
+      "Volumes sans marge"
+     ],
+     "points": [
       {
-       "id": "sk",
-       "texte": "Fabricant de mémoire",
-       "valeur": "120 Md$",
+       "nom": "Puces d'IA",
+       "x": 85,
+       "y": 70,
+       "taille": 84,
        "accent": true
       },
       {
-       "id": "nv",
-       "texte": "Puces d'IA",
-       "valeur": "70 %"
+       "nom": "Ordinateurs",
+       "x": 5,
+       "y": 34,
+       "taille": 14
       },
       {
-       "id": "pc",
-       "texte": "Ordinateurs",
-       "valeur": "12 %"
+       "nom": "Téléphones",
+       "x": -4,
+       "y": 21,
+       "taille": 12
       },
       {
-       "id": "tel",
-       "texte": "Téléphones",
-       "valeur": "10 %"
+       "nom": "Automobile",
+       "x": 18,
+       "y": 12,
+       "taille": 10
       },
       {
-       "id": "auto",
-       "texte": "Automobile",
-       "valeur": "8 %"
+       "nom": "Serveurs classiques",
+       "x": 34,
+       "y": 46,
+       "taille": 7
+      },
+      {
+       "nom": "Consoles",
+       "x": -12,
+       "y": 8,
+       "taille": 2.5
       }
      ],
-     "liens": [
-      {
-       "de": "sk",
-       "vers": "nv",
-       "valeur": "84 Md$"
-      },
-      {
-       "de": "sk",
-       "vers": "pc",
-       "valeur": "14 Md$"
-      },
-      {
-       "de": "sk",
-       "vers": "tel",
-       "valeur": "12 Md$"
-      },
-      {
-       "de": "sk",
-       "vers": "auto",
-       "valeur": "10 Md$"
-      }
-     ],
+     "taille": {
+      "nom": "Ventes",
+      "unite": "Md$"
+     },
      "sources": [
       {
        "titre": "TrendForce",

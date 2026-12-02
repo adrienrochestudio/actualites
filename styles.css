@@ -54,14 +54,14 @@ a:focus-visible, button:focus-visible, summary:focus-visible, img:focus-visible 
   text-align: center;
 }
 
-/* Réglages discrets au-dessus de la manchette : articles gardés à gauche, langue à droite. */
+/* Réglage discret au-dessus de la manchette : langue à droite. */
 .reglages {
   position: absolute;
   top: 4px;
   left: var(--marge);
   right: var(--marge);
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-end;
   align-items: center;
 }
 .langues { display: flex; gap: 2px; }
@@ -76,7 +76,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible, img:focus-visible 
   text-underline-offset: 4px;
   text-decoration-thickness: 1px;
 }
-.reglages > .discret { margin-left: -6px; }
 .langues .discret:last-child { margin-right: -6px; }
 .discret[aria-pressed="true"] { color: var(--encre); text-decoration-line: underline; }
 .marque { display: inline-flex; align-items: center; gap: 10px; }
@@ -295,9 +294,8 @@ figure.portrait img { max-width: 170px; }
 
 .pied { padding-top: 64px; }
 
-/* Garder un article : lien discret en fin de rubrique */
-.actions { padding-top: 8px; }
-.action-garder {
+/* Lien discret (historique du quiz) */
+.action-discrete {
   font: inherit;
   color: var(--note);
   background: none;

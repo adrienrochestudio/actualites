@@ -12,6 +12,7 @@ Sortie : une ligne par contrôle, code de retour 1 si un contrôle échoue.
 from __future__ import annotations
 
 import argparse
+import datetime
 import json
 import sys
 import tempfile
@@ -24,9 +25,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import site_test  # noqa: E402
 
 VISUELS = {"courbe", "barres", "ecart", "cascade", "points", "echelle", "surfaces",
-           "empile", "chronologie", "carte", "choroplethe", "schema"}
+           "empile", "chronologie", "carte", "choroplethe", "matrice", "tableau"}
 TEXTE = {"p", "sous_titre", "liste", "etapes", "image", "duo"}
 TAILLE_MIN = 15  # px, téléphone
+PREMIERE_IA = "2026-12-05"  # edition.js : jusqu'à cette date, l'onglet IA vide annonce la première édition
 
 resultats: list[tuple[bool, str, str]] = []
 
@@ -139,12 +141,8 @@ def defiler_tout(page):
 
 
 def ouvrir_vue(page, vue):
-    if vue == "gardes":
-        page.click("#voir-gardes")
-    else:
-        page.click(f'.onglets [data-vue="{vue}"]')
-    page.wait_for_function("(v) => document.querySelector(`[data-vue='${v}']`)?.getAttribute('aria-pressed') === 'true'"
-                           " || v === 'gardes'", arg=vue)
+    page.click(f'.onglets [data-vue="{vue}"]')
+    page.wait_for_function("(v) => document.querySelector(`[data-vue='${v}']`)?.getAttribute('aria-pressed') === 'true'", arg=vue)
     page.wait_for_timeout(100)
 
 
@@ -251,23 +249,18 @@ def verifier_quiz(page, date_jour, date_ia):
     controle(premier.is_disabled(), "quiz : réponse du jour retrouvée au retour")
 
 
-def verifier_gardes(page, etiquette):
+def verifier_sans_ia(page, etiquette):
+    """Site sans fr/ia/ia.json : onglet IA présent, une ligne sobre à la place de l'édition."""
+    controle(page.locator('.onglets [data-vue="ia"]').is_visible(), f"{etiquette} : onglet IA visible sans ia.json")
     ouvrir_vue(page, "ia")
-    page.locator("#r1 .action-garder").click()
-    texte = page.locator("#r1 .action-garder").inner_text()
+    attendu = ("La première édition IA paraît le samedi." if datetime.date.today().isoformat() <= PREMIERE_IA
+               else "Pas d'édition IA disponible.")
+    texte = page.locator("#journal .vide").inner_text() if page.locator("#journal .vide").count() == 1 else ""
+    controle(texte == attendu and page.locator("#journal article.rubrique").count() == 0,
+             f"{etiquette} : message sans édition IA", texte)
+    controle(page.locator("#barre").is_hidden(), f"{etiquette} : pas de barre de rubriques sans édition IA")
     ouvrir_vue(page, "jour")
-    page.locator("#r2 .action-garder").click()
-    ouvrir_vue(page, "gardes")
-    n = page.locator("#journal article.rubrique").count()
-    controle(n == 2, f"{etiquette} gardés : articles du jour et de l'IA gardés", f"{n} articles, bouton « {texte} »")
-    controle(page.locator("#barre button").count() == 2, f"{etiquette} gardés : barre des articles gardés")
-    cles = page.evaluate("JSON.parse(localStorage.getItem('gardes.fr')).map((g) => g.cle)")
-    controle(any(c.startswith("i|") for c in cles) and any(c.startswith("j|") for c in cles),
-             f"{etiquette} gardés : clés préfixées par vue", ", ".join(cles))
-    deborde = page.evaluate(JS_DEBORDE)
-    controle(not deborde, f"{etiquette} gardés : aucune largeur ne déborde", "; ".join(deborde))
-    petits = page.evaluate(JS_PETITS, TAILLE_MIN)
-    controle(not petits, f"{etiquette} gardés : aucun texte sous {TAILLE_MIN} px", "; ".join(petits))
+    controle(page.locator("#journal [data-bloc='schema']").count() == 0, f"{etiquette} : bloc schema (retiré) ignoré")
 
 
 def verifier_zoom(page):
@@ -299,16 +292,16 @@ def main():
     erreurs: list[str] = []
     hors_ligne = [False]
 
-    def suivre(page, nom):
+    def suivre(page, nom, site=dossier):
         def console(m):
             if m.type != "error":
                 return
             # Hors ligne, la requête réseau des contenus échoue avant la lecture du cache : attendu.
             if hors_ligne[0] and "ERR_INTERNET_DISCONNECTED" in m.text:
                 return
-            # Contenu absent du site de test (ex. pt/hebdo) : l'app le signale au navigateur, c'est attendu.
+            # Contenu absent du site de test (ex. fr/ia sans édition) : le navigateur signale le 404, c'est attendu.
             url = m.location.get("url", "")
-            if "404" in m.text and url.endswith(".json") and not (dossier / url.split("/", 3)[-1]).exists():
+            if "404" in m.text and url.endswith(".json") and not (site / url.split("/", 3)[-1]).exists():
                 return
             erreurs.append(f"{nom} : {m.text} {m.location.get('url', '')}")
         page.on("console", console)
@@ -342,7 +335,7 @@ def main():
         verifier_barre(page)
         verifier_quiz(page, jour["date"], ia["date"])
         verifier_zoom(page)
-        verifier_gardes(page, "390")
+        controle(page.locator("#voir-gardes, [data-garder], .action-garder").count() == 0, "aucun bouton Garder ni Gardés")
         ligne = page.evaluate("document.body.innerText")
         controle("·" not in ligne and "—" not in ligne, "interface : ni point médian ni tiret long")
 
@@ -396,29 +389,43 @@ def main():
         page.wait_for_selector("#journal article.rubrique")
         d = jour["date"]
         article = jour["rubriques"][0]
-        page.evaluate("""([d, a]) => {
+        page.evaluate("""async ([d, a]) => {
           localStorage.clear();
           localStorage.setItem(`quiz.fr.${d}`, JSON.stringify({ reponses: [2, -1, -1, -1, -1], date_texte: 'x', total: 5, justes: 0 }));
           localStorage.setItem(`lus.fr.${d}`, JSON.stringify(['r1']));
-          localStorage.setItem('gardes.fr', JSON.stringify([
-            { cle: `${d}|r1`, date: d, date_texte: 'Mercredi', article: a },
-            { cle: '2026-11-29|s2', date: '2026-11-29', date_texte: 'Dimanche', article: a }]));
+          localStorage.setItem('gardes.fr', JSON.stringify([{ cle: `j|${d}|r1`, date: d, date_texte: 'Mercredi', article: a }]));
+          localStorage.setItem('gardes.pt', '[]');
+          await (await caches.open('gardes')).put('/garde-test.png', new Response('x'));
         }""", [d, article])
         page.goto(base)
         page.wait_for_selector("#journal article.rubrique")
-        etat = page.evaluate("""(d) => ({
+        page.wait_for_function("async () => !(await caches.keys()).includes('gardes')", timeout=5000)
+        etat = page.evaluate("""async (d) => ({
           quiz: JSON.parse(localStorage.getItem(`quiz.j.fr.${d}`) || 'null')?.reponses?.[0],
           ancien: localStorage.getItem(`quiz.fr.${d}`),
           lus: JSON.parse(localStorage.getItem(`lus.j.fr.${d}`) || '[]'),
-          gardes: JSON.parse(localStorage.getItem('gardes.fr')).map((g) => g.cle),
-          bouton: document.querySelector('#r1 .action-garder')?.getAttribute('aria-pressed'),
+          gardes: Object.keys(localStorage).filter((k) => k.startsWith('gardes.')),
+          cache: (await caches.keys()).includes('gardes'),
           barreLue: document.querySelector("#barre [data-cible='r1']")?.classList.contains('lu'),
         })""", d)
         controle(etat["quiz"] == 2 and etat["ancien"] is None, "migration : réponses au quiz conservées", json.dumps(etat))
         controle("r1" in etat["lus"] and etat["barreLue"], "migration : rubriques lues conservées")
-        controle(etat["gardes"] == [f"j|{d}|r1", "s|2026-11-29|s2"] and etat["bouton"] == "true",
-                 "migration : articles gardés conservés", ", ".join(etat["gardes"]))
+        controle(not etat["gardes"] and not etat["cache"], "migration : anciens articles gardés supprimés (stockage et cache)",
+                 json.dumps(etat))
         ctx.close()
+
+        # Avant la première édition IA : pas de fr/ia/ia.json sur le site.
+        dossier_sans_ia = Path(tempfile.mkdtemp(prefix="actualites-sans-ia-"))
+        site_test.construire(dossier_sans_ia, None, sans_ia=True)
+        serveur_sans_ia, base_sans_ia = site_test.servir(dossier_sans_ia)
+        ctx = navigateur.new_context(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)
+        page = ctx.new_page()
+        suivre(page, "sans IA", dossier_sans_ia)
+        page.goto(base_sans_ia)
+        page.wait_for_selector("#journal article.rubrique")
+        verifier_sans_ia(page, "sans IA")
+        ctx.close()
+        serveur_sans_ia.shutdown()
 
         # Grand écran.
         ctx = navigateur.new_context(viewport={"width": 1440, "height": 900})

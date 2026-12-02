@@ -71,7 +71,9 @@ Ajoutés par `publier.py` à chaque contenu : `date` (AAAA-MM-JJ), `publie` (hor
 
 ## Visuels de données (dessinés à la publication)
 
-Types : `courbe`, `barres`, `ecart`, `cascade`, `points`, `echelle`, `surfaces`, `empile`, `chronologie`, `carte`, `choroplethe`, `schema`.
+Types : `courbe`, `barres`, `ecart`, `cascade`, `points`, `echelle`, `surfaces`, `empile`, `chronologie`, `carte`, `choroplethe`, `matrice`, `tableau`.
+
+Le type `schema` (rectangles et flèches) n'existe plus : `publier.py` le refuse. Une décomposition (« d'où viennent les 1,6 % ») s'écrit en `cascade` (pont de A vers B, contributions positives et négatives) ou en `empile` (parts d'un total) ; une comparaison chiffrée en `tableau` ; un positionnement sur deux axes en `matrice` ; un déroulé en bloc `etapes` (texte). Les apps ignorent un ancien `schema` encore présent dans une édition publiée.
 
 Rédigés par la tâche avec leurs données (specs détaillées dans `outils/visuels/__init__.py`). Communs à tous :
 - `titre` : phrase affirmative qui contient le chiffre ou la comparaison que le visuel prouve. 90 caractères au plus.
@@ -84,5 +86,10 @@ Ajoutés par `publier.py` après dessin :
 - `ratio` : hauteur / largeur du PNG `src_large` (et `ratio_tel` pour `src`), pour réserver la place avant chargement.
 
 Affichage dans les deux apps, pour tout visuel : `titre` en texte natif au-dessus (style sous-titre de figure), l'image (`src` sur téléphone, `src_large` au-delà de 600 pt de colonne ; web : `srcset`), puis `legende` et `sources` en note. L'image est agrandissable comme aujourd'hui. Un visuel sans `src` n'est pas affiché.
+
+Deux types ajoutés :
+- `matrice` : nuage de positionnement 2x2 (deux axes nommés et chiffrés, quadrants nommés, points étiquetés, un accent, taille de bulle facultative).
+- `tableau` : tableau de comparaison chiffré (lignes, colonnes, une ligne ou une colonne en avant, échelle de couleur discrète facultative par colonne). 4 colonnes de valeurs au plus sur téléphone.
+Pour les apps, ce sont des visuels comme les autres : `titre`, image `src` ou `src_large`, `legende`, `sources`.
 
 Ancien `carte` (`ville`, `lat`, `lon`) : converti par `publier.py` en `carte` à un lieu.

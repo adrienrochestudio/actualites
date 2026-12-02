@@ -647,63 +647,31 @@
      "texte": "La distillation consiste à faire apprendre à un petit modèle les réponses d'un grand."
     },
     {
-     "type": "schema",
+     "type": "cascade",
      "titre": "Sur 2 millions de réponses du grand modèle, 1,6 million servent au petit",
-     "forme": "ligne",
-     "noeuds": [
+     "unite": "M",
+     "depart": {
+      "nom": "Réponses du grand modèle",
+      "valeur": 2.0
+     },
+     "etapes": [
       {
-       "id": "q",
-       "texte": "Questions",
-       "valeur": "2 M"
+       "nom": "Réponses fausses",
+       "valeur": -0.22
       },
       {
-       "id": "g",
-       "texte": "Grand modèle",
-       "valeur": "400 Md",
-       "detail": "paramètres"
+       "nom": "Hors sujet",
+       "valeur": -0.11
       },
       {
-       "id": "ok",
-       "texte": "Réponses gardées",
-       "valeur": "1,6 M"
-      },
-      {
-       "id": "non",
-       "texte": "Réponses écartées",
-       "valeur": "0,4 M"
-      },
-      {
-       "id": "p",
-       "texte": "Petit modèle",
-       "valeur": "8 Md",
-       "accent": true
+       "nom": "Doublons",
+       "valeur": -0.07
       }
      ],
-     "liens": [
-      {
-       "de": "q",
-       "vers": "g",
-       "valeur": "2 M",
-       "texte": "questions"
-      },
-      {
-       "de": "g",
-       "vers": "ok",
-       "valeur": "80 %"
-      },
-      {
-       "de": "g",
-       "vers": "non",
-       "valeur": "20 %",
-       "texte": "fausses ou hors sujet"
-      },
-      {
-       "de": "ok",
-       "vers": "p",
-       "valeur": "1,6 M",
-       "texte": "exemples"
-      }
-     ],
+     "arrivee": {
+      "nom": "Exemples gardés",
+      "accent": true
+     },
      "sources": [
       {
        "titre": "arXiv",

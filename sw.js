@@ -1,7 +1,7 @@
 // Changer VERSION à chaque modification de l'app, sinon l'iPhone garde l'ancienne version.
 // Les contenus ne passent pas par VERSION : edition.js les gère dans des caches
 // "edition-{profil}-{date}", "hebdo-{profil}-{date}" et "ia-{profil}-{date}".
-const VERSION = "2026-12-02.3";
+const VERSION = "2026-12-02.4";
 const CACHE_APP = `app-${VERSION}`;
 const FICHIERS = [
   "./",

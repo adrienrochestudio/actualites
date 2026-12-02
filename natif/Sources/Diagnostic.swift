@@ -82,7 +82,7 @@ enum Diagnostic {
             return
         }
         let blocs = ia.rubriques.flatMap(\.blocs).flatMap(\.tousLesBlocs)
-        let inconnus = Set(blocs.map(\.type)).subtracting(Bloc.typesAffiches)
+        let inconnus = Set(blocs.map(\.type)).subtracting(Bloc.typesAffiches).subtracting(Bloc.typesRetires)
         print("MESURE IA : \(ia.date), \(ia.rubriques.count) rubriques, \(blocs.count) blocs, \(ia.quiz?.count ?? 0) questions, types non affichés : \(inconnus.isEmpty ? "aucun" : inconnus.sorted().joined(separator: ", "))")
         fflush(stdout)
     }

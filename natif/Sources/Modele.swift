@@ -70,12 +70,6 @@ struct Une: Codable {
     }
 }
 
-/// Étape d'un ancien schéma en boîtes et flèches (articles gardés avant le dessin des schémas en PNG).
-struct Etape: Codable, Hashable {
-    let boite: String?
-    let fleche: String?
-}
-
 /// Pas d'un bloc "etapes" : titre court et détail.
 struct Pas: Codable, Hashable {
     let titre: String
@@ -119,7 +113,7 @@ struct Bloc: Codable, Hashable {
     /// Visuels de données dessinés en PNG à la publication : titre, image (src, src_large), légende et sources.
     static let visuels: Set<String> = [
         "courbe", "barres", "ecart", "cascade", "points", "echelle", "surfaces", "empile",
-        "chronologie", "carte", "choroplethe", "schema",
+        "chronologie", "carte", "choroplethe", "matrice", "tableau",
     ]
 
     /// Types que VueBloc affiche (FORMAT.md). Un autre type n'est pas affiché par l'app :
@@ -127,8 +121,11 @@ struct Bloc: Codable, Hashable {
     static let typesAffiches: Set<String> = [
         "p", "sous_titre", "liste", "etapes", "suite", "image", "duo",
         "courbe", "barres", "ecart", "cascade", "points", "echelle", "surfaces", "empile",
-        "chronologie", "carte", "choroplethe", "schema",
+        "chronologie", "carte", "choroplethe", "matrice", "tableau",
     ]
+
+    /// Types retirés du contrat : encore présents dans d'anciennes éditions, ignorés sans erreur.
+    static let typesRetires: Set<String> = ["schema"]
 
     let type: String
     let texte: String?
@@ -136,8 +133,6 @@ struct Bloc: Codable, Hashable {
     let titre: String?
     let items: [String]?
     let elements: [Element]?
-    /// Ancien schéma en boîtes et flèches.
-    let etapes: [Etape]?
     /// Bloc "etapes".
     let pas: [Pas]?
     /// Bloc "suite" : blocs repliés derrière « Lire la suite ».
@@ -187,7 +182,6 @@ struct Bloc: Codable, Hashable {
         titre = c.souple(String.self, .titre)
         items = c.textes(.items)
         elements = c.tolerant([Element].self, .elements)
-        etapes = c.tolerant([Etape].self, .etapes)
         pas = c.tolerant([Pas].self, .pas)
         blocs = c.tolerant([Bloc].self, .blocs)
         minutes = c.souple(Int.self, .minutes)
@@ -330,29 +324,6 @@ extension Edition: Publication {
 
 extension Semaine: Publication {
     var images: [String] { Array(Set(sujets.flatMap(\.images))) }
-}
-
-/// Édition d'où vient un article : date ISO et date en toutes lettres.
-struct Provenance: Hashable {
-    let date: String
-    let dateTexte: String
-}
-
-/// Article gardé par le lecteur : enregistré complet, avec la date de son édition et le profil,
-/// dans Application Support/Actualites/gardes/{profil}/gardes.json.
-struct ArticleGarde: Codable, Hashable, Identifiable {
-    let article: Article
-    let date: String
-    let date_texte: String
-    let profil: String
-    var id: String { Self.cle(profil, date, article) }
-
-    static func cle(_ profil: String, _ date: String, _ article: Article) -> String {
-        profil + "|" + date + "|" + article.id
-    }
-
-    /// "27 octobre 2026" : date en toutes lettres sans le jour de la semaine.
-    var dateCourte: String { sansJourSemaine(date_texte) }
 }
 
 /// "mardi 27 octobre 2026" devient "27 octobre 2026" (et "terça-feira, 27 de outubro de 2026", "27 de outubro de 2026").
