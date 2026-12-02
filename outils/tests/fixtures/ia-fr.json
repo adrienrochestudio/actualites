@@ -1,0 +1,984 @@
+{
+ "langue": "fr",
+ "date_texte": "Samedi 5 décembre 2026",
+ "semaine_texte": "Semaine du 28 novembre au 4 décembre 2026",
+ "une": {
+  "titre": "Les data centers se décident dans les comtés américains",
+  "texte": "Un campus de six gigawatts en Arizona, quarante et un votes locaux sur les data centers, et un réseau électrique qui devient le vrai sujet de la course au calcul. Cette semaine, les décisions se prennent dans les comtés : le bruit, l'eau, le prix du raccordement. Les régulateurs locaux demandent des études d'impact complètes, les gestionnaires de réseau des garanties de paiement. Les promoteurs répondent par des contrats de long terme et des centrales à gaz installées sur place, que les associations contestent devant les tribunaux de plusieurs États.",
+  "sources": [
+   {
+    "titre": "AIE",
+    "url": "https://www.iea.org/reports/energy-and-ai"
+   },
+   {
+    "titre": "Data Center Watch",
+    "url": "https://www.datacenterwatch.org/"
+   }
+  ]
+ },
+ "rubriques": [
+  {
+   "id": "environnement",
+   "etiquette": "Environnement",
+   "titre": "Aux États-Unis, les data centers se décident désormais dans les urnes",
+   "chapo": "Quarante et un votes locaux, un campus de six gigawatts en Arizona. Le réseau électrique devient l'enjeu.",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Les data centers ne s'installent plus sans débat local."
+    },
+    {
+     "type": "echelle",
+     "titre": "Le campus de Cochise demanderait autant que 6 réacteurs nucléaires",
+     "unite": "MW",
+     "items": [
+      {
+       "nom": "Plus gros data center d'Amsterdam",
+       "valeur": 78
+      },
+      {
+       "nom": "Un réacteur nucléaire",
+       "valeur": 1000,
+       "repere": true
+      },
+      {
+       "nom": "Consommation moyenne de Paris",
+       "valeur": 2400,
+       "repere": true
+      },
+      {
+       "nom": "Campus prévu à Cochise",
+       "valeur": 6000,
+       "accent": true
+      }
+     ],
+     "sources": [
+      {
+       "titre": "AIE",
+       "url": "https://www.iea.org/reports/energy-and-ai"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Le gestionnaire de réseau a demandé une étude d'impact complète."
+    },
+    {
+     "type": "p",
+     "texte": "Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes. Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible."
+    },
+    {
+     "type": "p",
+     "texte": "Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme. Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage."
+    },
+    {
+     "type": "p",
+     "texte": "Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu. Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes."
+    },
+    {
+     "type": "p",
+     "texte": "Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible. Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme."
+    },
+    {
+     "type": "p",
+     "texte": "Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage. Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu."
+    },
+    {
+     "type": "p",
+     "texte": "Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes. Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible."
+    },
+    {
+     "type": "p",
+     "texte": "Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme. Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage."
+    },
+    {
+     "type": "p",
+     "texte": "Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu. Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes."
+    },
+    {
+     "type": "p",
+     "texte": "Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible. Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme."
+    },
+    {
+     "type": "carte",
+     "titre": "Trois campus prévus, à plus de 1 500 km les uns des autres",
+     "lieux": [
+      {
+       "nom": "Harwood",
+       "lat": 46.88,
+       "lon": -96.88
+      },
+      {
+       "nom": "Cochise",
+       "lat": 32.0,
+       "lon": -109.9,
+       "accent": true
+      },
+      {
+       "nom": "Corpus Christi",
+       "lat": 27.8,
+       "lon": -97.4
+      }
+     ],
+     "sources": [
+      {
+       "titre": "Natural Earth",
+       "url": "https://www.naturalearthdata.com/"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Les trois projets visent des terrains déjà raccordés."
+    },
+    {
+     "type": "p",
+     "texte": "Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage. Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu."
+    },
+    {
+     "type": "p",
+     "texte": "Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes. Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible."
+    },
+    {
+     "type": "p",
+     "texte": "Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme. Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage."
+    },
+    {
+     "type": "p",
+     "texte": "Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu. Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes."
+    },
+    {
+     "type": "p",
+     "texte": "Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible. Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme."
+    },
+    {
+     "type": "p",
+     "texte": "Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage. Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu."
+    },
+    {
+     "type": "p",
+     "texte": "Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes. Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible."
+    },
+    {
+     "type": "p",
+     "texte": "Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme. Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage."
+    },
+    {
+     "type": "courbe",
+     "titre": "La consommation des data centers a doublé en six ans, à 415 TWh en 2024",
+     "unite": "TWh par an, monde",
+     "series": [
+      {
+       "nom": "Data centers",
+       "accent": true,
+       "points": [
+        [
+         "2018",
+         205
+        ],
+        [
+         "2019",
+         220
+        ],
+        [
+         "2020",
+         240
+        ],
+        [
+         "2021",
+         270
+        ],
+        [
+         "2022",
+         310
+        ],
+        [
+         "2023",
+         360
+        ],
+        [
+         "2024",
+         415
+        ]
+       ]
+      }
+     ],
+     "reperes": [
+      {
+       "date": "2022-11",
+       "texte": "Arrivée des assistants conversationnels"
+      }
+     ],
+     "zero": true,
+     "sources": [
+      {
+       "titre": "AIE",
+       "url": "https://www.iea.org/reports/energy-and-ai"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "La croissance ralentirait si les puces gagnaient en efficacité."
+    },
+    {
+     "type": "p",
+     "texte": "Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu. Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes."
+    },
+    {
+     "type": "p",
+     "texte": "Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible. Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme."
+    },
+    {
+     "type": "p",
+     "texte": "Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage. Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu."
+    },
+    {
+     "type": "p",
+     "texte": "Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes. Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible."
+    },
+    {
+     "type": "p",
+     "texte": "Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme. Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage."
+    },
+    {
+     "type": "p",
+     "texte": "Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu. Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes."
+    },
+    {
+     "type": "suite",
+     "titre": "Les votes locaux, État par État",
+     "minutes": 2,
+     "blocs": [
+      {
+       "type": "p",
+       "texte": "La plupart des encadrements portent sur le bruit et l'eau."
+      },
+      {
+       "type": "barres",
+       "titre": "Le Texas a voté 14 encadrements locaux, trois fois plus que l'Ohio",
+       "unite": "votes",
+       "items": [
+        {
+         "nom": "Texas",
+         "valeur": 14,
+         "accent": true
+        },
+        {
+         "nom": "Virginie",
+         "valeur": 9
+        },
+        {
+         "nom": "Géorgie",
+         "valeur": 7
+        },
+        {
+         "nom": "Arizona",
+         "valeur": 6
+        },
+        {
+         "nom": "Ohio",
+         "valeur": 5
+        }
+       ],
+       "sources": [
+        {
+         "titre": "Data Center Watch",
+         "url": "https://www.datacenterwatch.org/"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "texte": "Les règles varient beaucoup d'un comté à l'autre."
+      },
+      {
+       "type": "p",
+       "texte": "Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible. Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme."
+      },
+      {
+       "type": "p",
+       "texte": "Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage. Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu."
+      },
+      {
+       "type": "p",
+       "texte": "Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes. Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible."
+      },
+      {
+       "type": "p",
+       "texte": "Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme. Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage."
+      },
+      {
+       "type": "p",
+       "texte": "Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu. Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes."
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "titre": "AIE",
+     "url": "https://www.iea.org/reports/energy-and-ai"
+    },
+    {
+     "titre": "Data Center Watch",
+     "url": "https://www.datacenterwatch.org/"
+    }
+   ],
+   "minutes": 9
+  },
+  {
+   "id": "prospective",
+   "etiquette": "Prospective",
+   "titre": "Les métiers de l'image reculent là où les outils génératifs arrivent en premier",
+   "chapo": "Les offres d'illustration baissent, celles d'animation tiennent. Les syndicats négocient des clauses.",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Une étude compare les offres d'emploi avant et après l'arrivée des générateurs d'images."
+    },
+    {
+     "type": "ecart",
+     "titre": "Les offres d'emploi d'illustrateur ont baissé de 30 % en deux ans",
+     "unite": "offres pour 1 000",
+     "colonnes": [
+      "2024",
+      "2026"
+     ],
+     "items": [
+      {
+       "nom": "Illustration",
+       "de": 4.1,
+       "a": 2.9,
+       "accent": true
+      },
+      {
+       "nom": "Montage",
+       "de": 3.4,
+       "a": 3.1
+      },
+      {
+       "nom": "Animation 3D",
+       "de": 2.6,
+       "a": 2.7
+      },
+      {
+       "nom": "Doublage",
+       "de": 1.9,
+       "a": 1.5
+      }
+     ],
+     "sources": [
+      {
+       "titre": "OIT",
+       "url": "https://www.ilo.org/publications"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Les postes qualifiés résistent mieux que les commandes ponctuelles."
+    },
+    {
+     "type": "p",
+     "texte": "Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible. Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme."
+    },
+    {
+     "type": "p",
+     "texte": "Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage. Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu."
+    },
+    {
+     "type": "p",
+     "texte": "Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes. Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible."
+    },
+    {
+     "type": "p",
+     "texte": "Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme. Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage."
+    },
+    {
+     "type": "p",
+     "texte": "Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu. Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes."
+    },
+    {
+     "type": "p",
+     "texte": "Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible. Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme."
+    },
+    {
+     "type": "p",
+     "texte": "Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage. Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu."
+    },
+    {
+     "type": "p",
+     "texte": "Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes. Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible."
+    },
+    {
+     "type": "p",
+     "texte": "Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme. Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage."
+    },
+    {
+     "type": "p",
+     "texte": "Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu. Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes."
+    },
+    {
+     "type": "points",
+     "titre": "Sur 41 votes locaux, une seule commune a refusé d'encadrer",
+     "total": 41,
+     "groupes": [
+      {
+       "nom": "commune qui a refusé",
+       "nombre": 1,
+       "accent": true
+      },
+      {
+       "nom": "communes qui ont voté un encadrement",
+       "nombre": 40
+      }
+     ],
+     "sources": [
+      {
+       "titre": "Data Center Watch",
+       "url": "https://www.datacenterwatch.org/"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Le refus est venu d'une commune agricole du Midwest."
+    },
+    {
+     "type": "p",
+     "texte": "Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible. Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme."
+    },
+    {
+     "type": "p",
+     "texte": "Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage. Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu."
+    },
+    {
+     "type": "p",
+     "texte": "Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes. Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible."
+    },
+    {
+     "type": "p",
+     "texte": "Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme. Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage."
+    },
+    {
+     "type": "p",
+     "texte": "Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu. Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes."
+    },
+    {
+     "type": "p",
+     "texte": "Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible. Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme."
+    },
+    {
+     "type": "p",
+     "texte": "Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage. Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu."
+    },
+    {
+     "type": "p",
+     "texte": "Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes. Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible."
+    },
+    {
+     "type": "p",
+     "texte": "Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme. Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage."
+    }
+   ],
+   "sources": [
+    {
+     "titre": "OIT",
+     "url": "https://www.ilo.org/publications"
+    },
+    {
+     "titre": "Animation Guild",
+     "url": "https://animationguild.org/"
+    }
+   ],
+   "minutes": 6
+  },
+  {
+   "id": "finance",
+   "etiquette": "Finance",
+   "titre": "Le prix des jetons s'effondre, la facture du calcul grimpe",
+   "chapo": "Les modèles coûtent de moins en moins cher à l'usage. Les loueurs de calcul concentrent les marges.",
+   "blocs": [
+    {
+     "type": "liste",
+     "items": [
+      "Dépenses d'investissement des grands groupes : en hausse.",
+      "Levées de la semaine : deux tours au-dessus du seuil.",
+      "Cours des fabricants de puces : en recul."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "La baisse du prix à l'usage ne profite pas à tous."
+    },
+    {
+     "type": "courbe",
+     "titre": "Le prix d'un million de jetons a été divisé par 30 en trois ans",
+     "unite": "$ par million de jetons",
+     "series": [
+      {
+       "nom": "Modèle de référence",
+       "accent": true,
+       "points": [
+        [
+         "2023-03",
+         60
+        ],
+        [
+         "2023-11",
+         30
+        ],
+        [
+         "2024-05",
+         15
+        ],
+        [
+         "2024-11",
+         10
+        ],
+        [
+         "2025-06",
+         5
+        ],
+        [
+         "2026-01",
+         3
+        ],
+        [
+         "2026-11",
+         2
+        ]
+       ]
+      }
+     ],
+     "zero": true,
+     "sources": [
+      {
+       "titre": "Epoch AI",
+       "url": "https://epoch.ai/data"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Les marges se déplacent vers les loueurs de calcul."
+    },
+    {
+     "type": "empile",
+     "titre": "Trois groupes louent 63 % du calcul en nuage dans le monde",
+     "unite": "%",
+     "barres": [
+      {
+       "nom": "Marché du calcul en nuage, 2026",
+       "parts": [
+        {
+         "nom": "Amazon",
+         "valeur": 30
+        },
+        {
+         "nom": "Microsoft",
+         "valeur": 21
+        },
+        {
+         "nom": "Google",
+         "valeur": 12,
+         "accent": true
+        },
+        {
+         "nom": "Autres",
+         "valeur": 37
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "titre": "Synergy Research",
+       "url": "https://www.srgresearch.com/"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu. Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes."
+    },
+    {
+     "type": "p",
+     "texte": "Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible. Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme."
+    },
+    {
+     "type": "p",
+     "texte": "Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage. Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu."
+    },
+    {
+     "type": "p",
+     "texte": "Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes. Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible."
+    },
+    {
+     "type": "p",
+     "texte": "Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme. Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage."
+    },
+    {
+     "type": "p",
+     "texte": "Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu. Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes."
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Epoch AI",
+     "url": "https://epoch.ai/data"
+    },
+    {
+     "titre": "Synergy Research",
+     "url": "https://www.srgresearch.com/"
+    }
+   ],
+   "minutes": 2
+  },
+  {
+   "id": "fonctionnement",
+   "etiquette": "Fonctionnement",
+   "titre": "La distillation, ou comment un petit modèle apprend d'un grand",
+   "chapo": "Un grand modèle répond, un petit apprend ses réponses. Le procédé explique la baisse des coûts.",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "La distillation consiste à faire apprendre à un petit modèle les réponses d'un grand."
+    },
+    {
+     "type": "schema",
+     "titre": "Sur 2 millions de réponses du grand modèle, 1,6 million servent au petit",
+     "forme": "ligne",
+     "noeuds": [
+      {
+       "id": "q",
+       "texte": "Questions",
+       "valeur": "2 M"
+      },
+      {
+       "id": "g",
+       "texte": "Grand modèle",
+       "valeur": "400 Md",
+       "detail": "paramètres"
+      },
+      {
+       "id": "ok",
+       "texte": "Réponses gardées",
+       "valeur": "1,6 M"
+      },
+      {
+       "id": "non",
+       "texte": "Réponses écartées",
+       "valeur": "0,4 M"
+      },
+      {
+       "id": "p",
+       "texte": "Petit modèle",
+       "valeur": "8 Md",
+       "accent": true
+      }
+     ],
+     "liens": [
+      {
+       "de": "q",
+       "vers": "g",
+       "valeur": "2 M",
+       "texte": "questions"
+      },
+      {
+       "de": "g",
+       "vers": "ok",
+       "valeur": "80 %"
+      },
+      {
+       "de": "g",
+       "vers": "non",
+       "valeur": "20 %",
+       "texte": "fausses ou hors sujet"
+      },
+      {
+       "de": "ok",
+       "vers": "p",
+       "valeur": "1,6 M",
+       "texte": "exemples"
+      }
+     ],
+     "sources": [
+      {
+       "titre": "arXiv",
+       "url": "https://arxiv.org/abs/2402.13116"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Le filtre écarte les réponses fausses avant l'apprentissage."
+    },
+    {
+     "type": "etapes",
+     "titre": "Les quatre temps de l'apprentissage",
+     "pas": [
+      {
+       "titre": "Collecte",
+       "detail": "On rassemble des questions variées."
+      },
+      {
+       "titre": "Réponses",
+       "detail": "Le grand modèle répond à chacune."
+      },
+      {
+       "titre": "Tri",
+       "detail": "Les réponses fausses sont écartées."
+      },
+      {
+       "titre": "Entraînement",
+       "detail": "Le petit modèle apprend les réponses gardées."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible. Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme."
+    },
+    {
+     "type": "p",
+     "texte": "Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage. Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu."
+    },
+    {
+     "type": "p",
+     "texte": "Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes. Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible."
+    },
+    {
+     "type": "p",
+     "texte": "Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme. Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage."
+    },
+    {
+     "type": "p",
+     "texte": "Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu. Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes."
+    },
+    {
+     "type": "p",
+     "texte": "Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible. Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme."
+    },
+    {
+     "type": "p",
+     "texte": "Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage. Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu."
+    },
+    {
+     "type": "p",
+     "texte": "Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes. Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible."
+    },
+    {
+     "type": "p",
+     "texte": "Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme. Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage."
+    },
+    {
+     "type": "surfaces",
+     "titre": "Un modèle de 70 milliards de paramètres occupe 140 Go, 18 fois un téléphone",
+     "unite": "Go",
+     "items": [
+      {
+       "nom": "Modèle en 16 bits",
+       "valeur": 140,
+       "accent": true
+      },
+      {
+       "nom": "Mémoire d'un téléphone récent",
+       "valeur": 8
+      }
+     ],
+     "sources": [
+      {
+       "titre": "Epoch AI",
+       "url": "https://epoch.ai/data"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "La mémoire disponible limite ce qui tourne sur un téléphone."
+    },
+    {
+     "type": "suite",
+     "titre": "Pourquoi la quantification réduit encore la taille",
+     "minutes": 2,
+     "blocs": [
+      {
+       "type": "p",
+       "texte": "Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu. Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes."
+      },
+      {
+       "type": "p",
+       "texte": "Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible. Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme."
+      },
+      {
+       "type": "p",
+       "texte": "Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage. Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu."
+      },
+      {
+       "type": "p",
+       "texte": "Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes. Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible."
+      },
+      {
+       "type": "p",
+       "texte": "Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme. Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage."
+      },
+      {
+       "type": "p",
+       "texte": "Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu. Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes."
+      },
+      {
+       "type": "p",
+       "texte": "Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible. Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme."
+      },
+      {
+       "type": "p",
+       "texte": "Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage. Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu."
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Epoch AI",
+     "url": "https://epoch.ai/data"
+    },
+    {
+     "titre": "arXiv",
+     "url": "https://arxiv.org/abs/2402.13116"
+    }
+   ],
+   "minutes": 5
+  },
+  {
+   "id": "voix",
+   "etiquette": "La voix de la semaine",
+   "titre": "Kate Crawford : l'IA est d'abord une industrie extractive",
+   "chapo": "La chercheuse publie une enquête sur les mines et l'eau des centres de calcul.",
+   "blocs": [
+    {
+     "type": "image",
+     "nature": "portrait",
+     "fichier": "img/portrait.jpg",
+     "largeur": 360,
+     "legende": "Kate Crawford, chercheuse, autrice d'Atlas of AI.",
+     "credit": {
+      "titre": "Photo d'essai",
+      "url": "https://commons.wikimedia.org/"
+     }
+    },
+    {
+     "type": "p",
+     "texte": "Kate Crawford défend depuis longtemps une lecture matérielle de l'IA."
+    },
+    {
+     "type": "p",
+     "texte": "Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes. Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible."
+    },
+    {
+     "type": "p",
+     "texte": "Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme. Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage."
+    },
+    {
+     "type": "p",
+     "texte": "Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu. Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes."
+    },
+    {
+     "type": "p",
+     "texte": "Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible. Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme."
+    },
+    {
+     "type": "p",
+     "texte": "Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage. Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu."
+    },
+    {
+     "type": "p",
+     "texte": "Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes. Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible."
+    },
+    {
+     "type": "suite",
+     "titre": "Ce que lui répondent ses contradicteurs",
+     "minutes": 1,
+     "blocs": [
+      {
+       "type": "p",
+       "texte": "Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme. Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage."
+      },
+      {
+       "type": "p",
+       "texte": "Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu. Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes."
+      },
+      {
+       "type": "p",
+       "texte": "Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible. Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme."
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Crawford, Atlas of AI",
+     "url": "https://katecrawford.net/"
+    },
+    {
+     "titre": "Nature",
+     "url": "https://www.nature.com/"
+    }
+   ],
+   "minutes": 3
+  }
+ ],
+ "quiz": [
+  {
+   "question": "Quelle puissance demande le campus de Cochise ?",
+   "choix": [
+    "600 MW",
+    "6 000 MW",
+    "60 000 MW"
+   ],
+   "reponse": 1,
+   "explication": "Six gigawatts, autant que six réacteurs."
+  },
+  {
+   "question": "Quel métier voit ses offres baisser le plus ?",
+   "choix": [
+    "Illustration",
+    "Animation 3D",
+    "Montage"
+   ],
+   "reponse": 0,
+   "explication": "Les offres d'illustration reculent le plus."
+  },
+  {
+   "question": "Qu'est-ce qui baisse le plus vite ?",
+   "choix": [
+    "Le prix des jetons",
+    "Le prix des puces",
+    "Le prix de l'électricité"
+   ],
+   "reponse": 0,
+   "explication": "Le prix par million de jetons a été divisé par trente."
+  },
+  {
+   "question": "Que fait la distillation ?",
+   "choix": [
+    "Un petit modèle apprend d'un grand",
+    "On compresse les données",
+    "On refroidit les serveurs"
+   ],
+   "reponse": 0,
+   "explication": "Le petit modèle apprend les réponses du grand."
+  },
+  {
+   "question": "Comment Kate Crawford décrit-elle l'IA ?",
+   "choix": [
+    "Une industrie extractive",
+    "Un service gratuit",
+    "Une mode passagère"
+   ],
+   "reponse": 0,
+   "explication": "C'est la thèse d'Atlas of AI."
+  }
+ ]
+}

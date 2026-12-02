@@ -19,10 +19,10 @@ a-traduire.json
 traduit.json
 _veille.json
 veille/
-plan.txt
-ia.json
-ia.txt
-ia-*.json
+/plan.txt
+/ia.json
+/ia.txt
+/ia-*.json
 lectures/
 .git-index-demande
 tests/web/__pycache__/

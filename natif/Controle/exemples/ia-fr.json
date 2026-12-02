@@ -1,0 +1,656 @@
+{
+ "langue": "fr",
+ "date_texte": "Samedi 7 novembre 2026",
+ "semaine_texte": "Semaine du 2 au 8 novembre 2026",
+ "une": {
+  "titre": "Aux États-Unis, les data centers se décident désormais dans les urnes",
+  "texte": "Le 3 novembre, 41 consultations locales ont porté sur des projets de data centers. Les électeurs les ont rejetés ou limités presque partout. Deux jours plus tard, Wall Street sanctionnait les valeurs de l'IA.",
+  "sources": [
+   {
+    "titre": "Al Jazeera",
+    "url": "https://www.aljazeera.com/economy/2026/11/7/how-the-us-midterm-elections-reflected-resistance-to-data-centres"
+   }
+  ]
+ },
+ "rubriques": [
+  {
+   "id": "environnement",
+   "etiquette": "Environnement",
+   "titre": "Aux États-Unis, les data centers se décident désormais dans les urnes",
+   "chapo": "41 votes locaux, un campus SpaceX de 6 gigawatts en Arizona, et une étiquette européenne qui ne dira pas tout.",
+   "minutes": 4,
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Le 3 novembre, lors des élections de mi-mandat, 41 consultations locales ont porté sur des data centers, les bâtiments qui abritent les serveurs de l'IA. Presque partout, les électeurs ont rejeté le projet ou voté des limites."
+    },
+    {
+     "type": "points",
+     "titre": "Sur 41 votes, une seule commune a refusé d'encadrer les data centers.",
+     "total": 41,
+     "marques": [
+      40
+     ],
+     "legende": "Le point isolé est Harwood, dans le Dakota du Nord. Les 40 autres votes se sont presque tous conclus par un rejet ou des limites.",
+     "sources": [
+      {
+       "titre": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/11/7/how-the-us-midterm-elections-reflected-resistance-to-data-centres"
+      }
+     ],
+     "src": "fr/ia/img/ia-environnement-1-points.png",
+     "src_large": "fr/ia/img/ia-environnement-1-points-large.png",
+     "ratio": 0.6,
+     "ratio_tel": 0.85
+    },
+    {
+     "type": "p",
+     "texte": "Le rejet ne suit pas les lignes des partis. Dans un sondage de septembre, une majorité d'électeurs des deux camps soutenait une limitation des nouvelles constructions. Au Texas, la nouvelle gouverneure promet un moratoire, c'est-à-dire une suspension des chantiers."
+    },
+    {
+     "type": "barres",
+     "titre": "Part des électeurs favorables à une limitation des nouveaux data centers.",
+     "unite": "%",
+     "items": [
+      {
+       "texte": "des électeurs démocrates",
+       "valeur": 70
+      },
+      {
+       "texte": "des électeurs républicains",
+       "valeur": 57
+      }
+     ],
+     "sources": [
+      {
+       "titre": "Exemple",
+       "url": "https://example.org/source"
+      }
+     ],
+     "src": "fr/ia/img/ia-environnement-3-barres.png",
+     "src_large": "fr/ia/img/ia-environnement-3-barres-large.png",
+     "ratio": 0.6,
+     "ratio_tel": 0.85
+    },
+    {
+     "type": "sous_titre",
+     "texte": "Trois lieux résument la semaine"
+    },
+    {
+     "type": "carte",
+     "titre": "Trois lieux américains au cœur des votes de la semaine.",
+     "lieux": [
+      {
+       "nom": "Harwood",
+       "region": "Dakota du Nord",
+       "texte": "La seule commune où les électeurs ont refusé d'encadrer les data centers."
+      },
+      {
+       "nom": "Cochise",
+       "region": "Arizona",
+       "texte": "SpaceX y demande l'autorisation de construire un campus de data centers de 6 gigawatts."
+      },
+      {
+       "nom": "Corpus Christi",
+       "region": "Texas",
+       "texte": "Les réservoirs qui alimentent la ville en eau sont tombés à environ 8 % de leur capacité. L'eau a pesé dans le vote sur les data centers."
+      }
+     ],
+     "sources": [
+      {
+       "titre": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/11/7/how-the-us-midterm-elections-reflected-resistance-to-data-centres"
+      },
+      {
+       "titre": "Tom's Hardware",
+       "url": "https://www.tomshardware.com/tech-industry/huawei-expects-12-billion-in-ai-chip-revenue-this-year-as-nvidias-china-market-share-hits-zero"
+      }
+     ],
+     "src": "fr/ia/img/ia-environnement-5-carte.png",
+     "src_large": "fr/ia/img/ia-environnement-5-carte-large.png",
+     "ratio": 0.6,
+     "ratio_tel": 0.85
+    },
+    {
+     "type": "sous_titre",
+     "texte": "Pourquoi un data center pèse sur la facture d'électricité de ses voisins"
+    },
+    {
+     "type": "p",
+     "texte": "Un data center ne paie pas seul l'électricité qu'il appelle. Son arrivée se répercute en quatre temps sur les autres clients du même réseau."
+    },
+    {
+     "type": "etapes",
+     "pas": [
+      {
+       "titre": "Les data centers demandent beaucoup de capacité sur le réseau électrique.",
+       "detail": "Leur demande s'ajoute à celle des autres clients raccordés au même réseau."
+      },
+      {
+       "titre": "Le prix de gros monte.",
+       "detail": "Le prix de gros est celui auquel les fournisseurs achètent l'électricité avant de la revendre. Il a pris 6,9 % l'an dernier à cause des data centers, selon la Réserve fédérale de Dallas."
+      },
+      {
+       "titre": "Les fournisseurs achètent plus cher.",
+       "detail": "La hausse vaut pour tous leurs clients, pas seulement pour les data centers."
+      },
+      {
+       "titre": "La facture des ménages suit.",
+       "detail": "Elle additionne ce prix de gros, les frais de réseau et les taxes."
+      }
+     ]
+    },
+    {
+     "type": "sous_titre",
+     "texte": "Trois exemples de projets contestés cette semaine"
+    },
+    {
+     "type": "sous_titre",
+     "texte": "En Arizona, SpaceX demande un campus de 6 gigawatts sous un autre nom"
+    },
+    {
+     "type": "p",
+     "texte": "La demande d'autorisation a été déposée dans le comté de Cochise au nom de Tombstone Resources. SpaceX a confirmé à la chaîne locale KVOA être derrière le projet."
+    },
+    {
+     "type": "p",
+     "texte": "Le campus occuperait 300 hectares et compterait jusqu'à neuf bâtiments. À pleine capacité, il appellerait 6 gigawatts de puissance électrique. Le dossier prévoit un refroidissement à l'air, sans eau, mais n'indique aucune source d'électricité."
+    },
+    {
+     "type": "p",
+     "texte": "Une audience publique se tient le 9 décembre, avant la décision du comté."
+    },
+    {
+     "type": "suite",
+     "blocs": [
+      {
+       "type": "p",
+       "texte": "Le comté précise que tous les chiffres viennent du demandeur et n'ont pas été vérifiés. Plus de 1 000 personnes ont signé une pétition contre le projet. Le demandeur annonce environ 1 000 emplois permanents."
+      }
+     ]
+    },
+    {
+     "type": "surfaces",
+     "titre": "Le campus de SpaceX appellerait environ 77 fois la puissance du site occupé à Amsterdam.",
+     "items": [
+      {
+       "nom": "SpaceX, Cochise",
+       "valeur": 6000,
+       "texte": "6 000 MW"
+      },
+      {
+       "nom": "Amsterdam",
+       "valeur": 78,
+       "texte": "78 MW"
+      }
+     ],
+     "legende": "Surfaces proportionnelles à la puissance.",
+     "sources": [
+      {
+       "titre": "TeslaNorth",
+       "url": "https://teslanorth.com/2026/11/05/spacex-arizona-ai-data-center/"
+      },
+      {
+       "titre": "AFP",
+       "url": "https://www.connaissancedesenergies.org/afp/empreinte-environnementale-des-centres-de-donnees-lue-promet-plus-de-transparence-260921"
+      }
+     ],
+     "src": "fr/ia/img/ia-environnement-15-surfaces.png",
+     "src_large": "fr/ia/img/ia-environnement-15-surfaces-large.png",
+     "ratio": 0.6,
+     "ratio_tel": 0.85
+    },
+    {
+     "type": "sous_titre",
+     "texte": "À Amsterdam, des militants occupent un chantier réservé à Microsoft"
+    },
+    {
+     "type": "p",
+     "texte": "Une centaine de militants sont entrés sur le chantier d'un data center de 78 mégawatts. L'action ouvre deux jours de mobilisation dans 16 pays. La coalition demande un moratoire sur les grands data centers, alors que la Commission européenne veut tripler la capacité du continent."
+    },
+    {
+     "type": "sous_titre",
+     "texte": "Au Texas, le manque d'eau a pesé dans le vote"
+    },
+    {
+     "type": "p",
+     "texte": "James Talarico a gagné le siège de sénateur du Texas après une campagne centrée sur l'eau. Autour de Corpus Christi, les réservoirs sont tombés à environ 8 % de leur capacité. OpenAI et SpaceX promettent désormais un refroidissement économe en eau, sans publier de chiffres par site."
+    },
+    {
+     "type": "sous_titre",
+     "texte": "L'Europe notera ses data centers de A à G, sans publier les chiffres de chaque site"
+    },
+    {
+     "type": "p",
+     "texte": "À partir de 2027, une étiquette notera l'efficacité en énergie et en eau des sites de plus de 500 kilowatts. Les volumes réellement consommés par chaque site resteront couverts par le secret des affaires."
+    },
+    {
+     "type": "courbe",
+     "titre": "La consommation d'électricité des data centers européens passerait de 68 à 114 térawattheures par an en six ans.",
+     "points": [
+      {
+       "repere": "2024",
+       "valeur": 68
+      },
+      {
+       "repere": "2030, projection",
+       "valeur": 114
+      }
+     ],
+     "sources": [
+      {
+       "titre": "Exemple",
+       "url": "https://example.org/source"
+      }
+     ],
+     "src": "fr/ia/img/ia-environnement-22-courbe.png",
+     "src_large": "fr/ia/img/ia-environnement-22-courbe-large.png",
+     "ratio": 0.6,
+     "ratio_tel": 0.85
+    }
+   ],
+   "sources": [
+    {
+     "titre": "TeslaNorth",
+     "url": "https://teslanorth.com/2026/11/05/spacex-arizona-ai-data-center/"
+    },
+    {
+     "titre": "AFP",
+     "url": "https://www.connaissancedesenergies.org/afp/empreinte-environnementale-des-centres-de-donnees-lue-promet-plus-de-transparence-260921"
+    },
+    {
+     "titre": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/huawei-expects-12-billion-in-ai-chip-revenue-this-year-as-nvidias-china-market-share-hits-zero"
+    },
+    {
+     "titre": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/11/7/how-the-us-midterm-elections-reflected-resistance-to-data-centres"
+    }
+   ],
+   "note_sources": "Réserve fédérale de Dallas, document de travail 2026, cité par Al Jazeera. KVOA."
+  },
+  {
+   "id": "prospective",
+   "etiquette": "Prospective",
+   "titre": "Neuf agents d'IA ont tenté de prolonger des travaux de chercheurs, aucun n'y est parvenu. Au cinéma, le film de Noël de Dior soupçonné d'IA a été dessiné à la main.",
+   "chapo": "Neuf agents d'IA ont tenté de prolonger des travaux de chercheurs, aucun n'y est parvenu. Au cinéma, le film de Noël de Dior soupçonné d'IA a été dessiné à la main.",
+   "minutes": 4,
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Neuf agents d'IA ont tenté de prolonger des travaux publiés par des chercheurs. Aucun n'a produit un résultat jugé recevable."
+    },
+    {
+     "type": "echelle",
+     "titre": "Aucun des neuf agents n'atteint le seuil de réussite fixé par l'étude.",
+     "min": 0,
+     "max": 100,
+     "items": [
+      {
+       "texte": "Meilleur agent",
+       "valeur": 31
+      },
+      {
+       "texte": "Seuil",
+       "valeur": 50,
+       "accent": true
+      }
+     ],
+     "src": "fr/ia/img/ia-prospective-1-echelle.png",
+     "src_large": "fr/ia/img/ia-prospective-1-echelle-large.png",
+     "ratio": 0.6,
+     "ratio_tel": 0.85,
+     "sources": [
+      {
+       "titre": "Exemple",
+       "url": "https://example.org/source"
+      }
+     ]
+    },
+    {
+     "type": "chronologie",
+     "titre": "Trois annonces en six semaines.",
+     "items": [
+      {
+       "date": "2026-10-01",
+       "texte": "Premier protocole publié"
+      },
+      {
+       "date": "2026-10-20",
+       "texte": "Résultats intermédiaires"
+      },
+      {
+       "date": "2026-11-06",
+       "texte": "Rapport final"
+      }
+     ],
+     "src": "fr/ia/img/ia-prospective-2-chronologie.png",
+     "src_large": "fr/ia/img/ia-prospective-2-chronologie-large.png",
+     "ratio": 0.6,
+     "ratio_tel": 0.85,
+     "sources": [
+      {
+       "titre": "Exemple",
+       "url": "https://example.org/source"
+      }
+     ]
+    },
+    {
+     "type": "duo",
+     "elements": [
+      {
+       "type": "image",
+       "nature": "logo",
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Example.svg?width=500",
+       "src": "fr/ia/img/logo-a.png",
+       "largeur": 240,
+       "legende": "Premier laboratoire cité."
+      },
+      {
+       "type": "image",
+       "nature": "photo",
+       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Example.jpg?width=1100",
+       "src": "fr/ia/img/photo-b.jpg",
+       "largeur": 1100,
+       "legende": "Second laboratoire cité."
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Exemple",
+     "url": "https://example.org/source"
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "etiquette": "Finance",
+   "titre": "Environ 2 500 milliards de dollars de capitalisation effacés en une séance, le 5 novembre. Les loueurs de calcul et les fabricants de puces reculent le plus.",
+   "chapo": "Environ 2 500 milliards de dollars de capitalisation effacés en une séance, le 5 novembre. Les loueurs de calcul et les fabricants de puces reculent le plus.",
+   "minutes": 2,
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Environ 2 500 milliards de dollars de capitalisation ont été effacés en une séance, le 5 novembre."
+    },
+    {
+     "type": "cascade",
+     "titre": "Les loueurs de calcul et les fabricants de puces portent l'essentiel de la baisse.",
+     "unite": "Md$",
+     "items": [
+      {
+       "texte": "Fabricants de puces",
+       "valeur": -1200
+      },
+      {
+       "texte": "Loueurs de calcul",
+       "valeur": -800
+      },
+      {
+       "texte": "Logiciel",
+       "valeur": -500
+      }
+     ],
+     "src": "fr/ia/img/ia-finance-1-cascade.png",
+     "src_large": "fr/ia/img/ia-finance-1-cascade-large.png",
+     "ratio": 0.6,
+     "ratio_tel": 0.85,
+     "sources": [
+      {
+       "titre": "Exemple",
+       "url": "https://example.org/source"
+      }
+     ]
+    },
+    {
+     "type": "ecart",
+     "titre": "L'écart de valorisation entre puces et logiciel s'est réduit en une séance.",
+     "unite": "Md$",
+     "items": [
+      {
+       "texte": "4 novembre",
+       "a": 900,
+       "b": 1500
+      },
+      {
+       "texte": "5 novembre",
+       "a": 700,
+       "b": 1000
+      }
+     ],
+     "src": "fr/ia/img/ia-finance-2-ecart.png",
+     "src_large": "fr/ia/img/ia-finance-2-ecart-large.png",
+     "ratio": 0.6,
+     "ratio_tel": 0.85,
+     "sources": [
+      {
+       "titre": "Exemple",
+       "url": "https://example.org/source"
+      }
+     ]
+    },
+    {
+     "type": "empile",
+     "titre": "La baisse se répartit entre trois familles de valeurs.",
+     "unite": "%",
+     "series": [
+      "Puces",
+      "Calcul",
+      "Logiciel"
+     ],
+     "items": [
+      {
+       "texte": "5 novembre",
+       "valeurs": [
+        48,
+        32,
+        20
+       ]
+      }
+     ],
+     "src": "fr/ia/img/ia-finance-3-empile.png",
+     "src_large": "fr/ia/img/ia-finance-3-empile-large.png",
+     "ratio": 0.6,
+     "ratio_tel": 0.85,
+     "sources": [
+      {
+       "titre": "Exemple",
+       "url": "https://example.org/source"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "nature": "donnees",
+     "url": "https://ourworldindata.org/grapher/example.png",
+     "src": "fr/ia/img/owid.png",
+     "largeur": 1100,
+     "lien": "https://ourworldindata.org/grapher/example",
+     "legende": "Graphique externe agrandissable.",
+     "credit": {
+      "titre": "Our World in Data",
+      "url": "https://ourworldindata.org/"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Exemple",
+     "url": "https://example.org/source"
+    }
+   ]
+  },
+  {
+   "id": "fonctionnement",
+   "etiquette": "Fonctionnement",
+   "titre": "La distillation, ou comment un petit modèle apprend des réponses d'un grand. Et pourquoi les modèles ouverts coûtent cinq fois moins.",
+   "chapo": "La distillation, ou comment un petit modèle apprend des réponses d'un grand. Et pourquoi les modèles ouverts coûtent cinq fois moins.",
+   "minutes": 4,
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "La distillation consiste à faire apprendre un petit modèle à partir des réponses d'un grand."
+    },
+    {
+     "type": "schema",
+     "titre": "Le grand modèle répond, le petit apprend de ses réponses.",
+     "noeuds": [
+      {
+       "id": "a",
+       "texte": "Grand modèle"
+      },
+      {
+       "id": "b",
+       "texte": "Réponses"
+      },
+      {
+       "id": "c",
+       "texte": "Petit modèle"
+      }
+     ],
+     "liens": [
+      {
+       "de": "a",
+       "vers": "b"
+      },
+      {
+       "de": "b",
+       "vers": "c"
+      }
+     ],
+     "src": "fr/ia/img/ia-fonctionnement-1-schema.png",
+     "src_large": "fr/ia/img/ia-fonctionnement-1-schema-large.png",
+     "ratio": 0.6,
+     "ratio_tel": 0.85,
+     "sources": [
+      {
+       "titre": "Exemple",
+       "url": "https://example.org/source"
+      }
+     ]
+    },
+    {
+     "type": "liste",
+     "items": [
+      "Moins de calcul à chaque réponse.",
+      "Une qualité un peu inférieure.",
+      "Un coût d'usage environ cinq fois plus bas."
+     ]
+    },
+    {
+     "type": "choroplethe",
+     "titre": "Les modèles ouverts sont surtout publiés en Chine et aux États-Unis.",
+     "valeurs": {
+      "CHN": 40,
+      "USA": 35,
+      "FRA": 6
+     },
+     "unite": "% des modèles",
+     "src": "fr/ia/img/ia-fonctionnement-3-choroplethe.png",
+     "src_large": "fr/ia/img/ia-fonctionnement-3-choroplethe-large.png",
+     "ratio": 0.6,
+     "ratio_tel": 0.85,
+     "sources": [
+      {
+       "titre": "Exemple",
+       "url": "https://example.org/source"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Exemple",
+     "url": "https://example.org/source"
+    }
+   ]
+  },
+  {
+   "id": "voix",
+   "etiquette": "La voix de la semaine",
+   "titre": "Simon Willison : refaire une expérience du MIT sur un portable",
+   "chapo": "Simon Willison a refait sur son ordinateur portable une expérience du MIT sur la lecture des poids d'un modèle.",
+   "minutes": 3,
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Texte d'exemple de la voix de la semaine."
+    },
+    {
+     "type": "suite",
+     "titre": "Ce qu'il a mesuré",
+     "minutes": 2,
+     "blocs": [
+      {
+       "type": "p",
+       "texte": "Approfondissement replié."
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Exemple",
+     "url": "https://example.org/source"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "question": "Combien de votes locaux ont porté sur des data centers aux États-Unis le 3 novembre ?",
+   "choix": [
+    "12",
+    "41",
+    "85"
+   ],
+   "reponse": 1,
+   "explication": "Il y en a eu 41. Presque tous ont rejeté ou limité les projets."
+  },
+  {
+   "question": "Quelle puissance SpaceX demande-t-elle pour son campus en Arizona ?",
+   "choix": [
+    "78 MW",
+    "600 MW",
+    "6 GW"
+   ],
+   "reponse": 2,
+   "explication": "Le dossier déposé dans le comté de Cochise vise 6 gigawatts à pleine capacité."
+  },
+  {
+   "question": "De combien le prix de gros de l'électricité a-t-il monté l'an dernier à cause des data centers, selon la Réserve fédérale de Dallas ?",
+   "choix": [
+    "1,2 %",
+    "6,9 %",
+    "19 %"
+   ],
+   "reponse": 1,
+   "explication": "La hausse attribuée aux data centers est de 6,9 %."
+  },
+  {
+   "question": "Sur 135 suites d'articles écrites par des agents d'IA, combien ont satisfait les chercheurs ?",
+   "choix": [
+    "0",
+    "21",
+    "114"
+   ],
+   "reponse": 0,
+   "explication": "Aucune. 114 affirmaient un travail non fait ou des chiffres faux."
+  },
+  {
+   "question": "Quelle part des jetons des grandes entreprises américaines passe par des modèles ouverts ?",
+   "choix": [
+    "4 %",
+    "19 %",
+    "61 %"
+   ],
+   "reponse": 1,
+   "explication": "19 % des jetons, pour 4 % de la dépense, selon Menlo Ventures."
+  }
+ ],
+ "date": "2026-11-07",
+ "publie": "2026-11-07T09:30:00+01:00",
+ "genre": "ia"
+}
