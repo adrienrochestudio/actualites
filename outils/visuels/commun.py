@@ -19,7 +19,8 @@ from matplotlib.patches import Rectangle  # noqa: E402
 from PIL import Image  # noqa: E402
 
 RACINE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-POLICES = os.path.join(RACINE, "natif", "Fonts")
+# Source Sans 3 (OFL) : les visuels suivent les codes des rapports de conseil, en linéale ; le texte des articles reste en Source Serif 4.
+POLICES = os.path.join(RACINE, "outils", "visuels", "polices")
 
 # Charte : encre pour les données, gris clair pour le contexte, bordeaux pour le sujet de l'article.
 FOND = "#ffffff"
@@ -63,10 +64,10 @@ class VisuelIllisible(ValueError):
 
 
 COUPES = {
-    "texte": "ActualitesTexte-Regular.ttf",
-    "italique": "ActualitesTexte-Italic.ttf",
-    "gras": "ActualitesTexte-Semibold.ttf",
-    "titre": "ActualitesTitre-Medium.ttf",
+    "texte": "SourceSans3-Regular.ttf",
+    "italique": "SourceSans3-It.ttf",
+    "gras": "SourceSans3-Semibold.ttf",
+    "titre": "SourceSans3-Bold.ttf",
 }
 
 
