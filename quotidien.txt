@@ -501,3 +501,17 @@
 2026-12-01 | Cinéma | Le collectif qui a sauvé le Cinema America de Rome reçoit le prix de l'entrepreneur d'Europa Cinemas | Trastevere
 2026-12-01 | Environnement | Alexandrie et Lagos s'enfoncent plus vite que ne le prévoit le GIEC | Lagos
 2026-12-01 | Carte expliquée | L'éolien dans l'électricité : environ 8 % du courant mondial, plus de la moitié au Danemark | 
+2026-12-02 | une | Une pirogue partie du Sénégal avec environ 300 personnes à bord a chaviré près de Nouadhibou, au nord de la Mauritanie.  |
+2026-12-02 | Monde | L'Inde vote l'agrandissement de son Parlement, de 550 à 850 sièges | 
+2026-12-02 | France | Le Smic passe à 1 501,94 euros nets, un mois avant la date prévue | 
+2026-12-02 | Brésil | Le Brésil achète cette semaine ses premières batteries géantes pour le réseau électrique | 
+2026-12-02 | Politique du Brésil | Le siège de Barroso au STF vide depuis plus de 400 jours, et le Sénat compte les réunions | 
+2026-12-02 | Le chiffre du jour | 811 millions | 
+2026-12-02 | Comprendre | L'obligation convertible, ou pourquoi Amazon emprunte 13 milliards de dollars à prix réduit | 
+2026-12-02 | Finance | Wall Street monte malgré un dix ans à 5,05 %, et le baril de WTI prend 4,5 % | 
+2026-12-02 | Intelligence artificielle | Un modèle d'Anthropic trouve une faille théorique dans le chiffrement post-quantique | 
+2026-12-02 | IA, technique | Comment une IA lit une page scannée : des tuiles, des patchs et des jetons | 
+2026-12-02 | Architecture | À la Barbade, Adjaye plante une forêt de teck sur un cimetière d'esclaves | Newton, Ghana
+2026-12-02 | Cinéma | Michael Caine, l'accent ouvrier qui a changé le cinéma britannique, est mort à 93 ans | Southwark
+2026-12-02 | Environnement | L'Amazonie brésilienne a connu son mois de novembre le plus brûlant depuis 2004 | Pará
+2026-12-02 | Carte expliquée | Le tabac : un adulte sur cinq dans le monde, 24,1 % en Europe | 
