@@ -1,0 +1,582 @@
+{
+ "langue": "fr",
+ "date_texte": "Dimanche 29 novembre 2026",
+ "date_texte_semaine": "Semaine du 30 novembre 2026",
+ "sujets": [
+  {
+   "etiquette": "Géopolitique",
+   "titre": "L'Europe signe avec l'Indonésie, le pays qui refuse de lui vendre son nickel brut",
+   "chapo": "L'Union européenne et l'Indonésie ont signé le 21 novembre un accord de libre-échange négocié pendant dix ans. Au centre se trouve un métal des batteries que Jakarta produit aux deux tiers pour le monde, et qu'il interdit d'exporter sans l'avoir transformé chez lui.",
+   "couverture": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Kawasan_Pelabuhan_PT._IMIP_di_Labota%2C_Morowali.jpg/1100px-Kawasan_Pelabuhan_PT._IMIP_di_Labota%2C_Morowali.jpg",
+    "legende": "Le port du parc industriel de Morowali (IMIP), à Labota, dans le centre de Sulawesi, en 2022. Le minerai de nickel y entre, il en sort transformé : c'est la politique indonésienne vue d'en haut.",
+    "credit": {
+     "titre": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Kawasan_Pelabuhan_PT._IMIP_di_Labota,_Morowali.jpg"
+    }
+   },
+   "blocs": [
+    {
+     "type": "sous_titre",
+     "texte": "Une signature à Bruxelles"
+    },
+    {
+     "type": "p",
+     "texte": "Le 21 novembre, à Bruxelles, l'Union européenne et l'Indonésie ont signé deux textes : un accord de partenariat économique global, appelé IEU-CEPA, et un accord séparé de protection des investissements. Le Conseil de l'Union avait autorisé la signature le 18 novembre. Le Parlement européen doit voter en séance plénière en décembre, et l'Indonésie doit encore ratifier l'accord chez elle. Les deux parties visent une application provisoire au premier trimestre 2027."
+    },
+    {
+     "type": "p",
+     "texte": "Les négociations avaient été lancées en 2016. Il a fallu dix ans et une longue série de cycles de discussions pour aboutir. Les chiffres publiés sur les droits de douane varient selon les sources. L'une indique que 90,4 % des lignes tarifaires indonésiennes entreront dans l'Union sans droits dès l'entrée en vigueur, et 8,37 % de plus au bout de trois à quinze ans ou sous quotas. Une autre écrit que l'Union supprimera ses droits sur 98,5 % de ses lignes pour les produits indonésiens."
+    },
+    {
+     "type": "p",
+     "texte": "L'huile de palme, premier produit agricole exporté par l'Indonésie, obtient un quota à droit nul. Selon l'association des producteurs, la GAPKI, et le Palm Oil Magazine, ce quota porte sur 1,9 million de tonnes d'huile brute à partir du 1er janvier 2027, avec un protocole et un dialogue dédiés. Le chapitre sur le développement durable fait du respect de l'accord de Paris sur le climat une condition de l'accord : un manquement grave pourrait justifier la suspension de l'accord."
+    },
+    {
+     "type": "p",
+     "texte": "Pour l'Union, l'enjeu principal est ailleurs. Les communiqués européens parlent d'un accès plus stable aux matières premières critiques, et d'abord au nickel et au cobalt, dont l'Indonésie est l'un des premiers producteurs."
+    },
+    {
+     "type": "sous_titre",
+     "texte": "Deux tiers du nickel du monde"
+    },
+    {
+     "type": "p",
+     "texte": "Le nickel sert surtout à fabriquer l'acier inoxydable. Il entre aussi dans les cathodes des batteries lithium-ion dites NMC, pour nickel, manganèse et cobalt, qui équipent une grande partie des voitures électriques européennes. Plus la cathode contient de nickel, plus la batterie stocke d'énergie pour un même poids."
+    },
+    {
+     "type": "p",
+     "texte": "En 2025, selon l'Institut d'études géologiques des États-Unis (USGS), l'Indonésie a extrait 2,6 millions de tonnes de nickel, sur 3,9 millions dans le monde, soit 67 %. La part du pays était d'environ 33 % en 2019 et de 48 % en 2022. Aucun autre producteur n'en approche : les Philippines arrivent deuxièmes avec 6,9 %, devant la Russie, 5,1 %, et la Nouvelle-Calédonie, 3,6 %."
+    },
+    {
+     "type": "p",
+     "texte": "Les réserves suivent. L'USGS estime celles de l'Indonésie à 62 millions de tonnes ; l'Agence géologique indonésienne en compte 52,5 millions à la fin de 2025. Le pays tient donc la plus grande partie du nickel qui reste à extraire."
+    },
+    {
+     "type": "sous_titre",
+     "texte": "Le mécanisme de l'interdiction"
+    },
+    {
+     "type": "p",
+     "texte": "Cette domination vient d'une décision politique. En janvier 2020, l'Indonésie a interdit à nouveau l'exportation de minerai de nickel brut, après une première interdiction en 2014, assouplie en 2017. Le principe est simple : un acheteur étranger qui veut du nickel indonésien doit le prendre déjà transformé. Les usines de traitement, les fonderies, doivent donc s'installer en Indonésie."
+    },
+    {
+     "type": "schema",
+     "titre": "Du minerai indonésien à la batterie européenne",
+     "noeuds": [
+      {
+       "id": "mine",
+       "texte": "Mines de Sulawesi et des Moluques",
+       "detail": "2,6 millions de tonnes en 2025"
+      },
+      {
+       "id": "ban",
+       "texte": "Interdiction d'exporter le minerai brut",
+       "detail": "depuis janvier 2020",
+       "accent": true
+      },
+      {
+       "id": "fonte",
+       "texte": "Fonderies de Morowali et Weda Bay",
+       "detail": "capitaux chinois à 75 %"
+      },
+      {
+       "id": "inox",
+       "texte": "Fonte de nickel",
+       "detail": "pour l'acier inoxydable"
+      },
+      {
+       "id": "mhp",
+       "texte": "Produits intermédiaires et sulfate",
+       "detail": "exportés depuis 2023"
+      },
+      {
+       "id": "batt",
+       "texte": "Cathodes de batteries",
+       "detail": "Chine, Corée, Europe"
+      }
+     ],
+     "liens": [
+      {
+       "de": "mine",
+       "vers": "ban",
+       "texte": "minerai retenu dans le pays"
+      },
+      {
+       "de": "ban",
+       "vers": "fonte",
+       "texte": "transformation obligatoire sur place"
+      },
+      {
+       "de": "fonte",
+       "vers": "inox",
+       "texte": "voie de l'acier"
+      },
+      {
+       "de": "fonte",
+       "vers": "mhp",
+       "texte": "voie des batteries"
+      },
+      {
+       "de": "mhp",
+       "vers": "batt",
+       "texte": "exportation transformée"
+      }
+     ],
+     "legende": "L'interdiction oblige tout le minerai à passer par les fonderies indonésiennes. De là partent deux voies : l'acier inoxydable, qui absorbe la plus grande part, et la chaîne des batteries.",
+     "credit": {
+      "titre": "LSE, IISD et C4ADS",
+      "url": "https://researchonline.lse.ac.uk/id/eprint/137796/7/Indonesia_Ban_on_Exports_of_Raw_Nickel.pdf"
+     },
+     "src": "fr/hebdo/img/sch-fafc40adf2.png",
+     "src_large": "fr/hebdo/img/sch-fafc40adf2-large.png",
+     "ratio": 0.6,
+     "ratio_tel": 0.85,
+     "sources": [
+      {
+       "titre": "Exemple",
+       "url": "https://example.org/source"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Ces usines sont venues, surtout de Chine. Selon le centre d'analyse C4ADS, des entreprises chinoises détenaient en 2023 au moins 75 % de la capacité indonésienne de raffinage du nickel. Elles se concentrent dans de grands parcs industriels, comme celui de Morowali, dans le centre de Sulawesi, et celui de Weda Bay, dans l'île d'Halmahera, au nord des Moluques, qui entoure l'une des plus grandes mines de nickel du monde."
+    },
+    {
+     "type": "duo",
+     "elements": [
+      {
+       "type": "carte",
+       "ville": "Morowali",
+       "lat": -2.82,
+       "lon": 122.15,
+       "pays": "Indonesia",
+       "legende": "Morowali, dans le centre de Sulawesi, siège du parc industriel IMIP.",
+       "src": "fr/hebdo/img/loc-morowali.png"
+      },
+      {
+       "type": "carte",
+       "ville": "Weda Bay",
+       "lat": 0.45,
+       "lon": 127.95,
+       "pays": "Indonesia",
+       "legende": "Weda Bay, sur l'île d'Halmahera, au nord des Moluques.",
+       "src": "fr/hebdo/img/loc-weda-bay.png"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Les fonderies produisent d'abord de la fonte de nickel pour l'acier inoxydable. Elles fabriquent aussi des produits intermédiaires destinés aux batteries. Une note de la London School of Economics publiée en mars 2026 relève que l'Indonésie exporte depuis 2023 du sulfate de nickel, la forme chimique qui entre directement dans la fabrication des cathodes. Le pays remonte ainsi la chaîne de valeur : il vend plus cher ce qu'il vendait brut."
+    },
+    {
+     "type": "p",
+     "texte": "L'Union européenne a contesté l'interdiction devant l'Organisation mondiale du commerce (OMC). Un groupe spécial lui a donné raison en 2022 : selon lui, la mesure indonésienne ne répond pas à une pénurie de minerai, seule justification admise par les règles. L'Indonésie a fait appel. Or l'organe d'appel de l'OMC est bloqué depuis 2019, faute de juges nommés. L'appel suspend la décision sans jamais être jugé, et l'interdiction reste en place."
+    },
+    {
+     "type": "sous_titre",
+     "texte": "Ce que l'accord change, et ce qu'il laisse"
+    },
+    {
+     "type": "p",
+     "texte": "Une présentation de l'Institut international du développement durable (IISD) indique que le CEPA contient des règles explicites contre les restrictions à l'exportation de matières premières. Les textes et analyses publiés cette semaine ne décrivent pourtant aucune disposition propre au nickel, et ne disent pas que l'interdiction doit être levée. Dans les communiqués, elle n'apparaît qu'en arrière-plan."
+    },
+    {
+     "type": "p",
+     "texte": "L'accord parle surtout de coopération et d'investissement. Il donne aux entreprises européennes une protection juridique pour s'installer en Indonésie, là où le minerai doit être traité. Autrement dit, l'Europe accepte la règle indonésienne et cherche à y prendre place, au lieu de la combattre."
+    },
+    {
+     "type": "p",
+     "texte": "Un deuxième obstacle tient aux règles européennes elles-mêmes. Un commentaire de l'Institut transnational (TNI) décrit un nickel indonésien pris entre deux exigences : trop transformé pour être exporté brut selon la loi indonésienne, mais trop émetteur de carbone pour les batteries que l'Union veut soutenir. Le règlement européen sur les batteries de 2023 impose de déclarer, puis de plafonner, l'empreinte carbone des batteries vendues en Europe. Or les fonderies indonésiennes tournent en grande partie à l'électricité produite au charbon."
+    },
+    {
+     "type": "sous_titre",
+     "texte": "Les acteurs et leurs intérêts"
+    },
+    {
+     "type": "p",
+     "texte": "Pour Jakarta, l'interdiction du minerai brut est un modèle : la même logique s'applique déjà à la bauxite et pourrait s'étendre. Un média spécialisé rapporte qu'en 2026 le pays a annoncé ses contrôles les plus stricts, en étendant l'obligation de transformation à certains produits intermédiaires et en réduisant d'environ 25 % les volumes de production autorisés. Ce chiffre n'est pas confirmé par les notes de recherche publiées depuis."
+    },
+    {
+     "type": "p",
+     "texte": "Pour Bruxelles, le règlement européen sur les matières premières critiques de 2024 fixe un objectif : qu'aucun pays tiers ne fournisse plus de 65 % de la consommation européenne d'une matière stratégique. Avec 67 % de la production mondiale de nickel, l'Indonésie dépasse déjà ce seuil à elle seule. Pour les producteurs indonésiens d'huile de palme, l'accord est d'abord une ouverture : l'Union est l'un de leurs grands marchés."
+    },
+    {
+     "type": "p",
+     "texte": "La Chine reste l'acteur discret de l'affaire. Ses groupes ont construit la plupart des fonderies, et ses fabricants de batteries achètent la plus grande part des produits indonésiens. Un projet de Bourse indonésienne du nickel, cité par Crux Investor, pourrait à terme faire fixer à Jakarta, et non plus à Londres, le prix de deux tiers de l'offre mondiale."
+    },
+    {
+     "type": "p",
+     "texte": "L'huile de palme garde un point de friction. Le règlement européen contre la déforestation importée oblige les importateurs à prouver que leurs produits ne viennent pas de terres déboisées récemment. Les producteurs indonésiens le jugent coûteux pour les petits planteurs, et le dialogue prévu par l'accord doit traiter ce différend."
+    },
+    {
+     "type": "sous_titre",
+     "texte": "Ce qui peut se passer"
+    },
+    {
+     "type": "p",
+     "texte": "Le calendrier est court : vote du Parlement européen en décembre, ratification indonésienne, application provisoire visée au début de 2027. Le différend à l'OMC restera sans solution tant que l'organe d'appel ne fonctionne pas. Le test de l'accord sera industriel : savoir si des groupes européens investissent en Indonésie dans des usines de batteries, avec une électricité moins carbonée, ou si le nickel indonésien continue de partir surtout vers la Chine."
+    },
+    {
+     "type": "p",
+     "texte": "Pour les constructeurs automobiles européens, l'enjeu se résume simplement. Ils peuvent acheter des cathodes déjà fabriquées en Chine avec du nickel indonésien, investir eux-mêmes en Indonésie, ou payer plus cher un nickel extrait ailleurs, au Canada, en Australie ou en Nouvelle-Calédonie, où les mines ferment les unes après les autres faute de rentabilité face aux prix tirés par l'offre indonésienne."
+    },
+    {
+     "type": "ecart",
+     "titre": "L'écart passe de 2 à 5 points en dix ans.",
+     "unite": "points",
+     "items": [
+      {
+       "texte": "2016",
+       "a": 10,
+       "b": 12
+      },
+      {
+       "texte": "2026",
+       "a": 9,
+       "b": 14
+      }
+     ],
+     "legende": "Chaque ligne relie les deux valeurs d'une même année.",
+     "src": "fr/hebdo/img/s0-28-ecart.png",
+     "src_large": "fr/hebdo/img/s0-28-ecart-large.png",
+     "ratio": 0.6,
+     "ratio_tel": 0.85,
+     "sources": [
+      {
+       "titre": "Exemple",
+       "url": "https://example.org/source"
+      }
+     ]
+    }
+   ],
+   "a_retenir": "L'Union européenne et l'Indonésie ont signé le 21 novembre un accord de libre-échange qui doit s'appliquer au début de 2027. L'Indonésie produit 67 % du nickel extrait dans le monde et interdit depuis 2020 d'exporter le minerai brut, une interdiction que l'accord ne lève pas. L'Europe cherche désormais à investir sur place, mais ses propres règles carbone compliquent l'achat d'un nickel transformé au charbon.",
+   "sources": [
+    {
+     "titre": "GAPKI",
+     "url": "https://gapki.id/en/news/2026/11/23/ri-eu-sign-ieu-cepa-benefiting-main-export-products-eu/"
+    },
+    {
+     "titre": "Palm Oil Magazine",
+     "url": "https://www.palmoilmagazine.com/ieu-cepa/2026/11/23/indonesia-eu-cepa-signed-palm-oil-exports-set-to-gain-zero-tariff-access-to-european-market/"
+    },
+    {
+     "titre": "Service européen pour l'action extérieure",
+     "url": "https://www.eeas.europa.eu/delegations/indonesia/ieucepa-pressrelease_en"
+    },
+    {
+     "titre": "London School of Economics",
+     "url": "https://researchonline.lse.ac.uk/id/eprint/137796/7/Indonesia_Ban_on_Exports_of_Raw_Nickel.pdf"
+    },
+    {
+     "titre": "IISD",
+     "url": "https://www.iisd.org/system/files/2026-03/harry_wardana-industrial_policy-webinar-03.13.pdf"
+    },
+    {
+     "titre": "Databoks",
+     "url": "https://databoks.katadata.co.id/en/mining/statistics/69f03847e10b5/global-nickel-production-reached-39-million-metric-tons-in-2025-indonesia-the-most"
+    },
+    {
+     "titre": "TNI",
+     "url": "https://www.tni.org/en/article/between-a-mineral-and-a-hard-place"
+    },
+    {
+     "titre": "Crux Investor",
+     "url": "https://www.cruxinvestor.com/posts/indonesias-nickel-exchange-could-shift-pricing-across-two-thirds-of-global-supply"
+    },
+    {
+     "titre": "Silmaril Media",
+     "url": "https://www.silmarilmedia.com/article/indonesia-nickel-export-restrictions"
+    }
+   ]
+  },
+  {
+   "etiquette": "Environnement",
+   "titre": "La Nouvelle-Zélande renonce à taxer le méthane de ses vaches et parie tout sur une pilule dans l'estomac",
+   "chapo": "Dans le pays où l'élevage produit plus de la moitié des émissions de gaz à effet de serre, le gouvernement a renoncé à faire payer les éleveurs. Il mise sur un bolus, un vaccin et des additifs pour réduire le méthane des ruminants, et sur des fonds publics pour les mettre au point.",
+   "couverture": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Dairy_cows%2C_Rotorua%2C_New_Zealand.jpg/1100px-Dairy_cows%2C_Rotorua%2C_New_Zealand.jpg",
+    "legende": "Vaches laitières près de Rotorua, dans l'île du Nord. Elles vivent dehors toute l'année et mangent de l'herbe : c'est ce qui rend si difficile de leur donner un additif chaque jour.",
+    "credit": {
+     "titre": "AnnWoolliams, Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Dairy_cows,_Rotorua,_New_Zealand.jpg"
+    }
+   },
+   "blocs": [
+    {
+     "type": "sous_titre",
+     "texte": "Tout sur la technologie"
+    },
+    {
+     "type": "p",
+     "texte": "Le Monde a décrit le 25 novembre la stratégie néo-zélandaise : pour réduire les émissions de méthane de son bétail, le pays s'en remet entièrement à la technologie. Il n'y a plus de taxe, plus de projet de marché du carbone agricole, et l'objectif de réduction a été abaissé. À la place, l'État et les industriels financent la recherche de produits qui réduisent le méthane dans l'estomac des animaux, et la sélection d'animaux qui en émettent moins."
+    },
+    {
+     "type": "p",
+     "texte": "Le principal instrument est AgriZeroNZ, une coentreprise entre le gouvernement et des entreprises de l'agroalimentaire. En octobre 2026, elle a reçu 117 millions de dollars néo-zélandais supplémentaires, apportés pour moitié par les industriels et pour moitié par le ministère des Industries primaires (MPI). Son fonds atteint ainsi 308 millions de dollars néo-zélandais."
+    },
+    {
+     "type": "p",
+     "texte": "Le premier produit soutenu par AgriZeroNZ approche du marché. C'est un bolus, une capsule que l'animal avale et qui reste dans son estomac, mis au point par l'entreprise Ruminant BioTech. En octobre, il était encore en cours d'autorisation. Lors d'un essai, une seule dose a réduit les émissions quotidiennes de méthane de 75 % pendant 100 jours."
+    },
+    {
+     "type": "sous_titre",
+     "texte": "Un pays où les vaches émettent plus que les voitures"
+    },
+    {
+     "type": "p",
+     "texte": "La Nouvelle-Zélande a déclaré en 2024 des émissions brutes de 75,8 millions de tonnes d'équivalent CO2, en baisse de 0,1 % sur un an, selon son inventaire national publié en 2026. L'agriculture en représente 53 % et l'énergie, qui comprend les transports et l'électricité, 38 %. Dans la plupart des pays riches, c'est l'inverse."
+    },
+    {
+     "type": "carte",
+     "ville": "Hamilton",
+     "lat": -37.79,
+     "lon": 175.28,
+     "pays": "New Zealand",
+     "legende": "Hamilton, au centre du Waikato, la principale région d'élevage laitier de l'île du Nord, où les vaches pâturent dehors toute l'année.",
+     "src": "fr/hebdo/img/loc-hamilton.png",
+     "src_large": "fr/hebdo/img/loc-hamilton-large.png",
+     "ratio": 0.6,
+     "ratio_tel": 0.85,
+     "sources": [
+      {
+       "titre": "Exemple",
+       "url": "https://example.org/source"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Le méthane représente à lui seul environ 48 % des émissions brutes du pays. Selon une revue scientifique du ministère de l'Environnement, l'agriculture produit environ 91 % du méthane d'origine biologique, surtout par les ruminants. La fermentation dans le système digestif du bétail, appelée fermentation entérique, compte pour 41,7 % des émissions brutes du pays, selon l'inventaire transmis à l'ONU."
+    },
+    {
+     "type": "p",
+     "texte": "Le méthane réchauffe beaucoup plus que le CO2 à court terme, mais il disparaît de l'atmosphère en une douzaine d'années, alors qu'une partie du CO2 y reste des siècles. Pour cette raison, la Nouvelle-Zélande fixe au méthane biologique un objectif séparé de celui des autres gaz. Stabiliser le méthane stabilise à peu près son effet sur la température ; le réduire le fait baisser."
+    },
+    {
+     "type": "sous_titre",
+     "texte": "La taxe abandonnée, l'objectif abaissé"
+    },
+    {
+     "type": "p",
+     "texte": "La Nouvelle-Zélande avait prévu d'être le premier pays à faire payer les éleveurs pour les émissions de leurs animaux. Le 11 juin 2024, le gouvernement de centre droit de Christopher Luxon a abandonné ce projet. Son ministre de l'Agriculture a dit vouloir aider les agriculteurs à réduire leurs émissions par la technologie, sans réduire la production ni les exportations."
+    },
+    {
+     "type": "p",
+     "texte": "Un an plus tard, le gouvernement a abaissé l'objectif pour 2050. La loi visait une baisse du méthane biologique de 24 à 47 % par rapport à 2017 ; la nouvelle cible est de 14 à 24 %. Les organisations d'éleveurs ont salué cette décision, ainsi que l'absence de taxe, selon le NZ Herald."
+    },
+    {
+     "type": "sous_titre",
+     "texte": "Ce qui se passe dans l'estomac d'une vache"
+    },
+    {
+     "type": "p",
+     "texte": "Une vache digère l'herbe grâce à son rumen, le premier compartiment de son estomac, qui contient jusqu'à une centaine de litres. Des milliards de micro-organismes y décomposent la cellulose. Cette fermentation libère de l'hydrogène et du CO2. Un groupe de micro-organismes, les archées méthanogènes, combine ces deux gaz pour fabriquer du méthane, que l'animal rejette surtout par la bouche, en rotant."
+    },
+    {
+     "type": "schema",
+     "titre": "Les trois manières de couper le méthane dans le rumen",
+     "noeuds": [
+      {
+       "id": "herbe",
+       "texte": "Herbe",
+       "detail": "cellulose difficile à digérer"
+      },
+      {
+       "id": "rumen",
+       "texte": "Rumen",
+       "detail": "fermentation par des microbes"
+      },
+      {
+       "id": "gaz",
+       "texte": "Hydrogène et CO2",
+       "detail": "produits de la fermentation"
+      },
+      {
+       "id": "arch",
+       "texte": "Archées méthanogènes",
+       "detail": "fabriquent le méthane",
+       "accent": true
+      },
+      {
+       "id": "outils",
+       "texte": "Bolus, vaccin, additifs",
+       "detail": "bloquent ou réduisent les archées"
+      },
+      {
+       "id": "rot",
+       "texte": "Méthane rejeté",
+       "detail": "surtout par les rots"
+      }
+     ],
+     "liens": [
+      {
+       "de": "herbe",
+       "vers": "rumen",
+       "texte": "broutée puis ruminée"
+      },
+      {
+       "de": "rumen",
+       "vers": "gaz",
+       "texte": "décomposition"
+      },
+      {
+       "de": "gaz",
+       "vers": "arch",
+       "texte": "matière première"
+      },
+      {
+       "de": "outils",
+       "vers": "arch",
+       "texte": "jusqu'à 75 % de méthane en moins"
+      },
+      {
+       "de": "arch",
+       "vers": "rot",
+       "texte": "méthane"
+      }
+     ],
+     "legende": "Toutes les technologies visent le même maillon, les archées. La différence est la façon de les atteindre chez un animal qui vit dehors : une capsule une fois, une injection, ou un additif à chaque repas.",
+     "credit": {
+      "titre": "AgriZeroNZ, Rural News",
+      "url": "https://ruralnewsgroup.co.nz/dairy-news/dairy-general-news/methane-reducing-bolus-agirzeronz-beef?print=1&tmpl=component"
+     },
+     "src": "fr/hebdo/img/sch-3173d8a86a.png",
+     "src_large": "fr/hebdo/img/sch-3173d8a86a-large.png",
+     "ratio": 0.6,
+     "ratio_tel": 0.85,
+     "sources": [
+      {
+       "titre": "Exemple",
+       "url": "https://example.org/source"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Les outils visent ces archées par trois voies :"
+    },
+    {
+     "type": "liste",
+     "items": [
+      "les additifs alimentaires inhibent la réaction chimique qui produit le méthane, mais il faut les donner à chaque repas ;",
+      "le bolus libère lentement un inhibiteur dans le rumen pendant des semaines, ce qui convient à des animaux nourris à l'herbe, en plein air ;",
+      "le vaccin pousse l'animal à produire des anticorps contre les archées ; AgriZeroNZ a investi 6 millions de dollars néo-zélandais dans celui de l'entreprise ArkeaBio en octobre 2025."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "La difficulté néo-zélandaise tient au mode d'élevage. En Europe, beaucoup de vaches mangent à l'étable une ration mélangée, dans laquelle on glisse facilement un additif. En Nouvelle-Zélande, les troupeaux pâturent dehors presque toute l'année. Un produit à avaler une fois, ou une injection, est donc beaucoup plus simple à utiliser."
+    },
+    {
+     "type": "sous_titre",
+     "texte": "Ce que font les autres"
+    },
+    {
+     "type": "p",
+     "texte": "Le même mois de juin 2024, le Danemark a pris la décision inverse. Son gouvernement a conclu un accord pour taxer les émissions de l'élevage à partir de 2030, avec une déduction de 60 % pour les éleveurs. La Nouvelle-Zélande, qui devait être la première à faire payer ses éleveurs, a renoncé ; le Danemark, qui n'avait rien prévu, est devenu le premier pays à l'inscrire dans un accord politique."
+    },
+    {
+     "type": "p",
+     "texte": "En Europe, un additif alimentaire est déjà autorisé depuis 2022 : le 3-NOP, vendu sous le nom de Bovaer par le groupe néerlandais et suisse DSM-Firmenich. Il réduit le méthane des vaches laitières d'environ 30 % quand il est mélangé chaque jour à leur ration. C'est précisément ce que l'élevage néo-zélandais à l'herbe rend difficile, d'où l'intérêt du pays pour le bolus et le vaccin."
+    },
+    {
+     "type": "p",
+     "texte": "Le méthane compte aussi à l'échelle du monde. En 2021, plus de cent pays ont signé l'engagement mondial sur le méthane, qui vise une baisse de 30 % des émissions entre 2020 et 2030. Selon le GIEC, une tonne de méthane réchauffe environ 80 fois plus qu'une tonne de CO2 sur vingt ans, et environ 27 fois plus sur cent ans. Réduire le méthane est donc le moyen le plus rapide de ralentir le réchauffement dans les décennies qui viennent."
+    },
+    {
+     "type": "p",
+     "texte": "La sélection animale est la quatrième voie, la plus lente. Les éleveurs néo-zélandais choisissent déjà des moutons qui émettent moins de méthane par kilo d'herbe mangée, grâce à des mesures faites sur des milliers de bêtes. Chaque génération d'animaux émet un peu moins, sans produit ni dose à payer, mais le gain se compte en pour cent par décennie."
+    },
+    {
+     "type": "sous_titre",
+     "texte": "Qui paie, et ce qui peut se passer"
+    },
+    {
+     "type": "p",
+     "texte": "Reste la question du coût. Un article de 2025 estimait le prix du bolus à environ 30 dollars néo-zélandais par dose, à renouveler chaque année. Un article plus récent évoque un seul bolus pour toute la vie de l'animal. Sans taxe, l'éleveur n'a aucune raison financière de payer pour réduire ses émissions. AgriZeroNZ a lancé un appel à propositions pour concevoir un mécanisme qui rémunérerait les éleveurs qui utilisent ces produits."
+    },
+    {
+     "type": "p",
+     "texte": "Plusieurs étapes décideront du résultat : l'autorisation du bolus, son prix réel, la durée de son effet dans les conditions d'une ferme, et la façon dont le mécanisme de paiement sera financé. Si les produits tiennent leurs promesses, la Nouvelle-Zélande atteindra son objectif réduit sans toucher à la taille de ses troupeaux. Sinon, le pays n'aura plus d'autre outil que la recherche."
+    },
+    {
+     "type": "p",
+     "texte": "L'enjeu dépasse la Nouvelle-Zélande. Le pays est l'un des premiers exportateurs mondiaux de produits laitiers, et ses clients, des industriels de l'alimentation, fixent de plus en plus des objectifs d'émissions à leurs fournisseurs. Si un bolus fonctionne dans des troupeaux qui vivent dehors toute l'année, il pourra servir en Amérique du Sud, en Afrique ou en Australie, où l'élevage à l'herbe domine aussi. Le pari néo-zélandais est donc aussi un pari industriel : vendre au reste du monde la technologie qu'il aura mise au point pour lui-même."
+    },
+    {
+     "type": "p",
+     "texte": "La revue scientifique de l'objectif méthane, publiée par le ministère en novembre 2024, porte sur le niveau de la cible, pas sur les moyens de l'atteindre. Sans produit autorisé, sans prix du carbone et sans paiement aux éleveurs, la cible de 14 à 24 % repose pour l'instant sur des technologies qui ne sont pas encore sur le marché."
+    },
+    {
+     "type": "ecart",
+     "titre": "L'écart passe de 2 à 5 points en dix ans.",
+     "unite": "points",
+     "items": [
+      {
+       "texte": "2016",
+       "a": 10,
+       "b": 12
+      },
+      {
+       "texte": "2026",
+       "a": 9,
+       "b": 14
+      }
+     ],
+     "legende": "Chaque ligne relie les deux valeurs d'une même année.",
+     "src": "fr/hebdo/img/s1-28-ecart.png",
+     "src_large": "fr/hebdo/img/s1-28-ecart-large.png",
+     "ratio": 0.6,
+     "ratio_tel": 0.85,
+     "sources": [
+      {
+       "titre": "Exemple",
+       "url": "https://example.org/source"
+      }
+     ]
+    }
+   ],
+   "a_retenir": "En Nouvelle-Zélande, l'agriculture produit 53 % des émissions brutes, et la fermentation dans l'estomac du bétail 41,7 % à elle seule. Le gouvernement a abandonné en 2024 la taxe sur les émissions agricoles et abaissé l'objectif 2050 de baisse du méthane à 14 à 24 %. Il finance à la place, via AgriZeroNZ et ses 308 millions de dollars néo-zélandais, un bolus qui a réduit le méthane de 75 % pendant 100 jours lors d'un essai.",
+   "sources": [
+    {
+     "titre": "Le Monde",
+     "url": "https://www.lemonde.fr/planete/article/2026/11/25/pour-reduire-les-emissions-de-methane-de-son-betail-la-nouvelle-zelande-s-en-remet-entierement-a-la-technologie_6815047_3244.html"
+    },
+    {
+     "titre": "Ministère de l'Environnement néo-zélandais",
+     "url": "https://environment.govt.nz/publications/new-zealands-greenhouse-gas-inventory-19902024-snapshot/"
+    },
+    {
+     "titre": "CCNUCC",
+     "url": "https://unfccc.int/sites/default/files/resource/Volume%201%20-%20GHG%20inventory%202026.pdf"
+    },
+    {
+     "titre": "RNZ",
+     "url": "https://www.rnz.co.nz/news/country/1736241/agrizero-nz-gets-funding-boost-of-117m-new-partners-come-on-board"
+    },
+    {
+     "titre": "Rural News",
+     "url": "https://ruralnewsgroup.co.nz/dairy-news/dairy-general-news/methane-reducing-bolus-agirzeronz-beef?print=1&tmpl=component"
+    },
+    {
+     "titre": "Farmers Weekly",
+     "url": "https://www.farmersweekly.co.nz/technology/emissions-bolus-boom-on-the-way-agrizeronz/"
+    },
+    {
+     "titre": "NZ Herald",
+     "url": "https://www.nzherald.co.nz/the-country/news/climate-change-farmers-welcome-governments-drop-in-methane-targets-no-emissions-tax/AF5HDJAS5RGFHIQFGE6VLIR6LQ/"
+    },
+    {
+     "titre": "La France agricole",
+     "url": "https://www.lafranceagricole.fr/oceanie/article/868302/la-nouvelle-zelande-renonce-a-taxer-le-methane-de-ses-bovins"
+    }
+   ],
+   "note_sources": "La part des « autres secteurs » (9 %) est un calcul de la rédaction, par différence avec les 53 % de l'agriculture et les 38 % de l'énergie."
+  }
+ ],
+ "date": "2026-11-29",
+ "publie": "2026-11-29T09:40:00+01:00",
+ "genre": "semaine"
+}

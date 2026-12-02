@@ -1,6 +1,7 @@
 // Changer VERSION à chaque modification de l'app, sinon l'iPhone garde l'ancienne version.
-// Les éditions ne passent pas par VERSION : edition.js les gère dans des caches "edition-AAAA-MM-JJ".
-const VERSION = "2026-10-27.6";
+// Les contenus ne passent pas par VERSION : edition.js les gère dans des caches
+// "edition-{profil}-{date}", "hebdo-{profil}-{date}" et "ia-{profil}-{date}".
+const VERSION = "2026-12-02.2";
 const CACHE_APP = `app-${VERSION}`;
 const FICHIERS = [
   "./",
@@ -43,8 +44,8 @@ self.addEventListener("fetch", (e) => {
   if (req.method !== "GET") return;
   const url = new URL(req.url);
 
-  // Éditions du jour et de la semaine ({profil}/edition/, {profil}/hebdo/) : edition.js gère réseau puis cache lui-même.
-  if (url.pathname.endsWith("/edition/edition.json") || url.pathname.endsWith("/hebdo/hebdo.json")) return;
+  // Contenus publiés ({profil}/edition/, {profil}/hebdo/, fr/ia/) : edition.js gère réseau puis cache lui-même.
+  if (/\/(edition\/edition|hebdo\/hebdo|ia\/ia)\.json$/.test(url.pathname)) return;
 
   // Images (cartes de l'édition, images libres externes) : copie locale d'abord.
   if (req.destination === "image") {

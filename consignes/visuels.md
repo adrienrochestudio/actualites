@@ -1,0 +1,70 @@
+# Visuels : règles d'usage (jour, semaine, IA)
+
+Les types et leurs champs sont dans `FORMAT.md` (Blocs d'image, Visuels de données) ; le détail des specs est dans `outils/visuels/`, à consulter seulement pour le type qu'on écrit. Ce fichier dit quand et comment s'en servir.
+
+## Principe
+
+Un visuel prouve quelque chose que le texte ne montre pas : une série, une référence, une comparaison, un lieu qu'on ne situe pas, un visage qu'on ne connaît pas. Sinon, pas de visuel. Aucun quota de rubriques illustrées : une rubrique sans bon visuel part sans visuel, et le temps gagné va à la recherche de faits.
+
+## Quand ne pas en mettre
+
+- Le visuel n'a que des noms, sans quantité.
+- Toutes ses valeurs sont déjà dans les deux paragraphes voisins et il n'ajoute ni référence ni historique.
+- Moins de 3 valeurs comparables et aucune référence extérieure ; une courbe de moins de 5 points.
+- Le mécanisme est une suite linéaire : bloc `etapes` en texte, pas d'image.
+- Carte d'une capitale seule, d'un pays connu ou d'un quartier (pour un site précis : une photo, ou rien).
+- Logo d'une organisation connue, ou logo qui n'apprend rien (FMI, AWS, ESA).
+
+## Ne jamais redire le texte
+
+- Le visuel apporte au moins une donnée absente du texte : une référence (moyenne, France, seuil, objectif), une série dans le temps, d'autres pays ou entreprises.
+- Le texte ne recopie pas les valeurs du visuel : il les commente (« deux fois la moyenne européenne »).
+- `titre` : une phrase affirmative qui contient le chiffre ou la comparaison que le visuel prouve, 90 caractères au plus. Ce n'est ni le titre de la rubrique ni sa première phrase.
+- `legende` : ce qu'il faut regarder (l'écart, la rupture, le point isolé), pas une redite du titre. Les `sources` donnent la date de la donnée.
+- Valeurs exactes des sources, mêmes unités et même nature de mesure dans un visuel (pas de nominal à côté du réel).
+
+## Variété
+
+- Par édition (jour, semaine ou IA) : au moins 4 types différents parmi les visuels dessinés, 2 du même type au plus (cartes exceptées), 2 `schema` au plus.
+- Une même rubrique ne reprend pas le type de visuel de la veille quand un autre convient.
+
+## Type adapté à chaque rubrique
+
+Jour
+- Une : une image seulement si elle nomme une personne ou une organisation peu connue (portrait, logo).
+- Monde, France, Brésil, Politique du Brésil : `carte` des lieux peu connus, `courbe` ou `barres` avec référence pour un indicateur, `chronologie` quand l'intervalle entre les dates compte, portrait d'une personne importante peu médiatisée.
+- Le chiffre du jour : `echelle`, `points` ou `ecart` ; `barres` seulement avec une référence.
+- Comprendre : `cascade` pour un montant qui se décompose, `courbe` pour un prix ou un taux, `schema` seulement pour un circuit fermé chiffré (carry trade, boucle de crédit).
+- Finance : toujours une `courbe` (au moins 5 points, annotation sur l'événement du jour).
+- Cinéma : `courbe` (fréquentation, production), `cascade` (plan de financement d'un film), `empile` (parts de marché).
+- Environnement : `courbe`, `ecart` (prévu contre mesuré), `echelle`, `carte`.
+- Carte expliquée : une `choroplethe` pleine largeur, valeurs exactes tirées des données (CSV d'Our World in Data, voir plus bas), 4 pays annotés au plus, cadrage sur la région du propos, `lien` vers la carte interactive.
+- Architecture : une photo Wikimedia Commons du bâtiment, architecte et année dans la légende.
+
+Semaine
+- `couverture` : une photo du lieu ou de l'objet du dossier, ou un visuel de données qui montre le sujet. Jamais une image d'illustration générique.
+- Dans le corps : au moins deux visuels de données de types différents, plus une `carte` si des lieux peu connus sont cités.
+
+IA
+- Environnement : `echelle` (un campus en MW contre un réacteur ou une ville), `courbe` (consommation des data centers, prix de l'électricité), `ecart` (déclaré contre estimé, prévu contre mesuré), `barres` avec référence, `carte` des sites.
+- Prospective : `barres` avec référence (offres d'emploi, salaires, postes), `ecart` (avant et après un accord), `points` (« 1 sur 41 »), `cascade` (un devis).
+- Finance : `courbe` (dépenses d'investissement, prix par million de jetons), `empile` (parts de marché).
+- Fonctionnement : `etapes` en texte pour un déroulé ; `echelle` (mémoire, watts, jetons) ; `surfaces` pour un rapport de 10 ou plus ; `schema` seulement pour une boucle.
+- La voix de la semaine : portrait de la personne.
+
+## Cartes
+
+- Une `carte` par article, avec tous ses lieux dans `lieux` et au moins une ville de repère connue. Ville proche d'une frontière : préciser le pays (nom Natural Earth).
+- Pas de carte dans un `duo`.
+
+## Données d'Our World in Data
+
+- Our World in Data sert de source de données, pas d'image : récupérer les valeurs dans le CSV (`https://ourworldindata.org/grapher/<graphique>.csv`) par WebFetch ou `python3 outils/veille.py demander`, puis dessiner `choroplethe` ou `courbe`. Chercher le graphique sur `https://ourworldindata.org/search?q=<sujet>`. Crédit « Our World in Data, CC BY » et `lien` vers la version interactive.
+
+## Photos, portraits, logos
+
+- Licences libres uniquement (Wikimedia Commons), chargées par `"url"`. Jamais une image de presse, une affiche de film, la capture d'un produit commercial ni la photo d'une célébrité.
+- Portrait (`"largeur": 360`) : une personne importante pour le sujet et peu médiatisée (un ministre des Finances africain, un juge, une chercheuse). Jamais Trump, Bolsonaro, Lula, Macron ni une figure vue partout. Légende : nom, fonction, pourquoi elle compte aujourd'hui.
+- Logo (`"largeur": 240`) : seulement pour une organisation peu connue dont le nom revient dans tout l'article.
+- Photo pleine largeur (`"largeur": 1100`) : un lieu, un bâtiment, un objet technique (data center, puce, port, mine).
+- Recherche sur Commons avec WebFetch (pas curl) : `https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=NOM&srnamespace=6&srlimit=5&format=json`, puis `https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1100&format=json&titles=File:...` ; utiliser `thumburl` (`iiurlwidth=500` pour un portrait ou un logo), auteur et licence dans `credit`. Si Commons ne répond pas, passer : pas plus de deux tentatives par image.

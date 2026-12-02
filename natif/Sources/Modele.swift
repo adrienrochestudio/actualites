@@ -1,9 +1,10 @@
 import Foundation
 
-// Schémas de edition.json et hebdo.json (voir outils/publier.py). Les champs inconnus sont ignorés.
-// Publiés par profil : {profil}/edition/edition.json et {profil}/hebdo/hebdo.json ; "langue" ("fr" ou "pt") est facultatif.
+// Schémas de edition.json, hebdo.json et ia.json : contrat dans FORMAT.md. Les champs inconnus sont ignorés.
+// Publiés par profil : {profil}/edition/edition.json, {profil}/hebdo/hebdo.json, et fr/ia/ia.json (profil fr seulement).
 // Lecture tolérante : un bloc, une rubrique ou une question d'un format inattendu est ignoré,
 // au lieu de rendre toute l'édition illisible (l'app restait alors bloquée sur l'édition précédente).
+// Ce fichier n'utilise que Foundation : il est compilé aussi sous Linux pour le contrôle (Controle/main.swift).
 
 /// Élément ignoré : fait avancer la lecture d'un tableau après un élément illisible.
 private struct Ignore: Decodable {
@@ -53,6 +54,8 @@ struct Source: Codable, Hashable {
 }
 
 struct Une: Codable {
+    /// Titre de la une (veille IA seulement).
+    let titre: String?
     let texte: String
     /// Portrait, logo ou photo d'une personne ou d'une organisation citée (facultatif).
     let image: Element?
@@ -60,15 +63,29 @@ struct Une: Codable {
 
     init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
+        titre = c.souple(String.self, .titre)
         texte = try c.decode(String.self, forKey: .texte)
         image = c.souple(Element.self, .image)
         sources = c.tolerant([Source].self, .sources)
     }
 }
 
+/// Étape d'un ancien schéma en boîtes et flèches (articles gardés avant le dessin des schémas en PNG).
 struct Etape: Codable, Hashable {
     let boite: String?
     let fleche: String?
+}
+
+/// Pas d'un bloc "etapes" : titre court et détail.
+struct Pas: Codable, Hashable {
+    let titre: String
+    let detail: String?
+
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        titre = try c.decode(String.self, forKey: .titre)
+        detail = c.souple(String.self, .detail)
+    }
 }
 
 /// Image, carte ou élément de duo.
@@ -99,47 +116,103 @@ struct Element: Codable, Hashable {
 }
 
 struct Bloc: Codable, Hashable {
+    /// Visuels de données dessinés en PNG à la publication : titre, image (src, src_large), légende et sources.
+    static let visuels: Set<String> = [
+        "courbe", "barres", "ecart", "cascade", "points", "echelle", "surfaces", "empile",
+        "chronologie", "carte", "choroplethe", "schema",
+    ]
+
+    /// Types que VueBloc affiche (FORMAT.md). Un autre type n'est pas affiché par l'app :
+    /// le contrôle (Controle/main.swift) et outils/verifier_app.py échouent s'il apparaît.
+    static let typesAffiches: Set<String> = [
+        "p", "sous_titre", "liste", "etapes", "suite", "image", "duo",
+        "courbe", "barres", "ecart", "cascade", "points", "echelle", "surfaces", "empile",
+        "chronologie", "carte", "choroplethe", "schema",
+    ]
+
     let type: String
     let texte: String?
+    /// Titre d'un visuel, d'un bloc etapes ou d'une suite.
+    let titre: String?
     let items: [String]?
     let elements: [Element]?
+    /// Ancien schéma en boîtes et flèches.
     let etapes: [Etape]?
+    /// Bloc "etapes".
+    let pas: [Pas]?
+    /// Bloc "suite" : blocs repliés derrière « Lire la suite ».
+    let blocs: [Bloc]?
+    let minutes: Int?
     let legende: String?
     let url: String?
     let src: String?
+    /// PNG grand écran d'un visuel (affiché à 680 pt de large au plus).
+    let src_large: String?
+    /// Hauteur / largeur du PNG src_large ; ratio_tel : du PNG src.
+    let ratio: Double?
+    let ratio_tel: Double?
     let largeur: Double?
     let lien: String?
     let credit: Source?
+    let sources: [Source]?
     let ville: String?
     let nature: String?
+
+    var estVisuel: Bool { Bloc.visuels.contains(type) }
 
     var commeElement: Element {
         Element(type: type, url: url, src: src, largeur: largeur, legende: legende, lien: lien, credit: credit, ville: ville, nature: nature)
     }
 
+    /// Image d'un visuel sur grand écran : src_large, sinon src.
+    var cheminVisuel: String? { src_large ?? src }
+
+    /// Images à télécharger pour ce bloc, blocs repliés compris. Visuel : la seule image affichée sur Mac.
+    var images: [String] {
+        switch type {
+        case "duo": return (elements ?? []).compactMap(\.chemin)
+        case "suite": return (blocs ?? []).flatMap(\.images)
+        case "image": return commeElement.chemin.map { [$0] } ?? []
+        default: return estVisuel ? (cheminVisuel.map { [$0] } ?? []) : []
+        }
+    }
+
+    /// Ce bloc puis tous ceux qu'il contient (suite), dans l'ordre de lecture.
+    var tousLesBlocs: [Bloc] { [self] + (blocs ?? []).flatMap(\.tousLesBlocs) }
+
     init(from decoder: Decoder) throws {
         let c = try decoder.container(keyedBy: CodingKeys.self)
         type = try c.decode(String.self, forKey: .type)
         texte = c.souple(String.self, .texte)
+        titre = c.souple(String.self, .titre)
         items = c.textes(.items)
         elements = c.tolerant([Element].self, .elements)
         etapes = c.tolerant([Etape].self, .etapes)
+        pas = c.tolerant([Pas].self, .pas)
+        blocs = c.tolerant([Bloc].self, .blocs)
+        minutes = c.souple(Int.self, .minutes)
         legende = c.souple(String.self, .legende)
         url = c.souple(String.self, .url)
         src = c.souple(String.self, .src)
+        src_large = c.souple(String.self, .src_large)
+        ratio = c.souple(Double.self, .ratio)
+        ratio_tel = c.souple(Double.self, .ratio_tel)
         largeur = c.souple(Double.self, .largeur)
         lien = c.souple(String.self, .lien)
         credit = c.souple(Source.self, .credit)
+        sources = c.tolerant([Source].self, .sources)
         ville = c.souple(String.self, .ville)
         nature = c.souple(String.self, .nature)
     }
 }
 
-/// Rubrique du jour ou dossier de la semaine (chapo et couverture : dossiers seulement).
+/// Rubrique du jour, dossier de la semaine ou rubrique de la veille IA.
+/// chapo : dossiers et IA ; couverture : dossiers ; minutes : IA ; a_retenir : anciennes éditions seulement.
 struct Article: Codable, Hashable, Identifiable {
     let etiquette: String
     let titre: String
     let chapo: String?
+    let minutes: Int?
     let couverture: Element?
     let blocs: [Bloc]
     let a_retenir: String?
@@ -152,6 +225,7 @@ struct Article: Codable, Hashable, Identifiable {
         etiquette = try c.decode(String.self, forKey: .etiquette)
         titre = try c.decode(String.self, forKey: .titre)
         chapo = c.souple(String.self, .chapo)
+        minutes = c.souple(Int.self, .minutes)
         couverture = c.souple(Element.self, .couverture)
         blocs = c.tolerant([Bloc].self, .blocs) ?? []
         a_retenir = c.souple(String.self, .a_retenir)
@@ -166,15 +240,7 @@ struct Article: Codable, Hashable, Identifiable {
     }
 
     var images: [String] {
-        var liste = couverture?.chemin.map { [$0] } ?? []
-        for b in blocs {
-            if b.type == "duo" {
-                liste += (b.elements ?? []).compactMap(\.chemin)
-            } else if ["image", "carte", "schema", "barres"].contains(b.type), let c = b.commeElement.chemin {
-                liste.append(c)
-            }
-        }
-        return liste
+        (couverture?.chemin.map { [$0] } ?? []) + blocs.flatMap(\.images)
     }
 }
 
@@ -200,11 +266,14 @@ struct Question: Codable, Hashable {
     let explication: String?
 }
 
+/// Édition du jour (edition.json) ou veille IA de la semaine (ia.json : même schéma, avec semaine_texte).
 struct Edition: Codable {
     let date: String
     let publie: String?
     let langue: String?
     let date_texte: String
+    /// Veille IA : "Semaine du 28 novembre au 4 décembre 2026".
+    let semaine_texte: String?
     let une: Une?
     let rubriques: [Article]
     let breves: [Breve]?
@@ -216,6 +285,7 @@ struct Edition: Codable {
         publie = c.souple(String.self, .publie)
         langue = c.souple(String.self, .langue)
         date_texte = try c.decode(String.self, forKey: .date_texte)
+        semaine_texte = c.souple(String.self, .semaine_texte)
         une = c.souple(Une.self, .une)
         rubriques = c.tolerant([Article].self, .rubriques) ?? []
         breves = c.tolerant([Breve].self, .breves)
@@ -242,7 +312,7 @@ struct Semaine: Codable {
     }
 }
 
-/// Ce que l'app sait télécharger et garder : l'édition du jour ou celle de la semaine.
+/// Ce que l'app sait télécharger et garder : l'édition du jour, celle de la semaine, la veille IA.
 protocol Publication: Codable {
     var date: String { get }
     var publie: String? { get }
@@ -256,6 +326,10 @@ extension Publication {
 
 extension Edition: Publication {
     var images: [String] { Array(Set(rubriques.flatMap(\.images) + (une?.image?.chemin.map { [$0] } ?? []))) }
+}
+
+extension Semaine: Publication {
+    var images: [String] { Array(Set(sujets.flatMap(\.images))) }
 }
 
 /// Édition d'où vient un article : date ISO et date en toutes lettres.
@@ -287,7 +361,17 @@ func sansJourSemaine(_ dateTexte: String) -> String {
     return String(dateTexte[i...])
 }
 
-/// Quiz d'une date, gardé 30 jours dans UserDefaults sous "quiz.{profil}.{date}" (dictionnaire).
+/// Contenu dont l'app garde l'état de lecture (rubriques lues, quiz) : édition du jour ou veille IA.
+/// Clés UserDefaults distinctes : "lus.{profil}.{date}" et "quiz.{profil}.{date}" pour le jour (clés d'origine,
+/// reprises telles quelles), "lus-ia.{profil}.{date}" et "quiz-ia.{profil}.{date}" pour l'IA.
+enum ContenuSuivi: String, CaseIterable {
+    case jour, ia
+
+    var prefixeLus: String { self == .jour ? "lus." : "lus-ia." }
+    var prefixeQuiz: String { self == .jour ? "quiz." : "quiz-ia." }
+}
+
+/// Quiz d'une date, gardé 30 jours dans UserDefaults (clés : voir ContenuSuivi).
 /// `reponses` : index du choix fait par question, -1 si pas répondu ; `justes` et `total` calculés avec les bonnes réponses.
 struct ScoreQuiz: Hashable, Identifiable {
     let date: String
@@ -317,8 +401,4 @@ struct ScoreQuiz: Hashable, Identifiable {
     var dictionnaire: [String: Any] {
         ["reponses": reponses, "date_texte": date_texte, "justes": justes, "total": total]
     }
-}
-
-extension Semaine: Publication {
-    var images: [String] { Array(Set(sujets.flatMap(\.images))) }
 }

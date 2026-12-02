@@ -1,0 +1,3 @@
+# Dépendances des outils de publication (outils/publier.py, outils/visuels/)
+matplotlib>=3.8
+pillow>=10

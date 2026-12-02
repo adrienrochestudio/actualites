@@ -9,11 +9,13 @@ const TEXTES = {
     htmlLang: "fr",
     quotidien: "Quotidien",
     hebdomadaire: "Hebdomadaire",
-    menu: "Menu",
+    ia: "IA",
+    editions: "Éditions",
     fermer: "Fermer",
     langue: "Langue",
     rubriques: "Rubriques",
     actu: "Actu",
+    alaUne: "À la une",
     enBref: "En bref",
     aRetenir: "À retenir",
     source: "Source : ",
@@ -23,6 +25,8 @@ const TEXTES = {
     dossiersSemaine: "Dossiers de la semaine",
     lireDossier: "Lire le dossier",
     replier: "Replier",
+    lireSuite: "Lire la suite",
+    minutes: (n) => `${n} min de lecture`,
     chargement: "Chargement de l'édition.",
     nouvelleVersion: "Nouvelle version de l'app.",
     recharger: "Recharger",
@@ -32,11 +36,12 @@ const TEXTES = {
     aJour: "Édition à jour",
     videJour: "Pas encore d'édition du jour sur cet appareil.",
     videSemaine: "Pas encore d'édition de la semaine sur cet appareil.",
+    videIa: "Pas encore d'édition IA sur cet appareil.",
     rien: "Aucune édition enregistrée sur cet appareil. Ouvrir l'app une fois avec une connexion.",
     titreSemaine: "Actualités, la semaine",
+    titreIa: "Actualités, l'IA",
     garder: "Garder",
-    garde: "Gardé",
-    retirer: "Retirer",
+    retirerGarde: "Retirer des gardés",
     gardes: "Gardés",
     articlesGardes: "Articles gardés",
     aucunGarde: "Aucun article gardé.",
@@ -44,6 +49,7 @@ const TEXTES = {
     exact: "Exact.",
     non: "Non.",
     sur: (n, total) => `${n} sur ${total}`,
+    scoreDu: (date, score) => `${date} : ${score}`,
     historiqueQuiz: "Scores des 30 derniers jours",
     aucunScore: "Aucun quiz terminé ces 30 derniers jours.",
   },
@@ -52,11 +58,13 @@ const TEXTES = {
     htmlLang: "pt-BR",
     quotidien: "Diário",
     hebdomadaire: "Semanal",
-    menu: "Menu",
+    ia: "IA",
+    editions: "Edições",
     fermer: "Fechar",
     langue: "Idioma",
     rubriques: "Seções",
     actu: "Destaque",
+    alaUne: "Destaque",
     enBref: "Em resumo",
     aRetenir: "Para guardar",
     source: "Fonte: ",
@@ -66,6 +74,8 @@ const TEXTES = {
     dossiersSemaine: "Dossiês da semana",
     lireDossier: "Ler o dossiê",
     replier: "Recolher",
+    lireSuite: "Continuar lendo",
+    minutes: (n) => `${n} min de leitura`,
     chargement: "Carregando a edição.",
     nouvelleVersion: "Nova versão do app.",
     recharger: "Recarregar",
@@ -75,11 +85,12 @@ const TEXTES = {
     aJour: "Edição atualizada",
     videJour: "Ainda não há edição do dia neste aparelho.",
     videSemaine: "Ainda não há edição da semana neste aparelho.",
+    videIa: "Ainda não há edição de IA neste aparelho.",
     rien: "Nenhuma edição salva neste aparelho. Abra o app uma vez com conexão.",
     titreSemaine: "Actualités, a semana",
+    titreIa: "Actualités, a IA",
     garder: "Guardar",
-    garde: "Guardado",
-    retirer: "Remover",
+    retirerGarde: "Remover dos guardados",
     gardes: "Guardados",
     articlesGardes: "Artigos guardados",
     aucunGarde: "Nenhum artigo guardado.",
@@ -87,6 +98,7 @@ const TEXTES = {
     exact: "Certo.",
     non: "Não.",
     sur: (n, total) => `${n} de ${total}`,
+    scoreDu: (date, score) => `${date}: ${score}`,
     historiqueQuiz: "Pontuação dos últimos 30 dias",
     aucunScore: "Nenhum quiz terminado nos últimos 30 dias.",
   },
@@ -101,7 +113,7 @@ try {
 
 // Lien d'installation par profil : ?langue=pt ouvre l'app en portugais au premier lancement.
 // Le manifeste du profil fait démarrer l'app installée sur la même langue (stockage séparé de Safari sur iPhone).
-// Ensuite, la langue choisie dans le menu prime.
+// Ensuite, la langue choisie dans l'app prime.
 const demande = new URLSearchParams(location.search).get("langue");
 if (PROFILS.includes(demande) && !PROFILS.includes(retenu)) {
   profil = demande;
@@ -133,4 +145,9 @@ export function t(cle) {
 
 export function nomLangue(p) {
   return TEXTES[p].langueNom;
+}
+
+// Code court affiché sur le bouton de langue ("FR", "PT").
+export function codeLangue(p) {
+  return p.toUpperCase();
 }

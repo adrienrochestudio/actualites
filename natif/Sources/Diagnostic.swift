@@ -1,8 +1,9 @@
 import Foundation
 import AppKit
 
-/// Mesure du changement de langue, lancée seulement avec l'argument --diagnostic (compilation de contrôle sur GitHub).
-/// Écrit sur la sortie standard : délai avant affichage de l'édition, plus long blocage du fil principal, puis quitte.
+/// Mesures lancées seulement avec l'argument --diagnostic (compilation de contrôle sur GitHub).
+/// Écrit sur la sortie standard : veille IA lue, délai avant affichage de l'édition au changement de langue,
+/// plus long blocage du fil principal, puis quitte.
 @MainActor
 enum Diagnostic {
     static var actif: Bool { CommandLine.arguments.contains("--diagnostic") }
@@ -27,6 +28,7 @@ enum Diagnostic {
         Task {
             try? await Task.sleep(nanoseconds: 15_000_000_000)
             journal("départ", depot)
+            mesurerIA(depot)
             // Vrai clic de souris sur chaque bouton de langue, envoyé par la file d'événements de l'app.
             for p in [Profil.pt, .fr] {
                 cliquer(p, depot)
@@ -70,6 +72,19 @@ enum Diagnostic {
                 NSApp.postEvent(e, atStart: false)
             }
         }
+    }
+
+    /// Veille IA enregistrée : nombre de rubriques et de blocs, types que l'app n'affiche pas.
+    private static func mesurerIA(_ depot: Depot) {
+        guard let ia = depot.ia else {
+            print("MESURE IA : aucune veille IA (pas encore publiée ou profil sans IA)")
+            fflush(stdout)
+            return
+        }
+        let blocs = ia.rubriques.flatMap(\.blocs).flatMap(\.tousLesBlocs)
+        let inconnus = Set(blocs.map(\.type)).subtracting(Bloc.typesAffiches)
+        print("MESURE IA : \(ia.date), \(ia.rubriques.count) rubriques, \(blocs.count) blocs, \(ia.quiz?.count ?? 0) questions, types non affichés : \(inconnus.isEmpty ? "aucun" : inconnus.sorted().joined(separator: ", "))")
+        fflush(stdout)
     }
 
     private static func journal(_ etape: String, _ depot: Depot) {

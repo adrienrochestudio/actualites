@@ -1,0 +1,866 @@
+{
+ "langue": "pt",
+ "date_texte": "Quarta-feira, 2 de dezembro de 2026",
+ "une": {
+  "texte": "O Japão deixa o iene cair: a moeda passou na terça-feira de 156 ienes por dólar.",
+  "sources": [
+   {
+    "titre": "Reuters",
+    "url": "https://www.reuters.com/markets/"
+   }
+  ]
+ },
+ "rubriques": [
+  {
+   "etiquette": "Mundo",
+   "titre": "A Europa assina com a Indonésia, que mantém o níquel bruto",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "A União Europeia e a Indonésia assinaram em 21 de novembro um acordo de livre comércio."
+    },
+    {
+     "type": "carte",
+     "titre": "As duas fundições ficam a 700 km uma da outra, em duas ilhas",
+     "lieux": [
+      {
+       "nom": "Morowali",
+       "lat": -2.82,
+       "lon": 122.15,
+       "accent": true
+      },
+      {
+       "nom": "Weda Bay",
+       "lat": 0.45,
+       "lon": 127.95
+      }
+     ],
+     "sources": [
+      {
+       "titre": "Natural Earth",
+       "url": "https://www.naturalearthdata.com/"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "As fundições funcionam a carvão."
+    },
+    {
+     "type": "p",
+     "texte": "Os autores detalham o método num anexo publicado no mesmo dia, com o conjunto de dados completo. Os institutos de estatística publicam a mesma série com algumas semanas de atraso. Vários economistas ouvidos consideram a estimativa prudente, por falta de medições diretas em campo. O ministério anunciou uma resposta por escrito até o fim do mês, sem dar detalhes."
+    },
+    {
+     "type": "p",
+     "texte": "As empresas do setor contestam parte do cálculo, sem publicar dados próprios. A comparação com os países vizinhos ajuda a entender a diferença, mas as definições nem sempre coincidem. Os governos locais aguardam a regulamentação para saber quem paga o quê. O texto prevê uma revisão, que permitirá corrigir o mecanismo se ele não atingir a meta."
+    },
+    {
+     "type": "p",
+     "texte": "Os sindicatos pedem um acompanhamento público, trimestre a trimestre, dos efeitos sobre o emprego. A próxima divulgação da série permitirá verificar se a tendência se confirma. Os autores detalham o método num anexo publicado no mesmo dia, com o conjunto de dados completo. Os institutos de estatística publicam a mesma série com algumas semanas de atraso."
+    },
+    {
+     "type": "p",
+     "texte": "Vários economistas ouvidos consideram a estimativa prudente, por falta de medições diretas em campo. O ministério anunciou uma resposta por escrito até o fim do mês, sem dar detalhes. As empresas do setor contestam parte do cálculo, sem publicar dados próprios. A comparação com os países vizinhos ajuda a entender a diferença, mas as definições nem sempre coincidem."
+    },
+    {
+     "type": "p",
+     "texte": "Os governos locais aguardam a regulamentação para saber quem paga o quê. O texto prevê uma revisão, que permitirá corrigir o mecanismo se ele não atingir a meta. Os sindicatos pedem um acompanhamento público, trimestre a trimestre, dos efeitos sobre o emprego. A próxima divulgação da série permitirá verificar se a tendência se confirma."
+    },
+    {
+     "type": "p",
+     "texte": "Os autores detalham o método num anexo publicado no mesmo dia, com o conjunto de dados completo. Os institutos de estatística publicam a mesma série com algumas semanas de atraso. Vários economistas ouvidos consideram a estimativa prudente, por falta de medições diretas em campo. O ministério anunciou uma resposta por escrito até o fim do mês, sem dar detalhes."
+    },
+    {
+     "type": "p",
+     "texte": "As empresas do setor contestam parte do cálculo, sem publicar dados próprios. A comparação com os países vizinhos ajuda a entender a diferença, mas as definições nem sempre coincidem. Os governos locais aguardam a regulamentação para saber quem paga o quê. O texto prevê uma revisão, que permitirá corrigir o mecanismo se ele não atingir a meta."
+    },
+    {
+     "type": "p",
+     "texte": "Os sindicatos pedem um acompanhamento público, trimestre a trimestre, dos efeitos sobre o emprego. A próxima divulgação da série permitirá verificar se a tendência se confirma. Os autores detalham o método num anexo publicado no mesmo dia, com o conjunto de dados completo. Os institutos de estatística publicam a mesma série com algumas semanas de atraso."
+    },
+    {
+     "type": "p",
+     "texte": "Vários economistas ouvidos consideram a estimativa prudente, por falta de medições diretas em campo. O ministério anunciou uma resposta por escrito até o fim do mês, sem dar detalhes. As empresas do setor contestam parte do cálculo, sem publicar dados próprios. A comparação com os países vizinhos ajuda a entender a diferença, mas as definições nem sempre coincidem."
+    },
+    {
+     "type": "chronologie",
+     "titre": "6 anos entre a proibição de exportar e o acordo com a União Europeia",
+     "evenements": [
+      {
+       "date": "2014-01",
+       "texte": "Primeira proibição de exportar"
+      },
+      {
+       "date": "2015-05",
+       "texte": "Primeira fundição em Morowali"
+      },
+      {
+       "date": "2020-01",
+       "texte": "Proibição definitiva"
+      },
+      {
+       "date": "2026-11-21",
+       "texte": "Acordo com a Europa",
+       "accent": true
+      },
+      {
+       "date": "2027-07",
+       "texte": "Entrada em vigor prevista"
+      }
+     ],
+     "periodes": [
+      {
+       "de": "2016-07",
+       "a": "2026-11",
+       "texte": "Dez anos de negociação"
+      }
+     ],
+     "sources": [
+      {
+       "titre": "Reuters",
+       "url": "https://www.reuters.com/markets/"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "A ratificação é esperada na primavera europeia."
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Reuters",
+     "url": "https://www.reuters.com/markets/"
+    },
+    {
+     "titre": "Comissão Europeia",
+     "url": "https://policy.trade.ec.europa.eu/"
+    }
+   ]
+  },
+  {
+   "etiquette": "Brasil",
+   "titre": "Em Cubatão, a estrada da Serra do Mar adota o pedágio sem cancela",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Entre São Paulo e o litoral, a concessionária troca as cabines por pórticos."
+    },
+    {
+     "type": "carte",
+     "titre": "Cubatão fica a 15 km de Santos, ao pé de um planalto de 700 m",
+     "lieux": [
+      {
+       "nom": "Cubatão",
+       "lat": -23.89,
+       "lon": -46.42,
+       "accent": true
+      }
+     ],
+     "sources": [
+      {
+       "titre": "Natural Earth",
+       "url": "https://www.naturalearthdata.com/"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Os governos locais aguardam a regulamentação para saber quem paga o quê. O texto prevê uma revisão, que permitirá corrigir o mecanismo se ele não atingir a meta. Os sindicatos pedem um acompanhamento público, trimestre a trimestre, dos efeitos sobre o emprego. A próxima divulgação da série permitirá verificar se a tendência se confirma."
+    },
+    {
+     "type": "p",
+     "texte": "Os autores detalham o método num anexo publicado no mesmo dia, com o conjunto de dados completo. Os institutos de estatística publicam a mesma série com algumas semanas de atraso. Vários economistas ouvidos consideram a estimativa prudente, por falta de medições diretas em campo. O ministério anunciou uma resposta por escrito até o fim do mês, sem dar detalhes."
+    },
+    {
+     "type": "p",
+     "texte": "As empresas do setor contestam parte do cálculo, sem publicar dados próprios. A comparação com os países vizinhos ajuda a entender a diferença, mas as definições nem sempre coincidem. Os governos locais aguardam a regulamentação para saber quem paga o quê. O texto prevê uma revisão, que permitirá corrigir o mecanismo se ele não atingir a meta."
+    },
+    {
+     "type": "p",
+     "texte": "Os sindicatos pedem um acompanhamento público, trimestre a trimestre, dos efeitos sobre o emprego. A próxima divulgação da série permitirá verificar se a tendência se confirma. Os autores detalham o método num anexo publicado no mesmo dia, com o conjunto de dados completo. Os institutos de estatística publicam a mesma série com algumas semanas de atraso."
+    },
+    {
+     "type": "p",
+     "texte": "Vários economistas ouvidos consideram a estimativa prudente, por falta de medições diretas em campo. O ministério anunciou uma resposta por escrito até o fim do mês, sem dar detalhes. As empresas do setor contestam parte do cálculo, sem publicar dados próprios. A comparação com os países vizinhos ajuda a entender a diferença, mas as definições nem sempre coincidem."
+    },
+    {
+     "type": "p",
+     "texte": "Os governos locais aguardam a regulamentação para saber quem paga o quê. O texto prevê uma revisão, que permitirá corrigir o mecanismo se ele não atingir a meta. Os sindicatos pedem um acompanhamento público, trimestre a trimestre, dos efeitos sobre o emprego. A próxima divulgação da série permitirá verificar se a tendência se confirma."
+    }
+   ],
+   "sources": [
+    {
+     "titre": "IBGE",
+     "url": "https://www.ibge.gov.br/estatisticas.html"
+    },
+    {
+     "titre": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/"
+    }
+   ]
+  },
+  {
+   "etiquette": "França",
+   "titre": "Preço do leite: a parte do produtor não muda",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "As negociações comerciais anuais começam com data antecipada para pequenos fornecedores."
+    },
+    {
+     "type": "cascade",
+     "titre": "De um litro de leite a 1,15 €, o produtor recebe menos de 50 centavos",
+     "unite": "€",
+     "depart": {
+      "nom": "Preço pago na prateleira",
+      "valeur": 1.15
+     },
+     "etapes": [
+      {
+       "nom": "Margem do varejista",
+       "valeur": -0.21
+      },
+      {
+       "nom": "Transformação e embalagem",
+       "valeur": -0.33
+      },
+      {
+       "nom": "Transporte e logística",
+       "valeur": -0.13
+      }
+     ],
+     "arrivee": {
+      "nom": "Parte do produtor",
+      "accent": true
+     },
+     "exemple": true,
+     "sources": [
+      {
+       "titre": "Insee",
+       "url": "https://www.insee.fr/fr/statistiques"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "A margem da indústria é a mais difícil de medir."
+    },
+    {
+     "type": "p",
+     "texte": "Os autores detalham o método num anexo publicado no mesmo dia, com o conjunto de dados completo. Os institutos de estatística publicam a mesma série com algumas semanas de atraso. Vários economistas ouvidos consideram a estimativa prudente, por falta de medições diretas em campo. O ministério anunciou uma resposta por escrito até o fim do mês, sem dar detalhes."
+    },
+    {
+     "type": "p",
+     "texte": "As empresas do setor contestam parte do cálculo, sem publicar dados próprios. A comparação com os países vizinhos ajuda a entender a diferença, mas as definições nem sempre coincidem. Os governos locais aguardam a regulamentação para saber quem paga o quê. O texto prevê uma revisão, que permitirá corrigir o mecanismo se ele não atingir a meta."
+    },
+    {
+     "type": "p",
+     "texte": "Os sindicatos pedem um acompanhamento público, trimestre a trimestre, dos efeitos sobre o emprego. A próxima divulgação da série permitirá verificar se a tendência se confirma. Os autores detalham o método num anexo publicado no mesmo dia, com o conjunto de dados completo. Os institutos de estatística publicam a mesma série com algumas semanas de atraso."
+    },
+    {
+     "type": "p",
+     "texte": "Vários economistas ouvidos consideram a estimativa prudente, por falta de medições diretas em campo. O ministério anunciou uma resposta por escrito até o fim do mês, sem dar detalhes. As empresas do setor contestam parte do cálculo, sem publicar dados próprios. A comparação com os países vizinhos ajuda a entender a diferença, mas as definições nem sempre coincidem."
+    },
+    {
+     "type": "p",
+     "texte": "Os governos locais aguardam a regulamentação para saber quem paga o quê. O texto prevê uma revisão, que permitirá corrigir o mecanismo se ele não atingir a meta. Os sindicatos pedem um acompanhamento público, trimestre a trimestre, dos efeitos sobre o emprego. A próxima divulgação da série permitirá verificar se a tendência se confirma."
+    },
+    {
+     "type": "p",
+     "texte": "Os autores detalham o método num anexo publicado no mesmo dia, com o conjunto de dados completo. Os institutos de estatística publicam a mesma série com algumas semanas de atraso. Vários economistas ouvidos consideram a estimativa prudente, por falta de medições diretas em campo. O ministério anunciou uma resposta por escrito até o fim do mês, sem dar detalhes."
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Insee",
+     "url": "https://www.insee.fr/fr/statistiques"
+    },
+    {
+     "titre": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/"
+    }
+   ]
+  },
+  {
+   "etiquette": "Política brasileira",
+   "titre": "O desemprego cai mais rápido no Nordeste",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "O IBGE divulgou a pesquisa trimestral por região."
+    },
+    {
+     "type": "barres",
+     "titre": "O Nordeste perde 2,4 pontos de desemprego em um ano, o dobro da média",
+     "unite": "pontos",
+     "items": [
+      {
+       "nom": "Nordeste",
+       "valeur": -2.4,
+       "accent": true
+      },
+      {
+       "nom": "Norte",
+       "valeur": -1.6
+      },
+      {
+       "nom": "Sudeste",
+       "valeur": -1.1
+      },
+      {
+       "nom": "Sul",
+       "valeur": -0.7
+      },
+      {
+       "nom": "Centro-Oeste",
+       "valeur": -0.9
+      }
+     ],
+     "reference": {
+      "nom": "Média nacional",
+      "valeur": -1.2
+     },
+     "sources": [
+      {
+       "titre": "IBGE",
+       "url": "https://www.ibge.gov.br/estatisticas.html"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "O aumento do salário mínimo explica parte da diferença."
+    },
+    {
+     "type": "p",
+     "texte": "As empresas do setor contestam parte do cálculo, sem publicar dados próprios. A comparação com os países vizinhos ajuda a entender a diferença, mas as definições nem sempre coincidem. Os governos locais aguardam a regulamentação para saber quem paga o quê. O texto prevê uma revisão, que permitirá corrigir o mecanismo se ele não atingir a meta."
+    },
+    {
+     "type": "p",
+     "texte": "Os sindicatos pedem um acompanhamento público, trimestre a trimestre, dos efeitos sobre o emprego. A próxima divulgação da série permitirá verificar se a tendência se confirma. Os autores detalham o método num anexo publicado no mesmo dia, com o conjunto de dados completo. Os institutos de estatística publicam a mesma série com algumas semanas de atraso."
+    },
+    {
+     "type": "p",
+     "texte": "Vários economistas ouvidos consideram a estimativa prudente, por falta de medições diretas em campo. O ministério anunciou uma resposta por escrito até o fim do mês, sem dar detalhes. As empresas do setor contestam parte do cálculo, sem publicar dados próprios. A comparação com os países vizinhos ajuda a entender a diferença, mas as definições nem sempre coincidem."
+    },
+    {
+     "type": "p",
+     "texte": "Os governos locais aguardam a regulamentação para saber quem paga o quê. O texto prevê uma revisão, que permitirá corrigir o mecanismo se ele não atingir a meta. Os sindicatos pedem um acompanhamento público, trimestre a trimestre, dos efeitos sobre o emprego. A próxima divulgação da série permitirá verificar se a tendência se confirma."
+    },
+    {
+     "type": "p",
+     "texte": "Os autores detalham o método num anexo publicado no mesmo dia, com o conjunto de dados completo. Os institutos de estatística publicam a mesma série com algumas semanas de atraso. Vários economistas ouvidos consideram a estimativa prudente, por falta de medições diretas em campo. O ministério anunciou uma resposta por escrito até o fim do mês, sem dar detalhes."
+    },
+    {
+     "type": "p",
+     "texte": "As empresas do setor contestam parte do cálculo, sem publicar dados próprios. A comparação com os países vizinhos ajuda a entender a diferença, mas as definições nem sempre coincidem. Os governos locais aguardam a regulamentação para saber quem paga o quê. O texto prevê uma revisão, que permitirá corrigir o mecanismo se ele não atingir a meta."
+    }
+   ],
+   "sources": [
+    {
+     "titre": "IBGE",
+     "url": "https://www.ibge.gov.br/estatisticas.html"
+    },
+    {
+     "titre": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/"
+    }
+   ]
+  },
+  {
+   "etiquette": "O número do dia",
+   "titre": "6 000 MW",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "É a potência pedida por um campus de computação previsto no Arizona."
+    },
+    {
+     "type": "echelle",
+     "titre": "O campus de Cochise exigiria tanto quanto 6 reatores nucleares",
+     "unite": "MW",
+     "items": [
+      {
+       "nom": "Maior data center de Amsterdã",
+       "valeur": 78
+      },
+      {
+       "nom": "Um reator nuclear",
+       "valeur": 1000,
+       "repere": true
+      },
+      {
+       "nom": "Consumo médio de Paris",
+       "valeur": 2400,
+       "repere": true
+      },
+      {
+       "nom": "Campus previsto em Cochise",
+       "valeur": 6000,
+       "accent": true
+      }
+     ],
+     "sources": [
+      {
+       "titre": "AIE",
+       "url": "https://www.iea.org/reports/energy-and-ai"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Os sindicatos pedem um acompanhamento público, trimestre a trimestre, dos efeitos sobre o emprego. A próxima divulgação da série permitirá verificar se a tendência se confirma. Os autores detalham o método num anexo publicado no mesmo dia, com o conjunto de dados completo. Os institutos de estatística publicam a mesma série com algumas semanas de atraso."
+    },
+    {
+     "type": "p",
+     "texte": "Vários economistas ouvidos consideram a estimativa prudente, por falta de medições diretas em campo. O ministério anunciou uma resposta por escrito até o fim do mês, sem dar detalhes. As empresas do setor contestam parte do cálculo, sem publicar dados próprios. A comparação com os países vizinhos ajuda a entender a diferença, mas as definições nem sempre coincidem."
+    },
+    {
+     "type": "p",
+     "texte": "Os governos locais aguardam a regulamentação para saber quem paga o quê. O texto prevê uma revisão, que permitirá corrigir o mecanismo se ele não atingir a meta. Os sindicatos pedem um acompanhamento público, trimestre a trimestre, dos efeitos sobre o emprego. A próxima divulgação da série permitirá verificar se a tendência se confirma."
+    },
+    {
+     "type": "p",
+     "texte": "Os autores detalham o método num anexo publicado no mesmo dia, com o conjunto de dados completo. Os institutos de estatística publicam a mesma série com algumas semanas de atraso. Vários economistas ouvidos consideram a estimativa prudente, por falta de medições diretas em campo. O ministério anunciou uma resposta por escrito até o fim do mês, sem dar detalhes."
+    }
+   ],
+   "sources": [
+    {
+     "titre": "AIE",
+     "url": "https://www.iea.org/reports/energy-and-ai"
+    },
+    {
+     "titre": "Arizona Corporation Commission",
+     "url": "https://azcc.gov/"
+    }
+   ]
+  },
+  {
+   "etiquette": "Arquitetura",
+   "titre": "Uma biblioteca de taipa no sertão",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "O edifício usa terra do próprio terreno e ventilação cruzada."
+    },
+    {
+     "type": "image",
+     "nature": "photo",
+     "fichier": "img/batiment.jpg",
+     "largeur": 1100,
+     "legende": "A biblioteca vista do pátio, em novembro.",
+     "credit": {
+      "titre": "Foto de teste",
+      "url": "https://commons.wikimedia.org/"
+     }
+    },
+    {
+     "type": "p",
+     "texte": "As empresas do setor contestam parte do cálculo, sem publicar dados próprios. A comparação com os países vizinhos ajuda a entender a diferença, mas as definições nem sempre coincidem. Os governos locais aguardam a regulamentação para saber quem paga o quê. O texto prevê uma revisão, que permitirá corrigir o mecanismo se ele não atingir a meta."
+    },
+    {
+     "type": "p",
+     "texte": "Os sindicatos pedem um acompanhamento público, trimestre a trimestre, dos efeitos sobre o emprego. A próxima divulgação da série permitirá verificar se a tendência se confirma. Os autores detalham o método num anexo publicado no mesmo dia, com o conjunto de dados completo. Os institutos de estatística publicam a mesma série com algumas semanas de atraso."
+    },
+    {
+     "type": "p",
+     "texte": "Vários economistas ouvidos consideram a estimativa prudente, por falta de medições diretas em campo. O ministério anunciou uma resposta por escrito até o fim do mês, sem dar detalhes. As empresas do setor contestam parte do cálculo, sem publicar dados próprios. A comparação com os países vizinhos ajuda a entender a diferença, mas as definições nem sempre coincidem."
+    },
+    {
+     "type": "p",
+     "texte": "Os governos locais aguardam a regulamentação para saber quem paga o quê. O texto prevê uma revisão, que permitirá corrigir o mecanismo se ele não atingir a meta. Os sindicatos pedem um acompanhamento público, trimestre a trimestre, dos efeitos sobre o emprego. A próxima divulgação da série permitirá verificar se a tendência se confirma."
+    },
+    {
+     "type": "p",
+     "texte": "Os autores detalham o método num anexo publicado no mesmo dia, com o conjunto de dados completo. Os institutos de estatística publicam a mesma série com algumas semanas de atraso. Vários economistas ouvidos consideram a estimativa prudente, por falta de medições diretas em campo. O ministério anunciou uma resposta por escrito até o fim do mês, sem dar detalhes."
+    },
+    {
+     "type": "p",
+     "texte": "As empresas do setor contestam parte do cálculo, sem publicar dados próprios. A comparação com os países vizinhos ajuda a entender a diferença, mas as definições nem sempre coincidem. Os governos locais aguardam a regulamentação para saber quem paga o quê. O texto prevê uma revisão, que permitirá corrigir o mecanismo se ele não atingir a meta."
+    }
+   ],
+   "sources": [
+    {
+     "titre": "ArchDaily Brasil",
+     "url": "https://www.archdaily.com.br/"
+    },
+    {
+     "titre": "IBGE",
+     "url": "https://www.ibge.gov.br/estatisticas.html"
+    }
+   ]
+  },
+  {
+   "etiquette": "Cinema",
+   "titre": "Os filmes franceses voltam à frente",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "O CNC publicou o balanço provisório do ano."
+    },
+    {
+     "type": "empile",
+     "titre": "Os filmes franceses fizeram 44 % dos ingressos em 2025, seis pontos a mais que em 2019",
+     "unite": "%",
+     "barres": [
+      {
+       "nom": "Ingressos, 2025",
+       "parts": [
+        {
+         "nom": "Filmes franceses",
+         "valeur": 44,
+         "accent": true
+        },
+        {
+         "nom": "Filmes americanos",
+         "valeur": 40
+        },
+        {
+         "nom": "Outros filmes",
+         "valeur": 16
+        }
+       ]
+      },
+      {
+       "nom": "Ingressos, 2019",
+       "parts": [
+        {
+         "nom": "Filmes franceses",
+         "valeur": 38,
+         "accent": true
+        },
+        {
+         "nom": "Filmes americanos",
+         "valeur": 52
+        },
+        {
+         "nom": "Outros filmes",
+         "valeur": 10
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "titre": "CNC",
+       "url": "https://www.cnc.fr/professionnels/etudes-et-rapports"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "A comédia responde pela maior parte do aumento."
+    },
+    {
+     "type": "p",
+     "texte": "Os sindicatos pedem um acompanhamento público, trimestre a trimestre, dos efeitos sobre o emprego. A próxima divulgação da série permitirá verificar se a tendência se confirma. Os autores detalham o método num anexo publicado no mesmo dia, com o conjunto de dados completo. Os institutos de estatística publicam a mesma série com algumas semanas de atraso."
+    },
+    {
+     "type": "p",
+     "texte": "Vários economistas ouvidos consideram a estimativa prudente, por falta de medições diretas em campo. O ministério anunciou uma resposta por escrito até o fim do mês, sem dar detalhes. As empresas do setor contestam parte do cálculo, sem publicar dados próprios. A comparação com os países vizinhos ajuda a entender a diferença, mas as definições nem sempre coincidem."
+    },
+    {
+     "type": "p",
+     "texte": "Os governos locais aguardam a regulamentação para saber quem paga o quê. O texto prevê uma revisão, que permitirá corrigir o mecanismo se ele não atingir a meta. Os sindicatos pedem um acompanhamento público, trimestre a trimestre, dos efeitos sobre o emprego. A próxima divulgação da série permitirá verificar se a tendência se confirma."
+    },
+    {
+     "type": "p",
+     "texte": "Os autores detalham o método num anexo publicado no mesmo dia, com o conjunto de dados completo. Os institutos de estatística publicam a mesma série com algumas semanas de atraso. Vários economistas ouvidos consideram a estimativa prudente, por falta de medições diretas em campo. O ministério anunciou uma resposta por escrito até o fim do mês, sem dar detalhes."
+    },
+    {
+     "type": "p",
+     "texte": "As empresas do setor contestam parte do cálculo, sem publicar dados próprios. A comparação com os países vizinhos ajuda a entender a diferença, mas as definições nem sempre coincidem. Os governos locais aguardam a regulamentação para saber quem paga o quê. O texto prevê uma revisão, que permitirá corrigir o mecanismo se ele não atingir a meta."
+    }
+   ],
+   "sources": [
+    {
+     "titre": "CNC",
+     "url": "https://www.cnc.fr/professionnels/etudes-et-rapports"
+    },
+    {
+     "titre": "Le Film français",
+     "url": "https://www.lefilmfrancais.com/"
+    }
+   ]
+  },
+  {
+   "etiquette": "Meio ambiente",
+   "titre": "Cidades costeiras afundam mais rápido que o previsto",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Uma equipe mediu por satélite o afundamento do solo de vinte cidades costeiras."
+    },
+    {
+     "type": "ecart",
+     "titre": "O IPCC subestima em 6 mm por ano o afundamento de Alexandria",
+     "unite": "mm/ano",
+     "colonnes": [
+      "Projeção do IPCC",
+      "Medição por satélite"
+     ],
+     "items": [
+      {
+       "nom": "Alexandria",
+       "de": 0.3,
+       "a": 6.4,
+       "accent": true
+      },
+      {
+       "nom": "Lagos",
+       "de": 0.5,
+       "a": 5.1
+      },
+      {
+       "nom": "Luanda",
+       "de": 0.4,
+       "a": 4.2
+      },
+      {
+       "nom": "Jacarta",
+       "de": 0.6,
+       "a": 3.3
+      }
+     ],
+     "sources": [
+      {
+       "titre": "Nature",
+       "url": "https://www.nature.com/articles/s41586-024-07219-0"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "A diferença vem sobretudo do bombeamento dos lençóis freáticos."
+    },
+    {
+     "type": "p",
+     "texte": "Os sindicatos pedem um acompanhamento público, trimestre a trimestre, dos efeitos sobre o emprego. A próxima divulgação da série permitirá verificar se a tendência se confirma. Os autores detalham o método num anexo publicado no mesmo dia, com o conjunto de dados completo. Os institutos de estatística publicam a mesma série com algumas semanas de atraso."
+    },
+    {
+     "type": "p",
+     "texte": "Vários economistas ouvidos consideram a estimativa prudente, por falta de medições diretas em campo. O ministério anunciou uma resposta por escrito até o fim do mês, sem dar detalhes. As empresas do setor contestam parte do cálculo, sem publicar dados próprios. A comparação com os países vizinhos ajuda a entender a diferença, mas as definições nem sempre coincidem."
+    },
+    {
+     "type": "p",
+     "texte": "Os governos locais aguardam a regulamentação para saber quem paga o quê. O texto prevê uma revisão, que permitirá corrigir o mecanismo se ele não atingir a meta. Os sindicatos pedem um acompanhamento público, trimestre a trimestre, dos efeitos sobre o emprego. A próxima divulgação da série permitirá verificar se a tendência se confirma."
+    },
+    {
+     "type": "p",
+     "texte": "Os autores detalham o método num anexo publicado no mesmo dia, com o conjunto de dados completo. Os institutos de estatística publicam a mesma série com algumas semanas de atraso. Vários economistas ouvidos consideram a estimativa prudente, por falta de medições diretas em campo. O ministério anunciou uma resposta por escrito até o fim do mês, sem dar detalhes."
+    },
+    {
+     "type": "p",
+     "texte": "As empresas do setor contestam parte do cálculo, sem publicar dados próprios. A comparação com os países vizinhos ajuda a entender a diferença, mas as definições nem sempre coincidem. Os governos locais aguardam a regulamentação para saber quem paga o quê. O texto prevê uma revisão, que permitirá corrigir o mecanismo se ele não atingir a meta."
+    },
+    {
+     "type": "p",
+     "texte": "Os sindicatos pedem um acompanhamento público, trimestre a trimestre, dos efeitos sobre o emprego. A próxima divulgação da série permitirá verificar se a tendência se confirma. Os autores detalham o método num anexo publicado no mesmo dia, com o conjunto de dados completo. Os institutos de estatística publicam a mesma série com algumas semanas de atraso."
+    },
+    {
+     "type": "p",
+     "texte": "Vários economistas ouvidos consideram a estimativa prudente, por falta de medições diretas em campo. O ministério anunciou uma resposta por escrito até o fim do mês, sem dar detalhes. As empresas do setor contestam parte do cálculo, sem publicar dados próprios. A comparação com os países vizinhos ajuda a entender a diferença, mas as definições nem sempre coincidem."
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Nature",
+     "url": "https://www.nature.com/articles/s41586-024-07219-0"
+    },
+    {
+     "titre": "NASA Earth Observatory",
+     "url": "https://earthobservatory.nasa.gov/"
+    }
+   ]
+  },
+  {
+   "etiquette": "Mapa explicado",
+   "titre": "Onde o vento faz a eletricidade",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "O mapa mostra a participação do vento na geração de eletricidade de cada país."
+    },
+    {
+     "type": "choroplethe",
+     "titre": "A Dinamarca tira 57 % da eletricidade do vento, a África menos de 2 %",
+     "unite": "% da eletricidade gerada pelo vento, 2024",
+     "valeurs": {
+      "Denmark": 57,
+      "Uruguay": 35,
+      "Ireland": 34,
+      "Portugal": 28,
+      "United Kingdom": 29,
+      "Germany": 27,
+      "Sweden": 25,
+      "Finland": 24,
+      "Spain": 23,
+      "Netherlands": 23,
+      "Greece": 22,
+      "Lithuania": 30,
+      "Kenya": 15,
+      "Morocco": 15,
+      "Poland": 15,
+      "Brazil": 14,
+      "Belgium": 13,
+      "Australia": 12,
+      "Austria": 12,
+      "Romania": 12,
+      "Turkey": 11,
+      "United States of America": 10,
+      "China": 10,
+      "Norway": 10,
+      "France": 9,
+      "Argentina": 9,
+      "Chile": 9,
+      "Italy": 8,
+      "Canada": 7,
+      "South Africa": 6,
+      "India": 5,
+      "Mexico": 5,
+      "Kazakhstan": 4,
+      "Egypt": 3,
+      "Vietnam": 3,
+      "Peru": 3,
+      "Russia": 0.4,
+      "Japan": 1,
+      "Saudi Arabia": 0.2,
+      "Iran": 0.2,
+      "Algeria": 0.1,
+      "Nigeria": 0,
+      "Indonesia": 0.1,
+      "Colombia": 0.1,
+      "Ethiopia": 1.5,
+      "Senegal": 1.8,
+      "Tanzania": 0.5,
+      "Pakistan": 1.9,
+      "Thailand": 1.2,
+      "Philippines": 1.0
+     },
+     "classes": [
+      2,
+      10,
+      20,
+      40
+     ],
+     "cadrage": "monde",
+     "annotations": [
+      {
+       "pays": "Denmark",
+       "texte": "57 %"
+      },
+      {
+       "pays": "Uruguay",
+       "texte": "35 %"
+      }
+     ],
+     "lien": "https://ourworldindata.org/grapher/share-electricity-wind?tab=map",
+     "sources": [
+      {
+       "titre": "Our World in Data, CC BY",
+       "url": "https://ourworldindata.org/grapher/share-electricity-wind"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "O norte da Europa se destaca, assim como o Uruguai."
+    },
+    {
+     "type": "p",
+     "texte": "Os governos locais aguardam a regulamentação para saber quem paga o quê. O texto prevê uma revisão, que permitirá corrigir o mecanismo se ele não atingir a meta. Os sindicatos pedem um acompanhamento público, trimestre a trimestre, dos efeitos sobre o emprego. A próxima divulgação da série permitirá verificar se a tendência se confirma."
+    },
+    {
+     "type": "p",
+     "texte": "Os autores detalham o método num anexo publicado no mesmo dia, com o conjunto de dados completo. Os institutos de estatística publicam a mesma série com algumas semanas de atraso. Vários economistas ouvidos consideram a estimativa prudente, por falta de medições diretas em campo. O ministério anunciou uma resposta por escrito até o fim do mês, sem dar detalhes."
+    },
+    {
+     "type": "p",
+     "texte": "As empresas do setor contestam parte do cálculo, sem publicar dados próprios. A comparação com os países vizinhos ajuda a entender a diferença, mas as definições nem sempre coincidem. Os governos locais aguardam a regulamentação para saber quem paga o quê. O texto prevê uma revisão, que permitirá corrigir o mecanismo se ele não atingir a meta."
+    },
+    {
+     "type": "p",
+     "texte": "Os sindicatos pedem um acompanhamento público, trimestre a trimestre, dos efeitos sobre o emprego. A próxima divulgação da série permitirá verificar se a tendência se confirma. Os autores detalham o método num anexo publicado no mesmo dia, com o conjunto de dados completo. Os institutos de estatística publicam a mesma série com algumas semanas de atraso."
+    },
+    {
+     "type": "p",
+     "texte": "Vários economistas ouvidos consideram a estimativa prudente, por falta de medições diretas em campo. O ministério anunciou uma resposta por escrito até o fim do mês, sem dar detalhes. As empresas do setor contestam parte do cálculo, sem publicar dados próprios. A comparação com os países vizinhos ajuda a entender a diferença, mas as definições nem sempre coincidem."
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Our World in Data, CC BY",
+     "url": "https://ourworldindata.org/grapher/share-electricity-wind"
+    }
+   ]
+  }
+ ],
+ "breves": [
+  {
+   "rubrique": "Europa",
+   "items": [
+    "Lisboa, terça-feira: o metrô anuncia uma linha circular.",
+    "Varsóvia, segunda-feira: o orçamento de defesa bate recorde."
+   ],
+   "sources": [
+    {
+     "titre": "Reuters",
+     "url": "https://www.reuters.com/markets/"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "question": "Que metal a Indonésia se recusa a exportar bruto?",
+   "choix": [
+    "Níquel",
+    "Cobre",
+    "Estanho"
+   ],
+   "reponse": 0,
+   "explication": "Jacarta proíbe a exportação de minério de níquel bruto."
+  },
+  {
+   "question": "Onde fica Cubatão?",
+   "choix": [
+    "Perto de Santos",
+    "Perto de Recife",
+    "Perto de Manaus"
+   ],
+   "reponse": 0,
+   "explication": "Cubatão fica ao pé da Serra do Mar."
+  },
+  {
+   "question": "Qual região teve a maior queda do desemprego?",
+   "choix": [
+    "Nordeste",
+    "Sul",
+    "Sudeste"
+   ],
+   "reponse": 0,
+   "explication": "Dados do IBGE."
+  },
+  {
+   "question": "De onde vem o afundamento das cidades costeiras?",
+   "choix": [
+    "Bombeamento de água",
+    "Marés",
+    "Vento"
+   ],
+   "reponse": 0,
+   "explication": "O bombeamento compacta o solo."
+  },
+  {
+   "question": "Qual país tira mais eletricidade do vento?",
+   "choix": [
+    "Dinamarca",
+    "Brasil",
+    "Japão"
+   ],
+   "reponse": 0,
+   "explication": "Mais da metade da eletricidade dinamarquesa vem do vento."
+  }
+ ]
+}

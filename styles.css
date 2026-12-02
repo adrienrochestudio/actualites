@@ -47,11 +47,38 @@ a:focus-visible, button:focus-visible, summary:focus-visible, img:focus-visible 
 
 /* Titre du journal : centré comme une manchette, double filet dessous */
 .titre-journal {
+  position: relative;
   max-width: calc(var(--large) + 2 * var(--marge));
   margin: 0 auto;
-  padding: 22px var(--marge) 0;
+  padding: 48px var(--marge) 0;
   text-align: center;
 }
+
+/* Réglages discrets au-dessus de la manchette : articles gardés à gauche, langue à droite. */
+.reglages {
+  position: absolute;
+  top: 4px;
+  left: var(--marge);
+  right: var(--marge);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.langues { display: flex; gap: 2px; }
+.discret {
+  font: 15px/20px var(--serif);
+  color: var(--note);
+  background: none;
+  border: 0;
+  padding: 12px 6px;
+  min-height: 44px;
+  cursor: pointer;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+}
+.reglages > .discret { margin-left: -6px; }
+.langues .discret:last-child { margin-right: -6px; }
+.discret[aria-pressed="true"] { color: var(--encre); text-decoration-line: underline; }
 .marque { display: inline-flex; align-items: center; gap: 10px; }
 .marque canvas { display: block; width: 34px; height: 34px; }
 .marque h1 { font-size: 40px; line-height: 44px; font-weight: 640; margin: 0; letter-spacing: -0.015em; }
@@ -76,7 +103,69 @@ a:focus-visible, button:focus-visible, summary:focus-visible, img:focus-visible 
   -webkit-user-select: none;
 }
 .onglets button[aria-pressed="true"] { color: var(--encre); font-weight: 600; border-bottom-color: var(--encre); }
-.date { font-size: 13px; line-height: 19px; color: var(--note); margin: 14px 0 0; }
+.onglets button[hidden] { display: none; }
+
+/* Barre de rubriques : une ligne collée en haut pendant la lecture, qui défile horizontalement.
+   Rubrique en cours en bordeaux soulignée et centrée, rubriques lues en gris. Pas de filet :
+   un fondu blanc sous la barre efface le texte qui passe dessous. */
+.barre {
+  position: sticky;
+  top: env(safe-area-inset-top, 0px);
+  z-index: 3;
+  background: var(--fond);
+}
+.barre[hidden] { display: none; }
+.barre::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  height: 20px;
+  background: linear-gradient(to bottom, #ffffff, rgb(255 255 255 / 0));
+  pointer-events: none;
+}
+.barre ol {
+  position: relative;
+  display: flex;
+  gap: 22px;
+  margin: 0 auto;
+  padding: 0 var(--marge);
+  max-width: calc(var(--large) + 2 * var(--marge));
+  list-style: none;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.barre ol::-webkit-scrollbar { display: none; }
+/* Centrée tant qu'elle tient dans la largeur, calée à gauche dès qu'elle déborde. */
+.barre li:first-child { margin-left: auto; }
+.barre li:last-child { margin-right: auto; }
+.barre button {
+  font: 15px/20px var(--serif);
+  color: var(--encre);
+  white-space: nowrap;
+  background: none;
+  border: 0;
+  padding: 12px 0;
+  min-height: 44px;
+  cursor: pointer;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 2px;
+}
+.barre button.lu { color: var(--note); }
+.barre button[aria-current="location"] { color: var(--marque); text-decoration-line: underline; }
+
+.date {
+  max-width: calc(var(--colonne) + 2 * var(--marge));
+  margin: 0 auto;
+  padding: 6px var(--marge) 0;
+  font-size: 15px;
+  line-height: 22px;
+  color: var(--note);
+  text-align: center;
+}
 
 .journal {
   max-width: calc(var(--colonne) + 2 * var(--marge));
@@ -84,7 +173,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, img:focus-visible 
   padding: 8px var(--marge) 56px;
 }
 
-/* Tailles : titre 31, sous-titre 19, texte 18, note 13 (titre 27 et texte 17 sur téléphone).
+/* Tailles : titre 31, sous-titre 19, texte 18, note 15 (titre 27 et texte 17 sur téléphone).
    Graisses : titres 540 en coupe display, intertitres 600, texte 400. Pas de gras lourd. */
 .titre { font-size: 31px; line-height: 37px; font-weight: 540; margin: 0; letter-spacing: -0.01em; }
 .sous-titre { font-size: 19px; line-height: 26px; font-weight: 600; margin: 28px 0 6px; }
@@ -95,10 +184,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible, img:focus-visible 
   hyphenate-limit-chars: 8 4 4; -webkit-hyphenate-limit-before: 4; -webkit-hyphenate-limit-after: 4;
   -webkit-hyphenate-limit-lines: 1;
 }
-.note { font-size: 13px; line-height: 19px; color: var(--note); margin: 0; font-weight: 400; }
+.note { font-size: 15px; line-height: 22px; color: var(--note); margin: 0; font-weight: 400; }
 .note a { color: var(--note); }
 figcaption.note, .chapo { font-style: italic; }
-.rubrique-nom { font-size: 14px; line-height: 20px; color: var(--marque); margin: 0 0 8px; font-weight: 600; }
+.rubrique-nom { font-size: 15px; line-height: 20px; color: var(--marque); margin: 0 0 8px; font-weight: 600; }
 
 /* Encarts sur fond grisé : l'Actu, le chiffre du jour, le quiz. Angles droits, sans filet ni ombre. */
 .encart {
@@ -116,10 +205,14 @@ figcaption.note, .chapo { font-style: italic; }
 /* Actu du moment */
 .une { margin-top: 30px; }
 .une-texte { font-size: 22px; line-height: 33px; margin: 0 0 10px; font-weight: 400; }
+.une-titre { padding-bottom: 12px; }
 
 /* Rubriques du jour */
 .rubrique { padding-top: 64px; }
 .rubrique > .titre { padding-bottom: 20px; }
+.rubrique > .titre:has(+ .chapo) { padding-bottom: 12px; }
+.rubrique .chapo + .minutes { margin-top: -4px; }
+.minutes { padding-bottom: 18px; }
 .liste { padding-left: 14px; margin-bottom: 8px; }
 .sources { padding-top: 10px; }
 
@@ -135,15 +228,37 @@ figure.portrait img { max-width: 170px; }
 .duo figure { margin: 0; }
 .duo figure img { max-width: none; }
 
-.schema { margin: 10px 0 26px; }
-.schema .boite {
-  border: 1px solid var(--encre);
-  padding: 11px 14px;
-  font-size: 16px;
-  line-height: 22px;
-  text-align: center;
+/* Visuels de données (PNG dessinés à la publication) : titre au-dessus, place réservée avant chargement. */
+.visuel { margin: 18px 0 28px; }
+.visuel-titre { font-size: 17px; line-height: 24px; font-weight: 600; margin: 0 0 10px; }
+.visuel picture { display: block; }
+.visuel img { display: block; width: 100%; height: auto; aspect-ratio: 1 / var(--ratio-tel); cursor: zoom-in; }
+@media (min-width: 640px) { .visuel img { aspect-ratio: 1 / var(--ratio); } }
+
+/* Étapes d'un mécanisme : liste numérotée, titre du pas puis détail. */
+.etapes { margin: 8px 0 22px; }
+.etapes-liste { list-style: none; counter-reset: pas; margin: 10px 0 0; padding: 0; }
+.etapes-liste li { counter-increment: pas; position: relative; padding-left: 34px; margin-bottom: 16px; }
+.etapes-liste li::before {
+  content: counter(pas);
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 18px;
+  line-height: 26px;
+  font-weight: 600;
+  color: var(--marque);
+  font-variant-numeric: lining-nums;
 }
-.schema .fleche { text-align: center; padding: 6px 0; font-style: italic; }
+.etape-titre { font-size: 18px; line-height: 26px; font-weight: 600; margin: 0 0 2px; }
+.etapes-liste .texte { margin-bottom: 0; }
+
+/* Lire la suite : approfondissement replié. */
+.suite { margin: 4px 0 18px; }
+.suite summary { list-style: none; cursor: pointer; padding: 6px 0 10px; }
+.suite summary::-webkit-details-marker { display: none; }
+.suite-titre { display: block; font-size: 19px; line-height: 26px; font-weight: 600; margin-bottom: 4px; }
+.suite[open] summary { padding-bottom: 14px; }
 
 /* Brèves */
 .breves { padding-top: 72px; }
@@ -175,9 +290,8 @@ figure.portrait img { max-width: 170px; }
 .chapo { font-size: 18px; line-height: 28px; margin: 0 0 10px; }
 .ouvrir { text-decoration: underline; }
 .dossier[open] .ouvrir { text-decoration: none; }
-.dossier-corps { padding-bottom: 10px; }
-.dossier-corps > figcaption { padding: 0 0 18px; }
 .dossier-corps { padding-bottom: 28px; }
+.dossier-corps > figcaption { padding: 0 0 18px; }
 
 .pied { padding-top: 64px; }
 
@@ -284,82 +398,13 @@ figure.portrait img { max-width: 170px; }
 }
 @media (min-width: 960px) { .voile::after { display: none; } }
 
-/* Bouton du menu : trois traits, toujours accessible en haut à gauche */
-.ouvrir-menu, .fermer-menu {
-  position: fixed;
-  z-index: 4;
-  top: calc(env(safe-area-inset-top) + 6px);
-  left: calc(env(safe-area-inset-left) + 6px);
-  width: 44px;
-  height: 44px;
-  padding: 0;
-  border: 0;
-  border-radius: 22px;
-  background: var(--fond);
-  cursor: pointer;
-  transition: opacity 0.2s ease, translate 0.2s ease;
-  display: grid;
-  place-content: center;
-  gap: 5px;
-}
-/* Masqué pendant la lecture (défilement vers le bas), revient dès qu'on remonte. */
-.ouvrir-menu.cache { opacity: 0; translate: 0 -12px; pointer-events: none; }
-.ouvrir-menu span, .fermer-menu span { display: block; width: 18px; height: 1.5px; background: var(--encre); }
-.fermer-menu { position: absolute; background: none; }
-.fermer-menu span { position: absolute; left: 13px; top: 21px; }
-.fermer-menu span:first-child { transform: rotate(45deg); }
-.fermer-menu span:last-child { transform: rotate(-45deg); }
-
-/* Menu latéral */
-.menu {
-  margin: 0;
-  padding: 0;
-  border: 0;
-  width: min(300px, 84vw);
-  max-width: none;
-  height: 100dvh;
-  max-height: none;
-  background: var(--fond);
-  color: var(--encre);
-  box-shadow: 1px 0 0 #e3e3e3;
-  translate: -100% 0;
-  transition: translate 0.22s ease, overlay 0.22s allow-discrete, display 0.22s allow-discrete;
-}
-.menu[open] { translate: 0 0; }
-@starting-style { .menu[open] { translate: -100% 0; } }
-.menu::backdrop { background: rgb(18 18 18 / 0.18); }
-.menu nav {
-  position: relative;
-  height: 100%;
-  overflow-y: auto;
-  padding: calc(env(safe-area-inset-top) + 64px) 0 calc(env(safe-area-inset-bottom) + 24px) env(safe-area-inset-left);
-}
-.menu-titre { font-size: 13px; line-height: 19px; font-weight: 400; color: var(--note); margin: 22px 24px 4px; }
-.menu-titre:first-of-type { margin-top: 0; }
-.menu-liste { list-style: none; margin: 0; padding: 0; }
-.menu-liste button {
-  display: block;
-  width: 100%;
-  min-height: 44px;
-  padding: 10px 24px;
-  border: 0;
-  background: none;
-  text-align: left;
-  font: 18px/24px var(--serif);
-  color: var(--encre);
-  cursor: pointer;
-}
-.menu-liste button.lu { color: var(--note); }
-.menu-liste button[aria-current="true"] { color: var(--marque); font-weight: 600; }
-@media (prefers-reduced-motion: reduce) { .menu { transition: none; } }
-
 /* Tirer pour actualiser : la page descend avec le doigt et découvre le globe au-dessus d'elle,
    qui tourne vite pendant le chargement. Rien ne se superpose au titre. */
-.titre-journal, .journal {
+.titre-journal, .barre, .date, .journal {
   transform: translateY(var(--decalage, 0px));
   transition: transform 0.22s ease;
 }
-html.glisse .titre-journal, html.glisse .journal { transition: none; }
+html.glisse :is(.titre-journal, .barre, .date, .journal) { transition: none; }
 .tirer {
   position: fixed;
   z-index: 2;
@@ -376,7 +421,7 @@ html.glisse .titre-journal, html.glisse .journal { transition: none; }
 }
 .tirer.visible { opacity: 1; }
 .tirer canvas { display: block; }
-@media (prefers-reduced-motion: reduce) { .titre-journal, .journal { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .titre-journal, .barre, .date, .journal { transition: none; } }
 
 /* Bandeau de mise à jour */
 .maj {
@@ -410,6 +455,7 @@ html.glisse .titre-journal, html.glisse .journal { transition: none; }
   .titre { font-size: 27px; line-height: 33px; }
   .texte { font-size: 17px; line-height: 28px; }
   .une-texte { font-size: 19px; line-height: 29px; }
+  /* Les visuels restent dans la colonne : leurs étiquettes touchent le bord du PNG. */
   figure.large, .dossier .couverture {
     margin-left: calc(-1 * var(--marge));
     margin-right: calc(-1 * var(--marge));
@@ -425,6 +471,8 @@ html.glisse .titre-journal, html.glisse .journal { transition: none; }
 @media (min-width: 960px) {
   :root { --colonne: 680px; --large: 920px; }
   .titre-journal { padding-top: 40px; }
+  .reglages { top: 12px; }
+  .barre button { font-size: 16px; }
   .marque h1 { font-size: 54px; line-height: 58px; }
   .texte { font-size: 19px; line-height: 31px; }
   .une-texte { font-size: 23px; line-height: 35px; }

@@ -4,11 +4,17 @@ import AppKit
 typealias ImagePlateforme = NSImage
 func chargerImage(_ url: URL) -> ImagePlateforme? { CacheImages.image(url) { NSImage(contentsOf: $0) } }
 func vueImage(_ i: ImagePlateforme) -> Image { Image(nsImage: i) }
+/// Largeur et hauteur du fichier en pixels (la taille en points d'une NSImage dépend de la résolution inscrite dans le PNG).
+func pixels(_ i: ImagePlateforme) -> CGSize {
+    guard let r = i.representations.first, r.pixelsWide > 0, r.pixelsHigh > 0 else { return i.size }
+    return CGSize(width: r.pixelsWide, height: r.pixelsHigh)
+}
 #else
 import UIKit
 typealias ImagePlateforme = UIImage
 func chargerImage(_ url: URL) -> ImagePlateforme? { CacheImages.image(url) { UIImage(contentsOfFile: $0.path) } }
 func vueImage(_ i: ImagePlateforme) -> Image { Image(uiImage: i) }
+func pixels(_ i: ImagePlateforme) -> CGSize { CGSize(width: i.size.width * i.scale, height: i.size.height * i.scale) }
 #endif
 
 /// Images déjà lues, pour ne pas relire le disque à chaque redessin. Clé : chemin et date de modification
@@ -46,12 +52,18 @@ enum Style {
     static let large: CGFloat = 1100
     /// Largeur des légendes dans la vue agrandie.
     static let colonne: CGFloat = 680
+    /// Largeur maximale d'un visuel de données (PNG src_large de 1 360 px, affiché en Retina).
+    static let visuel: CGFloat = 680
+    /// En dessous de cette largeur de colonne, un visuel prend son PNG téléphone (src).
+    static let colonneEtroite: CGFloat = 600
     static func serif(_ taille: CGFloat, gras: Bool = false, italique: Bool = false) -> Font {
         .custom(gras ? "ActualitesTexte-Semibold" : (italique ? "ActualitesTexte-Italic" : "ActualitesTexte-Regular"), size: taille)
     }
     static func titre(_ taille: CGFloat = 26) -> Font { .custom("ActualitesTitre-Medium", size: taille) }
     static func manchette() -> Font { .custom("ActualitesManchette-Semibold", size: 54) }
     static func sousTitre() -> Font { serif(17, gras: true) }
+    /// Titre d'un visuel de données, au-dessus de l'image.
+    static func titreFigure() -> Font { serif(16, gras: true) }
     static func texte() -> Font { serif(16) }
     static func petit(italique: Bool = false) -> Font { serif(13, italique: italique) }
 }
@@ -80,6 +92,15 @@ extension EnvironmentValues {
     var grandEcran: Bool {
         get { self[CleGrandEcran.self] }
         set { self[CleGrandEcran.self] = newValue }
+    }
+}
+
+private struct CleLargeurColonne: EnvironmentKey { static let defaultValue: CGFloat = 1000 }
+extension EnvironmentValues {
+    /// Largeur de la colonne de lecture (pt) : choix entre les PNG src et src_large des visuels.
+    var largeurColonne: CGFloat {
+        get { self[CleLargeurColonne.self] }
+        set { self[CleLargeurColonne.self] = newValue }
     }
 }
 
@@ -209,6 +230,168 @@ struct Figure: View {
     static func largeurPortrait(_ grandEcran: Bool) -> CGFloat { grandEcran ? 200 : 170 }
 }
 
+/// Visuel de données dessiné à la publication : titre en texte, image (place réservée par le ratio
+/// avant son arrivée), légende et sources en note. Un clic l'agrandit. Sans image publiée, rien n'est affiché.
+struct VueVisuel: View {
+    @EnvironmentObject var depot: Depot
+    @Environment(\.zoom) var zoom
+    @Environment(\.textes) var t
+    @Environment(\.largeurColonne) var colonne
+    let b: Bloc
+
+    /// PNG téléphone (src) sur colonne étroite, grand écran (src_large) sinon ; l'autre s'il est seul enregistré.
+    private var chemins: [String] {
+        (colonne < Style.colonneEtroite ? [b.src, b.src_large] : [b.src_large, b.src]).compactMap { $0 }
+    }
+
+    private var enregistre: (chemin: String, image: ImagePlateforme)? {
+        for c in chemins {
+            if let u = depot.imageLocale(c), let i = chargerImage(u) { return (c, i) }
+        }
+        return nil
+    }
+
+    var body: some View {
+        let local = enregistre
+        let ratio = ratioAffiche(local)
+        if !chemins.isEmpty, local != nil || ratio != nil {
+            VStack(alignment: .leading, spacing: 8) {
+                if let titre = b.titre, !titre.isEmpty {
+                    Text(titre).font(Style.titreFigure()).foregroundStyle(Style.encre)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .accessibilityAddTraits(.isHeader)
+                }
+                image(local, ratio: ratio ?? 0.6)
+                if let l = legende(element(local?.chemin), t) { Note(attribue: l, italique: true) }
+                if let s = ligneSources(b.sources, t) { Note(attribue: s) }
+            }
+            .padding(.vertical, 6)
+        }
+    }
+
+    /// Hauteur / largeur : celle du fichier enregistré, sinon celle publiée pour le PNG attendu.
+    private func ratioAffiche(_ local: (chemin: String, image: ImagePlateforme)?) -> Double? {
+        if let i = local?.image {
+            let p = pixels(i)
+            if p.width > 0 { return Double(p.height / p.width) }
+        }
+        let r = colonne < Style.colonneEtroite ? (b.ratio_tel ?? b.ratio) : (b.ratio ?? b.ratio_tel)
+        return r.flatMap { $0 > 0 ? $0 : nil }
+    }
+
+    @ViewBuilder
+    private func image(_ local: (chemin: String, image: ImagePlateforme)?, ratio: Double) -> some View {
+        if let local {
+            // Jamais au-delà de la taille du fichier (affiché en Retina : 2 pixels par point).
+            let largeur = min(Style.visuel, pixels(local.image).width / 2)
+            vueImage(local.image).resizable().aspectRatio(contentMode: .fit)
+                .frame(maxWidth: largeur, alignment: .leading)
+                .overlay(b.ville != nil ? Rectangle().stroke(Color(white: 0.9), lineWidth: 1) : nil)
+                .contentShape(Rectangle())
+                .onTapGesture { zoom(element(local.chemin)) }
+                .accessibilityLabel(b.titre ?? b.legende ?? "")
+                .accessibilityAddTraits(.isButton)
+        } else {
+            // Image pas encore arrivée : place réservée, pour que la page ne saute pas à son arrivée.
+            Rectangle().fill(Style.fondEncart)
+                .aspectRatio(CGFloat(1 / ratio), contentMode: .fit)
+                .frame(maxWidth: Style.visuel, alignment: .leading)
+        }
+    }
+
+    /// Élément passé à la vue agrandie : image enregistrée, légende, lien interactif et crédit.
+    private func element(_ chemin: String?) -> Element {
+        Element(type: "image", url: nil, src: chemin ?? b.cheminVisuel, largeur: 1100, legende: b.legende,
+                lien: b.lien, credit: b.credit, ville: nil, nature: "donnees")
+    }
+}
+
+/// Mécanisme en étapes : liste numérotée, titre court en gras puis détail.
+struct VueEtapes: View {
+    let b: Bloc
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            if let titre = b.titre, !titre.isEmpty {
+                Text(titre).font(Style.sousTitre()).foregroundStyle(Style.encre).padding(.top, 10)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            ForEach(Array((b.pas ?? []).enumerated()), id: \.offset) { i, p in
+                HStack(alignment: .firstTextBaseline, spacing: 12) {
+                    Text("\(i + 1).").font(Style.serif(16, gras: true)).foregroundStyle(Style.marque)
+                        .frame(minWidth: 22, alignment: .trailing)
+                    VStack(alignment: .leading, spacing: 4) {
+                        Paragraphe(t: p.titre, gras: true)
+                        if let d = p.detail, !d.isEmpty { Paragraphe(t: d) }
+                    }
+                }
+            }
+        }
+        .padding(.vertical, 4)
+    }
+}
+
+/// Approfondissement replié : bouton « Lire la suite », puis les blocs dépliés.
+struct VueSuite: View {
+    @Environment(\.textes) var t
+    let b: Bloc
+    @State private var ouverte = false
+
+    private var libelle: String {
+        if ouverte { return t.replier }
+        guard let m = b.minutes, m > 0 else { return t.lireLaSuite }
+        return "\(t.lireLaSuite) (\(t.dureeLecture(m)))"
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            if ouverte {
+                if let titre = b.titre, !titre.isEmpty {
+                    Text(titre).font(Style.sousTitre()).foregroundStyle(Style.encre).padding(.top, 10)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                ForEach(Array((b.blocs ?? []).enumerated()), id: \.offset) { _, x in
+                    VueBloc(b: x)
+                }
+            }
+            Button {
+                withAnimation(.easeInOut(duration: 0.2)) { ouverte.toggle() }
+            } label: {
+                Text(libelle).underline().font(Style.serif(15)).foregroundStyle(Style.marque)
+                    .contentShape(Rectangle())
+            }
+            .buttonStyle(.plain)
+            .accessibilityAddTraits(.isButton)
+        }
+        .padding(.vertical, 4)
+    }
+}
+
+/// Ancien schéma en boîtes et flèches, sans image : articles gardés avant le dessin des schémas en PNG.
+struct SchemaAncien: View {
+    @Environment(\.textes) var t
+    let b: Bloc
+
+    var body: some View {
+        VStack(spacing: 5) {
+            ForEach(Array((b.etapes ?? []).enumerated()), id: \.offset) { _, e in
+                if let boite = e.boite {
+                    Text(boite).font(Style.serif(16)).foregroundStyle(Style.encre)
+                        .multilineTextAlignment(.center).lineSpacing(4)
+                        .frame(maxWidth: .infinity).padding(.vertical, 10).padding(.horizontal, 12)
+                        .overlay(Rectangle().stroke(Style.encre, lineWidth: 1))
+                } else if let f = e.fleche {
+                    Note(f, italique: true).multilineTextAlignment(.center)
+                }
+            }
+            if let l = legende(b.commeElement, t) { Note(attribue: l, italique: true).frame(maxWidth: .infinity, alignment: .leading) }
+        }
+        .frame(maxWidth: Style.visuel)
+        .padding(.vertical, 8)
+    }
+}
+
+/// Un bloc du contrat (FORMAT.md). Chaque type de Bloc.typesAffiches a son case ; outils/verifier_app.py le vérifie.
 struct VueBloc: View {
     @Environment(\.grandEcran) var grandEcran
     @Environment(\.textes) var t
@@ -224,7 +407,7 @@ struct VueBloc: View {
             VStack(alignment: .leading, spacing: 8) {
                 ForEach(b.items ?? [], id: \.self) { Paragraphe(t: "- \($0)").padding(.leading, 14) }
             }
-        case "image", "carte":
+        case "image":
             Figure(element: b.commeElement)
         case "duo":
             // Le portrait garde sa petite largeur ; l'autre élément prend le reste de la ligne.
@@ -240,26 +423,19 @@ struct VueBloc: View {
                     }
                 }
             }
-        case "schema" where b.src != nil, "barres":
-            // Dessinés à la publication (outils/schema.py) : une image large, agrandissable.
-            Figure(element: Element(type: "image", url: nil, src: b.src, largeur: 1100, legende: b.legende,
-                                    lien: b.lien, credit: b.credit, ville: nil, nature: "donnees"))
-        case "schema":
-            VStack(spacing: 5) {
-                ForEach(Array((b.etapes ?? []).enumerated()), id: \.offset) { _, e in
-                    if let boite = e.boite {
-                        Text(boite).font(Style.serif(16)).foregroundStyle(Style.encre)
-                            .multilineTextAlignment(.center).lineSpacing(4)
-                            .frame(maxWidth: .infinity).padding(.vertical, 10).padding(.horizontal, 12)
-                            .overlay(Rectangle().stroke(Style.encre, lineWidth: 1))
-                    } else if let f = e.fleche {
-                        Note(f, italique: true).multilineTextAlignment(.center)
-                    }
-                }
-                if let l = legende(b.commeElement, t) { Note(attribue: l, italique: true).frame(maxWidth: .infinity, alignment: .leading) }
+        case "etapes":
+            VueEtapes(b: b)
+        case "suite":
+            VueSuite(b: b)
+        case "courbe", "barres", "ecart", "cascade", "points", "echelle", "surfaces", "empile",
+             "chronologie", "carte", "choroplethe", "schema":
+            if b.cheminVisuel == nil, !(b.etapes ?? []).isEmpty {
+                SchemaAncien(b: b)
+            } else {
+                VueVisuel(b: b)
             }
-            .padding(.vertical, 8)
         default:
+            // Type inconnu de cette version : rien n'est affiché (le contrôle de la CI l'aurait signalé).
             EmptyView()
         }
     }
@@ -290,7 +466,7 @@ struct CorpsArticle: View {
     }
 }
 
-/// "Garder", puis "Gardé · Retirer" : petit bouton texte en fin d'article.
+/// "Garder", puis "Gardé  Retirer" : petit bouton texte en fin d'article.
 struct BoutonGarder: View {
     @EnvironmentObject var depot: Depot
     @Environment(\.textes) var t
@@ -315,13 +491,14 @@ struct BoutonGarder: View {
 
     private func libelle(_ garde: Bool) -> Text {
         if seulRetirer { return Text(t.retirer).underline() }
-        if garde { return Text(t.garde + " · ") + Text(t.retirer).underline() }
+        if garde { return Text(t.garde + "   ") + Text(t.retirer).underline() }
         return Text(t.garder).underline()
     }
 }
 
 struct VueRubrique: View {
     @Environment(\.grandEcran) var grandEcran
+    @Environment(\.textes) var t
     let r: Article
     var provenance: Provenance? = nil
     var body: some View {
@@ -341,6 +518,8 @@ struct VueRubrique: View {
                     VStack(alignment: .leading, spacing: 6) {
                         NomRubrique(t: r.etiquette)
                         Text(r.titre).font(Style.titre(grandEcran ? 28 : 26)).foregroundStyle(Style.encre).fixedSize(horizontal: false, vertical: true)
+                        if let ch = r.chapo, !ch.isEmpty { Paragraphe(t: ch, italique: true) }
+                        if let m = r.minutes, m > 0 { Note(t.dureeLecture(m)) }
                     }
                     CorpsArticle(a: r, provenance: provenance)
                 }
@@ -360,7 +539,10 @@ struct VueGarde: View {
         let a = g.article
         VStack(alignment: .leading, spacing: 16) {
             VStack(alignment: .leading, spacing: 6) {
-                NomRubrique(t: [a.etiquette, g.dateCourte].filter { !$0.isEmpty }.joined(separator: " · "))
+                HStack(alignment: .firstTextBaseline, spacing: 14) {
+                    if !a.etiquette.isEmpty { NomRubrique(t: a.etiquette) }
+                    Note(g.dateCourte)
+                }
                 Text(a.titre).font(Style.titre(grandEcran ? 28 : 26)).foregroundStyle(Style.encre).fixedSize(horizontal: false, vertical: true)
                 if let ch = a.chapo { Paragraphe(t: ch, italique: true) }
             }
@@ -413,18 +595,20 @@ struct VueBreves: View {
     }
 }
 
-/// Quiz de fin d'édition : un clic fige les choix, montre le bon et l'explication.
+/// Quiz de fin d'édition (jour ou veille IA, états séparés) : un clic fige les choix, montre le bon et l'explication.
 struct VueQuiz: View {
     @EnvironmentObject var depot: Depot
     @Environment(\.grandEcran) var grandEcran
     @Environment(\.textes) var t
     let questions: [Question]
+    let contenu: ContenuSuivi
     @State private var historiqueOuvert = false
 
     private static let filet = Color(red: 0xe3 / 255, green: 0xe3 / 255, blue: 0xe3 / 255)
 
     private func reponse(_ i: Int) -> Int {
-        depot.reponsesQuiz.indices.contains(i) ? depot.reponsesQuiz[i] : -1
+        let r = depot.suivi(contenu).reponses
+        return r.indices.contains(i) ? r[i] : -1
     }
 
     private var toutesRepondues: Bool {
@@ -450,7 +634,7 @@ struct VueQuiz: View {
         .padding(.top, 72)
     }
 
-    /// Bouton qui déplie les scores des 30 derniers jours : "27 octobre 2026 · 7 sur 10", du plus récent au plus ancien.
+    /// Bouton qui déplie les scores des 30 derniers jours : "27 octobre 2026, 7 sur 10", du plus récent au plus ancien.
     private var historique: some View {
         VStack(alignment: .leading, spacing: 6) {
             Button {
@@ -464,8 +648,8 @@ struct VueQuiz: View {
             .buttonStyle(.plain)
             if historiqueOuvert {
                 VStack(alignment: .leading, spacing: 4) {
-                    ForEach(depot.historiqueQuiz) { s in
-                        Note("\(sansJourSemaine(s.date_texte)) · \(t.compte(s.justes, s.total))")
+                    ForEach(depot.suivi(contenu).historique) { s in
+                        Note("\(sansJourSemaine(s.date_texte)), \(t.compte(s.justes, s.total))")
                     }
                 }
                 .padding(.top, 4)
@@ -483,7 +667,7 @@ struct VueQuiz: View {
                 if j > 0 { Rectangle().fill(Self.filet).frame(height: 1) }
                 Button {
                     guard r < 0 else { return }
-                    withAnimation(.easeOut(duration: 0.15)) { depot.repondre(i, j) }
+                    withAnimation(.easeOut(duration: 0.15)) { depot.repondre(contenu, i, j) }
                 } label: {
                     choix(j, c, bon: r >= 0 && j == q.reponse, barre: r == j && j != q.reponse, taille: taille)
                 }

@@ -1,23 +1,36 @@
 # Actualités
 
-App de lecture de la newsletter quotidienne, installable sur iPhone et Mac, lisible hors ligne.
+App de lecture installable sur iPhone et Mac, lisible hors ligne, en trois onglets : le jour, la semaine et l'IA. Deux profils : `fr` (Adrien) et `pt` (Ana, sans onglet IA).
 
-- `main` : code de l'app et outils de publication.
-- `pages` : site publié, réécrit à chaque édition, servi par GitHub Pages : l'app + pour chaque profil (`fr` Adrien, `pt` Ana) l'édition du jour (`{profil}/edition/`) et celle de la semaine (`{profil}/hebdo/`).
-- `historique` : sujets déjà traités (`quotidien.txt`, 60 jours ; `hebdo.txt`, 6 mois), mis à jour par la tâche.
+## Branches
 
-Publier : `python3 outils/publier.py [jour|semaine] edition-fr.json edition-pt.json --pousser` (schéma en tête du script).
-Deux profils, une rédaction : `outils/profils.py` répartit une édition de base en français entre les profils et prépare la traduction pt-BR.
-Globe animé du logo : `globe.js`, contours des terres dans `geo/terre.json` (régénérés par `outils/terre.py`).
-Modifier l'app : changer `VERSION` dans `sw.js`, sinon les appareils gardent l'ancienne version.
+- `main` : code de l'app, outils de publication, consignes des tâches.
+- `pages` : site publié par GitHub Pages, réécrit à chaque publication : l'app et, pour chaque profil, `{profil}/edition/` (jour), `{profil}/hebdo/` (semaine) et `fr/ia/` (IA). Format des contenus : `FORMAT.md`.
+- `historique` : sujets, chiffres et voix déjà traités, pistes, échéances, journal d'exécution (`outils/historique.py`).
+- `veille` : flux du jour, de la semaine et de l'IA avec le texte intégral des articles, produits par GitHub Actions juste avant chaque tâche (`.github/workflows/veille.yml`, `outils/veille.py`, flux dans `consignes/veille.txt`).
+- `lecture-demande` et `lectures` : lecture à la demande d'une page que la tâche n'atteint pas (`outils/veille.py demander`).
 
-Une seule tâche planifiée Claude Code, « Actualités », chaque jour à 5h53 avec ce dépôt attaché :
-- Édition du jour des deux profils, consignes dans `consignes/quotidien.md`.
-- Le dimanche, en plus, l'édition de la semaine des deux profils, en ligne jusqu'au dimanche suivant, consignes dans `consignes/hebdo.md`.
+## Trois tâches planifiées Claude Code, ce dépôt attaché
 
-Skills utilisés par la tâche : `.claude/skills/actualites-quotidiennes` et `.claude/skills/sans-trace-ia` (fr, en, pt-BR).
+| Tâche | Quand (Paris) | Contenu | Consignes |
+|---|---|---|---|
+| Actualités | tous les jours, 5h53 | édition du jour fr et pt | `consignes/quotidien.md` |
+| Actualités semaine | dimanche, 6h43 | 7 dossiers, 5 par profil | `consignes/hebdo.md` |
+| Actualités IA | samedi, 6h43 | édition IA en français, environ 5 000 mots | `consignes/ia.md` |
 
-App Mac native : `natif/` (SwiftUI), construite par GitHub Actions, publiée dans la release `mac` (zip + `mac-version.txt`).
+Règles communes : `consignes/ecriture.md` (écriture, sources, accès au web, traduction) et `consignes/visuels.md`. Personnes suivies pour La voix de la semaine : `consignes/voix.txt`. Les tâches ne chargent aucun skill ; le dépôt fournit l'audit `.claude/skills/sans-trace-ia` (fr, en, pt-BR). Aucune tâche n'envoie de mail.
+
+## Outils
+
+- Publier : `python3 outils/publier.py [jour|semaine|ia] a.json [b.json] --pousser` (`--texte` pour le contrôle et l'audit).
+- Deux profils, une rédaction : `outils/profils.py` répartit une édition de base en français et prépare la traduction pt-BR.
+- Visuels de données dessinés à la publication : `outils/visuels/`.
+- Globe animé du logo : `globe.js`, contours dans `geo/terre.json` (régénérés par `outils/terre.py`).
+- Modifier l'app : changer `VERSION` dans `sw.js`, sinon les appareils gardent l'ancienne version.
+
+## App Mac
+
+App native dans `natif/` (SwiftUI), construite par GitHub Actions, publiée dans la release `mac` (zip + `mac-version.txt`).
 Au lancement, l'app compare sa version (`ActualitesBuild` dans Info.plist, le commit) à `mac-version.txt` et se remplace si elle diffère.
-La compilation décode les éditions en ligne avec le modèle de l'app (`natif/Controle`) et ne publie rien si un bloc est perdu.
+La compilation décode les contenus en ligne avec le modèle de l'app (`natif/Controle`) et ne publie rien si un bloc est perdu.
 Sur les branches autres que `main`, la compilation lance aussi l'app avec `--diagnostic` : quatre changements de langue, délai d'affichage et plus long blocage de l'app (cible : moins de 200 ms).

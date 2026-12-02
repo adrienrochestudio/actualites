@@ -2,14 +2,16 @@
 """Deux profils à partir d'une seule rédaction en français.
 
 La tâche écrit une édition de base en français (base.json, même schéma que edition.json ou hebdo.json,
-voir outils/publier.py), qui contient toutes les rubriques des deux profils. Ce script :
+voir FORMAT.md), qui contient toutes les rubriques des deux profils. Ce script :
 1. `preparer base.json` : écrit edition-fr.json (profil Adrien, rubriques fr dans l'ordre fr)
    et a-traduire.json : {"1": "texte", "2": "texte", ...}, uniquement les textes du profil pt.
-   Les URL, crédits, sources et la structure n'y sont pas : seuls les textes sont traduits.
+   Les URL, crédits, sources et la structure n'y sont pas : seuls les textes sont traduits, textes des
+   visuels de données compris (titres, légendes, noms, étiquettes).
 2. Claude traduit a-traduire.json en pt-BR dans traduit.json, mêmes clés, mêmes nombres d'entrées.
 3. `assembler base.json traduit.json` : écrit edition-pt.json (profil Ana, ordre pt, dates en portugais).
 
 Pour l'édition de la semaine, mêmes commandes avec --semaine (fichiers hebdo-fr.json et hebdo-pt.json).
+La veille IA (ia.json) est en français seul : elle ne passe pas par ce script.
 
 Rubriques du jour : le profil se déduit de l'étiquette (listes ORDRE ci-dessous). Une rubrique ou un
 dossier peut le préciser avec "profils": ["fr"], ["pt"] ou ["fr", "pt"] ; sans précision et pour une
@@ -22,8 +24,8 @@ import os
 import sys
 
 ORDRE = {
-    "fr": ["Monde", "France", "Brésil", "Le chiffre du jour", "Comprendre", "Finance", "Intelligence artificielle",
-           "IA, technique", "Cinéma", "Environnement", "Carte expliquée"],
+    "fr": ["Monde", "France", "Brésil", "Le chiffre du jour", "Comprendre", "Finance", "Cinéma", "Environnement",
+           "Carte expliquée"],
     "pt": ["Monde", "Brésil", "France", "Politique du Brésil", "Le chiffre du jour", "Architecture", "Cinéma",
            "Environnement", "Carte expliquée"],
 }
@@ -31,7 +33,7 @@ ORDRE = {
 NOMS_PT = {
     "Monde": "Mundo", "France": "França", "Brésil": "Brasil", "Politique du Brésil": "Política brasileira",
     "Le chiffre du jour": "O número do dia", "Le chiffre": "O número", "Comprendre": "Entender", "Finance": "Finanças",
-    "Intelligence artificielle": "Inteligência artificial", "IA, technique": "IA, técnica", "Cinéma": "Cinema",
+    "Cinéma": "Cinema",
     "Environnement": "Meio ambiente", "Architecture": "Arquitetura", "Carte expliquée": "Mapa explicado",
     "Géopolitique": "Geopolítica", "Géoéconomie": "Geoeconomia", "Économie": "Economia",
     "Énergie": "Energia", "Climat": "Clima", "Société": "Sociedade", "Science": "Ciência", "Culture": "Cultura",
@@ -43,7 +45,7 @@ MOIS_PT = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", 
            "setembro", "outubro", "novembro", "dezembro"]
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from publier import date_iso  # noqa: E402
+from publier import VISUELS as TYPES_VISUELS, date_iso  # noqa: E402
 
 
 def profils_de(r, liste):
@@ -70,55 +72,81 @@ def selection(base, profil):
     return ed, liste
 
 
+# Dans un visuel de données, textes affichés dans l'image (les noms de pays d'une choroplèthe viennent de
+# geo/pays-noms.json, déjà traduits) ; l'unité n'est traduite que si c'est un mot (« yens pour 1 $ », pas « MW »).
+CLES_VISUEL = ("titre", "legende", "nom", "texte", "detail", "valeur", "reste")
+HORS_TRADUCTION = ("sources", "credit", "type", "id", "de", "vers", "date", "lien", "valeurs", "src", "src_large")
+
+
+def champs_visuel(o):
+    if isinstance(o, dict):
+        for k, v in o.items():
+            if k in HORS_TRADUCTION:
+                continue
+            if isinstance(v, str) and (k in CLES_VISUEL or (k == "unite" and len(v) > 4)):
+                yield o, k
+            elif k == "colonnes" and isinstance(v, list):
+                for i in range(len(v)):
+                    yield v, i
+            elif isinstance(v, (dict, list)):
+                yield from champs_visuel(v)
+    elif isinstance(o, list):
+        for v in o:
+            yield from champs_visuel(v)
+
+
+def champs_blocs(blocs):
+    for b in blocs:
+        t = b["type"]
+        if t in ("p", "sous_titre"):
+            yield b, "texte"
+        elif t == "liste":
+            for i in range(len(b.get("items", []))):
+                yield b["items"], i
+        elif t == "etapes":
+            if b.get("titre"):
+                yield b, "titre"
+            for p in b.get("pas", []):
+                yield p, "titre"
+                yield p, "detail"
+        elif t == "suite":
+            if b.get("titre"):
+                yield b, "titre"
+            yield from champs_blocs(b.get("blocs", []))
+        elif t == "image":
+            if b.get("legende"):
+                yield b, "legende"
+        elif t == "duo":
+            for e in b.get("elements", []):
+                if e.get("legende"):
+                    yield e, "legende"
+        elif t in TYPES_VISUELS:
+            yield from champs_visuel(b)
+
+
 def champs(ed, liste):
     """Tous les textes à traduire, dans un ordre fixe : (objet, clé) ou (liste, index)."""
     if ed.get("une"):
-        yield ed["une"], "texte"
+        for cle in ("titre", "texte"):
+            if ed["une"].get(cle):
+                yield ed["une"], cle
         if (ed["une"].get("image") or {}).get("legende"):
             yield ed["une"]["image"], "legende"
-
-    def element(e):
-        if e.get("legende"):
-            yield e, "legende"
-
     for r in ed[liste]:
         if r["etiquette"] not in NOMS_PT:
             yield r, "etiquette"
         for cle in ("titre", "chapo"):
             if r.get(cle):
                 yield r, cle
-        if r.get("couverture"):
-            yield from element(r["couverture"])
-        for b in r["blocs"]:
-            if b.get("texte"):
-                yield b, "texte"
-            if b["type"] == "liste":
-                for i in range(len(b.get("items", []))):
-                    yield b["items"], i
-            yield from element(b)
-            for e in b.get("elements", []):
-                yield from element(e)
-            if b["type"] in ("schema", "barres"):
-                for cle in ("titre", "unite"):
-                    if b.get(cle):
-                        yield b, cle
-            for n in b.get("noeuds", []):
-                for cle in ("texte", "detail", "valeur"):
-                    if n.get(cle):
-                        yield n, cle
-            for l in b.get("liens", []):
-                if l.get("texte"):
-                    yield l, "texte"
-            if b["type"] == "barres":
-                for it in b.get("items", []):
-                    yield it, "texte"
-            for etape in b.get("etapes", []):
-                for cle in ("boite", "fleche"):
-                    if etape.get(cle):
-                        yield etape, cle
-        for cle in ("a_retenir", "note_sources"):
-            if r.get(cle):
-                yield r, cle
+        couv = r.get("couverture")
+        if couv:
+            if couv.get("type") in TYPES_VISUELS:
+                yield from champs_visuel(couv)
+            elif couv.get("legende"):
+                yield couv, "legende"
+        yield from champs_blocs(r["blocs"])
+        if r.get("note_sources"):
+            yield r, "note_sources"
     for x in ed.get("quiz", []):
         for cle in ("question", "explication"):
             if x.get(cle):

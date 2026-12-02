@@ -1,31 +1,36 @@
-# Flux lus chaque matin par outils/veille.py. Format : rubrique | source | url
-# Rubrique = étiquette de l'édition ou zone des brèves. Une ligne commentée (#) est ignorée.
+# Flux lus par outils/veille.py dans GitHub Actions. Format : rubrique | source | url | options
+# [jour] : édition du jour et semaine. [ia] : édition IA du samedi. Dans chaque rubrique, les sources primaires d'abord.
+# Options : filtre:ia, filtre:energie, filtre:travail (titres gardés s'ils parlent du thème, plusieurs séparés par des virgules) ;
+# page : site sans flux, les liens d'articles sont lus sur la page. Une ligne commentée (#) est ignorée.
+
+[jour]
 Monde | Le Monde International | https://www.lemonde.fr/international/rss_full.xml
 Monde | BBC World | https://feeds.bbci.co.uk/news/world/rss.xml
 Monde | Nikkei Asia | https://asia.nikkei.com/rss/feed/nar
+Monde | The Economist International | https://www.economist.com/international/rss.xml
+Monde | The Guardian World | https://www.theguardian.com/world/rss
+Monde | Al Jazeera | https://www.aljazeera.com/xml/rss/all.xml
+Monde | France 24 Moyen-Orient | https://www.france24.com/fr/moyen-orient/rss
+Monde | Folha Mundo | https://feeds.folha.uol.com.br/mundo/rss091.xml
 France | Le Monde Société | https://www.lemonde.fr/societe/rss_full.xml
 France | Le Monde Économie française | https://www.lemonde.fr/economie-francaise/rss_full.xml
 France | Franceinfo France | https://www.francetvinfo.fr/france.rss
-Brésil | Folha Cotidiano | https://feeds.folha.uol.com.br/cotidiano/rss091.xml
 Brésil | Agência Brasil | https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml
+Brésil | Folha Cotidiano | https://feeds.folha.uol.com.br/cotidiano/rss091.xml
 Brésil | The Rio Times | https://www.riotimesonline.com/feed/
 Politique du Brésil | Folha Poder | https://feeds.folha.uol.com.br/poder/rss091.xml
-Finance | Le Monde Économie | https://www.lemonde.fr/economie/rss_full.xml
-Finance | Folha Mercado | https://feeds.folha.uol.com.br/mercado/rss091.xml
-Finance | MarketWatch | https://feeds.content.dowjones.io/public/rss/mw_topstories
+Finance | BCE | https://www.ecb.europa.eu/rss/press.html
+Finance | Réserve fédérale | https://www.federalreserve.gov/feeds/press_all.xml
+Finance | The Economist Finance | https://www.economist.com/finance-and-economics/rss.xml
 Finance | Financial Times Markets | https://www.ft.com/markets?format=rss
-Finance | Investing.com | https://www.investing.com/rss/news_1.rss
-Intelligence artificielle | Le Monde Pixels | https://www.lemonde.fr/pixels/rss_full.xml
-Intelligence artificielle | The Verge AI | https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
-Intelligence artificielle | MIT Technology Review | https://www.technologyreview.com/feed/
-Intelligence artificielle | Ars Technica | https://feeds.arstechnica.com/arstechnica/technology-lab
-Intelligence artificielle | OpenAI | https://openai.com/news/rss.xml
-Intelligence artificielle | Hugging Face | https://huggingface.co/blog/feed.xml
+Finance | Le Monde Économie | https://www.lemonde.fr/economie/rss_full.xml
+Finance | MarketWatch | https://feeds.content.dowjones.io/public/rss/mw_topstories
+Finance | Folha Mercado | https://feeds.folha.uol.com.br/mercado/rss091.xml
 Cinéma | Le Monde Cinéma | https://www.lemonde.fr/cinema/rss_full.xml
-Cinéma | AlloCiné | https://www.allocine.fr/rss/news-cine.xml
 Cinéma | Variety Film | https://variety.com/v/film/feed/
-Environnement | Le Monde Planète | https://www.lemonde.fr/planete/rss_full.xml
+Cinéma | AlloCiné | https://www.allocine.fr/rss/news-cine.xml
 Environnement | Carbon Brief | https://www.carbonbrief.org/feed
+Environnement | Le Monde Planète | https://www.lemonde.fr/planete/rss_full.xml
 Environnement | Reporterre | https://reporterre.net/spip.php?page=backend
 Environnement | Folha Ambiente | https://feeds.folha.uol.com.br/ambiente/rss091.xml
 Environnement | Reasons to be Cheerful | https://reasonstobecheerful.world/feed/
@@ -36,8 +41,78 @@ Données | Our World in Data | https://ourworldindata.org/atom.xml
 Données | Le Monde Sciences | https://www.lemonde.fr/sciences/rss_full.xml
 Données | The Conversation France | https://theconversation.com/fr/articles.atom
 Portugal | Observador | https://observador.pt/feed/
+Europe | Le Monde Europe | https://www.lemonde.fr/europe/rss_full.xml
 Europe | EUbusiness | https://www.eubusiness.com/feed/
 Afrique | Le Monde Afrique | https://www.lemonde.fr/afrique/rss_full.xml
+Afrique | RFI Afrique | https://www.rfi.fr/fr/afrique/rss
 Amériques | Le Monde Amériques | https://www.lemonde.fr/ameriques/rss_full.xml
+Amériques | El País América | https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada
 Asie | Le Monde Asie-Pacifique | https://www.lemonde.fr/asie-pacifique/rss_full.xml
-Monde | Folha Mundo | https://feeds.folha.uol.com.br/mundo/rss091.xml
+Asie | The Hindu International | https://www.thehindu.com/news/international/feeder/default.rss
+Océanie | ABC Australia | https://www.abc.net.au/news/feed/51120/rss.xml
+
+[ia]
+Recherche et données | Epoch AI | https://epoch.ai/atom.xml
+Recherche et données | arXiv cs.CY | https://rss.arxiv.org/rss/cs.CY | filtre:energie,travail
+Recherche et données | arXiv cs.LG | https://rss.arxiv.org/rss/cs.LG | filtre:energie
+Recherche et données | arXiv cs.AR | https://rss.arxiv.org/rss/cs.AR | filtre:energie
+Recherche et données | Nature Sustainability | https://www.nature.com/natsustain.rss | filtre:ia
+Recherche et données | Joule | https://www.cell.com/joule/inpress.rss | filtre:ia
+Recherche et données | Nature | https://www.nature.com/nature.rss | filtre:ia
+Recherche et données | NBER | https://www.nber.org/rss/new.xml | filtre:ia
+Laboratoires | Anthropic | https://www.anthropic.com/news | page
+Laboratoires | OpenAI | https://openai.com/news/rss.xml
+Laboratoires | Google DeepMind | https://deepmind.google/blog/rss.xml
+Laboratoires | Google AI | https://blog.google/technology/ai/rss/
+Laboratoires | Mistral AI | https://mistral.ai/news/rss
+Laboratoires | Hugging Face | https://huggingface.co/blog/feed.xml
+Laboratoires | NVIDIA | https://blogs.nvidia.com/feed/ | filtre:ia
+Environnement | Commission européenne, numérique | https://digital-strategy.ec.europa.eu/en/rss.xml | filtre:ia,energie
+Environnement | The Shift Project | https://theshiftproject.org/feed/
+Environnement | Carbon Brief | https://www.carbonbrief.org/feed | filtre:ia
+Environnement | Data Center Dynamics | https://www.datacenterdynamics.com/en/rss/
+Environnement | Inside Climate News | https://insideclimatenews.org/feed/ | filtre:ia
+Environnement | Canary Media | https://www.canarymedia.com/rss.rss | filtre:ia
+Environnement | Le Monde Planète | https://www.lemonde.fr/planete/rss_full.xml | filtre:ia
+Environnement | Reporterre | https://reporterre.net/spip.php?page=backend | filtre:ia
+Environnement | Grist | https://grist.org/feed/ | filtre:ia
+Environnement | Mining.com | https://www.mining.com/feed/ | filtre:ia
+Prospective | SAG-AFTRA | https://www.sagaftra.org/rss.xml | filtre:ia
+Prospective | Animation Guild | https://animationguild.org/feed/ | filtre:ia
+Prospective | Variety | https://variety.com/v/digital/feed/ | filtre:ia
+Prospective | Deadline | https://deadline.com/feed/ | filtre:ia
+Prospective | The Hollywood Reporter | https://www.hollywoodreporter.com/feed/ | filtre:ia
+Prospective | Cartoon Brew | https://www.cartoonbrew.com/feed | filtre:ia
+Prospective | Animation Magazine | https://www.animationmagazine.net/feed/ | filtre:ia
+Prospective | befores & afters | https://beforesandafters.com/feed/ | filtre:ia
+Prospective | Nieman Lab | https://www.niemanlab.org/feed/ | filtre:ia
+Prospective | Artificial Lawyer | https://www.artificiallawyer.com/feed/
+Finance | SemiAnalysis | https://semianalysis.com/feed/
+Finance | Financial Times IA | https://www.ft.com/artificial-intelligence?format=rss
+Finance | Bloomberg Technology | https://feeds.bloomberg.com/technology/news.rss | filtre:ia
+Finance | The Next Platform | https://www.nextplatform.com/feed/ | filtre:ia
+Finance | Sifted | https://sifted.eu/feed | filtre:ia
+Fonctionnement | Chips and Cheese | https://chipsandcheese.com/feed/
+Fonctionnement | Sebastian Raschka | https://magazine.sebastianraschka.com/feed
+Fonctionnement | IEEE Spectrum IA | https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss
+Fonctionnement | Import AI | https://importai.substack.com/feed
+Fonctionnement | ServeTheHome | https://www.servethehome.com/feed/ | filtre:ia
+Actualité | Le Monde IA | https://www.lemonde.fr/intelligence-artificielle/rss_full.xml
+Actualité | Next | https://next.ink/feed/
+Actualité | MIT Technology Review | https://www.technologyreview.com/topic/artificial-intelligence/feed
+Actualité | Ars Technica IA | https://arstechnica.com/ai/feed/
+Actualité | Rest of World | https://restofworld.org/feed/latest/ | filtre:ia
+Actualité | SCMP Tech | https://www.scmp.com/rss/36/feed | filtre:ia
+Actualité | AlgorithmWatch | https://algorithmwatch.org/en/feed/
+Actualité | The Register IA | https://www.theregister.com/software/ai_ml/headlines.atom
+Actualité | 404 Media | https://www.404media.co/rss/ | filtre:ia
+Actualité | The Verge IA | https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
+Actualité | Pandaily | https://pandaily.com/feed/
+Voix | Simon Willison | https://simonwillison.net/atom/everything/
+Voix | Interconnects (Nathan Lambert) | https://www.interconnects.ai/feed
+Voix | Narayanan et Kapoor | https://www.normaltech.ai/feed
+Voix | Ethan Mollick | https://www.oneusefulthing.org/feed
+Voix | Gary Marcus | https://garymarcus.substack.com/feed
+Voix | Rodney Brooks | https://rodneybrooks.com/feed/
+Voix | ChinAI (Jeffrey Ding) | https://chinai.substack.com/feed
+Voix | Andrej Karpathy | https://karpathy.bearblog.dev/feed/

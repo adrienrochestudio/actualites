@@ -1,0 +1,706 @@
+{
+ "langue": "fr",
+ "date_texte": "Mardi 1er décembre 2026",
+ "une": {
+  "texte": "Au Sénégal, le président Bassirou Diomaye Faye obtient demain, mercredi 2 décembre, le pouvoir constitutionnel de dissoudre l'Assemblée nationale. Les députés ont rejeté le budget rectificatif de 2026, que Faye a fait appliquer par décret. Son ancien Premier ministre Ousmane Sonko, limogé en mai, le défie de convoquer des élections. Un programme du FMI de 2,2 milliards de dollars, lié à la restructuration de la dette, dépend de l'issue.",
+  "image": {
+   "type": "image",
+   "nature": "logo",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/International_Monetary_Fund_logo.svg?width=500",
+   "largeur": 240,
+   "legende": "Le FMI négocie avec Dakar un programme de 2,2 milliards de dollars, que la bataille du budget peut retarder.",
+   "credit": {
+    "titre": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:International_Monetary_Fund_logo.svg"
+   }
+  },
+  "sources": [
+   {
+    "titre": "Bloomberg",
+    "url": "https://bloomberg.com/news/articles/2026-11-30/senegal-s-faye-leaves-snap-election-on-table-in-budget-standoff"
+   },
+   {
+    "titre": "QNC News",
+    "url": "https://qncnews.com/2026/11/30/faye-says-he-is-open-to-dissolving-senegal-assembly-as-budget-standoff-raises-stakes-for-imf-deal/"
+   }
+  ]
+ },
+ "rubriques": [
+  {
+   "etiquette": "Monde",
+   "titre": "Au Ghana, la banque centrale plafonne les retraits après une cyberattaque contre les banques",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Le week-end des 28 et 29 novembre, des clients de banques ghanéennes ont trouvé leurs applications en panne, leurs virements bloqués et leurs portefeuilles de mobile money inaccessibles. Certains établissements ont d'abord parlé de maintenance, d'autres de problème technique. Le dimanche 29 novembre, la Banque du Ghana a donné une autre explication : des cyberattaques visaient plusieurs secteurs de l'économie, dont des entités du système financier."
+    },
+    {
+     "type": "p",
+     "texte": "La banque centrale a pris dans le même communiqué une mesure rare. Elle a abaissé temporairement les plafonds quotidiens de retrait et de virement, sur les comptes bancaires comme sur les portefeuilles de mobile money, ces comptes logés dans un téléphone qui servent au Ghana à payer un taxi, un loyer ou un salaire. Les agents de mobile money, les petits commerçants qui changent l'argent du téléphone en billets, ont eux aussi des plafonds quotidiens et mensuels. Un client qui doit sortir plus que le plafond doit se présenter en agence pour une vérification d'identité."
+    },
+    {
+     "type": "etapes",
+     "titre": "Ce qui se passe d'ici au vote",
+     "pas": [
+      {
+       "titre": "Le budget est rejeté.",
+       "detail": "Les députés refusent le texte présenté par le gouvernement."
+      },
+      {
+       "titre": "Le président applique le texte par décret.",
+       "detail": "Il s'appuie sur ses pouvoirs propres."
+      },
+      {
+       "titre": "Le pouvoir de dissolution s'ouvre.",
+       "detail": "Il peut alors renvoyer les députés devant les électeurs."
+      }
+     ]
+    },
+    {
+     "type": "sous_titre",
+     "texte": "Pourquoi plafonner plutôt que fermer"
+    },
+    {
+     "type": "p",
+     "texte": "Le plafond limite ce qu'un compte piraté peut perdre en une journée. Un attaquant qui a pris la main sur un accès ne peut vider qu'une petite somme par jour, et les gros mouvements passent par un guichet où un employé contrôle la personne. Le système reste ouvert pour les petites dépenses, celles dont dépendent la plupart des ménages. La Banque du Ghana a aussi ordonné aux établissements d'installer des outils de surveillance capables de repérer et de bloquer sur le moment les transactions suspectes."
+    },
+    {
+     "type": "schema",
+     "titre": "La riposte de la Banque du Ghana",
+     "noeuds": [
+      {
+       "id": "a",
+       "texte": "Cyberattaques",
+       "detail": "week-end des 28 et 29 novembre"
+      },
+      {
+       "id": "b",
+       "texte": "Banques et mobile money",
+       "detail": "applications et virements en panne"
+      },
+      {
+       "id": "c",
+       "texte": "Banque du Ghana",
+       "detail": "communiqué du 29 novembre",
+       "accent": true
+      },
+      {
+       "id": "d",
+       "texte": "Plafonds quotidiens abaissés",
+       "detail": "comptes, portefeuilles, agents"
+      },
+      {
+       "id": "e",
+       "texte": "Détection de fraude",
+       "detail": "blocage immédiat des opérations suspectes"
+      },
+      {
+       "id": "f",
+       "texte": "Vérification en agence",
+       "detail": "au-delà du plafond"
+      }
+     ],
+     "liens": [
+      {
+       "de": "a",
+       "vers": "b",
+       "texte": "pannes"
+      },
+      {
+       "de": "b",
+       "vers": "c",
+       "texte": "signalements"
+      },
+      {
+       "de": "c",
+       "vers": "d",
+       "texte": "décision temporaire"
+      },
+      {
+       "de": "c",
+       "vers": "e",
+       "texte": "ordre aux banques"
+      },
+      {
+       "de": "d",
+       "vers": "f",
+       "texte": "gros retraits"
+      }
+     ],
+     "legende": "Deux mesures partent de la banque centrale : limiter ce qui sort des comptes, et filtrer les opérations en temps réel.",
+     "src": "fr/edition/img/sch-601fa99369.png",
+     "src_large": "fr/edition/img/sch-601fa99369-large.png",
+     "ratio": 0.6,
+     "ratio_tel": 0.85,
+     "sources": [
+      {
+       "titre": "Exemple",
+       "url": "https://example.org/source"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Le lundi 30 novembre, le président John Dramani Mahama a demandé au ministre des Communications de monter sans délai un groupe de travail pour enquêter sur les attaques contre les institutions financières. La banque centrale affirme qu'aucun dépôt de client n'a été touché et que le système financier reste solide. Elle n'a nommé ni les auteurs ni les établissements visés."
+    },
+    {
+     "type": "p",
+     "texte": "La confiance des déposants est un sujet sensible au Ghana. Le pays s'est déclaré en défaut sur sa dette extérieure en décembre 2022, a imposé en 2023 un échange de sa dette intérieure aux banques et aux épargnants, et vit depuis sous un programme du FMI de 3 milliards de dollars. Les banques ghanéennes détiennent beaucoup de titres de l'État, et l'échange de 2023 a pesé sur leurs bilans. Une panne longue des paiements numériques toucherait un pays où le téléphone sert de compte courant à une grande partie de la population."
+    },
+    {
+     "type": "p",
+     "texte": "Les services reprenaient lundi de façon inégale. La Banque du Ghana n'a pas donné de date pour le retour aux plafonds habituels."
+    }
+   ],
+   "sources": [
+    {
+     "titre": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go"
+    },
+    {
+     "titre": "Graphic Online",
+     "url": "https://www.graphic.com.gh/news/general-news/bog-temporarily-cuts-daily-momo-bank-limits-after-cyber-attacks-above-limit-customers-to-visit-branches-for-verification.html"
+    },
+    {
+     "titre": "BusinessDay",
+     "url": "https://businessday.ng/nigeriadecidesliveupdates/article/ghana-restricts-bank-mobile-money-withdrawals-after-cyberattacks/"
+    },
+    {
+     "titre": "FMI",
+     "url": "https://www.imf.org/en/Countries/GHA"
+    }
+   ]
+  },
+  {
+   "etiquette": "France",
+   "titre": "Les négociations sur les prix alimentaires s'ouvrent avec une date avancée pour les petits fournisseurs",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Les négociations commerciales annuelles entre la grande distribution et ses fournisseurs s'ouvrent ce mardi 1er décembre. Elles fixent, pour des milliers de références, le prix auquel les enseignes achèteront en 2027 les pâtes, le lait, les biscuits ou le café. La date butoir générale reste le 1er mars 2027. Une règle change cette année : la loi d'urgence agricole du 18 août 2026 avance au 31 janvier la fin des négociations pour les fournisseurs qui font moins de 350 millions d'euros de chiffre d'affaires."
+    },
+    {
+     "type": "p",
+     "texte": "Le but de cette date avancée est de protéger les PME, qui négocient en dernier et subissent la pression la plus forte quand les grands groupes ont déjà signé."
+    },
+    {
+     "type": "sous_titre",
+     "texte": "Ce qui s'est passé l'an dernier"
+    },
+    {
+     "type": "p",
+     "texte": "Les négociations de 2026 se sont conclues sur une quasi-stabilité des prix en rayon. Selon l'Observatoire des négociations cité par Moneyvox, les industriels ont obtenu en moyenne une hausse de 0,05 %, alors qu'ils demandaient 3,5 %. Certains fournisseurs réclament déjà de rouvrir les discussions, parce que le conflit au Moyen-Orient a fait monter leurs coûts depuis."
+    },
+    {
+     "type": "schema",
+     "titre": "Qui négocie quoi d'ici au 1er mars",
+     "noeuds": [
+      {
+       "id": "a",
+       "texte": "Agriculteurs",
+       "detail": "lait, blé, viande"
+      },
+      {
+       "id": "b",
+       "texte": "Industriels",
+       "detail": "PME et grands groupes"
+      },
+      {
+       "id": "c",
+       "texte": "Distributeurs",
+       "detail": "centrales d'achat",
+       "accent": true
+      },
+      {
+       "id": "d",
+       "texte": "Consommateurs",
+       "detail": "prix en rayon"
+      },
+      {
+       "id": "e",
+       "texte": "État",
+       "detail": "lois Egalim, contrôles"
+      }
+     ],
+     "liens": [
+      {
+       "de": "a",
+       "vers": "b",
+       "texte": "contrats, prix protégé"
+      },
+      {
+       "de": "b",
+       "vers": "c",
+       "texte": "tarif négocié avant le 1er mars"
+      },
+      {
+       "de": "c",
+       "vers": "d",
+       "texte": "prix de vente"
+      },
+      {
+       "de": "e",
+       "vers": "c",
+       "texte": "menace de sanctions"
+      }
+     ],
+     "legende": "Les lois Egalim protègent la part de la matière agricole dans le prix payé à l'industriel ; la bataille porte sur le reste.",
+     "src": "fr/edition/img/sch-9c86af7ad9.png",
+     "src_large": "fr/edition/img/sch-9c86af7ad9-large.png",
+     "ratio": 0.6,
+     "ratio_tel": 0.85,
+     "sources": [
+      {
+       "titre": "Exemple",
+       "url": "https://example.org/source"
+      }
+     ]
+    },
+    {
+     "type": "sous_titre",
+     "texte": "Les règles contestées"
+    },
+    {
+     "type": "p",
+     "texte": "Les lois Egalim, votées depuis 2018, rendent obligatoires les contrats écrits entre agriculteurs et transformateurs et interdisent de négocier à la baisse la part du prix qui correspond à la matière première agricole. Pour prouver cette part, Egalim 2 laisse au fournisseur trois options. La troisième confie à un tiers indépendant le soin de certifier en fin de négociation que la matière agricole n'a pas été touchée. La Fédération du commerce et de la distribution (FCD), qui représente les grandes enseignes, demande sa suppression. La FCD a aussi quitté le 2 novembre le comité préparatoire réuni à Bercy."
+    },
+    {
+     "type": "p",
+     "texte": "Le 25 novembre, Emmanuel Macron a menacé les distributeurs de sanctions. Il a visé trois pratiques qui permettent selon lui de contourner Egalim : les promotions, les marges arrière, ces remises versées après coup par le fournisseur, et les services facturés aux industriels. La France Agricole relève que la contractualisation a produit des avancées, mais qu'elle reste mal appliquée. Les organisations agricoles veulent cette fois être associées aux discussions entre enseignes et industriels, dont elles sont exclues."
+    },
+    {
+     "type": "suite",
+     "minutes": 2,
+     "blocs": [
+      {
+       "type": "sous_titre",
+       "texte": "Ce que disent les chiffres de plus près"
+      },
+      {
+       "type": "p",
+       "texte": "Paragraphe d'approfondissement replié derrière le bouton."
+      },
+      {
+       "type": "courbe",
+       "titre": "La série monte de 68 à 114 en six ans.",
+       "unite": "TWh",
+       "points": [
+        {
+         "repere": "2024",
+         "valeur": 68
+        },
+        {
+         "repere": "2030",
+         "valeur": 114
+        }
+       ],
+       "legende": "Projection pour la dernière valeur.",
+       "src": "fr/edition/img/j1-8-2-courbe.png",
+       "src_large": "fr/edition/img/j1-8-2-courbe-large.png",
+       "ratio": 0.6,
+       "ratio_tel": 0.85,
+       "sources": [
+        {
+         "titre": "Exemple",
+         "url": "https://example.org/source"
+        }
+       ]
+      },
+      {
+       "type": "liste",
+       "items": [
+        "Premier point de la suite.",
+        "Second point de la suite."
+       ]
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Lexology",
+     "url": "https://www.lexology.com/library/detail.aspx?g=2240ed95-5a76-49d4-a927-417af09f83c9"
+    },
+    {
+     "titre": "Moneyvox",
+     "url": "https://www.moneyvox.fr/votre-argent/actualites/108531/grande-distribution-des-hausses-de-prix-quasi-nulles-pour-les-industriels-de-agroalimentaire"
+    },
+    {
+     "titre": "La France Agricole",
+     "url": "https://www.lafranceagricole.fr/negociations-commerciales/article/906302/negociations-commerciales-les-limites-des-lois-egalim-pointees-du-doigt"
+    },
+    {
+     "titre": "Politique Matin",
+     "url": "https://www.politiquematin.fr/agricole-alimentaire-negociation-commerciale"
+    },
+    {
+     "titre": "Le Monde",
+     "url": "https://www.lemonde.fr/economie/article/2026/11/30/les-negociations-commerciales-sur-les-prix-alimentaires-s-ouvrent-en-pleines-crises-du-pouvoir-d-achat-et-du-monde-agricole_6816588_3234.html"
+    }
+   ]
+  },
+  {
+   "etiquette": "Brésil",
+   "titre": "Entre São Paulo et la côte, le péage sans barrière remplace les cabines",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Depuis minuit ce mardi 1er décembre, les automobilistes qui descendent de São Paulo vers Santos par les autoroutes Anchieta et Imigrantes ne s'arrêtent plus au péage. Le système Anchieta-Imigrantes, géré par le concessionnaire Ecovias, passe au free flow : des portiques lisent la plaque ou le badge du véhicule au passage, sans barrière ni cabine."
+    },
+    {
+     "type": "p",
+     "texte": "Le prix ne change pas, mais il est coupé en deux. Une voiture payait 40,60 reais en une fois. Elle paie désormais 20,30 reais à la descente vers le littoral et 20,30 reais à la montée vers la capitale. Les portiques sont posés sur l'Imigrantes aux kilomètres 29 et 37, et sur l'Anchieta au kilomètre 33, dans les deux sens."
+    },
+    {
+     "type": "carte",
+     "ville": "Cubatão",
+     "lat": -23.89,
+     "lon": -46.42,
+     "pays": "Brazil",
+     "legende": "Cubatão, au pied de la Serra do Mar : les deux autoroutes y descendent de 700 mètres d'altitude vers le port de Santos.",
+     "src": "fr/edition/img/loc-cubat-o.png",
+     "src_large": "fr/edition/img/loc-cubat-o-large.png",
+     "ratio": 0.6,
+     "ratio_tel": 0.85,
+     "sources": [
+      {
+       "titre": "Exemple",
+       "url": "https://example.org/source"
+      }
+     ]
+    },
+    {
+     "type": "sous_titre",
+     "texte": "Payer sans s'arrêter"
+    },
+    {
+     "type": "p",
+     "texte": "Le paiement passe par le site et l'application Pedágio Digital, canal officiel du gouvernement de l'État de São Paulo. Les badges Sem Parar, déjà répandus chez les automobilistes de la région, fonctionnent aussi sous les portiques. Pour la transition, les conducteurs qui sont descendus entre le 15 et le 30 novembre, et qui ont donc payé le tarif plein à l'ancienne barrière, ne paient pas la montée à partir du 1er décembre. Le système croise les passages et applique la compensation tout seul. En cas de facturation par erreur, le conducteur pourra demander un remboursement avec la preuve de sa descente, mais la procédure n'est pas encore prête."
+    },
+    {
+     "type": "p",
+     "texte": "Les anciennes gares de péage cessent d'encaisser. Leurs bâtiments restent en place pour un temps : ils servent de base aux équipes de l'Operação Comboio, qui fait rouler les voitures en convoi derrière un véhicule de tête les jours de brouillard épais sur la Serra do Mar."
+    },
+    {
+     "type": "p",
+     "texte": "La mise en service a été repoussée deux fois. Le gouvernement avait d'abord annoncé le 1er juillet, puis le 1er août, avant de fixer le 17 novembre la date du 1er décembre. L'Anchieta-Imigrantes relie la plus grande ville du pays au port de Santos, et la circulation y est la plus chargée en décembre et en janvier, pendant les vacances d'été au Brésil."
+    }
+   ],
+   "sources": [
+    {
+     "titre": "ABCD Jornal",
+     "url": "https://abcdjornal.com.br/cidades/noticia/2026/11/30/free-flow-pedagio-sem-cancela-comeca-a-valer-nesta-terca-feira-1o-no-sistema-anchieta-imigrantes/"
+    },
+    {
+     "titre": "Juicy Santos",
+     "url": "https://www.juicysantos.com.br/noticias-da-regiao/pedagio-free-flow-na-anchieta-imigrantes-comeca-em-1o-de-dezembro/"
+    },
+    {
+     "titre": "Sem Parar",
+     "url": "https://www.semparar.com.br/ecovias-imigrantes"
+    },
+    {
+     "titre": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/cotidiano/"
+    }
+   ]
+  },
+  {
+   "etiquette": "Le chiffre du jour",
+   "titre": "7,9 %",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "C'est la croissance du PIB de l'Inde entre juillet et septembre 2026, sur un an et hors inflation, publiée le lundi 30 novembre par l'Office national de la statistique (NSO). Le PIB du trimestre atteint environ 81 390 milliards de roupies, contre 75 410 milliards un an plus tôt. La croissance était de 7,8 % au trimestre précédent, et de 7,9 % sur les six premiers mois de l'exercice budgétaire, contre 7,5 % un an avant."
+    },
+    {
+     "type": "p",
+     "texte": "L'industrie manufacturière tire le chiffre, avec 9,3 % de hausse de sa valeur ajoutée à prix constants. La construction progresse de 9,8 %, portée par la production de ciment, de briques et de matériaux. L'agriculture et les mines restent en retrait, freinées par une météo qui a pesé sur les récoltes de céréales."
+    },
+    {
+     "type": "barres",
+     "titre": "Inde, juillet-septembre 2026, croissance sur un an",
+     "unite": "%",
+     "items": [
+      {
+       "texte": "PIB nominal",
+       "valeur": 12.5
+      },
+      {
+       "texte": "Construction",
+       "valeur": 9.8
+      },
+      {
+       "texte": "Industrie manufacturière",
+       "valeur": 9.3
+      },
+      {
+       "texte": "PIB réel",
+       "valeur": 7.9,
+       "accent": true
+      }
+     ],
+     "legende": "L'écart de 4,6 points entre PIB nominal et PIB réel est l'effet des prix : la hausse en volume est de 7,9 %.",
+     "credit": {
+      "titre": "NSO, Inde",
+      "url": "https://scroll.in/latest/1097435/indias-gdp-grew-at-7-9-in-july-september-quarter-says-centre"
+     },
+     "src": "fr/edition/img/sch-c0a2bfa6d5.png",
+     "src_large": "fr/edition/img/sch-c0a2bfa6d5-large.png",
+     "ratio": 0.6,
+     "ratio_tel": 0.85,
+     "sources": [
+      {
+       "titre": "Exemple",
+       "url": "https://example.org/source"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Le PIB nominal, mesuré aux prix du jour, a augmenté de 12,5 %. La différence avec les 7,9 % mesure la hausse des prix dans l'économie. Pour la France, l'INSEE mesure une croissance annuelle autour de 1 % : à 7,9 %, l'économie indienne double de taille en moins de dix ans. L'exercice budgétaire indien court d'avril à mars : le trimestre de juillet à septembre est le deuxième de l'exercice 2026-2027, d'où son nom de Q2 FY27 dans les publications officielles. Le chiffre dépasse les estimations des économistes pour la deuxième fois de suite, selon Nikkei Asia."
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Scroll",
+     "url": "https://scroll.in/latest/1097435/indias-gdp-grew-at-7-9-in-july-september-quarter-says-centre"
+    },
+    {
+     "titre": "ETV Bharat",
+     "url": "https://www.etvbharat.com/en/business/indias-gdp-grows-7-dot-9-percent-in-september-quarter-govt-data-enn26113005016"
+    },
+    {
+     "titre": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/"
+    }
+   ],
+   "note_sources": "Le doublement en moins de dix ans est un calcul de la rédaction (1,079 puissance 9,1 = 2)."
+  },
+  {
+   "etiquette": "Intelligence artificielle",
+   "titre": "Amazon lance son traitement de texte et son tableur, avec des agents qui écrivent dans le fichier",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Amazon Web Services (AWS), la branche cloud d'Amazon, a présenté le lundi 30 novembre trois logiciels de bureautique : Quick Docs, Quick Sheets et Quick Slides. Ce sont un traitement de texte, un tableur et un outil de présentation, rangés dans AWS Quick, l'espace de travail à base d'IA qu'Amazon vend aux entreprises. L'annonce tombe juste avant re:Invent, la conférence annuelle d'AWS à Las Vegas."
+    },
+    {
+     "type": "image",
+     "nature": "logo",
+     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amazon_Web_Services_Logo.svg?width=500",
+     "largeur": 240,
+     "legende": "AWS, premier vendeur de cloud au monde, s'attaque à Microsoft 365 et Google Workspace sur leur terrain, la bureautique.",
+     "credit": {
+      "titre": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Amazon_Web_Services_Logo.svg"
+     }
+    },
+    {
+     "type": "p",
+     "texte": "Quick Docs passe en préversion en décembre. Quick Sheets et Quick Slides suivront en janvier 2027. Amazon dit que la technologie de Quick Docs sert déjà chaque mois à plus de 150 000 de ses propres salariés."
+    },
+    {
+     "type": "sous_titre",
+     "texte": "Un curseur pour l'agent"
+    },
+    {
+     "type": "p",
+     "texte": "La différence avec Word, Excel ou Google Docs porte sur la place de l'IA. Dans Microsoft 365, l'assistant Copilot répond dans un panneau latéral et propose du texte que l'utilisateur insère. Chez Amazon, des agents d'IA travaillent dans le fichier lui-même, chacun avec son propre curseur, comme un collègue en édition partagée. On voit l'agent remplir un tableau ou réécrire un paragraphe pendant qu'on travaille sur une autre partie du document."
+    },
+    {
+     "type": "p",
+     "texte": "Amazon mise aussi sur la compatibilité : les trois applications ouvrent et enregistrent les formats de Microsoft, pour qu'une entreprise puisse changer d'outil sans convertir ses archives."
+    },
+    {
+     "type": "sous_titre",
+     "texte": "Les points en suspens"
+    },
+    {
+     "type": "p",
+     "texte": "Le prix reste flou. Le site Pollar écrit que les applications sont comprises dans l'abonnement actuel de Quick, The Tech Hacker qu'Amazon n'a rien publié. The Verge a demandé si les logiciels seront réservés aux clients d'AWS à leur sortie de préversion, sans réponse pour l'instant."
+    },
+    {
+     "type": "p",
+     "texte": "Le marché visé est l'un des plus verrouillés du logiciel. Microsoft et Google se le partagent depuis quinze ans, et leurs suites sont liées à la messagerie, à l'agenda et à l'annuaire des salariés. Amazon part de ses clients cloud, des entreprises qui stockent déjà leurs données chez AWS et peuvent y brancher des agents."
+    },
+    {
+     "type": "p",
+     "texte": "La même semaine, Jensen Huang, le patron de Nvidia, doit être entendu par le Congrès américain, où les élus l'interrogeront sur les exportations de puces d'IA."
+    }
+   ],
+   "sources": [
+    {
+     "titre": "The Verge",
+     "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
+    },
+    {
+     "titre": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/Amazon-takes-on-Microsoft-Office-and-Google-Docs-with-its-own-Docs-Sheets-and-Slides.1463235.0.html"
+    },
+    {
+     "titre": "Pollar",
+     "url": "https://pollar.news/en/event/aws-quick-adds-office-apps"
+    },
+    {
+     "titre": "Tech-ish",
+     "url": "https://tech-ish.com/2026/12/01/aws-quick-docs-sheets-slides-ai-office-apps/"
+    },
+    {
+     "titre": "The Tech Hacker",
+     "url": "https://thetechhacker.com/news/amazon-quick-docs-sheets-slides-ai-office-apps/"
+    }
+   ]
+  },
+  {
+   "etiquette": "Cinéma",
+   "titre": "Le collectif qui a sauvé le Cinema America de Rome reçoit le prix de l'entrepreneur d'Europa Cinemas",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Europa Cinemas, le réseau européen de salles indépendantes créé en 1992 et installé à Paris, a remis son prix de l'entrepreneur de l'année 2026 à Valerio Carocci. Le prix a été remis à Barcelone, lors de la conférence annuelle du réseau, du 26 au 29 novembre. Carocci préside la Fondazione Piccolo America, une fondation romaine sans but lucratif. Les deux autres prix d'Europa Cinemas sont allés à des exploitants de Slovaquie et d'Espagne."
+    },
+    {
+     "type": "carte",
+     "ville": "Trastevere",
+     "lat": 41.889,
+     "lon": 12.469,
+     "pays": "Italy",
+     "legende": "Le Trastevere, sur la rive ouest du Tibre : c'est là que le Cinema America devait être démoli.",
+     "src": "fr/edition/img/loc-trastevere.png",
+     "src_large": "fr/edition/img/loc-trastevere-large.png",
+     "ratio": 0.6,
+     "ratio_tel": 0.85,
+     "sources": [
+      {
+       "titre": "Exemple",
+       "url": "https://example.org/source"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "L'histoire commence en 2012. Des promoteurs veulent démolir le Cinema America, une salle du Trastevere fermée depuis des années, pour construire des logements. Un groupe de jeunes, dont Carocci, occupe la salle et y projette des films. Le groupe est expulsé en 2014. Il ne lâche pas : il lance Il Cinema in Piazza, des projections gratuites en plein air sur les places de Rome, l'été. En 2021, il rouvre une autre salle, le Cinema Troisi, toujours dans le Trastevere."
+    },
+    {
+     "type": "p",
+     "texte": "Europa Cinemas récompense un modèle qui associe une programmation exigeante, un travail pour attirer de nouveaux publics, et une attention à l'accessibilité et à la vie du quartier. Les projections gratuites servent de porte d'entrée : des spectateurs qui ne paient pas une place l'été reviennent en salle l'hiver."
+    },
+    {
+     "type": "p",
+     "texte": "Le prix touche un sujet que connaissent aussi les villes françaises. Les salles de centre-ville ferment ou se vendent quand le foncier vaut plus que l'exploitation, et la réouverture passe souvent par une association ou une collectivité plutôt que par un exploitant privé."
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Variety",
+     "url": "https://variety.com/2026/film/global/europa-cinemas-valerio-carocci-rome-cinema-america-1236960731/"
+    },
+    {
+     "titre": "Screen Daily",
+     "url": "https://www.screendaily.com/news/independent-exhibitors-in-slovakia-spain-and-italy-win-2026-europa-cinemas-awards/5222892.article"
+    },
+    {
+     "titre": "The Brief",
+     "url": "https://www.thebrief.news/en/standard/article/48521/rome-cinema-operator-valerio-carocci-honoured-as-europa-cinemas-entrepreneur-of-the-year"
+    }
+   ]
+  }
+ ],
+ "breves": [
+  {
+   "rubrique": "Portugal",
+   "items": [
+    "L'Institut national de la statistique (INE) a confirmé le 30 novembre une croissance de 2,4 % sur un an au troisième trimestre. L'inflation annuelle est passée à 3,4 % en novembre.",
+    "Le gouvernement de Luís Montenegro a signé avec six syndicats de la police (PSP) et de la gendarmerie (GNR) un accord de hausses de salaires sur deux ans. Il annonce aussi qu'il vérifiera « toutes les normes budgétaires » votées par le PS et Chega contre son avis dans le budget de l'État."
+   ],
+   "sources": [
+    {
+     "titre": "Essential Business",
+     "url": "https://www.essential-business.pt/2026/11/30/portugals-inflation-eases-to-3-4-as-economy-grows-2-4/"
+    },
+    {
+     "titre": "Lusa",
+     "url": "https://www.lusa.pt/national"
+    }
+   ]
+  },
+  {
+   "rubrique": "Europe",
+   "items": [
+    "En Espagne, le Parti populaire d'Alberto Núñez Feijóo a gagné les législatives du 29 novembre avec 134 sièges, contre 116 au PSOE et 52 à Vox, selon les résultats compilés par Poliwave. Le PP et Vox réunis dépassent la majorité absolue de 176 sièges.",
+    "Après cette défaite, Pedro Sánchez a quitté le poste de secrétaire général du Parti socialiste espagnol (PSOE), qu'il occupait depuis 2017."
+   ],
+   "sources": [
+    {
+     "titre": "Poliwave",
+     "url": "https://www.poliwave.com/es/live/general-election-2026"
+    },
+    {
+     "titre": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/11/pedro-sanchez-deixa-comando-do-psoe-apos-derrota-eleitoral-na-espanha.shtml"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "question": "Quel pouvoir le président sénégalais obtient-il à partir du 2 décembre ?",
+   "choix": [
+    "Dissoudre l'Assemblée nationale",
+    "Signer seul un accord avec le FMI",
+    "Nommer les juges constitutionnels",
+    "Reporter l'élection présidentielle"
+   ],
+   "reponse": 0,
+   "explication": "Bassirou Diomaye Faye peut dissoudre l'Assemblée à partir du 2 décembre, après le rejet de son budget rectificatif."
+  },
+  {
+   "question": "Qu'a décidé la Banque du Ghana après les cyberattaques du 28 et 29 novembre ?",
+   "choix": [
+    "Fermer toutes les banques une semaine",
+    "Abaisser les plafonds quotidiens de retrait et de virement",
+    "Suspendre le mobile money",
+    "Rembourser tous les clients"
+   ],
+   "reponse": 1,
+   "explication": "Elle a abaissé temporairement les plafonds, et les retraits au-delà passent par une vérification en agence."
+  },
+  {
+   "question": "Jusqu'à quelle date les fournisseurs de moins de 350 millions d'euros de chiffre d'affaires négocient-ils leurs prix 2027 ?",
+   "choix": [
+    "15 décembre",
+    "1er mars",
+    "31 janvier",
+    "30 juin"
+   ],
+   "reponse": 2,
+   "explication": "La loi d'urgence agricole du 18 août 2026 avance leur date butoir au 31 janvier, contre le 1er mars pour les autres."
+  },
+  {
+   "question": "Avec le free flow de l'Anchieta-Imigrantes, combien paie une voiture à la descente vers la côte ?",
+   "choix": [
+    "40,60 reais",
+    "10,15 reais",
+    "Rien",
+    "20,30 reais"
+   ],
+   "reponse": 3,
+   "explication": "Le tarif de 40,60 reais est coupé en deux : 20,30 reais à la descente, 20,30 reais à la montée."
+  },
+  {
+   "question": "Quel secteur a le plus contribué aux 7,9 % de croissance de l'Inde au troisième trimestre ?",
+   "choix": [
+    "L'industrie manufacturière",
+    "L'agriculture",
+    "Les mines",
+    "Le tourisme"
+   ],
+   "reponse": 0,
+   "explication": "L'industrie manufacturière a progressé de 9,3 % à prix constants ; l'agriculture et les mines sont restées en retrait."
+  }
+ ],
+ "date": "2026-12-02",
+ "publie": "2026-12-02T06:10:00+01:00",
+ "genre": "jour"
+}

@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data: blob:; font-src 'self'; connect-src 'self' https:; frame-src https://ourworldindata.org https://*.ourworldindata.org; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Actualités</title>
-<meta name="description" content="Actualités, édition quotidienne et dossiers de la semaine, lisibles hors ligne.">
+<meta name="description" content="Actualités, édition quotidienne, dossiers de la semaine et veille IA, lisibles hors ligne.">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" href="./icons/icon-192.png">
 <link rel="apple-touch-icon" href="./icons/icon-180.png">
@@ -19,9 +21,6 @@
 </head>
 <body>
 <div class="voile" aria-hidden="true"></div>
-<button type="button" id="ouvrir-menu" class="ouvrir-menu" aria-haspopup="dialog" aria-controls="menu" data-t-label="menu">
-  <span></span><span></span><span></span>
-</button>
 <div id="tirer" class="tirer" aria-hidden="true">
   <canvas></canvas>
   <p class="note"></p>
@@ -31,6 +30,10 @@
   <button type="button" id="maj-bouton" data-t="recharger">Recharger</button>
 </div>
 <header class="titre-journal">
+  <div class="reglages">
+    <button type="button" id="voir-gardes" class="discret" data-t="gardes" aria-pressed="false">Gardés</button>
+    <div class="langues" id="langues" role="group" data-t-label="langue" aria-label="Langue"></div>
+  </div>
   <div class="marque">
     <canvas id="logo" width="34" height="34" aria-hidden="true"></canvas>
     <h1>Actualités</h1>
@@ -38,23 +41,16 @@
   <nav class="onglets" data-t-label="editions" aria-label="Éditions">
     <button type="button" data-vue="jour" data-t="quotidien" aria-pressed="true">Quotidien</button>
     <button type="button" data-vue="semaine" data-t="hebdomadaire" aria-pressed="false">Hebdomadaire</button>
+    <button type="button" data-vue="ia" data-t="ia" aria-pressed="false" hidden>IA</button>
   </nav>
-  <p class="date" id="date"></p>
 </header>
-<main id="journal" class="journal" aria-live="polite">
-  <p class="note" data-t="chargement">Chargement de l'édition.</p>
+<nav id="barre" class="barre" data-t-label="rubriques" aria-label="Rubriques" hidden>
+  <ol></ol>
+</nav>
+<p class="date" id="date"></p>
+<main id="journal" class="journal">
+  <p class="note vide" data-t="chargement">Chargement de l'édition.</p>
 </main>
-<dialog id="menu" class="menu" data-t-label="menu" aria-label="Menu">
-  <nav>
-    <button type="button" class="fermer-menu" data-t-label="fermer" aria-label="Fermer"><span></span><span></span></button>
-    <h2 class="menu-titre" data-t="langue">Langue</h2>
-    <ul class="menu-liste" id="menu-langues"></ul>
-    <h2 class="menu-titre" id="menu-rubriques-titre">Rubriques</h2>
-    <ul class="menu-liste" id="menu-rubriques"></ul>
-    <h2 class="menu-titre" data-t="gardes" id="menu-gardes-titre" hidden>Gardés</h2>
-    <ul class="menu-liste" id="menu-gardes"></ul>
-  </nav>
-</dialog>
 <dialog id="zoom" class="zoom" aria-label="Image agrandie">
   <button type="button" class="fermer-zoom" data-t="fermer">Fermer</button>
   <iframe title="Graphique interactif" loading="lazy" referrerpolicy="no-referrer"

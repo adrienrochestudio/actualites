@@ -1,8 +1,9 @@
 name: App Mac
 on:
   push:
-    branches: [main]
-    paths: ["natif/**", ".github/workflows/app-mac.yml"]
+    # main : compilation, contrôle et publication. fusion-* : compilation, contrôle et diagnostic, sans publication.
+    branches: [main, "fusion-*"]
+    paths: ["natif/**", ".github/workflows/app-mac.yml", "FORMAT.md"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -13,17 +14,18 @@ jobs:
       - uses: actions/checkout@v4
       - name: Construire
         run: natif/construire-mac.sh
-      - name: Contrôler la lecture des éditions publiées
-        # Le modèle de l'app doit lire chaque bloc des éditions en ligne, sinon l'app reste sur une ancienne édition.
+      - name: Contrôler la lecture des éditions publiées et des exemples
+        # Le modèle de l'app doit lire et afficher chaque bloc des éditions en ligne et des exemples du format
+        # (natif/Controle/exemples), sinon un bloc disparaît en silence. La veille IA peut ne pas être encore publiée.
         run: |
           mkdir -p natif/build/controle
           swiftc -O natif/Sources/Modele.swift natif/Controle/main.swift -o natif/build/controle/controle
           cd natif/build/controle
-          for f in fr/edition/edition.json fr/hebdo/hebdo.json pt/edition/edition.json pt/hebdo/hebdo.json; do
+          for f in fr/edition/edition.json fr/hebdo/hebdo.json fr/ia/ia.json pt/edition/edition.json pt/hebdo/hebdo.json; do
             curl -fsS "https://adrienrochestudio.github.io/actualites/$f" -o "${f%%/*}-$(basename "$f")" || echo "absent : $f"
           done
-          ./controle *.json
-      - name: Mesurer le changement de langue
+          ./controle *.json ../../Controle/exemples/*.json
+      - name: Mesurer le changement de langue et la veille IA
         if: github.ref != 'refs/heads/main'
         run: |
           rm -rf ~/Library/Application\ Support/Actualites
@@ -42,7 +44,7 @@ jobs:
           # Le zip d'abord, la version ensuite : une app ne voit la nouvelle version qu'une fois le zip en ligne.
           gh release upload mac natif/build/Actualites-mac.zip --clobber
           gh release upload mac natif/build/mac-version.txt --clobber
-  # Branches de contrôle : même mesure sur la version récente de macOS (colonne latérale flottante, autre comportement des clics).
+  # Branches de contrôle : même mesure sur la version récente de macOS.
   diagnostic-recent:
     if: github.ref != 'refs/heads/main'
     runs-on: macos-26
@@ -50,7 +52,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Construire
         run: sw_vers && natif/construire-mac.sh
-      - name: Mesurer le changement de langue
+      - name: Mesurer le changement de langue et la veille IA
         run: |
           rm -rf ~/Library/Application\ Support/Actualites
           "natif/build/Actualités.app/Contents/MacOS/Actualites" --diagnostic > diag.log 2>&1 &

@@ -1,49 +1,98 @@
 #!/usr/bin/env python3
-"""Veille du matin : lit les flux de consignes/veille.txt et sort une liste compacte des articles récents,
-groupés par rubrique, sans les sujets déjà traités (historique). Remplace la plupart des recherches web.
+"""Veille : lit les flux de consignes/veille.txt, garde les articles récents non traités, récupère leur texte
+intégral et sort une liste compacte groupée par rubrique.
 
-Le réseau de la tâche planifiée ne laisse pas passer les sites de presse : la veille tourne donc chaque nuit
-dans GitHub Actions (.github/workflows/veille.yml) et sa sortie est publiée sur la branche `veille`
-(veille.txt, liens.json ; le samedi et le dimanche, aussi semaine.txt et liens-semaine.json).
-La tâche lit ces fichiers avec git ; `lien` les retrouve dans le dossier veille/ quand il existe.
+Le shell des tâches planifiées n'atteint que GitHub : la veille tourne dans GitHub Actions
+(.github/workflows/veille.yml) juste avant chaque tâche, et sa sortie est publiée sur la branche `veille` :
+- veille.txt + liens.json                tous les jours (30 dernières heures, section [jour] des flux)
+- ia.txt + liens-ia.json                 le samedi (7 jours, section [ia] des flux)
+- semaine.txt + liens-semaine.json       le dimanche (7 jours, section [jour])
+- textes/<id>.txt                        texte intégral de chaque article listé (robots.txt respecté)
+La tâche récupère la branche dans le dossier veille/ et lit tout avec les commandes ci-dessous, sans WebFetch.
 
-Usage :
-  python3 outils/veille.py                  dernières 30 heures, 5 articles au plus par flux
-  python3 outils/veille.py --heures 168     la semaine (édition du dimanche)
-  python3 outils/veille.py --rubrique Finance --max 12
-  python3 outils/veille.py lien 12 31 40    adresses des articles retenus (numéros de la dernière veille)
-Sortie : "[n] titre · source · JJ/MM HHhMM". Les adresses restent dans _veille.json, pour ne pas
-alourdir la lecture. Les flux en échec sont listés à la fin.
+Commandes de la tâche (genre : rien pour le jour, --ia, --semaine) :
+  veille.py lien [--ia|--semaine] 12 31        adresse et fichier texte des articles 12 et 31
+  veille.py texte [--ia|--semaine] 12 31       texte intégral des articles 12 et 31
+  veille.py demander URL [URL...]              lecture par GitHub Actions d'une page que WebFetch n'atteint pas
+                                               (source primaire, PDF, CSV) : textes dans lectures/, 2 à 5 min
+Commandes de GitHub Actions :
+  veille.py [--ia] [--heures 30] [--max 5] [--textes DOSSIER] [--liens F]   liste (et textes) sur la sortie
+  veille.py lire demandes.txt --sortie DOSSIER                                textes des adresses demandées
+Ligne de liste : "[n] titre | source | JJ/MM HHhMM | 1 240 mots" (ou la raison de l'absence de texte).
 """
 import argparse
 import concurrent.futures as cf
 import datetime as dt
 import email.utils
+import hashlib
 import html
+import io
 import json
 import os
 import re
+import subprocess
 import sys
+import threading
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
+import urllib.robotparser
 import xml.etree.ElementTree as ET
+from zoneinfo import ZoneInfo
 
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(RACINE, "outils"))
 from historique import deja_traite, mots, sujets_recents  # noqa: E402
 
-LIENS = os.path.join(RACINE, "_veille.json")
-LIENS_BRANCHE = os.path.join(RACINE, "veille", "liens.json")
-AGENT = "Mozilla/5.0 (compatible; ActualitesVeille/1.0; +https://github.com/adrienrochestudio/actualites)"
-PARIS = dt.timezone(dt.timedelta(hours=1))  # heure d'hiver ; l'affichage n'a pas besoin de plus
+VEILLE = os.path.join(RACINE, "veille")
+LECTURES = os.path.join(RACINE, "lectures")
+AGENT_NOM = "ActualitesVeille"
+AGENT = f"Mozilla/5.0 (compatible; {AGENT_NOM}/2.0; +https://github.com/adrienrochestudio/actualites)"
+PARIS = ZoneInfo("Europe/Paris")
+DELAI = 2.0            # secondes entre deux pages d'un même site (plus si robots.txt demande davantage)
+DELAI_MAX = 10.0
+MAX_TEXTE = 20_000     # caractères gardés par article de veille
+MAX_LECTURE = 150_000  # caractères gardés par page demandée (rapports, PDF)
+MAX_OCTETS = 30_000_000
+# Sites dont les conditions interdisent la lecture automatique, même quand robots.txt la laisse passer.
+NE_PAS_LIRE = {"www.lemonde.fr": "lecture automatique interdite par le site"}
+FICHIERS = {"jour": ("liens.json", "veille.txt"), "ia": ("liens-ia.json", "ia.txt"),
+            "semaine": ("liens-semaine.json", "semaine.txt")}
+
+FILTRES = {
+    "ia": re.compile(r"\b(ia|ai|a\.i\.|intelligence artificielle|artificial intelligence|machine learning|llms?|gpt|"
+                     r"chatgpt|openai|anthropic|claude|gemini|mistral|deepseek|qwen|llama|copilot|nvidia|gpus?|puces?|"
+                     r"chips?|semiconduct\w*|data ?cent(?:er|re)s?|centres? de données|datacenters?|tsmc|hbm|neural|"
+                     r"genai|générati\w+|generative|agents?|robot\w*|automati\w+|algorithm\w*|deepfakes?|synthetic)\b",
+                     re.I),
+    "energie": re.compile(r"\b(energy|energie|énergie|power consumption|electricity|électricité|carbon|carbone|"
+                          r"emissions?|émissions?|water|eau|footprint|empreinte|sustainab\w*|durab\w*|climate|climat|"
+                          r"life.?cycle|lca|e-?waste|cooling|data ?cent(?:er|re)s?|watts?|joules?)\b", re.I),
+    "travail": re.compile(r"\b(labou?r|jobs?|employment|emploi|workers?|travail|wages?|salaires?|productivity|"
+                          r"productivité|occupations?|métiers?|automation|unions?|syndicats?|contracts?|contrats?)\b",
+                          re.I),
+}
 
 
-def sources(rubrique=None):
+# ---------- flux ----------
+
+def sources(liste="jour", rubrique=None):
+    """(rubrique, nom, url, options) de la section [liste] de consignes/veille.txt."""
+    section = None
     for l in open(os.path.join(RACINE, "consignes", "veille.txt"), encoding="utf-8"):
-        if l.strip() and not l.startswith("#"):
-            rub, nom, url = [c.strip() for c in l.split("|", 2)]
-            if rubrique is None or rub.lower() == rubrique.lower():
-                yield rub, nom, url
+        l = l.strip()
+        if not l or l.startswith("#"):
+            continue
+        m = re.fullmatch(r"\[(\w+)\]", l)
+        if m:
+            section = m.group(1)
+            continue
+        if section != liste:
+            continue
+        rub, nom, url, *opt = [c.strip() for c in l.split("|")]
+        if rubrique is None or rub.lower() == rubrique.lower():
+            yield rub, nom, url, set(",".join(opt).replace("filtre:", "").replace(" ", "").split(",")) - {""}
 
 
 def lire_date(texte):
@@ -52,7 +101,7 @@ def lire_date(texte):
     texte = texte.strip()
     try:
         d = email.utils.parsedate_to_datetime(texte)
-    except (TypeError, ValueError):
+    except (TypeError, ValueError, IndexError):
         try:
             d = dt.datetime.fromisoformat(texte.replace("Z", "+00:00"))
         except ValueError:
@@ -61,17 +110,19 @@ def lire_date(texte):
 
 
 def nettoyer_url(url):
-    p = urllib.parse.urlsplit(url.strip())
+    url = url.strip()
+    if "*https://" in url:  # redirection de flux (Folha : redir.folha.com.br/...*https://www1...)
+        url = url.split("*", 1)[1]
+    p = urllib.parse.urlsplit(url)
     garder = [(k, v) for k, v in urllib.parse.parse_qsl(p.query) if not k.startswith(("utm_", "xtor", "at_"))]
     return urllib.parse.urlunsplit((p.scheme, p.netloc, p.path, urllib.parse.urlencode(garder), ""))
 
 
-def articles(xml):
+def articles_xml(brut):
     """(titre, lien, date) pour RSS 2.0, RSS 1.0 (RDF) et Atom, sans dépendre des espaces de noms."""
-    racine = ET.fromstring(xml)
+    racine = ET.fromstring(brut)
     for el in racine.iter():
-        tag = el.tag.rsplit("}", 1)[-1]
-        if tag not in ("item", "entry"):
+        if el.tag.rsplit("}", 1)[-1] not in ("item", "entry"):
             continue
         champs = {}
         for c in el:
@@ -83,51 +134,191 @@ def articles(xml):
         titre = html.unescape(re.sub(r"<[^>]+>", "", champs.get("title", ""))).strip()
         date = lire_date(champs.get("pubDate") or champs.get("published") or champs.get("updated") or champs.get("date"))
         if titre and champs.get("link"):
-            yield titre, champs["link"], date
+            yield titre, champs["link"].strip(), date
+
+
+def articles_tolerant(brut):
+    """Flux mal formé : lecture des <item> et <entry> à l'expression régulière."""
+    t = brut.decode("utf-8", "replace")
+    for bloc in re.findall(r"<(?:item|entry)\b.*?</(?:item|entry)>", t, re.S):
+        def champ(nom):
+            m = re.search(rf"<{nom}\b[^>]*>(.*?)</{nom}>", bloc, re.S)
+            return html.unescape(re.sub(r"<!\[CDATA\[|\]\]>|<[^>]+>", "", m.group(1))).strip() if m else ""
+        lien = champ("link") or (re.search(r'<link[^>]+href="([^"]+)"', bloc) or [None, ""])[1]
+        titre = champ("title")
+        if titre and lien:
+            yield titre, lien, lire_date(champ("pubDate") or champ("published") or champ("updated") or champ("dc:date"))
+
+
+def articles_page(brut, url):
+    """Page sans flux (option page) : liens vers les articles de la rubrique, dans l'ordre de la page."""
+    t = brut.decode("utf-8", "replace")
+    base = urllib.parse.urlsplit(url)
+    prefixe = base.path.rstrip("/") + "/"
+    vus = {}
+    for href, contenu in re.findall(r'<a[^>]+href="([^"#?]+)"[^>]*>(.*?)</a>', t, re.S):
+        absolu = urllib.parse.urljoin(url, href)
+        p = urllib.parse.urlsplit(absolu)
+        if p.netloc != base.netloc or not p.path.startswith(prefixe) or "/" in p.path[len(prefixe):].strip("/"):
+            continue
+        titre = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", contenu))).strip()
+        if len(titre) >= 25 and len(titre) > len(vus.get(absolu, "")):
+            vus[absolu] = titre
+    for lien, titre in vus.items():
+        yield titre[:160], lien, None
+
+
+def telecharger(url, limite=MAX_OCTETS, timeout=25):
+    req = urllib.request.Request(url, headers={"User-Agent": AGENT, "Accept-Language": "fr,en;q=0.8"})
+    with urllib.request.urlopen(req, timeout=timeout) as rep:
+        return rep.read(limite + 1)[:limite], rep.headers.get("Content-Type", ""), rep.geturl()
 
 
 def lire_flux(source):
-    rub, nom, url = source
+    rub, nom, url, opts = source
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": AGENT})
-        with urllib.request.urlopen(req, timeout=15) as rep:
-            return source, list(articles(rep.read())), None
+        brut, _, _ = telecharger(url, limite=8_000_000, timeout=20)
+        if "page" in opts:
+            arts = list(articles_page(brut, url))
+        else:
+            try:
+                arts = list(articles_xml(brut))
+            except ET.ParseError:
+                try:
+                    arts = list(articles_xml(re.sub(rb"&(?!#?\w+;)", b"&amp;", brut)))
+                except ET.ParseError:
+                    arts = list(articles_tolerant(brut))
+        filtres = [FILTRES[o] for o in opts if o in FILTRES]
+        if filtres:
+            arts = [a for a in arts if any(f.search(a[0]) for f in filtres)]
+        return source, arts, None if arts or "page" not in opts else "aucun lien"
     except Exception as exc:  # réseau, statut, XML invalide : le flux est signalé, la veille continue
-        return source, [], f"{exc.__class__.__name__}"
+        return source, [], exc.__class__.__name__ + (f" {exc.code}" if hasattr(exc, "code") else "")
 
 
-def main():
-    if sys.argv[1:2] == ["lien"]:
-        args = sys.argv[2:]
-        fichier = LIENS_BRANCHE if os.path.isfile(LIENS_BRANCHE) else LIENS
-        if args[:1] == ["--semaine"]:
-            fichier = os.path.join(RACINE, "veille", "liens-semaine.json")
-            args = args[1:]
-        liens = json.load(open(fichier, encoding="utf-8"))
-        for n in args:
-            print(f"[{n}] {liens.get(n, 'numéro inconnu')}")
-        return
-    a = argparse.ArgumentParser()
-    a.add_argument("--heures", type=int, default=30)
-    a.add_argument("--max", type=int, default=5, help="articles au plus par flux")
-    a.add_argument("--rubrique")
-    a.add_argument("--liens", default=LIENS, help="fichier où écrire les adresses")
-    x = a.parse_args()
+# ---------- texte intégral ----------
 
+def ident(url):
+    return hashlib.sha1(url.encode()).hexdigest()[:12]
+
+
+def extraire(brut, ctype, url):
+    """(titre, date AAAA-MM-JJ, texte) d'une page HTML, d'un PDF ou d'un fichier texte."""
+    if "pdf" in ctype or brut[:5] == b"%PDF-":
+        from pypdf import PdfReader
+        lecteur = PdfReader(io.BytesIO(brut))
+        pages = [p.extract_text() or "" for p in lecteur.pages[:80]]
+        meta = lecteur.metadata or {}
+        return (meta.get("/Title") or "").strip(), "", "\n\n".join(pages)
+    if not re.search(r"html|xml", ctype) and ctype:
+        return "", "", brut.decode("utf-8", "replace")
+    page = brut.decode("utf-8", "replace")
+    try:
+        import trafilatura
+        d = trafilatura.bare_extraction(page, url=url, with_metadata=True, include_comments=False,
+                                        include_tables=True, favor_precision=True, as_dict=True) or {}
+        return d.get("title") or "", (d.get("date") or "")[:10], d.get("text") or ""
+    except ImportError:  # repli sans trafilatura : les paragraphes
+        titre = re.search(r"<title[^>]*>(.*?)</title>", page, re.S)
+        paras = [html.unescape(re.sub(r"<[^>]+>", "", p)).strip() for p in re.findall(r"<p\b[^>]*>(.*?)</p>", page, re.S)]
+        return (html.unescape(titre.group(1)).strip() if titre else ""), "", "\n\n".join(p for p in paras if len(p) > 40)
+
+
+class Lecteur:
+    """Lit des pages en respectant robots.txt et un délai par site ; s'arrête à la fin du budget."""
+
+    def __init__(self, dossier, budget, max_texte=MAX_TEXTE):
+        self.dossier, self.max_texte = dossier, max_texte
+        self.fin = time.monotonic() + budget
+        self.robots, self.verrou = {}, threading.Lock()
+        os.makedirs(os.path.join(dossier, "textes"), exist_ok=True)
+
+    def regles(self, url):
+        p = urllib.parse.urlsplit(url)
+        hote = f"{p.scheme}://{p.netloc}"
+        with self.verrou:
+            if hote in self.robots:
+                return self.robots[hote]
+        rp = urllib.robotparser.RobotFileParser()
+        try:
+            brut, _, _ = telecharger(hote + "/robots.txt", limite=500_000, timeout=10)
+            rp.parse(brut.decode("utf-8", "replace").splitlines())
+        except urllib.error.HTTPError as e:
+            rp.parse([] if e.code >= 404 or e.code < 400 else ["User-agent: *", "Disallow: /"])
+        except Exception:
+            rp.parse([])  # robots.txt injoignable : pas de règle connue
+        with self.verrou:
+            self.robots[hote] = rp
+        return rp
+
+    def lire(self, url, titre="", source=""):
+        """Écrit textes/<id>.txt ; renvoie {"fichier", "mots", "date", "titre"} ou {"raison"}."""
+        chemin = os.path.join(self.dossier, "textes", ident(url) + ".txt")
+        if os.path.isfile(chemin):
+            entete = open(chemin, encoding="utf-8").read(2000)
+            m = re.search(r"^Mots : (\d+)", entete, re.M)
+            return {"fichier": "textes/" + os.path.basename(chemin), "mots": int(m.group(1)) if m else 0}
+        if time.monotonic() > self.fin:
+            return {"raison": "budget de temps épuisé"}
+        if urllib.parse.urlsplit(url).netloc in NE_PAS_LIRE:
+            return {"raison": NE_PAS_LIRE[urllib.parse.urlsplit(url).netloc]}
+        rp = self.regles(url)
+        if not rp.can_fetch(AGENT_NOM, url):
+            return {"raison": "robots.txt"}
+        try:
+            brut, ctype, finale = telecharger(url)
+            t_titre, t_date, texte = extraire(brut, ctype.lower(), finale)
+        except Exception as exc:
+            return {"raison": exc.__class__.__name__ + (f" {exc.code}" if hasattr(exc, "code") else "")}
+        texte = re.sub(r"\n{3,}", "\n\n", texte or "").strip()
+        n = len(texte.split())
+        if n < 40:
+            return {"raison": "pas de texte lisible"}
+        if len(texte) > self.max_texte:
+            texte = texte[:self.max_texte].rsplit(" ", 1)[0] + "\n[texte coupé]"
+        with open(chemin, "w", encoding="utf-8") as f:
+            f.write(f"Titre : {titre or t_titre}\nSource : {source}\nAdresse : {url}\nDate : {t_date}\n"
+                    f"Mots : {n}\n---\n{texte}\n")
+        return {"fichier": "textes/" + os.path.basename(chemin), "mots": n, "date": t_date, "titre": t_titre}
+
+    def delai(self, url):
+        rp = self.regles(url)
+        d = rp.crawl_delay(AGENT_NOM) if hasattr(rp, "crawl_delay") else None
+        return min(DELAI_MAX, max(DELAI, float(d or 0)))
+
+    def lire_tout(self, demandes):
+        """demandes : [(cle, url, titre, source)]. Un fil par site, un délai entre deux pages d'un même site."""
+        par_site, res = {}, {}
+        for d in demandes:
+            par_site.setdefault(urllib.parse.urlsplit(d[1]).netloc, []).append(d)
+
+        def site(liste):
+            for i, (cle, url, titre, source) in enumerate(liste):
+                if i:
+                    time.sleep(self.delai(url))
+                res[cle] = self.lire(url, titre, source)
+
+        with cf.ThreadPoolExecutor(8) as pool:
+            list(pool.map(site, par_site.values()))
+        return res
+
+
+# ---------- liste ----------
+
+def veille(x):
+    genre = "ia" if x.ia else "jour"
     depuis = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=x.heures)
-    sujets = sujets_recents()
-    vus = []
-    liens = {}
-    par_rubrique, echecs, ecartes = {}, [], 0
+    sujets = sujets_recents(("ia.txt",) if x.ia else ("quotidien.txt", "hebdo.txt"))
     with cf.ThreadPoolExecutor(12) as pool:
-        resultats = list(pool.map(lire_flux, list(sources(x.rubrique))))
-    for (rub, nom, _), arts, err in resultats:
+        resultats = list(pool.map(lire_flux, list(sources(genre, x.rubrique))))
+    retenus, echecs, ecartes, vus = [], [], 0, []
+    for (rub, nom, _, opts), arts, err in resultats:
         if err:
             echecs.append(f"{nom} ({err})")
             continue
         n = 0
         for titre, lien, date in sorted(arts, key=lambda t: t[2] or depuis, reverse=True):
-            if n >= x.max or (date and date < depuis):
+            if n >= (12 if "page" in opts else x.max) or (date and date < depuis):
                 continue
             m = mots(titre)
             if any(len(m & v) >= max(3, len(m) * 0.7) for v in vus):  # même info dans un autre flux
@@ -136,18 +327,163 @@ def main():
                 ecartes += 1
                 continue
             vus.append(m)
-            quand = date.astimezone(PARIS).strftime("%d/%m %Hh%M") if date else "?"
-            num = str(len(liens) + 1)
-            liens[num] = nettoyer_url(lien)
-            par_rubrique.setdefault(rub, []).append(f"[{num}] {titre[:140]} · {nom} · {quand}")
+            retenus.append({"rub": rub, "source": nom, "titre": titre, "url": nettoyer_url(lien), "date": date,
+                            "page": "page" in opts})
             n += 1
+    textes = {}
+    if x.textes:
+        lecteur = Lecteur(x.textes, x.budget)
+        textes = lecteur.lire_tout([(i, a["url"], "" if a["page"] else a["titre"], a["source"])
+                                    for i, a in enumerate(retenus)])
+    liens, par_rubrique = {}, {}
+    for i, a in enumerate(retenus):
+        t = textes.get(i, {})
+        if a["page"]:  # date connue seulement par la page elle-même
+            d = lire_date(t.get("date") or "")
+            if not d or d < depuis - dt.timedelta(days=1):  # date de page au jour près
+                continue
+            a["date"], a["titre"] = d, t.get("titre") or a["titre"]
+        num = str(len(liens) + 1)
+        liens[num] = {"url": a["url"], "texte": t.get("fichier", ""), "mots": t.get("mots", 0)}
+        quand = a["date"].astimezone(PARIS).strftime("%d/%m %Hh%M") if a["date"] else "?"
+        etat = (f"{t['mots']:,} mots".replace(",", " ") if t.get("fichier")
+                else f"sans texte ({t['raison']})" if t.get("raison") else "")
+        par_rubrique.setdefault(a["rub"], []).append(
+            f"[{num}] {a['titre'][:140]} | {a['source']} | {quand}" + (f" | {etat}" if etat else ""))
     json.dump(liens, open(x.liens, "w", encoding="utf-8"), ensure_ascii=False)
-    print(f"Veille du {dt.datetime.now(PARIS).strftime('%d/%m/%Y %Hh%M')} (heure de Paris), {x.heures} dernières heures")
+    avec = sum(1 for v in liens.values() if v["texte"])
+    print(f"Veille {'IA ' if x.ia else ''}du {dt.datetime.now(PARIS).strftime('%d/%m/%Y %Hh%M')} (heure de Paris), "
+          f"{x.heures} dernières heures")
     for rub, lignes in par_rubrique.items():
         print(f"\n## {rub}")
         print("\n".join(lignes))
-    print(f"\n{sum(map(len, par_rubrique.values()))} articles, {ecartes} écarté(s) car déjà traités"
+    print(f"\n{len(liens)} articles, {avec} avec texte intégral, {ecartes} écarté(s) car déjà traités"
           + (f" ; flux en échec : {', '.join(echecs)}" if echecs else ""))
+
+
+# ---------- commandes de la tâche ----------
+
+def genre_et_nums(args):
+    genre = "ia" if "--ia" in args else "semaine" if "--semaine" in args else "jour"
+    return genre, [a for a in args if not a.startswith("--")]
+
+
+def charger_liens(genre):
+    chemin = os.path.join(VEILLE, FICHIERS[genre][0])
+    if not os.path.isfile(chemin):
+        sys.exit(f"{chemin} absent : récupérer d'abord la branche veille dans le dossier veille/")
+    return json.load(open(chemin, encoding="utf-8"))
+
+
+def lien(args):
+    genre, nums = genre_et_nums(args)
+    liens = charger_liens(genre)
+    for n in nums:
+        v = liens.get(n)
+        if v is None:
+            print(f"[{n}] numéro inconnu")
+        elif isinstance(v, str):
+            print(f"[{n}] {v}")
+        else:
+            print(f"[{n}] {v['url']}" + (f"  texte : veille/{v['texte']} ({v['mots']} mots)" if v.get("texte") else
+                                         "  pas de texte intégral"))
+
+
+def texte(args):
+    genre, nums = genre_et_nums(args)
+    liens = charger_liens(genre)
+    for n in nums:
+        v = liens.get(n)
+        if isinstance(v, dict) and v.get("texte"):
+            print(f"===== [{n}] =====")
+            print(open(os.path.join(VEILLE, v["texte"]), encoding="utf-8").read())
+        else:
+            print(f"===== [{n}] pas de texte intégral : {v['url'] if isinstance(v, dict) else v} =====")
+
+
+def git(*a, check=True, entree=None):
+    return subprocess.run(["git", *a], cwd=RACINE, check=check, capture_output=True, text=True, input=entree)
+
+
+def demander(urls):
+    """Pousse une demande sur la branche lecture-demande (commit au-dessus de main, pour que le workflow existe),
+    attend la réponse de GitHub Actions sur la branche lectures et l'écrit dans lectures/."""
+    urls = [u for u in urls if u.startswith("https://")][:10]
+    if not urls:
+        sys.exit("aucune adresse https")
+    num = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d%H%M%S") + "-" + ident(" ".join(urls))[:6]
+    git("fetch", "-q", "origin", "main")
+    base = git("rev-parse", "FETCH_HEAD").stdout.strip()
+    blob = git("hash-object", "-w", "--stdin", entree=f"# {num}\n" + "\n".join(urls) + "\n").stdout.strip()
+    index = os.path.join(RACINE, ".git-index-demande")
+    env = dict(os.environ, GIT_INDEX_FILE=index)
+    try:
+        subprocess.run(["git", "read-tree", base], cwd=RACINE, env=env, check=True)
+        subprocess.run(["git", "update-index", "--add", "--cacheinfo", f"100644,{blob},demandes.txt"],
+                       cwd=RACINE, env=env, check=True)
+        arbre = subprocess.run(["git", "write-tree"], cwd=RACINE, env=env, check=True,
+                               capture_output=True, text=True).stdout.strip()
+    finally:
+        if os.path.exists(index):
+            os.remove(index)
+    commit = git("-c", "user.name=Actualités", "-c", "user.email=actualites@users.noreply.github.com",
+                 "commit-tree", arbre, "-p", base, "-m", f"Lecture demandée {num}").stdout.strip()
+    git("push", "-q", "-f", "origin", f"{commit}:refs/heads/lecture-demande")
+    print(f"demande {num} envoyée ({len(urls)} adresse(s)), attente de GitHub Actions…", flush=True)
+    for _ in range(26):  # environ 6 minutes
+        time.sleep(15)
+        if git("fetch", "-q", "origin", "lectures", check=False).returncode:
+            continue
+        if git("show", "FETCH_HEAD:demande.txt", check=False).stdout.split("\n", 1)[0] != f"# {num}":
+            continue
+        os.makedirs(LECTURES, exist_ok=True)
+        archive = subprocess.run(["git", "archive", "FETCH_HEAD"], cwd=RACINE, check=True, capture_output=True).stdout
+        subprocess.run(["tar", "-x", "-C", LECTURES], input=archive, check=True)
+        print(open(os.path.join(LECTURES, "index.txt"), encoding="utf-8").read())
+        return
+    sys.exit("pas de réponse de GitHub Actions après 6 minutes : continuer sans ces pages")
+
+
+def lire_demandes(fichier, sortie):
+    """Côté GitHub Actions : lit les adresses de demandes.txt et écrit sortie/textes/ et sortie/index.txt."""
+    lignes = open(fichier, encoding="utf-8").read().splitlines()
+    entete = lignes[0] if lignes and lignes[0].startswith("#") else "# ?"
+    urls = [l.strip() for l in lignes if l.strip().startswith("https://")][:10]
+    lecteur = Lecteur(sortie, budget=240, max_texte=MAX_LECTURE)
+    res = lecteur.lire_tout([(u, u, "", urllib.parse.urlsplit(u).netloc) for u in urls])
+    with open(os.path.join(sortie, "demande.txt"), "w", encoding="utf-8") as f:
+        f.write(entete + "\n" + "\n".join(urls) + "\n")
+    with open(os.path.join(sortie, "index.txt"), "w", encoding="utf-8") as f:
+        for u in urls:
+            r = res.get(u, {})
+            f.write(f"{u}\n   " + (f"lectures/{r['fichier']} ({r['mots']} mots)" if r.get("fichier")
+                                    else f"échec : {r.get('raison', '?')}") + "\n")
+    print(open(os.path.join(sortie, "index.txt"), encoding="utf-8").read())
+
+
+def main():
+    cmd = sys.argv[1:2]
+    if cmd == ["lien"]:
+        return lien(sys.argv[2:])
+    if cmd == ["texte"]:
+        return texte(sys.argv[2:])
+    if cmd == ["demander"]:
+        return demander(sys.argv[2:])
+    if cmd == ["lire"]:
+        a = argparse.ArgumentParser()
+        a.add_argument("fichier")
+        a.add_argument("--sortie", required=True)
+        x = a.parse_args(sys.argv[2:])
+        return lire_demandes(x.fichier, x.sortie)
+    a = argparse.ArgumentParser()
+    a.add_argument("--ia", action="store_true", help="flux de la section [ia]")
+    a.add_argument("--heures", type=int, default=30)
+    a.add_argument("--max", type=int, default=5, help="articles au plus par flux")
+    a.add_argument("--rubrique")
+    a.add_argument("--liens", default=os.path.join(RACINE, "_veille.json"), help="fichier où écrire les adresses")
+    a.add_argument("--textes", help="dossier où écrire textes/ (texte intégral des articles listés)")
+    a.add_argument("--budget", type=int, default=480, help="secondes au plus pour lire les textes")
+    veille(a.parse_args())
 
 
 if __name__ == "__main__":

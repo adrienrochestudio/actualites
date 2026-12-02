@@ -1,10 +1,16 @@
 // Accès aux contenus publiés : réseau d'abord, copie locale ensuite.
-// Deux contenus indépendants par profil (fr, pt) : l'édition du jour et l'édition de la semaine,
-// publiés dans {profil}/edition/edition.json et {profil}/hebdo/hebdo.json.
+// Contenus indépendants par profil (fr, pt) : l'édition du jour, l'édition de la semaine et,
+// pour fr seulement, la veille IA, publiés dans {profil}/edition/edition.json, {profil}/hebdo/hebdo.json
+// et fr/ia/ia.json (voir FORMAT.md).
 // Hors ligne, un seul exemplaire de chacun et pour le seul profil choisi : enregistrer() supprime
 // les précédents, ceux de l'autre profil et ceux de l'ancienne organisation (caches "edition-AAAA-MM-JJ").
 
-const CHEMINS = { jour: ["edition", "edition.json"], semaine: ["hebdo", "hebdo.json"] };
+const CHEMINS = { jour: ["edition", "edition.json"], semaine: ["hebdo", "hebdo.json"], ia: ["ia", "ia.json"] };
+
+// Vues proposées pour un profil : l'onglet IA n'existe que pour fr.
+export function vuesDuProfil(profil) {
+  return profil === "fr" ? ["jour", "semaine", "ia"] : ["jour", "semaine"];
+}
 
 function contenu(cle, profil) {
   const [dossier, fichier] = CHEMINS[cle];
@@ -45,21 +51,29 @@ export async function charger(cle, profil) {
   return locale ? { donnees: locale, source: "cache" } : null;
 }
 
-// Toutes les images citées (blocs, éléments de duo, couvertures des sujets de la semaine).
+// Toutes les images citées : blocs (y compris dans les blocs "suite"), éléments de duo,
+// couvertures des sujets de la semaine, et les deux tailles des visuels dessinés.
 export function imagesDe(donnees) {
   const urls = new Set();
   const visiter = (bloc) => {
     if (!bloc || typeof bloc !== "object") return;
     if (Array.isArray(bloc.elements)) bloc.elements.forEach(visiter);
-    const src = bloc.src || bloc.url;
-    if (src) urls.add(src);
+    if (Array.isArray(bloc.blocs)) bloc.blocs.forEach(visiter);
+    for (const src of [bloc.src || bloc.url, bloc.src_large]) if (typeof src === "string" && src) urls.add(src);
   };
   visiter(donnees.une?.image);
   for (const r of [...(donnees.rubriques ?? []), ...(donnees.sujets ?? [])]) {
     visiter(r.couverture);
     (r.blocs ?? []).forEach(visiter);
   }
-  return [...urls].map((u) => new URL(u, location.href).href);
+  return [...urls].flatMap((u) => {
+    try {
+      const url = new URL(u, location.href);
+      return url.protocol === "https:" || url.origin === location.origin ? [url.href] : [];
+    } catch {
+      return [];
+    }
+  });
 }
 
 // Enregistre le contenu et ses images pour la lecture hors ligne. Renvoie le nombre d'images manquées.

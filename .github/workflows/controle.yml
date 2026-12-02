@@ -1,0 +1,25 @@
+name: Contrôle du format
+# À chaque push : cohérence des types de blocs entre FORMAT.md, rendu.js et l'app Mac,
+# puis lecture des exemples du format par le modèle de l'app Mac compilé sous Linux.
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  types:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Types de blocs traités par les deux apps
+        run: python3 outils/verifier_app.py
+  modele:
+    runs-on: ubuntu-latest
+    # Image Swift officielle : Modele.swift et Controle/main.swift n'utilisent que Foundation.
+    container: swift:6.0
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compiler le contrôle
+        run: swiftc -O natif/Sources/Modele.swift natif/Controle/main.swift -o controle
+      - name: Lire les exemples du format
+        run: ./controle natif/Controle/exemples/*.json

@@ -1,5 +1,7 @@
-// Rendu des éditions (schémas : voir outils/publier.py).
+// Rendu des contenus publiés (contrat : FORMAT.md).
 // Tout le texte passe par textContent : aucun HTML venu des données n'est interprété.
+// Les liens ne sont posés que vers des adresses https (la publication le vérifie déjà ; double garde ici).
+// Chaque bloc rendu porte data-bloc="<type>", ce qui permet de compter l'affiché contre le publié.
 // Textes de l'interface : textes.js, selon le profil choisi.
 
 import { t } from "./textes.js";
@@ -11,9 +13,22 @@ function el(balise, classe, texte) {
   return n;
 }
 
+// Adresse https absolue, ou null.
+function urlSure(url) {
+  try {
+    const u = new URL(url);
+    return u.protocol === "https:" ? u.href : null;
+  } catch {
+    return null;
+  }
+}
+
 function lien(source, texte) {
-  const a = el("a", null, texte ?? source.titre);
-  a.href = source.url;
+  const nom = texte ?? source.titre ?? "";
+  const url = urlSure(source.url);
+  if (!url) return el("span", null, nom);
+  const a = el("a", null, nom);
+  a.href = url;
   a.target = "_blank";
   a.rel = "noopener noreferrer";
   return a;
@@ -22,31 +37,36 @@ function lien(source, texte) {
 // Un média ou une institution n'apparaît qu'une fois, sous son nom court (lien vers le premier article cité).
 function sourcesUniques(sources) {
   const vus = new Set();
-  return (sources ?? []).filter((s) => {
-    const nom = (s.titre || "").trim().toLowerCase();
+  return (Array.isArray(sources) ? sources : []).filter((s) => {
+    const nom = (s?.titre || "").trim().toLowerCase();
     if (!nom || vus.has(nom)) return false;
     vus.add(nom);
     return true;
   });
 }
 
+// "Sources : A, B." dans un nœud existant.
+function ajouterSources(n, toutes) {
+  const sources = sourcesUniques(toutes);
+  if (!sources.length) return false;
+  n.append(sources.length === 1 ? t("source") : t("sources"));
+  sources.forEach((s, i) => {
+    if (i) n.append(", ");
+    n.append(lien(s));
+  });
+  return true;
+}
+
 function ligneSources(toutes, apres) {
   const p = el("p", "note");
-  const sources = sourcesUniques(toutes);
-  if (!sources.length) return p;
-  p.append(sources.length === 1 ? t("source") : t("sources"));
-  sources.forEach((s, i) => {
-    if (i) p.append(", ");
-    p.append(lien(s));
-  });
-  if (apres) p.append(`. ${apres}`);
+  if (ajouterSources(p, toutes) && apres) p.append(`. ${apres}`);
   return p;
 }
 
 function legende(element) {
   if (!element.legende && !element.credit && !element.lien) return null;
   const c = el("figcaption", "note", element.legende || "");
-  if (element.lien) {
+  if (element.lien && urlSure(element.lien)) {
     if (c.textContent) c.append(" ");
     c.append(lien({ url: element.lien }, t("versionInteractive")), ".");
   }
@@ -60,24 +80,26 @@ function legende(element) {
 // Graphique Our World in Data : la version interactive s'ouvre à l'agrandissement.
 function interactif(url) {
   try {
-    const h = new URL(url).hostname;
-    return h === "ourworldindata.org" || h.endsWith(".ourworldindata.org");
+    const u = new URL(url);
+    return u.protocol === "https:" && (u.hostname === "ourworldindata.org" || u.hostname.endsWith(".ourworldindata.org"));
   } catch {
     return false;
   }
+}
+
+function agrandissable(img) {
+  img.tabIndex = 0;
+  img.dataset.zoom = "";
 }
 
 function image(element, { zoom = true } = {}) {
   const img = el("img");
   if (zoom && element.lien && interactif(element.lien)) img.dataset.interactif = element.lien;
   img.src = element.src || element.url;
-  img.alt = element.type === "carte" ? `${t("carte")}${element.ville}` : (element.legende || "");
+  img.alt = element.type === "carte" && element.ville ? `${t("carte")}${element.ville}` : (element.legende || "");
   img.loading = "lazy";
   img.decoding = "async";
-  if (zoom) {
-    img.tabIndex = 0;
-    img.dataset.zoom = "";
-  }
+  if (zoom) agrandissable(img);
   return img;
 }
 
@@ -99,7 +121,90 @@ function figure(element, classe) {
   return f;
 }
 
-function bloc(b) {
+// Visuels de données dessinés en PNG à la publication (FORMAT.md, "Visuels de données").
+// Au-delà de cette largeur d'écran, la colonne dépasse 600 pt : image grand écran.
+const MEDIA_LARGE = "(min-width: 640px)";
+
+function ratioValide(r) {
+  return typeof r === "number" && Number.isFinite(r) && r > 0 && r < 10;
+}
+
+function visuel(b) {
+  const src = typeof b.src === "string" && b.src ? b.src : null;
+  if (!src) return null; // pas encore dessiné : rien
+  const f = el("figure", "visuel");
+  // Les PNG de l'ancienne chaîne (sans "ratio") portent leur titre dans l'image.
+  if (b.titre && ratioValide(b.ratio)) f.append(el("p", "visuel-titre", b.titre));
+
+  const img = el("img");
+  img.src = src;
+  img.alt = b.titre || b.legende || (b.ville ? `${t("carte")}${b.ville}` : "");
+  img.decoding = "async";
+  img.loading = "lazy";
+  agrandissable(img);
+  if (ratioValide(b.ratio)) img.style.setProperty("--ratio", String(b.ratio));
+  if (ratioValide(b.ratio_tel ?? b.ratio)) img.style.setProperty("--ratio-tel", String(b.ratio_tel ?? b.ratio));
+  let media = img;
+  if (typeof b.src_large === "string" && b.src_large) {
+    // Deux mises en page distinctes (texte lisible à 350 pt ou à 680 pt) : choix par largeur d'écran.
+    media = el("picture");
+    const s = el("source");
+    s.media = MEDIA_LARGE;
+    s.srcset = `${b.src_large} 1360w`;
+    img.srcset = `${src} 1050w`;
+    media.append(s, img);
+  }
+  img.addEventListener("error", () => f.remove(), { once: true });
+  f.append(media);
+
+  const c = el("figcaption", "note", b.legende || "");
+  const sources = sourcesUniques(b.sources);
+  if (sources.length) {
+    if (c.textContent) c.append(" ");
+    ajouterSources(c, sources);
+    c.append(".");
+  }
+  if (c.childNodes.length) f.append(c);
+  return f;
+}
+
+function etapes(b) {
+  const d = el("div", "etapes");
+  if (b.titre) d.append(el("h3", "sous-titre", b.titre));
+  const ol = el("ol", "etapes-liste");
+  for (const pas of Array.isArray(b.pas) ? b.pas : []) {
+    const li = el("li");
+    if (pas?.titre) li.append(el("p", "etape-titre", pas.titre));
+    if (pas?.detail) li.append(el("p", "texte", pas.detail));
+    ol.append(li);
+  }
+  d.append(ol);
+  return d;
+}
+
+// Approfondissement replié derrière "Lire la suite".
+function suite(b) {
+  const d = el("details", "suite");
+  const resume = el("summary");
+  if (b.titre) resume.append(el("span", "suite-titre", b.titre));
+  const ouvrir = el("span", "note ouvrir");
+  const libelle = () => {
+    ouvrir.textContent = d.open ? t("replier")
+      : Number.isFinite(b.minutes) && b.minutes > 0 ? `${t("lireSuite")}, ${t("minutes")(b.minutes)}` : t("lireSuite");
+  };
+  libelle();
+  resume.append(ouvrir);
+  const contenu = el("div", "suite-corps");
+  for (const sb of Array.isArray(b.blocs) ? b.blocs : []) {
+    const n = bloc(sb, { dansSuite: true });
+    if (n) contenu.append(n);
+  }
+  d.append(resume, contenu);
+  d.addEventListener("toggle", libelle);
+  return d;
+}
+
+function construireBloc(b, { dansSuite }) {
   switch (b.type) {
     case "p":
       return el("p", "texte", b.texte);
@@ -110,42 +215,33 @@ function bloc(b) {
       for (const item of b.items ?? []) d.append(el("p", "texte liste", `- ${item}`));
       return d;
     }
+    case "etapes":
+      return etapes(b);
+    case "suite":
+      return dansSuite ? null : suite(b); // pas de suite dans une suite
     case "image":
-    case "carte":
-      return figure(b, b.type === "image" && (b.largeur ?? 552) >= 500 && genre(b) === "photo" ? "large" : null);
+      return figure(b, (b.largeur ?? 552) >= 500 && genre(b) === "photo" ? "large" : null);
     case "duo": {
       const d = el("div", "duo");
       for (const e of b.elements ?? []) d.append(figure(e));
       return d;
     }
-    case "barres":
-      // Dessiné à la publication (outils/schema.py).
-      return b.src ? figure({ ...b, type: "image", largeur: 1100 }, "large schema-image") : null;
-    case "schema": {
-      if (b.src) return figure({ ...b, type: "image", largeur: 1100 }, "large schema-image");
-      const d = el("figure", "schema");
-      for (const etape of b.etapes ?? []) {
-        if ("boite" in etape) {
-          const boite = el("div", "boite");
-          etape.boite.split("\n").forEach((ligne, i) => {
-            if (i) boite.append(el("br"));
-            boite.append(ligne);
-          });
-          d.append(boite);
-        } else {
-          d.append(el("p", "note fleche", etape.fleche));
-        }
-      }
-      const l = legende(b);
-      if (l) d.append(l);
-      return d;
-    }
+    case "courbe": case "barres": case "ecart": case "cascade": case "points": case "echelle":
+    case "surfaces": case "empile": case "chronologie": case "carte": case "choroplethe": case "schema":
+      return visuel(b);
     default:
       return null;
   }
 }
 
-// Bouton "Garder" en fin d'article ; app.js en gère l'état (cle : "date|id").
+function bloc(b, options = {}) {
+  if (!b || typeof b !== "object") return null;
+  const n = construireBloc(b, { dansSuite: Boolean(options.dansSuite) });
+  if (n) n.dataset.bloc = b.type;
+  return n;
+}
+
+// Bouton "Garder" en fin d'article ; app.js en gère l'état (cle : voir suivi.cleGarde).
 function actions(cle, options) {
   const p = el("p", "note actions");
   if (!cle || !options.garder) return p;
@@ -159,10 +255,11 @@ function actions(cle, options) {
 
 function corps(r, cle, options = {}) {
   const frag = document.createDocumentFragment();
-  for (const b of r.blocs ?? []) {
+  for (const b of Array.isArray(r.blocs) ? r.blocs : []) {
     const n = bloc(b);
     if (n) frag.append(n);
   }
+  // Ancien champ, plus publié : affiché seulement s'il est présent.
   if (r.a_retenir) frag.append(el("h3", "sous-titre", t("aRetenir")), el("p", "texte", r.a_retenir));
   const fin = ligneSources(r.sources, r.note_sources);
   fin.classList.add("sources");
@@ -170,32 +267,48 @@ function corps(r, cle, options = {}) {
   return frag;
 }
 
-function une(ed) {
+function une(u, ia) {
   const s = el("section", "une encart");
   s.id = "une";
   s.setAttribute("aria-labelledby", "une-titre");
-  const titre = el("h2", "rubrique-nom", t("actu"));
-  titre.id = "une-titre";
-  s.append(titre, el("p", "une-texte", ed.une.texte));
-  if (ed.une.image) s.append(bloc({ type: "image", largeur: 360, ...ed.une.image }));
-  s.append(ligneSources(ed.une.sources));
+  const nom = el("h2", "rubrique-nom", ia ? t("alaUne") : t("actu"));
+  nom.id = "une-titre";
+  s.append(nom);
+  if (u.titre) s.append(el("p", "titre une-titre", u.titre));
+  s.append(el("p", "une-texte", u.texte));
+  if (u.image) s.append(bloc({ type: "image", largeur: 360, ...u.image }));
+  const fin = ligneSources(u.sources);
+  fin.dataset.fin = "une";
+  s.append(fin);
   return s;
 }
 
 const CHIFFRE = new Set(["Le chiffre du jour", "O número do dia", "Le chiffre", "O número"]);
 
+function entete(r, nom) {
+  const frag = document.createDocumentFragment();
+  frag.append(el("p", "rubrique-nom", nom), el("h2", "titre", r.titre));
+  if (r.chapo) frag.append(el("p", "chapo", r.chapo));
+  if (Number.isFinite(r.minutes) && r.minutes > 0) frag.append(el("p", "note minutes", t("minutes")(r.minutes)));
+  return frag;
+}
+
 function rubrique(r, id, cle, options, nom = r.etiquette) {
-  const s = el("article", CHIFFRE.has(r.etiquette) ? "rubrique chiffre" : "rubrique");
-  if (CHIFFRE.has(r.etiquette)) {
+  const chiffre = CHIFFRE.has(r.etiquette);
+  const s = el("article", ["rubrique", chiffre && "chiffre", r.id === "voix" && "voix"].filter(Boolean).join(" "));
+  s.id = id;
+  const contenu = entete(r, nom);
+  contenu.append(corps(r, cle, options));
+  if (chiffre) {
     // Le chiffre du jour : encart grisé, le chiffre en grand.
     const e = el("div", "encart");
-    e.append(el("p", "rubrique-nom", nom), el("h2", "titre chiffre-titre", r.titre), corps(r, cle, options));
-    s.id = id;
+    e.append(contenu);
+    e.querySelector(".titre").classList.add("chiffre-titre");
     s.append(e);
-    return s;
+  } else {
+    s.append(contenu);
   }
-  s.id = id;
-  s.append(el("p", "rubrique-nom", nom), el("h2", "titre", r.titre), corps(r, cle, options));
+  s.querySelector(".actions").dataset.fin = id;
   return s;
 }
 
@@ -206,6 +319,7 @@ function quiz(questions, etat) {
   s.append(el("h2", "titre", t("quiz")));
   const reponses = etat.reponses.slice();
   const score = el("p", "note quiz-score");
+  score.dataset.fin = "quiz";
   const majScore = () => {
     const faites = reponses.filter((r) => r >= 0).length;
     const justes = questions.filter((q, i) => reponses[i] === q.reponse).length;
@@ -215,7 +329,7 @@ function quiz(questions, etat) {
     const bloc = el("div", "question");
     bloc.append(el("p", "texte question-texte", q.question));
     const liste = el("div", "choix");
-    const suite = el("div", "reponse");
+    const reponse = el("div", "reponse");
     const montrer = () => {
       const r = reponses[i];
       if (r < 0) return;
@@ -227,9 +341,9 @@ function quiz(questions, etat) {
       const verdict = el("p", "texte");
       verdict.append(el("strong", null, r === q.reponse ? t("exact") : t("non")));
       if (q.explication) verdict.append(" ", q.explication);
-      suite.replaceChildren(verdict);
+      reponse.replaceChildren(verdict);
     };
-    q.choix.forEach((c, j) => {
+    (q.choix ?? []).forEach((c, j) => {
       const b = el("button", "choix-bouton", `${"ABCD"[j] ?? j + 1}. ${c}`);
       b.type = "button";
       b.addEventListener("click", () => {
@@ -241,7 +355,7 @@ function quiz(questions, etat) {
       });
       liste.append(b);
     });
-    bloc.append(liste, suite);
+    bloc.append(liste, reponse);
     s.append(bloc);
     montrer();
   });
@@ -257,7 +371,7 @@ function quiz(questions, etat) {
     if (liste.hidden) return;
     const jours = etat.historique?.() ?? [];
     liste.replaceChildren(...(jours.length
-      ? jours.map((j) => el("p", "note", `${j.date_texte} · ${t("sur")(j.justes, j.total)}`))
+      ? jours.map((j) => el("p", "note", t("scoreDu")(j.date_texte, t("sur")(j.justes, j.total))))
       : [el("p", "note", t("aucunScore"))]));
   });
   majScore();
@@ -278,6 +392,7 @@ function breves(liste) {
     l.append(d);
   }
   s.append(l);
+  (l.lastElementChild?.lastElementChild ?? s).dataset.fin = "breves";
   return s;
 }
 
@@ -286,10 +401,11 @@ function semaine(heb, options) {
   const s = el("section", "semaine");
   s.append(el("h2", "titre semaine-entete", t("dossiersSemaine")));
   heb.sujets.forEach((sujet, i) => {
+    const id = `s${i + 1}`;
     const d = el("details", "dossier");
-    d.id = `s${i + 1}`;
+    d.id = id;
     const resume = el("summary");
-    if (sujet.couverture) {
+    if (sujet.couverture?.src || sujet.couverture?.url) {
       const c = image(sujet.couverture, { zoom: false });
       c.className = "couverture";
       c.alt = "";
@@ -304,10 +420,11 @@ function semaine(heb, options) {
     const contenu = el("div", "dossier-corps");
     const l = sujet.couverture ? legende(sujet.couverture) : null;
     if (l) contenu.append(l);
-    contenu.append(corps(sujet, heb.date ? `${heb.date}|s${i + 1}` : null, options));
+    contenu.append(corps(sujet, options.cle?.(id), options));
+    contenu.lastElementChild.dataset.fin = id;
     d.append(resume, contenu);
-    d.addEventListener("toggle", () => {
-      d.querySelector(".ouvrir").textContent = d.open ? t("replier") : t("lireDossier");
+    d.addEventListener("toggle", (e) => {
+      if (e.target === d) d.querySelector(".dossier-entete .ouvrir").textContent = d.open ? t("replier") : t("lireDossier");
     });
     s.append(d);
   });
@@ -315,53 +432,55 @@ function semaine(heb, options) {
 }
 
 // Date sans le jour de la semaine : "27 octobre 2026", "27 de outubro de 2026".
-function sansJour(dateTexte) {
+export function sansJour(dateTexte) {
   return (dateTexte || "").replace(/^[^\s,]+,?\s+/, "");
 }
 
-// Affiche l'édition du jour ("jour"), de la semaine ("semaine") ou les articles gardés ("gardes").
-// options : { garder: { etiqueter(bouton) }, gardes: [{ cle, date_texte, article }], quiz: { reponses, enregistrer } }
-export function rendre(conteneur, vue, ed, heb, options = {}) {
+// Affiche une vue : "jour", "semaine", "ia" ou "gardes".
+// donnees : contenu publié de la vue (null pour "gardes").
+// options : { garder: { etiqueter(bouton) }, cle(id), gardes: [{ cle, date_texte, article }], quiz: { reponses, enregistrer, historique } }
+export function rendre(conteneur, vue, donnees, options = {}) {
   const frag = document.createDocumentFragment();
-  const pied = el("footer", "pied");
-  if (vue === "jour" && ed) {
-    if (ed.une) frag.append(une(ed));
-    (ed.rubriques ?? []).forEach((r, i) => frag.append(rubrique(r, `r${i + 1}`, ed.date ? `${ed.date}|r${i + 1}` : null, options)));
-    if (ed.breves?.length) frag.append(breves(ed.breves));
+  const ed = donnees;
+  if ((vue === "jour" || vue === "ia") && ed && (ed.une || ed.rubriques?.length)) {
+    if (ed.une) frag.append(une(ed.une, vue === "ia"));
+    (ed.rubriques ?? []).forEach((r, i) => frag.append(rubrique(r, `r${i + 1}`, options.cle?.(`r${i + 1}`), options)));
+    if (vue === "jour" && ed.breves?.length) frag.append(breves(ed.breves));
     if (ed.quiz?.length && options.quiz) frag.append(quiz(ed.quiz, options.quiz));
-  } else if (vue === "semaine" && heb?.sujets?.length) {
-    frag.append(semaine(heb, options));
+  } else if (vue === "semaine" && ed?.sujets?.length) {
+    frag.append(semaine(ed, options));
   } else if (vue === "gardes") {
     const liste = options.gardes ?? [];
     if (!liste.length) frag.append(el("p", "note vide", t("aucunGarde")));
     liste.forEach((g, i) => frag.append(rubrique(g.article, `g${i + 1}`, g.cle, options,
-      `${g.article.etiquette} · ${sansJour(g.date_texte)}`)));
+      `${g.article.etiquette}, ${sansJour(g.date_texte)}`)));
   } else {
-    frag.append(el("p", "note", vue === "semaine" ? t("videSemaine") : t("videJour")));
+    frag.append(el("p", "note vide", t({ jour: "videJour", semaine: "videSemaine", ia: "videIa" }[vue] ?? "videJour")));
   }
-  frag.append(pied);
+  frag.append(el("footer", "pied"));
   conteneur.replaceChildren(frag);
-  return pied;
 }
 
-// Entrées du menu "Rubriques" pour la vue affichée : { id, nom } dans l'ordre de lecture.
-export function ancres(vue, ed, heb) {
-  if (vue === "jour" && ed) {
+// Entrées de la barre de rubriques pour la vue affichée : { id, nom } dans l'ordre de lecture.
+export function ancres(vue, donnees, gardes = []) {
+  const ed = donnees;
+  if ((vue === "jour" || vue === "ia") && ed) {
     return [
-      ...(ed.une ? [{ id: "une", nom: t("actu") }] : []),
+      ...(ed.une ? [{ id: "une", nom: vue === "ia" ? t("alaUne") : t("actu") }] : []),
       ...(ed.rubriques ?? []).map((r, i) => ({ id: `r${i + 1}`, nom: r.etiquette })),
-      ...(ed.breves?.length ? [{ id: "breves", nom: t("enBref") }] : []),
+      ...(vue === "jour" && ed.breves?.length ? [{ id: "breves", nom: t("enBref") }] : []),
       ...(ed.quiz?.length ? [{ id: "quiz", nom: t("quiz") }] : []),
     ];
   }
-  if (vue === "semaine" && heb?.sujets) {
-    return heb.sujets.map((s, i) => ({ id: `s${i + 1}`, nom: s.etiquette || s.titre }));
+  if (vue === "semaine" && ed?.sujets) {
+    return ed.sujets.map((s, i) => ({ id: `s${i + 1}`, nom: s.etiquette || s.titre }));
   }
+  if (vue === "gardes") return gardes.map((g, i) => ({ id: `g${i + 1}`, nom: g.article.etiquette || g.article.titre }));
   return [];
 }
 
 export function message(conteneur, texte) {
-  conteneur.replaceChildren(el("p", "note", texte));
+  conteneur.replaceChildren(el("p", "note vide", texte));
 }
 
 // Agrandissement d'une image au toucher ou au clic (cartes, graphiques, portraits).
@@ -372,12 +491,14 @@ export function activerZoom(racine, dialogue) {
   const cadre = dialogue.querySelector("iframe");
   const ouvrir = (img) => {
     const url = img.dataset.interactif;
-    const enLigne = url && navigator.onLine;
-    dialogue.classList.toggle("interactif", Boolean(enLigne));
+    const enLigne = Boolean(url && interactif(url) && navigator.onLine);
+    dialogue.classList.toggle("interactif", enLigne);
     cadre.src = enLigne ? url : "about:blank";
     vue.src = img.currentSrc || img.src;
     vue.alt = img.alt;
-    texte.textContent = img.closest("figure")?.querySelector("figcaption")?.textContent ?? "";
+    const f = img.closest("figure");
+    texte.textContent = [f?.querySelector(".visuel-titre")?.textContent, f?.querySelector("figcaption")?.textContent]
+      .filter(Boolean).join(" ");
     dialogue.showModal();
   };
   dialogue.addEventListener("close", () => { cadre.src = "about:blank"; });

@@ -1,39 +1,105 @@
 name: Veille
-# Le réseau de la tâche planifiée Claude bloque les sites de presse : la veille (flux RSS) tourne ici,
-# chaque nuit avant la tâche (5h53 à Paris), et sa sortie est publiée sur la branche `veille`
-# (un seul commit, réécrit à chaque passage).
+# Le shell des tâches planifiées Claude n'atteint que GitHub : la veille (flux RSS et texte intégral des articles)
+# tourne ici et sa sortie est publiée sur la branche `veille` (un seul commit, réécrit à chaque passage).
+# Tâches servies (heure de Paris) : jour 5h53 tous les jours, IA samedi 6h43, semaine dimanche 6h43.
+# Les horaires cron sont en UTC et GitHub les retarde souvent : plusieurs passages, le dernier avant la tâche fait foi.
+#   UTC        hiver (UTC+1)   été (UTC+2)
+#   02:41      3h41            4h41
+#   03:23      4h23            5h23
+#   04:07      5h07            6h07   (en semaine, l'été : ignoré, après la tâche du jour)
+#   05:21      6h21            7h21   (samedi et dimanche ; l'été : ignoré, après la tâche)
+# Lecture à la demande : la tâche pousse demandes.txt sur la branche `lecture-demande` (veille.py demander),
+# ce workflow lit les pages et répond sur la branche `lectures`.
 on:
   schedule:
-    - cron: "5 3 * * *"   # 4h05 à Paris en hiver, 5h05 en été
+    - cron: "41 2 * * *"
+    - cron: "23 3 * * *"
+    - cron: "7 4 * * *"
+    - cron: "21 5 * * 6,0"
   workflow_dispatch:
+  push:
+    branches: [lecture-demande]
 permissions:
   contents: write
-concurrency:
-  group: veille
-  cancel-in-progress: true
 jobs:
   veille:
+    if: github.event_name != 'push'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 40
+    concurrency:
+      group: veille
+      cancel-in-progress: false
     steps:
-      - uses: actions/checkout@v4
-      - name: Historique (pour écarter les sujets déjà traités)
+      - name: Horaire
+        id: horaire
         run: |
+          H=$(TZ=Europe/Paris date +%H%M); J=$(TZ=Europe/Paris date +%u)
+          echo "Paris : jour $J, $H"
+          LIMITE=0550; [ "$J" -ge 6 ] && LIMITE=0640
+          if [ "${{ github.event_name }}" = schedule ] && [ "$H" -ge "$LIMITE" ]; then
+            echo "Après la tâche du jour : passage ignoré"; echo "lancer=non" >> "$GITHUB_OUTPUT"
+          else
+            echo "lancer=oui" >> "$GITHUB_OUTPUT"; echo "jour=$J" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.horaire.outputs.lancer == 'oui'
+      - uses: actions/setup-python@v5
+        if: steps.horaire.outputs.lancer == 'oui'
+        with:
+          python-version: "3.12"
+      - name: Préparation
+        if: steps.horaire.outputs.lancer == 'oui'
+        run: |
+          pip install -q trafilatura pypdf
           git fetch --depth 1 origin historique
           git worktree add historique FETCH_HEAD
-      - name: Veille
+      - name: Veille du jour
+        if: steps.horaire.outputs.lancer == 'oui'
         run: |
           mkdir -p sortie
-          python3 outils/veille.py --liens sortie/liens.json > sortie/veille.txt
+          python3 -W ignore outils/veille.py --liens sortie/liens.json --textes sortie --budget 480 > sortie/veille.txt
           tail -1 sortie/veille.txt
-          # Samedi et dimanche : la semaine entière, pour l'édition hebdomadaire.
-          if [ "$(TZ=Europe/Paris date +%u)" -ge 6 ]; then
-            python3 outils/veille.py --heures 168 --max 8 --liens sortie/liens-semaine.json > sortie/semaine.txt
-          fi
+      - name: Veille IA (samedi, gardée le dimanche pour une relance)
+        if: steps.horaire.outputs.lancer == 'oui' && (steps.horaire.outputs.jour == '6' || steps.horaire.outputs.jour == '7' || github.event_name == 'workflow_dispatch')
+        run: |
+          python3 -W ignore outils/veille.py --ia --heures 168 --max 5 --liens sortie/liens-ia.json --textes sortie --budget 600 > sortie/ia.txt
+          tail -1 sortie/ia.txt
+      - name: Veille de la semaine (dimanche)
+        if: steps.horaire.outputs.lancer == 'oui' && (steps.horaire.outputs.jour == '7' || github.event_name == 'workflow_dispatch')
+        run: |
+          python3 -W ignore outils/veille.py --heures 168 --max 8 --liens sortie/liens-semaine.json --textes sortie --budget 600 > sortie/semaine.txt
+          tail -1 sortie/semaine.txt
       - name: Publier sur la branche veille
+        if: steps.horaire.outputs.lancer == 'oui'
         working-directory: sortie
         run: |
+          du -sh .
           git init -q -b veille
           git add -A
-          git -c user.name="Actualités" -c user.email="adrien.etks@gmail.com" commit -q -m "Veille du $(TZ=Europe/Paris date +%F)"
+          git -c user.name="Actualités" -c user.email="actualites@users.noreply.github.com" commit -q -m "Veille du $(TZ=Europe/Paris date '+%F %Hh%M')"
           git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" veille:veille
+
+  lecture:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: lecture
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Lire les pages demandées
+        run: |
+          pip install -q trafilatura pypdf
+          mkdir -p sortie
+          python3 -W ignore outils/veille.py lire demandes.txt --sortie sortie
+      - name: Répondre sur la branche lectures
+        working-directory: sortie
+        run: |
+          git init -q -b lectures
+          git add -A
+          git -c user.name="Actualités" -c user.email="actualites@users.noreply.github.com" commit -q -m "Lecture du $(TZ=Europe/Paris date '+%F %Hh%M')"
+          git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" lectures:lectures

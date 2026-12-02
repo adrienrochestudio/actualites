@@ -3,12 +3,12 @@ import CryptoKit
 import SwiftUI
 
 /// Récupère les éditions publiées sur GitHub Pages et les garde sur l'appareil.
-/// En ligne : {profil}/edition/edition.json et {profil}/hebdo/hebdo.json.
-/// Sur l'appareil : Application Support/Actualites/{profil}/{edition,hebdo}/ (fichier JSON + img/).
+/// En ligne : {profil}/edition/edition.json, {profil}/hebdo/hebdo.json, et {profil}/ia/ia.json si le profil a une veille IA.
+/// Sur l'appareil : Application Support/Actualites/{profil}/{edition,hebdo,ia}/ (fichier JSON + img/).
 /// Un seul exemplaire de chaque, pour le seul profil choisi. L'édition s'affiche dès que son JSON est reçu,
 /// les images arrivent ensuite : changer de langue ne fait attendre qu'un fichier de quelques dizaines de Ko.
 /// Articles gardés : Application Support/Actualites/gardes/{profil}/ (gardes.json + img/), conservés d'une édition à l'autre.
-/// Rubriques lues et réponses au quiz : UserDefaults, par profil et date d'édition (quiz gardés 30 jours).
+/// Rubriques lues et réponses au quiz : UserDefaults, par contenu (jour, IA), profil et date (quiz gardés 30 jours).
 @MainActor
 final class Depot: ObservableObject {
     enum Etat: Equatable {
@@ -17,20 +17,21 @@ final class Depot: ObservableObject {
 
     @Published private(set) var profil: Profil
     @Published private(set) var edition: Edition? {
-        didSet { chargerEtatsJour() }
+        didSet { chargerEtats(.jour) }
     }
     @Published private(set) var semaine: Semaine?
+    /// Veille IA de la semaine (profil fr seulement).
+    @Published private(set) var ia: Edition? {
+        didSet { chargerEtats(.ia) }
+    }
     @Published private(set) var etat: Etat = .vide
     /// Vrai pendant une vérification réseau (le globe du logo accélère).
     @Published private(set) var enChargement = false
     /// Articles gardés du profil affiché, le plus récent en premier.
     @Published private(set) var gardes: [ArticleGarde] = []
-    /// Ancres des rubriques lues de l'édition du jour ("une", "r1"..., "breves", "quiz").
-    @Published private(set) var lus: Set<String> = []
-    /// Réponses au quiz de l'édition du jour : index du choix fait, -1 si pas répondu.
-    @Published private(set) var reponsesQuiz: [Int] = []
-    /// Quiz terminés du profil affiché sur les 30 derniers jours, le plus récent en premier.
-    @Published private(set) var historiqueQuiz: [ScoreQuiz] = []
+    /// Rubriques lues et quiz de l'édition du jour, et de la veille IA : états séparés.
+    @Published private(set) var suiviJour = EtatSuivi()
+    @Published private(set) var suiviIA = EtatSuivi()
     /// Nombre d'images arrivées depuis le lancement : change à chaque image enregistrée, pour redessiner les vues.
     @Published private(set) var images = 0
 
@@ -62,9 +63,12 @@ final class Depot: ObservableObject {
         }
         edition = lire(Edition.self, p, "edition", "edition.json")
         semaine = lire(Semaine.self, p, "hebdo", "hebdo.json")
+        ia = p.aVeilleIA ? lire(Edition.self, p, "ia", "ia.json") : nil
         gardes = lireGardes(p)
-        if edition != nil || semaine != nil { etat = .horsLigne }
-        chargerEtatsJour() // les observateurs de propriété ne sont pas appelés dans init
+        if edition != nil || semaine != nil || ia != nil { etat = .horsLigne }
+        // Les observateurs de propriété ne sont pas appelés dans init.
+        chargerEtats(.jour)
+        chargerEtats(.ia)
     }
 
     /// Change de langue : affiche ce qui est déjà enregistré pour ce profil, puis télécharge.
@@ -76,6 +80,7 @@ final class Depot: ObservableObject {
             profil = p
             edition = lire(Edition.self, p, "edition", "edition.json")
             semaine = lire(Semaine.self, p, "hebdo", "hebdo.json")
+            ia = p.aVeilleIA ? lire(Edition.self, p, "ia", "ia.json") : nil
             gardes = lireGardes(p)
             // Dans la même transaction : la page bascule directement sur le signe de chargement, sans état intermédiaire.
             etat = (edition == nil && semaine == nil) ? .chargement : .horsLigne
@@ -86,7 +91,7 @@ final class Depot: ObservableObject {
     /// Copie locale d'une image du profil affiché (nil si absente).
     func imageLocale(_ chemin: String) -> URL? {
         let nom = Self.nomLocal(chemin)
-        for dossier in ["edition", "hebdo"] {
+        for dossier in Self.dossiers {
             let u = dossierProfil(profil).appendingPathComponent(dossier).appendingPathComponent("img").appendingPathComponent(nom)
             if FileManager.default.fileExists(atPath: u.path) { return u }
         }
@@ -149,36 +154,49 @@ final class Depot: ObservableObject {
         try? data.write(to: dossier.appendingPathComponent("gardes.json"), options: .atomic)
     }
 
-    // MARK: - Rubriques lues et quiz de l'édition du jour
+    // MARK: - Rubriques lues et quiz (édition du jour, veille IA)
 
-    private var cleJour: String? {
-        edition.map { "\(profil.rawValue).\($0.date)" }
+    /// État de lecture d'un contenu.
+    func suivi(_ c: ContenuSuivi) -> EtatSuivi { c == .jour ? suiviJour : suiviIA }
+
+    private func publication(_ c: ContenuSuivi) -> Edition? { c == .jour ? edition : ia }
+
+    private func modifier(_ c: ContenuSuivi, _ changement: (inout EtatSuivi) -> Void) {
+        if c == .jour { changement(&suiviJour) } else { changement(&suiviIA) }
     }
 
-    func marquerLu(_ id: String) {
-        guard let cle = cleJour, !lus.contains(id) else { return }
-        lus.insert(id)
-        UserDefaults.standard.set(Array(lus).sorted(), forKey: "lus.\(cle)")
+    /// "{profil}.{date}" du contenu affiché, à la suite du préfixe de clé (ContenuSuivi).
+    private func cleDe(_ c: ContenuSuivi) -> String? {
+        publication(c).map { "\(profil.rawValue).\($0.date)" }
     }
 
-    func repondre(_ question: Int, _ choix: Int) {
-        guard let ed = edition, let cle = cleJour, reponsesQuiz.indices.contains(question), reponsesQuiz[question] < 0 else { return }
-        reponsesQuiz[question] = choix
-        enregistrerQuiz(ed, cle: cle)
-        historiqueQuiz = lireHistoriqueQuiz()
+    func marquerLu(_ id: String, _ c: ContenuSuivi) {
+        guard let cle = cleDe(c), !suivi(c).lus.contains(id) else { return }
+        modifier(c) { $0.lus.insert(id) }
+        UserDefaults.standard.set(Array(suivi(c).lus).sorted(), forKey: c.prefixeLus + cle)
     }
 
-    /// Enregistre les réponses de l'édition affichée avec sa date en toutes lettres et son score.
-    private func enregistrerQuiz(_ ed: Edition, cle: String) {
+    func repondre(_ c: ContenuSuivi, _ question: Int, _ choix: Int) {
+        let r = suivi(c).reponses
+        guard let ed = publication(c), let cle = cleDe(c), r.indices.contains(question), r[question] < 0 else { return }
+        modifier(c) { $0.reponses[question] = choix }
+        enregistrerQuiz(ed, c, cle: cle)
+        let h = lireHistoriqueQuiz(c)
+        modifier(c) { $0.historique = h }
+    }
+
+    /// Enregistre les réponses du contenu affiché avec sa date en toutes lettres et son score.
+    private func enregistrerQuiz(_ ed: Edition, _ c: ContenuSuivi, cle: String) {
         let questions = ed.quiz ?? []
-        let justes = questions.indices.filter { reponsesQuiz.indices.contains($0) && reponsesQuiz[$0] == questions[$0].reponse }.count
-        let s = ScoreQuiz(date: ed.date, reponses: reponsesQuiz, date_texte: ed.date_texte, justes: justes, total: questions.count)
-        UserDefaults.standard.set(s.dictionnaire, forKey: "quiz.\(cle)")
+        let r = suivi(c).reponses
+        let justes = questions.indices.filter { r.indices.contains($0) && r[$0] == questions[$0].reponse }.count
+        let s = ScoreQuiz(date: ed.date, reponses: r, date_texte: ed.date_texte, justes: justes, total: questions.count)
+        UserDefaults.standard.set(s.dictionnaire, forKey: c.prefixeQuiz + cle)
     }
 
     /// Quiz terminés du profil affiché sur les 30 derniers jours, du plus récent au plus ancien.
-    private func lireHistoriqueQuiz() -> [ScoreQuiz] {
-        let prefixe = "quiz.\(profil.rawValue)."
+    private func lireHistoriqueQuiz(_ c: ContenuSuivi) -> [ScoreQuiz] {
+        let prefixe = "\(c.prefixeQuiz)\(profil.rawValue)."
         let limite = Self.limiteQuiz
         var liste: [ScoreQuiz] = []
         for (k, v) in UserDefaults.standard.dictionaryRepresentation() where k.hasPrefix(prefixe) {
@@ -198,44 +216,49 @@ final class Depot: ObservableObject {
         return f.string(from: Date().addingTimeInterval(-30 * 86_400))
     }
 
-    /// Relit l'état de l'édition affichée. Rubriques lues : celles des autres dates sont supprimées.
-    /// Quiz : gardés 30 jours, pour l'historique des scores.
-    private func chargerEtatsJour() {
-        guard let ed = edition, let cle = cleJour else {
-            lus = []
-            reponsesQuiz = []
-            historiqueQuiz = lireHistoriqueQuiz()
+    /// Relit l'état du contenu affiché. Rubriques lues : celles des autres dates sont supprimées.
+    /// Quiz : gardés 30 jours, pour l'historique des scores. Les clés du jour sont celles d'avant la veille IA
+    /// ("lus." et "quiz.") : rien n'est perdu ; l'IA a ses propres clés ("lus-ia." et "quiz-ia.").
+    private func chargerEtats(_ c: ContenuSuivi) {
+        guard let ed = publication(c), let cle = cleDe(c) else {
+            let h = lireHistoriqueQuiz(c)
+            modifier(c) { $0 = EtatSuivi(lus: [], reponses: [], historique: h) }
             return
         }
         let d = UserDefaults.standard
-        lus = Set(d.stringArray(forKey: "lus.\(cle)") ?? [])
+        let lus = Set(d.stringArray(forKey: c.prefixeLus + cle) ?? [])
         let n = ed.quiz?.count ?? 0
         // Format actuel (dictionnaire), sinon ancien format (tableau d'Int) repris et réenregistré.
         var r: [Int] = []
         var ancien = false
-        if let dict = d.dictionary(forKey: "quiz.\(cle)"), let s = ScoreQuiz(date: ed.date, dictionnaire: dict) {
+        if let dict = d.dictionary(forKey: c.prefixeQuiz + cle), let s = ScoreQuiz(date: ed.date, dictionnaire: dict) {
             r = s.reponses
-        } else if let a = d.array(forKey: "quiz.\(cle)") as? [Int] {
+        } else if let a = d.array(forKey: c.prefixeQuiz + cle) as? [Int] {
             r = a
             ancien = true
         }
         if r.count < n { r += Array(repeating: -1, count: n - r.count) }
-        reponsesQuiz = Array(r.prefix(n))
-        if ancien { enregistrerQuiz(ed, cle: cle) }
-        // Clés "lus.{profil}.{date}" : autres dates du profil affiché, et dates plus anciennes de l'autre profil.
-        // Clés "quiz.{profil}.{date}" : dates de plus de 30 jours, tous profils.
+        let reponses = Array(r.prefix(n))
+        modifier(c) {
+            $0.lus = lus
+            $0.reponses = reponses
+        }
+        if ancien { enregistrerQuiz(ed, c, cle: cle) }
+        // Clés "{prefixe lus}{profil}.{date}" : autres dates du profil affiché, et dates plus anciennes de l'autre profil.
+        // Clés "{prefixe quiz}{profil}.{date}" : dates de plus de 30 jours, tous profils.
         let limite = Self.limiteQuiz
-        for k in d.dictionaryRepresentation().keys where k.hasPrefix("lus.") || k.hasPrefix("quiz.") {
+        for k in d.dictionaryRepresentation().keys where k.hasPrefix(c.prefixeLus) || k.hasPrefix(c.prefixeQuiz) {
             let parties = k.split(separator: ".", maxSplits: 2).map(String.init)
             guard parties.count == 3, Profil(rawValue: parties[1]) != nil else { continue }
             let (p, date) = (parties[1], parties[2])
-            if k.hasPrefix("quiz.") {
+            if k.hasPrefix(c.prefixeQuiz) {
                 if date < limite { d.removeObject(forKey: k) }
             } else if (p == profil.rawValue && date != ed.date) || (p != profil.rawValue && date < ed.date) {
                 d.removeObject(forKey: k)
             }
         }
-        historiqueQuiz = lireHistoriqueQuiz()
+        let h = lireHistoriqueQuiz(c)
+        modifier(c) { $0.historique = h }
     }
 
     /// À l'ouverture, au retour au premier plan, avec le bouton Actualiser (⌘R).
@@ -244,7 +267,7 @@ final class Depot: ObservableObject {
         if !force, Date().timeIntervalSince(derniereVerif) < 600 { return }
         derniereVerif = Date()
         let p = profil
-        if edition == nil && semaine == nil { etat = .chargement }
+        if edition == nil && semaine == nil && ia == nil { etat = .chargement }
         chargements += 1
         enChargement = true
         defer {
@@ -253,25 +276,38 @@ final class Depot: ObservableObject {
         }
         async let j: Edition? = recuperer(Edition.self, p, "edition", "edition.json")
         async let s: Semaine? = recuperer(Semaine.self, p, "hebdo", "hebdo.json")
-        let (nj, ns) = await (j, s)
+        async let i: Edition? = recupererIA(p)
+        let (nj, ns, ni) = await (j, s, i)
         guard p == profil else { return } // profil changé pendant le chargement : un autre appel s'en charge
 
         // Nouvelle édition : fondu. Même version : rien ne bouge.
         let jourChange = nj.map { $0.version != edition?.version } ?? false
         let semaineChange = ns.map { $0.version != semaine?.version } ?? false
-        if jourChange || semaineChange {
+        let iaChange = ni.map { $0.version != ia?.version } ?? false
+        if jourChange || semaineChange || iaChange {
             withAnimation(.easeInOut(duration: 0.35)) {
                 if jourChange { edition = nj }
                 if semaineChange { semaine = ns }
+                if iaChange { ia = ni }
             }
         }
-        if nj != nil || ns != nil {
+        if nj != nil || ns != nil || ni != nil {
             etat = .aJour
             supprimerAutresProfils(que: p)
         } else {
-            etat = (edition == nil && semaine == nil) ? .rien : .horsLigne
+            etat = (edition == nil && semaine == nil && ia == nil) ? .rien : .horsLigne
         }
     }
+
+    /// Veille IA : demandée seulement pour un profil qui en a une (absente en ligne pour les autres).
+    /// Pas encore publiée : nil, et la copie enregistrée reste affichée.
+    private func recupererIA(_ p: Profil) async -> Edition? {
+        guard p.aVeilleIA else { return nil }
+        return await recuperer(Edition.self, p, "ia", "ia.json")
+    }
+
+    /// Dossiers d'un profil sur l'appareil, un par publication.
+    private static let dossiers = ["edition", "hebdo", "ia"]
 
     private func dossierProfil(_ p: Profil) -> URL {
         racine.appendingPathComponent(p.rawValue, isDirectory: true)
@@ -284,7 +320,7 @@ final class Depot: ObservableObject {
         for autre in Profil.allCases where autre != p {
             let u = dossierProfil(autre)
             guard fm.fileExists(atPath: u.path) else { continue }
-            for dossier in ["edition", "hebdo", "edition-tmp", "hebdo-tmp"] {
+            for dossier in Self.dossiers + ["edition-tmp", "hebdo-tmp"] {
                 let d = u.appendingPathComponent(dossier, isDirectory: true)
                 if fm.fileExists(atPath: d.path) { try? fm.removeItem(at: d) }
             }
@@ -375,11 +411,27 @@ final class Depot: ObservableObject {
         }
     }
 
-    private func fichierDe(_ dossier: String) -> String { dossier == "hebdo" ? "hebdo.json" : "edition.json" }
+    private func fichierDe(_ dossier: String) -> String {
+        switch dossier {
+        case "hebdo": return "hebdo.json"
+        case "ia": return "ia.json"
+        default: return "edition.json"
+        }
+    }
 
     nonisolated static func nomLocal(_ chemin: String) -> String {
         let h = SHA256.hash(data: Data(chemin.utf8)).prefix(8).map { String(format: "%02x", $0) }.joined()
         let ext = (chemin.split(separator: "?").first.map { ($0 as NSString).pathExtension } ?? "").lowercased()
         return ext.isEmpty ? h : "\(h).\(ext)"
     }
+}
+
+/// Rubriques lues et réponses au quiz d'un contenu (édition du jour ou veille IA).
+struct EtatSuivi: Equatable {
+    /// Ancres des rubriques lues ("une", "r1"..., "breves", "quiz").
+    var lus: Set<String> = []
+    /// Réponses au quiz : index du choix fait, -1 si pas répondu.
+    var reponses: [Int] = []
+    /// Quiz terminés du profil affiché sur les 30 derniers jours, le plus récent en premier.
+    var historique: [ScoreQuiz] = []
 }

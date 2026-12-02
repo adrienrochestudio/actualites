@@ -1,0 +1,1084 @@
+{
+ "langue": "fr",
+ "date_texte": "Mercredi 2 décembre 2026",
+ "une": {
+  "texte": "Le Japon laisse filer le yen : la monnaie a franchi mardi le seuil de 156 yens pour un dollar, sans intervention de Tokyo.",
+  "sources": [
+   {
+    "titre": "Reuters",
+    "url": "https://www.reuters.com/markets/"
+   }
+  ]
+ },
+ "rubriques": [
+  {
+   "etiquette": "Monde",
+   "titre": "L'Europe signe avec l'Indonésie, qui garde son nickel brut",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "L'Union européenne et l'Indonésie ont signé le 21 novembre un accord de libre-échange négocié pendant une décennie. Jakarta y garde le droit d'interdire l'export de minerai brut."
+    },
+    {
+     "type": "carte",
+     "titre": "Les deux fonderies sont à 700 km l'une de l'autre, sur deux îles",
+     "lieux": [
+      {
+       "nom": "Morowali",
+       "lat": -2.82,
+       "lon": 122.15,
+       "accent": true
+      },
+      {
+       "nom": "Weda Bay",
+       "lat": 0.45,
+       "lon": 127.95
+      }
+     ],
+     "sources": [
+      {
+       "titre": "Natural Earth",
+       "url": "https://www.naturalearthdata.com/"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Les fonderies tournent au charbon, ce qui pose un problème aux règles carbone européennes."
+    },
+    {
+     "type": "p",
+     "texte": "Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage. Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu."
+    },
+    {
+     "type": "p",
+     "texte": "Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes. Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible."
+    },
+    {
+     "type": "p",
+     "texte": "Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme. Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage."
+    },
+    {
+     "type": "p",
+     "texte": "Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu. Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes."
+    },
+    {
+     "type": "p",
+     "texte": "Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible. Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme."
+    },
+    {
+     "type": "p",
+     "texte": "Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage. Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu."
+    },
+    {
+     "type": "p",
+     "texte": "Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes. Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible."
+    },
+    {
+     "type": "chronologie",
+     "titre": "6 ans entre l'interdiction d'exporter et l'accord avec l'Union européenne",
+     "evenements": [
+      {
+       "date": "2014-01",
+       "texte": "Première interdiction d'exporter"
+      },
+      {
+       "date": "2015-05",
+       "texte": "Première fonderie à Morowali"
+      },
+      {
+       "date": "2020-01",
+       "texte": "Interdiction définitive"
+      },
+      {
+       "date": "2026-11-21",
+       "texte": "Accord avec l'Europe",
+       "accent": true
+      },
+      {
+       "date": "2027-07",
+       "texte": "Entrée en vigueur prévue"
+      }
+     ],
+     "periodes": [
+      {
+       "de": "2016-07",
+       "a": "2026-11",
+       "texte": "Dix ans de négociations"
+      }
+     ],
+     "sources": [
+      {
+       "titre": "Reuters",
+       "url": "https://www.reuters.com/markets/"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "La ratification par le Parlement européen est attendue au printemps."
+    },
+    {
+     "type": "p",
+     "texte": "Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme. Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage."
+    },
+    {
+     "type": "p",
+     "texte": "Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu. Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes."
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Reuters",
+     "url": "https://www.reuters.com/markets/"
+    },
+    {
+     "titre": "Commission européenne",
+     "url": "https://policy.trade.ec.europa.eu/"
+    }
+   ]
+  },
+  {
+   "etiquette": "France",
+   "titre": "Prix du lait : la part de l'éleveur ne bouge pas malgré Egalim",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Les négociations commerciales annuelles s'ouvrent avec une date avancée pour les petits fournisseurs. Les éleveurs demandent que la loi Egalim soit enfin appliquée."
+    },
+    {
+     "type": "cascade",
+     "titre": "Sur un litre de lait à 1,15 €, l'éleveur touche moins de 50 centimes",
+     "unite": "€",
+     "depart": {
+      "nom": "Prix payé en rayon",
+      "valeur": 1.15
+     },
+     "etapes": [
+      {
+       "nom": "Marge du distributeur",
+       "valeur": -0.21
+      },
+      {
+       "nom": "Transformation et emballage",
+       "valeur": -0.33
+      },
+      {
+       "nom": "Transport et logistique",
+       "valeur": -0.13
+      }
+     ],
+     "arrivee": {
+      "nom": "Part de l'éleveur",
+      "accent": true
+     },
+     "exemple": true,
+     "sources": [
+      {
+       "titre": "Insee",
+       "url": "https://www.insee.fr/fr/statistiques"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "La marge des industriels reste la plus difficile à mesurer, faute de comptes détaillés."
+    },
+    {
+     "type": "p",
+     "texte": "Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible. Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme."
+    },
+    {
+     "type": "p",
+     "texte": "Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage. Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu."
+    },
+    {
+     "type": "p",
+     "texte": "Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes. Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible."
+    },
+    {
+     "type": "p",
+     "texte": "Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme. Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage."
+    },
+    {
+     "type": "sous_titre",
+     "texte": "Une concentration des logements loués qui pèse sur les loyers"
+    },
+    {
+     "type": "p",
+     "texte": "Une autre étude publiée la même semaine décrit la propriété des logements loués."
+    },
+    {
+     "type": "points",
+     "titre": "3,5 % des ménages possèdent la moitié des logements loués par des particuliers",
+     "total": 100,
+     "groupes": [
+      {
+       "nom": "ménages qui possèdent cinq logements ou plus",
+       "nombre": 3.5,
+       "accent": true
+      }
+     ],
+     "sources": [
+      {
+       "titre": "Insee",
+       "url": "https://www.insee.fr/fr/statistiques"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "La moitié du parc loué appartient ainsi à une petite minorité de ménages."
+    },
+    {
+     "type": "p",
+     "texte": "Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu. Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes."
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Insee",
+     "url": "https://www.insee.fr/fr/statistiques"
+    },
+    {
+     "titre": "Observatoire des prix et des marges",
+     "url": "https://observatoire-prixmarges.franceagrimer.fr/"
+    }
+   ]
+  },
+  {
+   "etiquette": "Brésil",
+   "titre": "À Cubatão, la route de la Serra do Mar passe au péage sans barrière",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Entre São Paulo et la côte, la concession remplace les cabines par des portiques. Les camions du port de Santos sont les premiers concernés."
+    },
+    {
+     "type": "carte",
+     "titre": "Cubatão est à 15 km de Santos, au pied d'un plateau de 700 m",
+     "lieux": [
+      {
+       "nom": "Cubatão",
+       "lat": -23.89,
+       "lon": -46.42,
+       "accent": true
+      }
+     ],
+     "sources": [
+      {
+       "titre": "Natural Earth",
+       "url": "https://www.naturalearthdata.com/"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible. Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme."
+    },
+    {
+     "type": "p",
+     "texte": "Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage. Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu."
+    },
+    {
+     "type": "p",
+     "texte": "Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes. Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible."
+    },
+    {
+     "type": "p",
+     "texte": "Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme. Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage."
+    },
+    {
+     "type": "p",
+     "texte": "Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu. Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes."
+    },
+    {
+     "type": "p",
+     "texte": "Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible. Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme."
+    }
+   ],
+   "sources": [
+    {
+     "titre": "IBGE",
+     "url": "https://www.ibge.gov.br/estatisticas.html"
+    },
+    {
+     "titre": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/"
+    }
+   ]
+  },
+  {
+   "etiquette": "Le chiffre du jour",
+   "titre": "6 000 MW",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "C'est la puissance demandée par un campus de calcul prévu en Arizona, selon le dossier déposé auprès du régulateur local."
+    },
+    {
+     "type": "echelle",
+     "titre": "Le campus de Cochise demanderait autant que 6 réacteurs nucléaires",
+     "unite": "MW",
+     "items": [
+      {
+       "nom": "Plus gros data center d'Amsterdam",
+       "valeur": 78
+      },
+      {
+       "nom": "Un réacteur nucléaire",
+       "valeur": 1000,
+       "repere": true
+      },
+      {
+       "nom": "Consommation moyenne de Paris",
+       "valeur": 2400,
+       "repere": true
+      },
+      {
+       "nom": "Campus prévu à Cochise",
+       "valeur": 6000,
+       "accent": true
+      }
+     ],
+     "sources": [
+      {
+       "titre": "AIE",
+       "url": "https://www.iea.org/reports/energy-and-ai"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Le réseau régional n'a pas aujourd'hui de capacité disponible de cet ordre."
+    },
+    {
+     "type": "p",
+     "texte": "Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage. Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu."
+    },
+    {
+     "type": "p",
+     "texte": "Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes. Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible."
+    },
+    {
+     "type": "p",
+     "texte": "Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme. Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage."
+    },
+    {
+     "type": "p",
+     "texte": "Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu. Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes."
+    }
+   ],
+   "sources": [
+    {
+     "titre": "AIE",
+     "url": "https://www.iea.org/reports/energy-and-ai"
+    },
+    {
+     "titre": "Arizona Corporation Commission",
+     "url": "https://azcc.gov/"
+    }
+   ]
+  },
+  {
+   "etiquette": "Comprendre",
+   "titre": "Le carry trade, ou comment le yen finance les marchés",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Emprunter là où l'argent est bon marché et placer là où il rapporte : le principe tient en une phrase, le risque en une autre."
+    },
+    {
+     "type": "schema",
+     "titre": "Emprunter à 0,5 % au Japon pour placer à 4,5 % aux États-Unis",
+     "forme": "boucle",
+     "noeuds": [
+      {
+       "id": "boj",
+       "texte": "Banques japonaises",
+       "valeur": "0,5 %",
+       "detail": "taux d'emprunt en yens"
+      },
+      {
+       "id": "fonds",
+       "texte": "Fonds spéculatifs",
+       "valeur": "+4 points",
+       "accent": true
+      },
+      {
+       "id": "tresor",
+       "texte": "Bons du Trésor américain",
+       "valeur": "4,5 %"
+      },
+      {
+       "id": "change",
+       "texte": "Marché des changes"
+      }
+     ],
+     "liens": [
+      {
+       "de": "boj",
+       "vers": "fonds",
+       "valeur": "1 000 Md$",
+       "texte": "prêts en yens"
+      },
+      {
+       "de": "fonds",
+       "vers": "tresor",
+       "valeur": "4,5 %",
+       "texte": "placements en dollars"
+      },
+      {
+       "de": "tresor",
+       "vers": "change",
+       "valeur": "−9 %",
+       "texte": "si le yen remonte"
+      },
+      {
+       "de": "change",
+       "vers": "boj",
+       "valeur": "x 1,1",
+       "texte": "remboursement en yens"
+      }
+     ],
+     "sources": [
+      {
+       "titre": "BCE",
+       "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Tant que le yen reste faible, l'opération rapporte la différence de taux."
+    },
+    {
+     "type": "p",
+     "texte": "Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible. Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme."
+    },
+    {
+     "type": "p",
+     "texte": "Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage. Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu."
+    },
+    {
+     "type": "p",
+     "texte": "Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes. Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible."
+    },
+    {
+     "type": "p",
+     "texte": "Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme. Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage."
+    },
+    {
+     "type": "p",
+     "texte": "Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu. Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes."
+    },
+    {
+     "type": "p",
+     "texte": "Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible. Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme."
+    },
+    {
+     "type": "p",
+     "texte": "Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage. Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu."
+    },
+    {
+     "type": "p",
+     "texte": "Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes. Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible."
+    },
+    {
+     "type": "p",
+     "texte": "Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme. Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage."
+    },
+    {
+     "type": "p",
+     "texte": "Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu. Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes."
+    },
+    {
+     "type": "p",
+     "texte": "Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible. Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme."
+    }
+   ],
+   "sources": [
+    {
+     "titre": "BCE",
+     "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/"
+    },
+    {
+     "titre": "Banque des règlements internationaux",
+     "url": "https://www.bis.org/publ/qtrpdf/"
+    }
+   ]
+  },
+  {
+   "etiquette": "Finance",
+   "titre": "Le yen au plus bas, Tokyo laisse filer",
+   "blocs": [
+    {
+     "type": "liste",
+     "items": [
+      "Nikkei : clôture en hausse, porté par les exportateurs.",
+      "Rendement japonais à dix ans : stable.",
+      "Pétrole : en légère baisse.",
+      "Or : nouveau record en séance."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Le yen a franchi un seuil que les marchés croyaient défendu par Tokyo."
+    },
+    {
+     "type": "courbe",
+     "titre": "Le yen a perdu 9 % face au dollar depuis juin",
+     "unite": "yens pour 1 $",
+     "series": [
+      {
+       "nom": "USD/JPY",
+       "points": [
+        [
+         "2026-06-01",
+         142.1
+        ],
+        [
+         "2026-06-15",
+         142.8
+        ],
+        [
+         "2026-07-01",
+         143.0
+        ],
+        [
+         "2026-07-15",
+         144.2
+        ],
+        [
+         "2026-08-01",
+         146.5
+        ],
+        [
+         "2026-08-15",
+         147.1
+        ],
+        [
+         "2026-09-01",
+         148.9
+        ],
+        [
+         "2026-09-15",
+         147.6
+        ],
+        [
+         "2026-10-01",
+         149.8
+        ],
+        [
+         "2026-10-15",
+         151.2
+        ],
+        [
+         "2026-10-30",
+         152.4
+        ],
+        [
+         "2026-11-15",
+         154.9
+        ],
+        [
+         "2026-12-01",
+         156.2
+        ]
+       ],
+       "accent": true
+      }
+     ],
+     "reperes": [
+      {
+       "date": "2026-10-30",
+       "texte": "La Banque du Japon maintient son taux"
+      }
+     ],
+     "reference": {
+      "valeur": 150,
+      "texte": "seuil d'intervention supposé"
+     },
+     "legende": "Regarder le passage du seuil, début octobre, sans réaction de Tokyo.",
+     "sources": [
+      {
+       "titre": "BCE",
+       "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Le ministère des Finances n'a fait aucun commentaire depuis la réunion de la banque centrale."
+    },
+    {
+     "type": "p",
+     "texte": "Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage. Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu."
+    },
+    {
+     "type": "p",
+     "texte": "Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes. Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible."
+    },
+    {
+     "type": "p",
+     "texte": "Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme. Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage."
+    },
+    {
+     "type": "p",
+     "texte": "Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu. Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes."
+    },
+    {
+     "type": "p",
+     "texte": "Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible. Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme."
+    },
+    {
+     "type": "p",
+     "texte": "Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage. Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu."
+    }
+   ],
+   "sources": [
+    {
+     "titre": "BCE",
+     "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/"
+    },
+    {
+     "titre": "Reuters",
+     "url": "https://www.reuters.com/markets/"
+    }
+   ]
+  },
+  {
+   "etiquette": "Cinéma",
+   "titre": "Les films français reprennent la tête des entrées",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Le CNC publie son bilan provisoire de l'année : la part des films français progresse pour la troisième année."
+    },
+    {
+     "type": "empile",
+     "titre": "Les films français ont fait 44 % des entrées en 2025, six points au-dessus de 2019",
+     "unite": "%",
+     "barres": [
+      {
+       "nom": "Entrées en salle, 2025",
+       "parts": [
+        {
+         "nom": "Films français",
+         "valeur": 44,
+         "accent": true
+        },
+        {
+         "nom": "Films américains",
+         "valeur": 40
+        },
+        {
+         "nom": "Autres films",
+         "valeur": 16
+        }
+       ]
+      },
+      {
+       "nom": "Entrées en salle, 2019",
+       "parts": [
+        {
+         "nom": "Films français",
+         "valeur": 38,
+         "accent": true
+        },
+        {
+         "nom": "Films américains",
+         "valeur": 52
+        },
+        {
+         "nom": "Autres films",
+         "valeur": 10
+        }
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "titre": "CNC",
+       "url": "https://www.cnc.fr/professionnels/etudes-et-rapports"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "La comédie porte la plus grande part de la hausse, loin devant le film d'auteur."
+    },
+    {
+     "type": "p",
+     "texte": "Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes. Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible."
+    },
+    {
+     "type": "p",
+     "texte": "Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme. Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage."
+    },
+    {
+     "type": "p",
+     "texte": "Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu. Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes."
+    },
+    {
+     "type": "p",
+     "texte": "Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible. Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme."
+    },
+    {
+     "type": "p",
+     "texte": "Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage. Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu."
+    }
+   ],
+   "sources": [
+    {
+     "titre": "CNC",
+     "url": "https://www.cnc.fr/professionnels/etudes-et-rapports"
+    },
+    {
+     "titre": "Le Film français",
+     "url": "https://www.lefilmfrancais.com/"
+    }
+   ]
+  },
+  {
+   "etiquette": "Environnement",
+   "titre": "Les villes côtières s'enfoncent plus vite que prévu",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Une équipe a mesuré par satellite l'affaissement du sol de vingt grandes villes côtières."
+    },
+    {
+     "type": "ecart",
+     "titre": "Le GIEC sous-estime de 6 mm par an l'affaissement d'Alexandrie",
+     "unite": "mm/an",
+     "colonnes": [
+      "Projection du GIEC",
+      "Mesure satellite"
+     ],
+     "items": [
+      {
+       "nom": "Alexandrie",
+       "de": 0.3,
+       "a": 6.4,
+       "accent": true
+      },
+      {
+       "nom": "Lagos",
+       "de": 0.5,
+       "a": 5.1
+      },
+      {
+       "nom": "Luanda",
+       "de": 0.4,
+       "a": 4.2
+      },
+      {
+       "nom": "Jakarta",
+       "de": 0.6,
+       "a": 3.3
+      }
+     ],
+     "sources": [
+      {
+       "titre": "Nature",
+       "url": "https://www.nature.com/articles/s41586-024-07219-0"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "L'écart vient surtout du pompage des nappes, absent des projections globales."
+    },
+    {
+     "type": "p",
+     "texte": "Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes. Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible."
+    },
+    {
+     "type": "p",
+     "texte": "Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme. Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage."
+    },
+    {
+     "type": "p",
+     "texte": "Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu. Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes."
+    },
+    {
+     "type": "p",
+     "texte": "Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible. Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme."
+    },
+    {
+     "type": "p",
+     "texte": "Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage. Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu."
+    },
+    {
+     "type": "p",
+     "texte": "Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes. Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible."
+    },
+    {
+     "type": "suite",
+     "titre": "Le chômage recule plus vite dans le Nordeste",
+     "minutes": 1,
+     "blocs": [
+      {
+       "type": "p",
+       "texte": "Un autre jeu de données, publié la même semaine, compare les régions brésiliennes."
+      },
+      {
+       "type": "barres",
+       "titre": "Le Nordeste perd 2,4 points de chômage en un an, deux fois la moyenne",
+       "unite": "points",
+       "items": [
+        {
+         "nom": "Nordeste",
+         "valeur": -2.4,
+         "accent": true
+        },
+        {
+         "nom": "Norte",
+         "valeur": -1.6
+        },
+        {
+         "nom": "Sudeste",
+         "valeur": -1.1
+        },
+        {
+         "nom": "Sul",
+         "valeur": -0.7
+        },
+        {
+         "nom": "Centro-Oeste",
+         "valeur": -0.9
+        }
+       ],
+       "reference": {
+        "nom": "Moyenne nationale",
+        "valeur": -1.2
+       },
+       "sources": [
+        {
+         "titre": "IBGE",
+         "url": "https://www.ibge.gov.br/estatisticas.html"
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "texte": "La hausse du salaire minimum explique une partie de l'écart."
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Nature",
+     "url": "https://www.nature.com/articles/s41586-024-07219-0"
+    },
+    {
+     "titre": "NASA Earth Observatory",
+     "url": "https://earthobservatory.nasa.gov/"
+    }
+   ]
+  },
+  {
+   "etiquette": "Carte expliquée",
+   "titre": "Où le vent fait l'électricité",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "La carte montre la part du vent dans la production d'électricité de chaque pays."
+    },
+    {
+     "type": "choroplethe",
+     "titre": "Le Danemark tire 57 % de son électricité du vent, l'Afrique moins de 2 %",
+     "unite": "% de l'électricité produite par le vent, 2024",
+     "valeurs": {
+      "Denmark": 57,
+      "Uruguay": 35,
+      "Ireland": 34,
+      "Portugal": 28,
+      "United Kingdom": 29,
+      "Germany": 27,
+      "Sweden": 25,
+      "Finland": 24,
+      "Spain": 23,
+      "Netherlands": 23,
+      "Greece": 22,
+      "Lithuania": 30,
+      "Kenya": 15,
+      "Morocco": 15,
+      "Poland": 15,
+      "Brazil": 14,
+      "Belgium": 13,
+      "Australia": 12,
+      "Austria": 12,
+      "Romania": 12,
+      "Turkey": 11,
+      "United States of America": 10,
+      "China": 10,
+      "Norway": 10,
+      "France": 9,
+      "Argentina": 9,
+      "Chile": 9,
+      "Italy": 8,
+      "Canada": 7,
+      "South Africa": 6,
+      "India": 5,
+      "Mexico": 5,
+      "Kazakhstan": 4,
+      "Egypt": 3,
+      "Vietnam": 3,
+      "Peru": 3,
+      "Russia": 0.4,
+      "Japan": 1,
+      "Saudi Arabia": 0.2,
+      "Iran": 0.2,
+      "Algeria": 0.1,
+      "Nigeria": 0,
+      "Indonesia": 0.1,
+      "Colombia": 0.1,
+      "Ethiopia": 1.5,
+      "Senegal": 1.8,
+      "Tanzania": 0.5,
+      "Pakistan": 1.9,
+      "Thailand": 1.2,
+      "Philippines": 1.0
+     },
+     "classes": [
+      2,
+      10,
+      20,
+      40
+     ],
+     "cadrage": "monde",
+     "annotations": [
+      {
+       "pays": "Denmark",
+       "texte": "57 %"
+      },
+      {
+       "pays": "Uruguay",
+       "texte": "35 %"
+      }
+     ],
+     "lien": "https://ourworldindata.org/grapher/share-electricity-wind?tab=map",
+     "sources": [
+      {
+       "titre": "Our World in Data, CC BY",
+       "url": "https://ourworldindata.org/grapher/share-electricity-wind"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Le nord de l'Europe se détache, comme l'Uruguay en Amérique du Sud."
+    },
+    {
+     "type": "p",
+     "texte": "Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme. Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage."
+    },
+    {
+     "type": "p",
+     "texte": "Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu. Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes."
+    },
+    {
+     "type": "p",
+     "texte": "Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible. Les syndicats demandent un suivi public, trimestre par trimestre, des effets sur l'emploi. La prochaine publication de la série permettra de vérifier si la tendance se confirme."
+    },
+    {
+     "type": "p",
+     "texte": "Les auteurs détaillent leur méthode dans une annexe publiée le même jour, avec le jeu de données complet. Les services statistiques nationaux publient la même série avec quelques semaines de décalage. Plusieurs économistes interrogés jugent l'estimation prudente, faute de mesures directes sur le terrain. Le ministère concerné a annoncé une réponse écrite avant la fin du mois, sans en préciser le contenu."
+    },
+    {
+     "type": "p",
+     "texte": "Les entreprises du secteur contestent une partie du calcul, sans publier leurs propres données. La comparaison avec les pays voisins éclaire l'écart, mais les définitions ne sont pas toujours les mêmes. Les collectivités locales attendent les décrets d'application pour savoir qui paiera quoi. Le texte prévoit une clause de revoyure, qui permettra de corriger le dispositif s'il manque sa cible."
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Our World in Data, CC BY",
+     "url": "https://ourworldindata.org/grapher/share-electricity-wind"
+    }
+   ]
+  }
+ ],
+ "breves": [
+  {
+   "rubrique": "Europe",
+   "items": [
+    "Lisbonne, mardi : le métro annonce une ligne circulaire.",
+    "Varsovie, lundi : le budget de la défense atteint un record."
+   ],
+   "sources": [
+    {
+     "titre": "Reuters",
+     "url": "https://www.reuters.com/markets/"
+    }
+   ]
+  },
+  {
+   "rubrique": "Afrique",
+   "items": [
+    "Accra, mardi : la banque centrale relève ses taux.",
+    "Nairobi, lundi : le port de Mombasa bat son record."
+   ],
+   "sources": [
+    {
+     "titre": "Reuters",
+     "url": "https://www.reuters.com/markets/"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "question": "Quel métal l'Indonésie refuse-t-elle d'exporter brut ?",
+   "choix": [
+    "Le nickel",
+    "Le cuivre",
+    "L'étain"
+   ],
+   "reponse": 0,
+   "explication": "Jakarta interdit l'export du minerai de nickel brut."
+  },
+  {
+   "question": "Que finance le carry trade ?",
+   "choix": [
+    "Des placements en dollars",
+    "Des achats d'or",
+    "Des prêts immobiliers"
+   ],
+   "reponse": 0,
+   "explication": "On emprunte en yens pour placer en dollars."
+  },
+  {
+   "question": "Quelle part des entrées font les films français ?",
+   "choix": [
+    "Moins d'un tiers",
+    "Plus de 40 %",
+    "Plus de 60 %"
+   ],
+   "reponse": 1,
+   "explication": "Bilan provisoire du CNC."
+  },
+  {
+   "question": "Pourquoi les villes côtières s'enfoncent-elles ?",
+   "choix": [
+    "Le pompage des nappes",
+    "Les marées",
+    "Le vent"
+   ],
+   "reponse": 0,
+   "explication": "Le pompage des nappes souterraines tasse le sol."
+  },
+  {
+   "question": "Quelle ville a relevé ses taux mardi ?",
+   "choix": [
+    "Accra",
+    "Nairobi",
+    "Dakar"
+   ],
+   "reponse": 0,
+   "explication": "La banque centrale du Ghana siège à Accra."
+  }
+ ]
+}
