@@ -297,3 +297,4 @@
 2026-12-02 06:05 | 6-7 traduction | ok, 200 textes
 2026-12-02 06:06 | 8 controle pt | ok, audit 94/100, 0 rouge
 2026-12-02 06:06 | 9 publication | ok, fr et pt publiés sur pages
+2026-12-02 06:06 | 10 historique | ok
