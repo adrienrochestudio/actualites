@@ -18,7 +18,7 @@ sur une même verticale, valeurs alignées, annotations courtes reliées par un 
 
 Charte : fond blanc, encre #1a1a1a pour les données, gris #c8c8c8 pour le contexte, gris #666 pour les
 notes, bordeaux #6b1d2a pour l'élément dont parle l'article. Un seul accent par visuel. Ni dégradé, ni
-ombre, ni arrondi. Police : Source Serif 4 (natif/Fonts, coupes renommées « Actualites… »).
+ombre, ni arrondi. Police : Source Sans 3 (outils/visuels/polices, OFL), comme les graphiques des rapports de conseil ; les articles restent en Source Serif 4.
 
 Champs communs à tous les types (rédigés par la tâche) :
   "type", "titre" (phrase avec le chiffre prouvé, 90 caractères au plus), "legende"?, "sources" (obligatoires),
