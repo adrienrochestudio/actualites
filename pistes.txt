@@ -1,8 +1,5 @@
 # Sujets de fond repérés pendant la semaine, pour l'édition du dimanche (14 jours)
 # Format : AAAA-MM-JJ | thème | piste | url
-2026-11-18 | Géopolitique | Le Japon propose une AIE asiatique pour gérer en commun les stocks de pétrole de la région | https://www.ft.com/content/208b3dff-5d7a-4250-989a-821fb70fb896
-2026-11-18 | Environnement | Russie, Arabie saoudite et Australie, premiers exportateurs de CO2 de l'histoire par les combustibles vendus | https://www.carbonbrief.org/revealed-russia-saudi-arabia-and-australia-are-largest-co2-exporters-of-all-time
-2026-11-18 | Société | Le Brésil dépense 14,5 milliards de reais par an dans la guerre aux drogues | https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/brasil-gasta-r-145-bilhoes-por-ano-com-guerra-drogas
 2026-11-19 | Société | Ebola en RDC : 1 737 enfants morts sur 2 959 cas, 72 % de létalité chez les moins de cinq ans (Unicef) | https://actualite.cd/2026/11/17/ebola-en-rdc-plus-de-1-700-enfants-decedes-parmi-pres-de-3-000-cas-recenses-alerte
 2026-11-19 | Géopolitique | Bangladesh : le retour annoncé de Sheikh Hasina, paramilitaires déployés, élections et Ligue Awami interdite | https://www.usnews.com/news/world/articles/2026-11-18/bangladesh-deploys-paramilitary-as-unrest-grows-over-hasinas-return
 2026-11-20 | Environnement | Guyane : l'orpaillage illégal atteint un niveau inédit dans le parc amazonien | https://www.lemonde.fr/planete/article/2026/11/19/en-guyane-l-orpaillage-illegal-atteint-un-niveau-jamais-vu-dans-le-parc-amazonien_6813217_3244.html
@@ -42,3 +39,6 @@
 2026-12-02 | Géopolitique | Inde : la Lok Sabha passe à 824 sièges, parts figées sur 1971 jusqu'en 2051, Sud surreprésenté | https://prsindia.org/billtrack/the-delimitation-second-bill-2026
 2026-12-02 | IA | Cyberattaques assistées par IA contre le Canada, le ministère britannique des pensions et la Commission européenne | https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack
 2026-12-02 | Finance | Le financement du capex IA d'Amazon : 97 Md$ d'obligations, prêt de 17,5 Md$, convertible de 13 Md$, 80 Md$ adossés aux équipements | https://finance.yahoo.com/markets/stocks/amazon-selling-first-convertible-bonds-150820287.html
+2026-12-03 | Environnement | ASNR : fonctionnement des réacteurs au-delà de 60 ans, consultation publique close le 2 décembre 2026 | https://lenergeek.com/2026/12/02/nucleaire-negawatt-fermeture-centrales-2060/
+2026-12-03 | IA | Le département de la Justice américain assigne Nvidia dans les enquêtes sur la contrebande de puces | https://news.sbs.co.kr/english/article.do?news_id=N1008875923
+2026-12-03 | Politique du Brésil | Nouveau paquet d'ajustement fiscal : plafonner les amendements parlementaires impositifs avant la fin de l'année | https://www.radiopampa.com.br/presidente-do-senado-diz-que-lula-concordou-em-deixar-indicacao-ao-supremo-para-2027-e-sinaliza-votacao-de-novo-ajuste-fiscal-neste-ano/
