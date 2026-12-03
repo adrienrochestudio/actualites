@@ -1,15 +1,5 @@
 # Journal d'exécution de la tâche Actualités (30 jours)
 # Format : AAAA-MM-JJ HH:MM (Paris) | étape | état ou cause
-2026-11-02 05:54 | 1. Historique | ok
-2026-11-02 05:55 | 2. Veille | veille du 01/11 11h20 périmée (plus de 12 h) : recherches WebSearch extended
-2026-11-02 05:59 | 3. Pistes | en cours
-2026-11-02 05:59 | 3. Pistes | ok
-2026-11-02 06:08 | 4. Rédaction | ok, sans Architecture ni Carte expliquée (WebFetch bloqué hors anthropic.com, pas d'image libre vérifiable)
-2026-11-02 06:08 | 5. Contrôle FR | ok, audit sans rouge
-2026-11-02 06:09 | 7. Traduction | ok
-2026-11-02 06:10 | 8. Contrôle pt | audit 0 rouge ; manque 1 portrait ou logo dans pt (aucune image libre vérifiable, réseau bloqué) : publication avec --forcer après 7h40
-2026-11-02 07:41 | 9. Publication | ok, fr et pt en un envoi avec --forcer (pt : 1 portrait sur 2)
-2026-11-02 07:41 | 10. Historique | ok
 2026-11-03 05:54 | 1 historique | ok
 2026-11-03 05:54 | 2 veille | branche veille datée de 18 h, complétée par WebSearch extended
 2026-11-03 05:58 | 3 recherche | 18 recherches faites ; WebFetch refusé par la plupart des hôtes (lemonde, bbc, nikkei, wikimedia, OWID, wikipedia) : Architecture et Carte expliquée omises faute d'image libre vérifiable
@@ -309,3 +299,4 @@
 2026-12-02 22:56 | jour | 8. traduction pt | ok, zéro MANQUES pt, audit pt sans alerte
 2026-12-02 22:57 | jour | 9. publication | ok, fr 9 articles 7 visuels, pt 9 articles 6 visuels ; photo Commons laissée distante (HTTPError 429 côté shell)
 2026-12-02 22:57 | jour | 10. historique | ok, 11 lignes, relance de 22h40 terminée
+2026-12-03 05:54 | jour | 0 accès | ok, push dry-run accepté
