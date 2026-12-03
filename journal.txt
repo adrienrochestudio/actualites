@@ -308,3 +308,4 @@
 2026-12-03 06:05 | jour | 7 relecture des faits | ok, deux affirmations non sourcées retirées
 2026-12-03 06:07 | jour | 8 traduction pt | ok, zéro manque, audit pt 0 rouge
 2026-12-03 06:07 | jour | 9 publication | ok, fr et pt publiés sur pages
+2026-12-03 06:07 | jour | 10 historique | ok ; jeudi : pas d'édition IA ni hebdo
