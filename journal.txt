@@ -306,3 +306,4 @@
 2026-12-03 05:59 | jour | 3-4 plan et pistes | ok ; Cinéma et Architecture omises (une seule source lue ; pas de photo Commons accessible)
 2026-12-03 06:05 | jour | 5-6 rédaction et contrôle FR | ok, zéro manque ; Politique du Brésil recentrée (STF déjà traité le 2/12)
 2026-12-03 06:05 | jour | 7 relecture des faits | ok, deux affirmations non sourcées retirées
+2026-12-03 06:07 | jour | 8 traduction pt | ok, zéro manque, audit pt 0 rouge
