@@ -300,3 +300,4 @@
 2026-12-02 22:57 | jour | 9. publication | ok, fr 9 articles 7 visuels, pt 9 articles 6 visuels ; photo Commons laissée distante (HTTPError 429 côté shell)
 2026-12-02 22:57 | jour | 10. historique | ok, 11 lignes, relance de 22h40 terminée
 2026-12-03 05:54 | jour | 0 accès | ok, push dry-run accepté
+2026-12-03 05:54 | jour | 1 historique | ok
