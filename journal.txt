@@ -302,3 +302,4 @@
 2026-12-03 05:54 | jour | 0 accès | ok, push dry-run accepté
 2026-12-03 05:54 | jour | 1 historique | ok
 2026-12-03 05:54 | jour | 2 veille | veille du 01/12 21h48, plus de 20 h : recherches web extended, jusqu'à 18
+2026-12-03 05:57 | jour | 3 lecture | WebFetch bloqué (DNS) ; demander : 8/10 lus, Consilium (robots) et IBGE (403) en échec
