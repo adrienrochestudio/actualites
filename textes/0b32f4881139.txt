@@ -1,0 +1,24 @@
+Titre : Prefeitura de SP lança nova central do Smart Sampa no Palácio dos Correios, no centro
+Source : Folha Cotidiano
+Adresse : https://www1.folha.uol.com.br/cotidiano/2026/12/prefeitura-de-sp-lanca-nova-central-do-smart-sampa-no-palacio-dos-correios-no-centro.shtml
+Date : 2026-12-03
+Mots : 675
+---
+A Prefeitura de São Paulo inaugurou nesta quinta-feira (3) novas instalações do Smart Sampa no Palácio dos Correios, no centro da cidade. Segundo a gestão, o espaço amplia a capacidade operacional do programa, alvo de críticas recentes em torno da segurança de dados restritos que acabaram expostos.
+Os 11 mil metros quadrados da nova central de monitoramento, diz a prefeitura, impulsionam a operação de 58 mil câmeras distribuídas na cidade. O prédio também abriga uma unidade do Descomplica SP, reunindo cerca de 350 serviços municipais de forma presencial.
+Em discurso, o prefeito Ricardo Nunes (MDB) disse que a nova estrutura contribui para a integração entre os órgãos de segurança. "Aqui a gente tem espaço para todos os órgãos do governo do estado e da prefeitura, os órgãos de segurança e os demais", disse.
+"Por trás de tudo isso tem muita tecnologia, mas a maior inteligência é poder resolver os problemas, entender que nós, funcionários públicos, precisamos estar unidos para atender a população", acrescentou.
+Nunes afirmou que a operação do Smart Sampa levou à captura de mais de 3.800 pessoas que estavam foragidas da Justiça e à localização de 300 desaparecidos.
+Ao ser questionado se vai ampliar a integração com o governo federal, o prefeito afirmou que o sistema já oferta informações para as forças de segurança municipal e estadual que atuam em conjunto com as polícias Federal e Rodoviária Federal.
+Ele não deu detalhes sobre uma possível articulação direta com o futuro ministro da Segurança, Geraldo Alckmin.
+O vice-governador de São Paulo, Felício Ramuth (MDB), afirmou que o Smart Sampa "mais acertou do que errou" e é natural que haja correções em novos programas implementados.
+"O que causa estranheza é defender câmera no peito dos policiais e não defender nos postes. O que a gente defende é que tenha nos dois. O estado de São Paulo ampliou em 50% o número de câmeras corporais, de 10 mil quando nós assumimos para 15 mil câmeras e também, claro, essas parcerias do Muralha Paulista com os programas municipais", disse.
+Ramuth afirmou que as críticas relacionadas ao Smart Sampa partem da oposição. Segundo ele, o programa tecnológico reforça a relação entre as gestões do Executivo com resultados positivos, principalmente para a segurança pública.
+No último mês, a Polícia Civil abriu um inquérito para apurar a conduta de um guarda civil ligado ao vazamento de acesso no Smart Sampa. Durante cerca de 11 meses, dados que deveriam ser restritos e sigilosos ficaram expostos na internet e permitiram acesso às imagens de câmeras de segurança em tempo real, como mostrou reportagem publicada pelo colunista Artur Rodrigues, do UOL.
+O inquérito foi aberto a partir do compartilhamento de dados pela Secretaria Municipal de Segurança Urbana. Um HD foi apreendido e encaminhado para perícia. Um agente da GCM (Guarda Civil Metropolitana), que não teve a identidade divulgada, seria "ouvido oportunamente, conforme o andamento das apurações", informou a secretaria estadual na ocasião.
+A Folha mostrou que credenciais de acesso à plataforma digital do Smart Sampa estavam disponíveis na internet desde 2024, segundo um especialista em cibersegurança ouvido que apresentou indícios das falhas de segurança.
+A reportagem mostrou também que falhas de segurança permitiam que usuários tivessem acesso a imagens de câmeras de diversos municípios e a dados sigilosos de forma ilimitada, indicam documentos técnicos e relatos de especialistas em cibersegurança.
+Outra preocupação é o risco à privacidade e falta de transparência sobre o tratamento dos dados, conforme organizações que assinaram uma carta sobre o tema. As organizações afirmam que o uso da tecnologia reforça discriminações raciais.
+O Lapin (Laboratório de Políticas Públicas e Internet), o Instituto Peregum, a Coalizão Direitos na Rede, a Coalizão Negra por Direitos e as demais entidades assinaram a manifestação, nesta semana, pedindo a suspensão imediata do programa.
+Elas citam o caso de Ailton Alves de Sousa, um homem negro que foi preso indevidamente quatro vezes em decorrência do uso da ferramenta.
+Nunes disse nesta quinta que um relatório semestral é elaborado e encaminhado ao Ministério Público. O prefeito disse não ter havido prisões por reconhecimentos errados do sistema.

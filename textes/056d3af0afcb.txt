@@ -1,0 +1,96 @@
+Titre : Steel Fund Gains 0.33% as Gerdau Falls 1.33% | Steel, Dec 3
+Source : The Rio Times
+Adresse : https://www.riotimesonline.com/steel-markets-latam-thursday-december-3-2026/
+Date : 2026-12-04
+Mots : 1750
+---
+Steel Fund Gains 0.33% as Gerdau Falls 1.33% | Steel, Dec 3
+Steel shares in Latin America stayed weak on 3 December despite Brazil's new anti-dumping duty, with CSN down 56.8% over 60 sessions.
+Key Facts
+- CSN’s New York shares closed at US$0.5741, down 56.8% over 60 sessions.
+- CSN is 72.9% below its 28 January high of 2.12; Gerdau fell 1.33% and Ternium 1.39%.
+- Brazil’s trade committee approved a five-year anti-dumping duty on Chinese hot-rolled steel in late November.
+- The steel producers ETF SLX gained 0.33% to US$94.79, 16.5% below its 2 June high.
+- The US 10-year yield rose 23 basis points in five sessions to 5.09%, raising building costs.
+Today’s Focus
+Latin American steel is being protected by governments and abandoned by investors at the same time. CSN, the Brazilian group that makes steel, mines iron ore and owns cement and logistics businesses, closed its New York shares at US$0.5741 on Thursday, December 3, 2026, up +0.72%.
+That small rebound follows a collapse. The shares are 12.6% above their 20 November low of 0.51, but down 26.40% over 20 sessions and 56.8% over 60.
+Gerdau, Brazil’s biggest steelmaker, closed at US$4.45, down -1.33% for a fourth straight loss. Ternium, the Mexican producer, ended at US$51.86, down -1.39%.
+What matters today. Tariffs fix the price of imported steel, but they cannot fix the cost of money or the weakness of demand, and the market is now trading those two.
+01 The session in one read
+Thursday, December 3, 2026 was a day of small moves in a heavy trend. The steel producers fund SLX rose 0.33%, while Gerdau and Ternium slipped and CSN’s New York shares edged up.
+The split matters. Global steel makers bounced after a bad month, but the two big Latin American names that depend most on home construction were sold.
+Our best reading, held with medium confidence, is that investors had already priced in Brazil’s duties and Mexico’s tariffs and are now worrying about whether builders and carmakers will buy. The US 10-year yield at 5.09% is the variable to watch, because a fall would help construction more than any further tariff.
+02 The board
+SLX, which holds steel producers worldwide, stands at US$94.79 and has risen 4.83% over five sessions. It is still 4.96% lower over 20 sessions and 14.7% lower over 60, so the week was a rebound inside a decline.
+Gerdau’s US$4.45 leaves it 15.1% below its 20 October high of 5.24, though 36.5% above its 20 March low of 3.26. Ternium at US$51.86 fell with it.
+| Asset | Level | Change | 
+|---|---|---|
+| Steel (SLX ETF) | US$94.79 | +0.33% | 
+| Gerdau | US$4.45 | -1.33% | 
+| CSN (ADR) | US$0.5741 | +0.72% | 
+| Ternium | US$51.86 | -1.39% | 
+Sources
+- RT close, 2026-12-03. Where a commodity has no spot feed, an exchange-traded tracker or leading producer is shown as a labelled proxy
+Live Market IntelligenceThe live market board
+Rio Times · Live Market Intelligence
+Latin America — Cross-Market Board
+| Instrument | Last | Change | YoY | Prev. | High | Low | Volume | 
+|---|---|---|---|---|---|---|---|
+| IBOV | 170,703.08 | -1.11% | +5.53% | 172,625.31 | — | — | — | 
+| IPSA | 10,814.99 | +0.90% | — | 10,718.01 | 10,851 | 10,661 | — | 
+| IPC MEX | 71,962.76 | -0.16% | +12.79% | 72,078.39 | 72,268 | 71,571 | 181,478,269 | 
+| MERVAL | 2,848,945 | — | — | 2,848,945 | — | — | — | 
+| COLCAP | 2,452.46 | — | — | — | — | — | — | 
+| USD/BRL | 5.66 | +1.21% | +6.67% | 5.59 | 5.66 | 5.65 | — | 
+| EUR/BRL | 6.12 | +0.92% | -1.04% | 6.06 | 6.12 | 6.12 | — | 
+| USD/MXN | 19.73 | +1.01% | +7.96% | 19.53 | 19.74 | 19.67 | — | 
+| USD/CLP | 1,029 | +0.77% | +12.09% | 1,022 | 1,030 | 1,021 | — | 
+| USD/COP | 3,528 | +1.83% | -6.36% | 3,465 | 3,528 | 3,528 | — | 
+| USD/PEN | 3.48 | -0.02% | +3.71% | 3.49 | 3.48 | 3.47 | — | 
+| USD/ARS | 1,617 | +0.11% | +11.30% | 1,616 | 1,617 | 1,617 | — | 
+| USD/UYU | 40.92 | +3.95% | +5.38% | 39.36 | 40.92 | 40.92 | — | 
+| USD/PYG | 6,352 | +2.89% | -6.91% | 6,174 | 6,352 | 6,352 | — | 
+| USD/BOB | 11.98 | +3.65% | +77.77% | 11.56 | 11.98 | 11.98 | — | 
+| USD/DOP | 61.23 | -0.11% | -3.27% | 61.30 | 61.24 | 61.13 | — | 
+| USD/CRC | 440.51 | +2.79% | -8.26% | 428.57 | 440.51 | 440.51 | — | 
+| USD/GTQ | 7.66 | +3.37% | +2.23% | 7.41 | 7.66 | 7.66 | — | 
+03 Why it moved
+First and heaviest, the cost of money. The US 10-year yield, the benchmark for borrowing worldwide, rose 3 basis points to 5.09% and is up 23 over five sessions, while the dollar index gained 0.21%.
+Dear money hits steel through homes, roads and factories, and it also pushes up the debt costs of leveraged producers such as CSN. Confidence in this link is medium to high.
+Second, imports. Brazil’s trade committee approved a five-year anti-dumping duty on Chinese hot-rolled flat steel, a petition filed by ArcelorMittal Brasil, Gerdau and Usiminas, with CSN behind a separate one on tinplate.
+The signals conflict. The S&P 500 gained 0.06% and the VIX fear gauge is 31.12% lower over five sessions, so general mood is calm; oil’s fund fell 3.63% and the gold fund rose 2.21%. The sell-off is therefore specific to steel and, in our best reading, reflects doubt that duties will lift volumes. Confidence there is medium.
+04 The trend behind it
+CSN’s slide is a new, harsher phase. Its shares fell from 2.12 on 28 January to a 12-month low of 0.51 on 20 November, so the New York price is now less than a third of its January level.
+SLX and Gerdau tell a milder story of continuation. Both have fallen over 60 sessions, 14.7% for the fund and 11.2% for Gerdau, and Gerdau is on four straight down days.
+Our own price history since 2007 adds a caution. SLX fell 5.0% in 20 sessions; in 115 earlier cases of that size it was higher 20 sessions later in 60, or 52%, with a median gain of 0.9% and a worst case of 46.6% lower.
+For CSN, after 32 earlier falls of 26.4% or more, the shares were higher 20 sessions later in 14 cases, or 44%, with a median of 4.2% lower and a worst of 47.8% lower. History is not a forecast, but it says a deep fall rarely ends in a quick recovery.
+05 What it means for Latin America
+In Brazil, hot-rolled steel is 33% of Usiminas’ domestic shipments, 31% of CSN’s and 7% of Gerdau’s, according to an estimate by the US bank Morgan Stanley. The duty therefore helps Usiminas and CSN most, and Gerdau least, which makes its drop on Thursday a sign that protection is not the whole story.
+Brazilian buyers lose on the other side: builders and appliance makers will pay more for imported coil. Aço Brasil, the industry body, put imports at roughly 30% of domestic sales in 2025.
+In Mexico, Ternium’s chief executive, Máximo Vedoya, said in November that the company is ‘very likely’ to file more anti-dumping cases, mainly against Asian steel.
+06 The names to watch
+CSN is the most fragile and the most exposed to a bounce, because it filed the tinplate case and is down 56.8% over 60 sessions. Its New York shares are 12.6% above the 0.51 low, which is the first level to defend.
+Ternium is building its Pesquería project near Monterrey, a large new plant. Its other test is the review of the US–Mexico–Canada trade agreement, where it wants stricter rules of origin and relief from US steel tariffs.
+Usiminas is the purest play on the Brazilian duty, since a third of its domestic sales are hot-rolled.
+07 What would end it
+The fall ends if yields stop rising. For SLX, the first hurdle is 94.79 held on a closing basis; above it lie the 20-session range and then the 113.57 high of 2 June, while the 12-month low of 81.35 on 8 December 2025 is the floor.
+For Gerdau, 5.24 is the ceiling and 3.26 the floor. For CSN, a close below 0.51 would confirm a new leg down.
+Dated catalysts are few: the new Brazilian duty taking effect, the start of Ternium’s new slab mill and the outcome of the US–Mexico steel talks. So far, no event is dated that could end the slide by itself.
+08 What to watch
+- US 10-year yield: A move back below 5.09% would ease the pressure on builders and indebted steelmakers.
+- Brazil’s duty: Watch whether Chinese hot-rolled imports fall, as Usiminas and CSN need them to.
+- US–Mexico–Canada trade-deal review: Rules of origin and relief from US steel tariffs decide Ternium’s export margins.
+- CSN 0.51 low: A close below the 20 November low would confirm a new downward leg.
+Frequently Asked Questions
+Why did Latin American steel stocks fall despite new tariffs?
+Investors had priced in the duties and are focused on weak demand and a US 10-year yield of 5.09%. Gerdau fell -1.33% and Ternium -1.39%.
+What is the Brazilian anti-dumping duty?
+It is a five-year tax on Chinese hot-rolled flat steel, approved by Brazil’s trade committee in late November, meant to stop imports sold below fair prices.
+Who benefits most from the Brazilian duty?
+Usiminas and CSN, where hot-rolled steel is 33% and 31% of domestic shipments, against 7% for Gerdau.
+What is SLX?
+SLX is an exchange-traded fund holding steel producers worldwide; it closed at US$94.79.
+Market data: The Rio Times
+This article was produced by The Rio Times’ automated AI newsroom. Editorial responsibility: Matthias Camenzind, Publisher and Editor-in-Chief. The Rio Times also runs Ask Rio Times, which answers from 100,000+ of our own articles, the daily Latin America Power Map, and prediction-market odds on elections and markets.. How we use AI · Report an error
+LatAm Markets: Live Signals → — real-time movers, turnover leaders and FX across Latin America.

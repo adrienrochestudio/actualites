@@ -1,0 +1,16 @@
+Titre : Breaking: Woolworths database breached by cyber criminals
+Source : ABC Australia
+Adresse : https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078
+Date : 2026-12-04
+Mots : 202
+---
+Woolworths Group has announced that its database of 14 million customers has been breached by cyber criminals.
+The company, which owns and operates the Woolworths supermarket chain and Big W among other retailers, told the ASX this afternoon the exact number of customers affected was still being assessed.
+It said the data that was accessed included full names, dates of birth, home addresses, emails, phone numbers and Everyday Rewards card numbers.
+Credit card information, bank details and passwords were not affected.
+The company said the database "has now been contained".
+The supermarket giant said access to the Everyday Rewards app and website had been restricted as a precaution, but customers could continue to shop in stores and online as usual.
+"We are rapidly investigating this incident, alongside global security experts, and will provide further updates as appropriate," it said.
+While the scale of the Woolworths data breach is not yet clear, it has the potential to be the largest in Australian history, alongside the Latitude Financial hack in 2023, which affected approximately 14 million Australians.
+The next largest Australian hacks on record were MediSecure in 2024, exposing the data of 12.9 million people, followed by Optus in 2022, affecting 10 million.
+Loading

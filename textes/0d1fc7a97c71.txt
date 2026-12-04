@@ -1,0 +1,26 @@
+Titre : Justiça autoriza lives do Discord para adultos e prevê multas de até R$ 10 milhões para crimes contra menores
+Source : Folha Cotidiano
+Adresse : https://www1.folha.uol.com.br/cotidiano/2026/12/justica-autoriza-lives-do-discord-para-adultos-e-preve-multas-de-ate-r-10-milhoes-para-crimes-contra-menores.shtml
+Date : 2026-12-03
+Mots : 694
+---
+A Justiça Federal autorizou nesta quinta-feira (3) a retomada das transmissões ao vivo do Discord no Brasil, mas restringiu o acesso à funcionalidade a usuários adultos que tenham passado por mecanismos de verificação de idade.
+A plataforma estará sujeita a multa de R$ 1 milhão a cada crime cometido contra crianças e adolescentes por meio de lives. O valor poderá chegar a R$ 10 milhões em casos que envolvam morte. A empresa também poderá ter suas atividades suspensas no país.
+A decisão foi tomada após audiência com representantes da União, do Discord e da ANPD (Agência Nacional de Proteção de Dados), responsável pela determinação de suspensão das transmissões ao vivo da plataforma em agosto deste ano.
+O juiz federal Waldemar Cláudio de Carvalho, da 14ª Vara da Seção Judiciária do Distrito Federal, acolheu o argumento da agência de que as transmissões ao vivo representam um elevado risco à segurança de crianças e adolescentes e reconheceu que a plataforma tem um histórico de graves incidentes envolvendo esse público.
+A retomada das lives está condicionada não apenas à adoção de mecanismos eficazes de aferição de idade, mas também à implementação de outras ferramentas de segurança capazes de proteger menores em caso de falhas na identificação dos usuários.
+A decisão estabelece ainda que a empresa deverá seguir parâmetros técnicos definidos pela ANPD. Caso encontre dificuldades para fazer cumprir suas determinações na esfera administrativa, a agência poderá apresentar à Justiça os padrões a serem adotados pela plataforma.
+O Discord também deverá ser monitorado por seis meses pelo Ciberlab (Laboratório de Operações Cibernéticas), do Ministério da Justiça e Segurança Pública, e pelo Noad (Núcleo de Observação e Análise Digital), da Polícia Civil de São Paulo. Os órgãos deverão encaminhar relatórios mensais à Justiça.
+A restrição das lives a usuários adultos era uma das medidas de segurança cobradas pela ANPD para que a empresa pudesse retomar a funcionalidade no Brasil.
+Durante a audiência, representantes da agência manifestaram preocupação com a possibilidade de falhas no sistema de verificação de idade utilizado pelo Discord e defenderam a necessidade de outras mudanças na plataforma para adequá-la ao ECA Digital (Estatuto Digital da Criança e do Adolescente).
+Entre as medidas cobradas pela agência estão a adoção de mecanismos eficazes de prevenção e detecção de crimes e a comunicação de ocorrências às autoridades policiais.
+Em 19 de novembro, o Conselho Diretor da ANPD rejeitou recurso do Discord e manteve a suspensão das transmissões por considerar insuficientes as medidas de segurança apresentadas pela empresa.
+A interrupção foi determinada em 12 de agosto, após a morte de uma adolescente de 13 anos em Mato Grosso do Sul. Segundo a investigação policial, outros adolescentes teriam induzido a jovem à automutilação e ao suicídio.
+O episódio levou a primeira-dama, Rosângela Lula da Silva, a Janja, a defender publicamente o bloqueio da plataforma no Brasil.
+Na ocasião, a ANPD identificou deficiências nos sistemas de detecção de conteúdos criminosos do Discord e apontou a dependência de denúncias feitas pelos próprios usuários de ambientes virtuais utilizados para a prática de crimes.
+A empresa questionou a competência da agência para determinar a suspensão sem autorização judicial. A ANPD sustentou que a interrupção das transmissões tinha caráter preventivo, e não punitivo.
+O Discord cumpriu a determinação em 17 de agosto, mas apresentou sucessivos recursos administrativos na tentativa de restabelecer as lives. Outras funcionalidades da plataforma, como mensagens de texto e conversas por voz, permaneceram disponíveis.
+Paralelamente à atuação da ANPD, o governo Lula (PT) ingressou, em 26 de agosto, com uma ação civil pública contra o Discord, na qual pede indenização de R$ 500 milhões por danos morais coletivos.
+A iniciativa ocorreu após o fracasso das negociações entre a empresa e a AGU (Advocacia-Geral da União) para a assinatura de um TAC (Termo de Ajustamento de Conduta).
+Investigações de forças de segurança identificaram a atuação de grupos criminosos na plataforma voltados ao aliciamento de crianças e adolescentes, ao incentivo à automutilação e à disseminação de conteúdos violentos.
+À época da apresentação da ação, o Discord classificou a iniciativa do governo federal como desproporcional e afirmou ter apresentado propostas de mudanças técnicas e de investimentos para reforçar a segurança dos usuários da plataforma no Brasil.

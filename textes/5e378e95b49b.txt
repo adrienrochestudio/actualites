@@ -1,0 +1,26 @@
+Titre : Bennu asteroid samples reveal some of life’s essential chemistry, without life
+Source : The Conversation France
+Adresse : https://theconversation.com/bennu-asteroid-samples-reveal-some-of-lifes-essential-chemistry-without-life-298088
+Date : 2026-12-03
+Mots : 747
+---
+Every living cell on Earth depends on compounds called phosphoesters – organic molecules that contain carbon–oxygen–phosphorus (C–O–P) bonds. These bonds are found in the molecules that store genetic information; in ATP, the energy transfer molecule and in lipids which make up the core layer of cell membranes.
+In a study published in Nature this week, Yuta Hirakawa and her colleagues detected two phosphoesters in rubble samples from asteroid Bennu that NASA’s OSIRIS-Rex probe brought back down to Earth on completing its mission in 2023.
+Even though the quantities are tiny: nanograms (billionth of a gram) per gram of rock, it is the first time that molecules such as these have been identified in a natural substance in the absence of life forms!
+Why is it such a big deal?
+In various scenarios for how life began on Earth, like the RNA world hypothesis where phosphodiester bonds are the backbone of RNA strands, which came before DNA and proteins, phosphoesters must be abiotically formed before life can exist.
+But on early Earth, phosphorus, one of the key elements in modern biochemistry was primarily available in phosphate form in a compound that was barely soluble or reactive, making it trickier to form phosphoesters from phosphorus in this form, particularly given that water tends not to favour the geochemical reactions which create the carbon–oxygen–phosphorus bonds that are essential for life (as we know it) to exist.
+All in all, until now we had only managed to produce lab-based phosphoesters without the help of living organisms, with other sources of phosphorus or under very specific conditions.
+Finding phosphoesters on Bennu thus provides the first evidence we have of abiotic processes (such as phosphorylation)‘s ability to forge these linkages in nature.
+This discovery was made possible thanks to the exceptionally well-preserved condition of the samples, which have been shielded from the Earth’s atmosphere since they were collected. To ensure molecules had not formed during the analyses, the authors carried out rigorous sample-return control experiments.
+How did these molecules form? Phosphoesters break down in water, even at low temperatures. But water has been circulating for millions of years on Bennu’s parent body (the larger asteroid from which it originates). The phosphoesters were thus formed at a much later date after the evaporation of phosphate, methanol and ethanol-rich fluids. By removing water, evaporation would have both promoted the reaction and limited the destruction of the molecules formed.
+Based on this scenario, among the grains brought back from Bennu that the authors studied, the grain with the highest phosphoester content was also the one with the highest mineral content resulting from evaporation.
+The authors also confirmed that laboratory experiments support the dehydration-driven formation process for producing methyl phosphates, i.e. phosphoesters in which a methyl group (-CH3) is bonded to the phosphate by an oxygen atom (C–O–P bond), by heating a concentrated solution of phosphate, methanol, and urea.
+Where do we go from here?
+The authors’ investigations show that the mechanism they invoke is plausible. But they neither prove whether it really happened on Bennu, nor if it is the only possible scenario.
+Many questions are yet to be answered. Why were only the simplest phosphoesters detected? Why does their abundance vary from one grain to another? What role do minerals play at micrometre fraction level? But also, what role does nitrogen play in and among?
+The authors showed that urea, a nitrogenous compound, increases methyl phosphate production, possibly by forming a more reactive compound with phosphate. However, nitrogen’s asteroid chemistry is also rich and diverse: other nitrogen compounds, found in asteroid samples, could therefore be a source of a wealth of interesting leads for better understanding nitrogen’s role in phosphoester bond formation.
+If the evaporation of saltwater on a small asteroid could forge bonds that are essential for life to exist, comparable chemistry could occur elsewhere. This could have been be the case on early Earth for example in alkaline lakes rich in sodium and carbonates.
+Nevertheless, asteroids most definitely remain the best starting point for studying phosphoester bond formation, since it is the only context where they have been observed in nature.
+We must now continue to map the chemical pathways that may have led to life’s first building blocks. This can be done by continuing to accurately analyse return-samples from asteroids, and by continuing to carry out lab-based experiments to simulate the processes that may have occurred on these small celestial bodies.
+The Research brief is a short take on interesting academic work.

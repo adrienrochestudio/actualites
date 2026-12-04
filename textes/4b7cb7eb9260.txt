@@ -1,0 +1,22 @@
+Titre : Where Mexico’s Peso Fits in Forex Evaluations
+Source : The Rio Times
+Adresse : https://www.riotimesonline.com/mexico-peso-forex-evaluations/
+Date : 2026-12-04
+Mots : 476
+---
+(Sponsored) A trader in Mexico City opens the instrument list for a forex evaluation and looks for USD/MXN. At home it’s the dollar against the peso.
+On the platform it can be an exotic pair, a label that can affect how much money the trader must set aside to open a position. Looking at forex prop firms side by side can turn up similar account sizes and profit targets.
+For a trader with a particular currency in mind, a program can look suitable overall and still leave out the pair that trader follows.
+Which Currencies Make the List
+In a November 2026 sample of forex prop firms, 11 of the 15 with full published instrument lists included USD/MXN. None of those full lists showed a pair involving the Brazilian real, the Colombian peso or the Chilean peso.
+For the firms without a full list available to the researchers, availability was unstated.A trader in São Paulo could follow a major move in the real and still come up empty searching for USD/BRL on a program’s published list. On November 25, 2026, The Rio Times reported on the real’s slide against the dollar in the month since Brazil’s election runoff.
+How the Account Measures a Loss
+Where firms in the sample publish separate leverage for exotics, they set it below their leverage for major pairs. The same dollar exposure then requires more margin, so the amount set aside for a euro-dollar trade may support a smaller position in the peso.
+Where the data showed just one forex leverage figure, its application to exotics was unclear. Across the published rules in the sample, daily loss and maximum drawdown limits apply to the account as a whole.
+When trades in USD/MXN and EUR/USD close at a loss within the same daily window, both losses draw on the same account allowance. Some firms also cap the loss on an individual symbol or trade idea.
+Where that applies, a trade can reach its own limit while the account still has room under its daily limit.
+How Offshore Forwards Settle
+In its 2016 review of non-deliverable forwards, the Bank for International Settlements described a large market in these contracts for the real and reported sizable trading for the Colombian and Chilean pesos as well. In a non-deliverable forward, two parties agree on an exchange rate, usually against the dollar.
+When the contract matures, the difference between that rate and the reference rate is settled in a single cash payment. Neither party delivers the underlying currencies to the other.
+A currency can have an established offshore market and still be missing from the list for a particular evaluation. For the Mexico City trader who finds USD/MXN, the next question is whether the account’s leverage and loss limits accommodate the position the trader normally takes.
+For general information only. Trading carries a risk of loss.

@@ -1,0 +1,22 @@
+Titre : Operação contra pirataria digital bloqueia 2,7 mil sites no Brasil e no exterior
+Source : Folha Mercado
+Adresse : https://www1.folha.uol.com.br/tec/2026/12/operacao-contra-pirataria-digital-bloqueia-27-mil-sites-no-brasil-e-no-exterior.shtml
+Date : 2026-12-03
+Mots : 483
+---
+O Ministério da Justiça e Segurança Pública deflagrou nesta quinta-feira (3) uma operação internacional de combate à pirataria digital que resultou no bloqueio de 2.715 sites e domínios, dos quais 605 no Brasil e 2.110 no exterior.
+A ação, que corresponde à nona fase da Operação 404, também atingiu 4.209 grupos, canais e bots no Telegram usados para a distribuição ilegal de conteúdo, segundo a pasta.
+O balanço preliminar contabiliza 90 mandados de busca e apreensão e três prisões no exterior, duas na Argentina e uma no Equador.
+Além do Brasil, participam desta edição Argentina, Colômbia, Equador, México, Paraguai, Peru, Reino Unido e Uruguai. Chile e Estados Unidos acompanham os trabalhos na condição de observadores.
+No Brasil, a operação mobiliza as Polícias Civis de 13 estados e do Distrito Federal.
+Também foram bloqueados 17 aplicativos e 34 perfis em redes sociais. As autoridades solicitaram ainda ao Google e à Microsoft a retirada de 1.026 domínios dos resultados de seus mecanismos de busca.
+Segundo o Ministério da Justiça, as ações no Telegram atingiram 24,6 milhões de usuários. A pasta não detalhou se o número corresponde a usuários únicos ou à soma de inscritos nos grupos e canais.
+A ofensiva integra uma série de ações das autoridades brasileiras contra a distribuição ilegal de conteúdo audiovisual, incluindo filmes, séries e transmissões esportivas.
+Como mostrou a Folha, operações realizadas no ano passado passaram a mirar também as estruturas financeiras que sustentam os serviços de pirataria, com investigações sobre o uso de criptomoedas e empresas de fachada para a lavagem de dinheiro.
+Em edição anterior da Operação 404, a atuação das autoridades argentinas atingiu o My Family Cinema, um dos serviços populares de "gatonet" no Brasil. A plataforma tinha uma base de até 8 milhões de usuários pagantes no mundo.
+O governo também tem ampliado a atuação das agências reguladoras para restringir o acesso a plataformas piratas.
+Em abril deste ano, a Ancine (Agência Nacional do Cinema) regulamentou os procedimentos para determinar, por via administrativa, o bloqueio de serviços que distribuem conteúdo audiovisual protegido por direitos autorais sem autorização. A competência foi atribuída à agência por uma lei de 2024.
+O modelo adotado em parceria com a Anatel prevê o monitoramento dos endereços usados pelos serviços, permitindo atualizar os bloqueios quando as plataformas passam a operar sob novos domínios.
+Entre maio de 2025 e setembro deste ano, um projeto desenvolvido pelas duas agências resultou em 99,6 mil ações de bloqueio relacionadas a 30 serviços ou marcas de distribuição ilegal de conteúdo.
+Iniciada em novembro de 2019, a Operação 404 recebe esse nome em referência ao código usado na internet para indicar que uma página não foi encontrada.
+A violação de direitos autorais, nas modalidades qualificadas previstas no Código Penal, é punida com dois a quatro anos de reclusão e multa. Os investigados também podem responder, a depender do caso, por associação criminosa, organização criminosa e lavagem de dinheiro.
