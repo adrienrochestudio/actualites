@@ -307,3 +307,4 @@
 2026-12-04 06:02 | jour | 5-rédaction | ok, PROCHE restants sans rapport (mêmes institutions)
 2026-12-04 06:03 | jour | 6-contrôle FR | ok, audit 0 rouge
 2026-12-04 06:03 | jour | 7-relecture | ok, faits non sourcés retirés
+2026-12-04 06:05 | jour | 8-traduction | ok, audit pt 0 rouge
