@@ -302,3 +302,4 @@
 2026-12-03 06:07 | jour | 10 historique | ok ; jeudi : pas d'édition IA ni hebdo
 2026-12-04 05:53 | jour | 1-accès | ok
 2026-12-04 05:53 | jour | 2-veille | ok, veille de 05h36
+2026-12-04 05:58 | jour | 3-plan | ok, Architecture omise : Commons injoignable
