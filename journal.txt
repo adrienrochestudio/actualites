@@ -304,3 +304,4 @@
 2026-12-04 05:53 | jour | 2-veille | ok, veille de 05h36
 2026-12-04 05:58 | jour | 3-plan | ok, Architecture omise : Commons injoignable
 2026-12-04 05:58 | jour | 4-pistes | ok
+2026-12-04 06:02 | jour | 5-rédaction | ok, PROCHE restants sans rapport (mêmes institutions)
