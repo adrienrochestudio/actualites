@@ -308,3 +308,4 @@
 2026-12-04 06:03 | jour | 6-contrôle FR | ok, audit 0 rouge
 2026-12-04 06:03 | jour | 7-relecture | ok, faits non sourcés retirés
 2026-12-04 06:05 | jour | 8-traduction | ok, audit pt 0 rouge
+2026-12-04 06:06 | jour | 9-publication | ok, fr et pt publiés
