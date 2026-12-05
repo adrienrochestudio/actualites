@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data: blob:; font-src 'self'; connect-src 'self' https:; frame-src https://ourworldindata.org https://*.ourworldindata.org; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Actualités</title>
+<meta name="description" content="Actualités, édition quotidienne, dossiers de la semaine et veille IA, lisibles hors ligne.">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/icon-180.png">
+<link rel="preload" href="./fonts/source-serif-4-var.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Actualités">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="./styles.css">
+<script type="module" src="./app.js"></script>
+</head>
+<body>
+<div class="voile" aria-hidden="true"></div>
+<div id="tirer" class="tirer" aria-hidden="true">
+  <canvas></canvas>
+  <p class="note"></p>
+</div>
+<div id="maj" class="maj" hidden>
+  <span data-t="nouvelleVersion">Nouvelle version de l'app.</span>
+  <button type="button" id="maj-bouton" data-t="recharger">Recharger</button>
+</div>
+<header class="titre-journal">
+  <div class="reglages">
+    <div class="langues" id="langues" role="group" data-t-label="langue" aria-label="Langue"></div>
+  </div>
+  <div class="marque">
+    <canvas id="logo" width="34" height="34" aria-hidden="true"></canvas>
+    <h1>Actualités</h1>
+  </div>
+  <nav class="onglets" data-t-label="editions" aria-label="Éditions">
+    <button type="button" data-vue="jour" data-t="quotidien" aria-pressed="true">Quotidien</button>
+    <button type="button" data-vue="semaine" data-t="hebdomadaire" aria-pressed="false">Hebdomadaire</button>
+    <button type="button" data-vue="ia" data-t="ia" aria-pressed="false">IA</button>
+  </nav>
+</header>
+<nav id="barre" class="barre" data-t-label="rubriques" aria-label="Rubriques" hidden>
+  <ol></ol>
+</nav>
+<p class="date" id="date"></p>
+<main id="journal" class="journal">
+  <p class="note vide" data-t="chargement">Chargement de l'édition.</p>
+</main>
+<dialog id="zoom" class="zoom" aria-label="Image agrandie">
+  <button type="button" class="fermer-zoom" data-t="fermer">Fermer</button>
+  <iframe title="Graphique interactif" loading="lazy" referrerpolicy="no-referrer"
+          sandbox="allow-scripts allow-same-origin allow-popups"></iframe>
+  <img alt="">
+  <p class="note"></p>
+</dialog>
+</body>
+</html>
