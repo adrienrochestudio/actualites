@@ -308,3 +308,4 @@
 2026-12-05 06:00 | jour | 3b. Lectures | ok (WebFetch indisponible, lectures via veille.py demander)
 2026-12-05 06:04 | jour | 5. Rédaction | ok
 2026-12-05 06:05 | jour | 6. Contrôle FR | manques à zéro
+2026-12-05 06:05 | jour | 7. Relecture des faits | ok
