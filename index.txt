@@ -1,0 +1,8 @@
+https://scottaaronson.blog/
+   lectures/textes/8e5b7ea93311.txt (2953 mots)
+https://epoch.ai/latest/scaling-ai-data-centers-research
+   lectures/textes/53b9663d88a0.txt (563 mots)
+https://thedatacenterengineer.com/news/five-ai-data-centers-to-reach-1-gw-power-capacity-in-2026-new-analysis-shows/
+   lectures/textes/2f0cbcbe6c61.txt (324 mots)
+https://www.semafor.com/article/11/23/2026/ai-disrupting-entry-level-work-report-finds
+   lectures/textes/a2e5c9d5f32e.txt (170 mots)
