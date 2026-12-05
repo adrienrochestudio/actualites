@@ -302,3 +302,4 @@
 2026-12-04 06:06 | jour | 9-publication | ok, fr et pt publiés
 2026-12-04 06:06 | jour | 10-historique | ok
 2026-12-05 05:54 | jour | 1. Historique | ok
+2026-12-05 05:54 | jour | 2. Veille | veille du 04/12 05h36, plus de 20 h (aucun passage du workflow le 05/12) : recherche web extended
