@@ -306,3 +306,4 @@
 2026-12-05 05:59 | jour | 3. Choix et plan | ok
 2026-12-05 05:59 | jour | 4. Pistes | ok
 2026-12-05 06:00 | jour | 3b. Lectures | ok (WebFetch indisponible, lectures via veille.py demander)
+2026-12-05 06:04 | jour | 5. Rédaction | ok
