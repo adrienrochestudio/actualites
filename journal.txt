@@ -305,3 +305,4 @@
 2026-12-05 05:54 | jour | 2. Veille | veille du 04/12 05h36, plus de 20 h (aucun passage du workflow le 05/12) : recherche web extended
 2026-12-05 05:59 | jour | 3. Choix et plan | ok
 2026-12-05 05:59 | jour | 4. Pistes | ok
+2026-12-05 06:00 | jour | 3b. Lectures | ok (WebFetch indisponible, lectures via veille.py demander)
