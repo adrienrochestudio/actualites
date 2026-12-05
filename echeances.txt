@@ -1,0 +1,6 @@
+# Suites à reprendre. Format : AAAA-MM-JJ (date de l'échéance) | genre | ce qui doit arriver | url
+2026-12-14 | ia | Clôture de la consultation de la Commission sur les performances minimales des data centers | https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1667/IP_26_1667_EN.pdf
+2027-01-07 | ia | Audience du Conseil d'État belge sur le retrait du permis de Google à Farciennes | https://thenextweb.com/news/google-data-centre-wallonia-halt-farciennes-permit
+2027-03-31 | ia | Fin des discussions du CIRG et nouvelles évaluations sur les attaques contre ML-KEM et ML-DSA (à suivre) | https://cirg.org/statements/1/
+2027-07-01 | ia | Entrée en vigueur du consentement au doublage par IA dans les conventions SAG-AFTRA de l'animation | https://slator.com/sag-aftra-requires-ai-dubbing-consent/
+2027-08-15 | ia | Premières étiquettes européennes de durabilité des data centers | https://www.lw.com/en/insights/european-commission-proposes-mandatory-sustainability-label-for-data-centres
