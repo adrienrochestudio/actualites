@@ -311,3 +311,4 @@
 2026-12-05 06:05 | jour | 7. Relecture des faits | ok
 2026-12-05 06:08 | jour | 8. Traduction pt | ok
 2026-12-05 06:08 | jour | 9. Publication | ok, fr et pt publiés
+2026-12-05 06:08 | jour | 10. Historique | ok
