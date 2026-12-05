@@ -317,3 +317,4 @@
 2026-12-05 06:09 | ia | 3. Veille | veille/ia.txt absent : recherche web extended
 2026-12-05 06:11 | ia | 4. Plan | en cours, lectures demandées
 2026-12-05 06:13 | ia | 4. Plan | ok
+2026-12-05 06:13 | ia | 5. Repères précédents | aucun (première édition IA)
