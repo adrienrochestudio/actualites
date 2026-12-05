@@ -314,3 +314,4 @@
 2026-12-05 06:08 | jour | 10. Historique | ok
 2026-12-05 06:08 | ia | 1. Date | Samedi 5 décembre 2026, semaine du 28 novembre au 4 décembre
 2026-12-05 06:09 | ia | 2. Historique | ok (première édition IA, aucune voix récente)
+2026-12-05 06:09 | ia | 3. Veille | veille/ia.txt absent : recherche web extended
