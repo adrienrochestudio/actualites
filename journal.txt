@@ -1,14 +1,5 @@
 # Journal d'exécution de la tâche Actualités (30 jours)
 # Format : AAAA-MM-JJ HH:MM (Paris) | étape | état ou cause
-2026-11-04 05:53 | 1 historique | ok
-2026-11-04 05:53 | 2 veille | branche veille du 03/11 11h43, plus de 12 h : recherches WebSearch extended
-2026-11-04 05:58 | 3 pistes | ok (WebFetch refusé sur tous les sites : rédaction sur résumés WebSearch)
-2026-11-04 06:02 | 4-5 rédaction et contrôle FR | ok
-2026-11-04 06:03 | 6 préparer | ok, 185 textes
-2026-11-04 06:05 | 7 traduction | ok
-2026-11-04 06:05 | 8 assemblage et contrôle pt | ok
-2026-11-04 06:05 | 9 publication | ok, fr et pt en ligne
-2026-11-04 06:05 | 10 historique | ok
 2026-11-05 05:56 | 1 historique | ok
 2026-11-05 05:57 | 2 veille | veille du 04/11 11h44 (plus de 12 h) ; complétée par 18 recherches WebSearch ; WebFetch refusé sur presse, Wikimedia, OWID
 2026-11-05 06:00 | 3 pistes | ok
@@ -310,3 +301,4 @@
 2026-12-04 06:05 | jour | 8-traduction | ok, audit pt 0 rouge
 2026-12-04 06:06 | jour | 9-publication | ok, fr et pt publiés
 2026-12-04 06:06 | jour | 10-historique | ok
+2026-12-05 05:54 | jour | 1. Historique | ok
