@@ -318,3 +318,4 @@
 2026-12-05 06:11 | ia | 4. Plan | en cours, lectures demandées
 2026-12-05 06:13 | ia | 4. Plan | ok
 2026-12-05 06:13 | ia | 5. Repères précédents | aucun (première édition IA)
+2026-12-05 06:13 | ia | 6. Recherche | ok, 24 recherches, 28 lectures
