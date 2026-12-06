@@ -315,3 +315,4 @@
 2026-12-05 06:17 | ia | 10. Publication | ok (alerte : 3 types de visuels sur 4 conseillés)
 2026-12-05 06:17 | ia | 11. Historique | ok
 2026-12-06 05:53 | jour | 1 historique | ok
+2026-12-06 05:53 | jour | 2 veille | veille du 04/12 05h36, plus de 20 h : recherches web en mode extended (jusqu'à 18)
