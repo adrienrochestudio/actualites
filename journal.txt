@@ -1,15 +1,5 @@
 # Journal d'exécution de la tâche Actualités (30 jours)
 # Format : AAAA-MM-JJ HH:MM (Paris) | étape | état ou cause
-2026-11-05 05:56 | 1 historique | ok
-2026-11-05 05:57 | 2 veille | veille du 04/11 11h44 (plus de 12 h) ; complétée par 18 recherches WebSearch ; WebFetch refusé sur presse, Wikimedia, OWID
-2026-11-05 06:00 | 3 pistes | ok
-2026-11-05 06:06 | 4 rédaction | ok ; Cinéma omis (aucune source lisible hors CNC d'octobre, déjà traité hier) ; Politique du Brésil changé (PEC déjà traitée)
-2026-11-05 06:15 | 5 contrôle fr | ok (audit 0 rouge)
-2026-11-05 06:16 | 6 préparer | ok, 161 textes
-2026-11-05 06:17 | 7 traduction | ok
-2026-11-05 06:17 | 8 contrôle pt | ok (audit 100)
-2026-11-05 06:19 | 9 publication | ok, fr et pt en ligne à 06:18
-2026-11-05 06:19 | 10 historique | ok
 2026-11-06 05:54 | 1. Historique | ok
 2026-11-06 05:55 | 2. Veille | veille du 05/11 11h41, plus de 12 h : complément par WebSearch extended
 2026-11-06 05:58 | 3. Pistes | ok
@@ -324,3 +314,4 @@
 2026-12-05 06:17 | ia | 9. Relecture des faits | ok
 2026-12-05 06:17 | ia | 10. Publication | ok (alerte : 3 types de visuels sur 4 conseillés)
 2026-12-05 06:17 | ia | 11. Historique | ok
+2026-12-06 05:53 | jour | 1 historique | ok
