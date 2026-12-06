@@ -326,3 +326,4 @@
 2026-12-06 07:41 | jour | 9 publication | MANQUES restants (deux sources pour France, Politique du Brésil, Cinéma, Environnement, Architecture ; image d'Architecture) faute d'accès web : publication forcée après 7h40
 2026-12-06 07:41 | jour | 10 historique | ok, édition du jour en ligne (fr et pt)
 2026-12-06 07:41 | semaine | 1-8 préparation | ok ; 6 dossiers (fr : Géopolitique, Environnement, Société, Finance ; pt : Géopolitique, Société, Architecture, Politique du Brésil). Technologie omise faute de matière, Environnement en fr seul (trop court pour pt)
+2026-12-06 07:41 | semaine | 9-10 publication et historique | ok, édition de la semaine en ligne
