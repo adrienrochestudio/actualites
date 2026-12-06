@@ -320,3 +320,4 @@
 2026-12-06 05:59 | jour | 4 pistes | ok
 2026-12-06 06:04 | jour | 5 rédaction | ok ; alertes PROCHE acceptées (fait nouveau dans le titre)
 2026-12-06 06:05 | jour | 6 contrôle FR | MANQUES : deux sources exigées ; seconde demande de lectures (flux Google News) faute d'accès web direct
+2026-12-06 06:07 | jour | 6 contrôle FR | audit 0 rouge ; MANQUES restants : deux sources (France, Politique du Brésil, Cinéma, Environnement, Architecture) et image d'Architecture, introuvables sans accès web (WebFetch bloqué, Commons injoignable)
