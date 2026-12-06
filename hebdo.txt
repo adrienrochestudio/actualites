@@ -1,3 +1,4 @@
+# Dossiers de la semaine (6 mois). Format : AAAA-MM-JJ | étiquette | sujet | entités | chiffres
 date | etiquette | sujet
 2026-10-22 | Géoéconomie | Soudan : livre au-delà de 10 000 pour un dollar, contrebande d'or vers Dubaï et la Suisse
 2026-10-22 | Finance | Boucle fatale banques-dettes publiques en zone euro (4 300 Md€ d'obligations d'État, banques françaises)
@@ -44,3 +45,9 @@ date | etiquette | sujet
 2026-11-29 | IA et technologie | La mémoire devient la pièce rare des serveurs d'IA, et les prix changent après la signature
 2026-11-29 | Architecture | Des arbres sur les tours : ce que coûtent et ce que rapportent les forêts verticales
 2026-11-29 | Politique du Brésil | Enamed : comment un article ajouté sans bruit à une loi épargne 99 cursus de médecine mal notés
+2026-12-06 | Géopolitique | L'Éthiopie réécrit sa Constitution de 1995 : un président aux pouvoirs élargis, la fin du droit de sécession et la terre ouverte à la propriété privée | abiy ahmed, ahmed, chambre, constitution, etat, federation, parlement, parti, premier, somali | 220000;1200;95%;75%
+2026-12-06 | Environnement | Réacteurs nucléaires au-delà de 60 ans : l'ASNR ne voit pas d'obstacle sans solution, mais une dizaine de cuves restent à justifier | actu-environnement, asnr, autorite, bordeaux, criirad, edf, office, opecst, paris, pierre-marie abadie | 2026,10;1300
+2026-12-06 | Société | Un an après l'incendie de Wang Fuk Court, Hong Kong veut punir la fraude aux appels d'offres qui a rempli ses tours de matériaux inflammables | batiments, commission, david lok, hong kong, icac, logement, tai po, travail, wang cheong house, wang fuk court | 4643habitants;176morts;81morts;200000$;50000$;10000$;99,1%;1,2Md;900M;300M;330M;50$;90$;40%
+2026-12-06 | Finance | L'écart de taux entre la France et l'Allemagne retombe à 132,8 points de base, après avoir dépassé tous les scénarios de stress de l'automne | allemagne, banque, bce, bund, bundesbank, etat, france, oat, oat-bund, ofi invest am | 132,86;3,529%;0,9485;4,935%;0,934;3,31%;4,93%;161,8;129,3;21,2%;140,6;5,34%;4,25%;150Md;14,9%
+2026-12-06 | Architecture | Vingt ans après l'accord, le Guggenheim d'Abu Dhabi ouvre le 11 décembre sous dix cônes dessinés par Frank Gehry | abu dhabi, archdaily, asie, bilbao, dct, guggenheim, guggenheim abu dhabi, gulf news, national, saadiyat | 3,67Md;30000
+2026-12-06 | Politique du Brésil | Ajustement budgétaire : la loi qui permet à Brasília de geler plus de dépenses pour viser 18,7 milliards de reais d'excédent en 2027 | braulio borges, cofins, congres, etats, fndct, infomoney, ldo, pib, pis, senat | 10,5Md;18,7Md;18,3Md;64,7Md;52Md;70Md;0,5%;12Md;15Md;12,8;56Md;2,5%;20%;80%;10%
