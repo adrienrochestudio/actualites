@@ -320,3 +320,4 @@
 2026-12-06 07:41 | semaine | 9-10 publication et historique | ok, édition de la semaine en ligne
 2026-12-07 05:53 | jour | 1. Historique | ok
 2026-12-07 05:53 | jour | 2. Veille | branche veille du 04/12 05h36, plus de 20 heures : WebSearch extended, jusqu'à 18 recherches
+2026-12-07 05:59 | jour | 3. Choix et plan | ok ; Cinéma omis faute de matière ; WebFetch bloqué, lectures par veille.py demander ; Commons injoignable, Architecture sans photo
