@@ -324,3 +324,4 @@
 2026-12-07 05:59 | jour | 4. Pistes | ok, 3 pistes
 2026-12-07 06:04 | jour | 5. Rédaction | ok, base.json écrit, alertes PROCHE examinées (faits nouveaux dans les titres)
 2026-12-07 06:07 | jour | 6. Contrôle FR | ok, zéro manque, audit sans alerte rouge ; Finance sans courbe faute de 5 points sourcés
+2026-12-07 06:07 | jour | 7. Relecture des faits | ok
