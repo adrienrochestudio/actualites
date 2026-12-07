@@ -327,3 +327,4 @@
 2026-12-07 06:07 | jour | 7. Relecture des faits | ok
 2026-12-07 06:09 | jour | 8. Traduction pt | ok, zéro manque, audit pt sans alerte rouge
 2026-12-07 06:09 | jour | 9. Publication | ok, fr 8 articles et pt 7 articles en un envoi ; Cinéma et Architecture omis
+2026-12-07 06:09 | jour | 10. Historique | ok
