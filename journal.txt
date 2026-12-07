@@ -326,3 +326,4 @@
 2026-12-07 06:07 | jour | 6. Contrôle FR | ok, zéro manque, audit sans alerte rouge ; Finance sans courbe faute de 5 points sourcés
 2026-12-07 06:07 | jour | 7. Relecture des faits | ok
 2026-12-07 06:09 | jour | 8. Traduction pt | ok, zéro manque, audit pt sans alerte rouge
+2026-12-07 06:09 | jour | 9. Publication | ok, fr 8 articles et pt 7 articles en un envoi ; Cinéma et Architecture omis
