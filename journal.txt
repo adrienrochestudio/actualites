@@ -1,14 +1,5 @@
 # Journal d'exécution de la tâche Actualités (30 jours)
 # Format : AAAA-MM-JJ HH:MM (Paris) | étape | état ou cause
-2026-11-06 05:54 | 1. Historique | ok
-2026-11-06 05:55 | 2. Veille | veille du 05/11 11h41, plus de 12 h : complément par WebSearch extended
-2026-11-06 05:58 | 3. Pistes | ok
-2026-11-06 06:03 | 4. Rédaction | base.json écrit ; Politique du Brésil omise (PEC déjà traitée, plus de recherche disponible, sources brésiliennes inaccessibles)
-2026-11-06 06:04 | 5. Contrôle FR | ok, audit 0 rouge
-2026-11-06 06:06 | 7. Traduction | ok
-2026-11-06 06:06 | 8. Contrôle PT | ok, audit 0 rouge
-2026-11-06 06:07 | 9. Publication | ok, fr et pt publiés à 06:07
-2026-11-06 06:07 | 10. Historique | ok
 2026-11-07 05:54 | 1. Historique | ok
 2026-11-07 05:54 | 2. Veille | branche veille du 06/11 11h41, plus de 12 h : recherche WebSearch
 2026-11-07 05:56 | Lecture | WebFetch refusé sur tous les hôtes (ENOTFOUND, y compris Commons et OWID) : rédaction depuis WebSearch seul
@@ -327,3 +318,4 @@
 2026-12-06 07:41 | jour | 10 historique | ok, édition du jour en ligne (fr et pt)
 2026-12-06 07:41 | semaine | 1-8 préparation | ok ; 6 dossiers (fr : Géopolitique, Environnement, Société, Finance ; pt : Géopolitique, Société, Architecture, Politique du Brésil). Technologie omise faute de matière, Environnement en fr seul (trop court pour pt)
 2026-12-06 07:41 | semaine | 9-10 publication et historique | ok, édition de la semaine en ligne
+2026-12-07 05:53 | jour | 1. Historique | ok
