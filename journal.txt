@@ -318,3 +318,4 @@
 2026-12-07 06:09 | jour | 9. Publication | ok, fr 8 articles et pt 7 articles en un envoi ; Cinéma et Architecture omis
 2026-12-07 06:09 | jour | 10. Historique | ok
 2026-12-08 05:53 | jour | 1 historique | ok
+2026-12-08 05:53 | jour | 2 veille | veille du 04/12 05h36, plus de 20 h : recherche web extended (18 au plus)
