@@ -319,3 +319,4 @@
 2026-12-07 06:09 | jour | 10. Historique | ok
 2026-12-08 05:53 | jour | 1 historique | ok
 2026-12-08 05:53 | jour | 2 veille | veille du 04/12 05h36, plus de 20 h : recherche web extended (18 au plus)
+2026-12-08 05:57 | jour | 3 choix et plan | ok (lecture par GitHub Actions, WebFetch bloqué ; Architecture omise faute de photo Commons accessible)
