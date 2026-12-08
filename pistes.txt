@@ -1,7 +1,5 @@
 # Sujets de fond repérés pendant la semaine, pour l'édition du dimanche (14 jours)
 # Format : AAAA-MM-JJ | thème | piste | url
-2026-11-23 | Géopolitique | Sortir de la catégorie des pays les moins avancés : ce que le Laos perd et gagne, et pourquoi le Népal et le Bangladesh ont demandé un délai | https://asia.nikkei.com/spotlight/your-week-in-asia/laos-least-developed-status-shift-tata-meeting-taiwan-local-elections
-2026-11-23 | IA | Mémoire DRAM et HBM : comment la hausse des prix de la mémoire se transmet aux serveurs d'IA et aux contrats déjà signés | https://www.digitimes.com/news/a20261123VL206/ai-server-dell-price-hpe-lenovo.html
 2026-11-24 | Géopolitique | Pakistan : le projet de découpage des provinces et la résistance du PPP | https://asia.nikkei.com/politics/pakistan-s-push-to-split-provinces-hits-resistance-from-bhutto-s-party
 2026-11-24 | Politique du Brésil | Loi Enamed : l'article qui épargne 99 cursus de médecine mal évalués | https://www1.folha.uol.com.br/educacao/2026/11/artigo-incluido-sem-alarde-na-lei-do-enamed-livra-de-punicoes-99-cursos-de-medicina-mal-avaliados.shtml
 2026-11-25 | Géopolitique | Accord UE-Indonésie : ce que l'interdiction d'exporter le nickel brut change pour les batteries européennes | https://www.secnewgate.eu/eu-indonesia-deal-what-it-means-for-trade-palm-oil-and-nickel/
@@ -44,3 +42,5 @@
 2026-12-07 | Finance | Nasdaq ouvre une séance de nuit (21h-4h) et passe à 23 heures de cotation par jour, cinq jours par semaine | https://www.moneytimes.com.br/tempo-real-ibovespa-4-12-26-lils-davs/
 2026-12-07 | Politique du Brésil | Smart Sampa : fuite de données de 11 mois, inquiry de la Polícia Civil et demande de suspension par Lapin et Coalizão Negra | https://www1.folha.uol.com.br/cotidiano/2026/12/prefeitura-de-sp-lanca-nova-central-do-smart-sampa-no-palacio-dos-correios-no-centro.shtml
 2026-12-07 | Environnement | Estuaire de la Seine : le projet Hydrolink combine modèles physiques et IA pour prévoir crues et nappes | https://theconversation.com/en-normandie-gerer-la-ressource-en-eau-et-prevenir-les-risques-dinondations-293483
+2026-12-08 | Finance | Sofica : le PLF 2027 proroge la réduction d'impôt jusqu'en 2029, le Sénat veut attendre une évaluation | https://www.senat.fr/rap/l26-156-21/l26-156-21_mono.html
+2026-12-08 | IA | La banque centrale australienne cite l'investissement dans les data centers parmi les causes de l'inflation | https://abc.net.au/news/2026-12-08/rba-interest-rates-asx-markets-live-updates/107469304
