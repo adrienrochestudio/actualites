@@ -320,3 +320,4 @@
 2026-12-09 06:03 | jour | 5-7 rédaction, contrôle, relecture | ok ; Chiffre du jour omis (une seule source lisible), Johannesburg passé en brève
 2026-12-09 06:05 | jour | 8 traduction | ok
 2026-12-09 06:05 | jour | 9 publication | ok, fr et pt en un envoi
+2026-12-09 06:05 | jour | 10 historique | ok
