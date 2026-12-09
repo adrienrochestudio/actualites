@@ -313,3 +313,4 @@
 2026-12-08 06:05 | jour | 9 publication | ok, fr 8 articles et pt 7 articles en ligne (Cinéma et Architecture omises)
 2026-12-08 06:05 | jour | 10 historique | ok
 2026-12-09 05:53 | jour | 1 historique | ok
+2026-12-09 05:53 | jour | 2 veille | ok
