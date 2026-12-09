@@ -475,16 +475,23 @@ def pousser(site, date, genre, base, depot=None):
 # ---------------------------------------------------------------- contrôles éditoriaux (MANQUES)
 
 # Édition du jour : longueurs cibles (mots du corps, consignes/quotidien.md), étiquettes des deux langues.
+# Déc. 2026 : cibles divisées par deux ; ce sont des plafonds (au-delà de 15 % : manque), plancher à 75 %.
 CIBLES = {
-    "Monde": 650, "Mundo": 650, "France": 450, "França": 450, "Brésil": 450, "Brasil": 450,
-    "Politique du Brésil": 450, "Política brasileira": 450, "Le chiffre du jour": 300, "O número do dia": 300,
-    "Comprendre": 800, "Entender": 800, "Finance": 500, "Finanças": 500, "Cinéma": 400, "Cinema": 400,
-    "Environnement": 500, "Meio ambiente": 500, "Architecture": 400, "Arquitetura": 400,
-    "Carte expliquée": 400, "Mapa explicado": 400,
+    "Monde": 320, "Mundo": 320, "France": 230, "França": 230, "Brésil": 230, "Brasil": 230,
+    "Politique du Brésil": 230, "Política brasileira": 230, "Le chiffre du jour": 150, "O número do dia": 150,
+    "Comprendre": 400, "Entender": 400, "Finance": 250, "Finanças": 250, "Cinéma": 200, "Cinema": 200,
+    "Environnement": 250, "Meio ambiente": 250, "Architecture": 200, "Arquitetura": 200,
+    "Carte expliquée": 200, "Mapa explicado": 200,
 }
 TAUX_LONGUEUR = 0.75
-IMAGE_OBLIGATOIRE = {"Architecture": {"image", "duo"}, "Arquitetura": {"image", "duo"},
-                     "Carte expliquée": {"image", "choroplethe"}, "Mapa explicado": {"image", "choroplethe"}}
+TAUX_LONGUEUR_MAX = 1.15
+MOTS_PARAGRAPHE_JOUR = 50
+# Une image (photo, portrait ou logo, bloc image ou duo) par rubrique d'actualité ; carte expliquée : sa carte.
+_AVEC_IMAGE = ["Monde", "Mundo", "France", "França", "Brésil", "Brasil", "Politique du Brésil", "Política brasileira",
+               "Comprendre", "Entender", "Finance", "Finanças", "Cinéma", "Cinema", "Environnement", "Meio ambiente",
+               "Architecture", "Arquitetura"]
+IMAGE_OBLIGATOIRE = {e: {"image", "duo"} for e in _AVEC_IMAGE}
+IMAGE_OBLIGATOIRE.update({"Carte expliquée": {"image", "choroplethe"}, "Mapa explicado": {"image", "choroplethe"}})
 FINANCE = {"Finance", "Finanças"}
 NATURES = {"portrait", "logo", "donnees", "photo"}
 
@@ -502,7 +509,8 @@ TOLERANCE_LONGUEUR = 0.9  # sous 90 % du bas de la fourchette : manque
 
 # Visuels (audit C, 7.4).
 TITRE_MAX = 90
-MIN_TYPES_JOUR = 4
+MIN_TYPES_JOUR = 4  # semaine et IA (conseil)
+MAX_GRAPHIQUES_JOUR = 3  # édition du jour : graphiques dessinés, cartes de lieux exceptées, tous de types différents
 MAX_MEME_TYPE = 2
 TAUX_RECOUVREMENT = 0.6
 MIN_POINTS_COURBE = 5
@@ -631,9 +639,12 @@ def controler_visuels(ed, genre):
     for t in sorted(set(types) - {"carte"}):
         if types.count(t) > MAX_MEME_TYPE:
             m.append(f"visuels : {types.count(t)} visuels {t}, {MAX_MEME_TYPE} du même type au plus (cartes exceptées)")
-    if genre == "jour" and len(set(types)) < MIN_TYPES_JOUR:
-        m.append(f"visuels : {len(set(types))} type(s) différent(s) ({', '.join(sorted(set(types))) or 'aucun'}), "
-                 f"{MIN_TYPES_JOUR} au moins par édition du jour")
+    graphiques = [t for t in types if t != "carte"]
+    if genre == "jour" and len(graphiques) > MAX_GRAPHIQUES_JOUR:
+        m.append(f"visuels : {len(graphiques)} graphiques ({', '.join(graphiques)}), "
+                 f"{MAX_GRAPHIQUES_JOUR} au plus par édition du jour")
+    if genre == "jour" and len(set(graphiques)) < len(graphiques):
+        m.append("visuels : deux graphiques du même type dans l'édition du jour")
     return m
 
 
@@ -656,6 +667,13 @@ def controler_jour(ed):
         n = mots_corps(r)
         if cible and n < cible * TAUX_LONGUEUR:
             m.append(f"{r['etiquette']} : {n} mots, minimum {int(cible * TAUX_LONGUEUR)} (cible {cible})")
+        if cible and n > cible * TAUX_LONGUEUR_MAX:
+            m.append(f"{r['etiquette']} : {n} mots, maximum {int(cible * TAUX_LONGUEUR_MAX)} (cible {cible}) : couper")
+        longs = [mots(b.get("texte", "")) for b in tous_blocs(r["blocs"])
+                 if b["type"] == "p" and mots(b.get("texte", "")) > MOTS_PARAGRAPHE_JOUR]
+        if longs:
+            m.append(f"{r['etiquette']} : {len(longs)} paragraphe(s) de plus de {MOTS_PARAGRAPHE_JOUR} mots "
+                     f"({', '.join(map(str, longs))})")
         types = {b["type"] for b in tous_blocs(r["blocs"])}
         exige = IMAGE_OBLIGATOIRE.get(r["etiquette"])
         if exige and not types & exige:

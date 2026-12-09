@@ -4,7 +4,9 @@ Les types et leurs champs sont dans `FORMAT.md` (Blocs d'image, Visuels de donn�
 
 ## Principe
 
-Un visuel prouve quelque chose que le texte ne montre pas : une série, une référence, une comparaison, un lieu qu'on ne situe pas, un visage qu'on ne connaît pas. Sinon, pas de visuel. Aucun quota de rubriques illustrées : une rubrique sans bon visuel part sans visuel, et le temps gagné va à la recherche de faits.
+Deux familles, deux règles.
+- Photos, portraits, logos : une par rubrique d'actualité de l'édition du jour (voir Photos). Elle montre le lieu, l'objet ou la personne dont parle l'article.
+- Graphiques : un graphique prouve quelque chose que le texte ne montre pas (une série, une référence, une comparaison). Sinon, pas de graphique. Édition du jour : 3 au plus.
 
 ## Quand ne pas en mettre
 
@@ -26,19 +28,20 @@ Un visuel prouve quelque chose que le texte ne montre pas : une série, une réf
 
 ## Variété
 
-- Par édition (jour, semaine ou IA) : au moins 4 types différents parmi les visuels dessinés, 2 du même type au plus (cartes exceptées).
+- Édition du jour : 3 graphiques au plus, tous de types différents (cartes de lieux exceptées).
+- Semaine et IA : au moins 4 types différents parmi les visuels dessinés, 2 du même type au plus (cartes exceptées).
 - Une même rubrique ne reprend pas le type de visuel de la veille quand un autre convient.
 
 ## Les deux types de rapport de conseil
 
-- `tableau` : quand le lecteur doit comparer plusieurs lignes sur plusieurs mesures. 2 à 10 lignes, 4 colonnes de valeurs au plus pour le téléphone (`colonnes_tel` au-delà). Une seule ligne ou colonne en avant, celle dont parle l'article. `echelle` sur une colonne seulement si l'ordre des valeurs compte. Pas de tableau pour une seule mesure : c'est un `barres`.
+- `tableau` : quand le lecteur doit comparer plusieurs lignes sur plusieurs mesures. 3 à 10 lignes, 4 colonnes de valeurs au plus pour le téléphone (`colonnes_tel` au-delà). Une seule ligne ou colonne en avant, celle dont parle l'article. `echelle` sur une colonne seulement si l'ordre des valeurs compte. Pas de tableau pour une seule mesure : c'est un `barres`.
 - `matrice` : quand la position sur deux critères chiffrés dit quelque chose (forte croissance et petite part, gros et lent). 3 à 12 points, un seul en accent, `seuil` de chaque axe placé à une valeur qui a un sens (moyenne, zéro, objectif). Noms de quadrants de deux ou trois mots, ou aucun.
 
 ## Type adapté à chaque rubrique
 
 Jour
 - Une : une image seulement si elle nomme une personne ou une organisation peu connue (portrait, logo).
-- Monde, France, Brésil, Politique du Brésil : `carte` des lieux peu connus, `courbe` ou `barres` avec référence pour un indicateur, `chronologie` quand l'intervalle entre les dates compte, portrait d'une personne importante peu médiatisée.
+- Monde, France, Brésil, Politique du Brésil : `carte` des lieux peu connus, `courbe` ou `barres` avec référence pour un indicateur, `chronologie` de 4 à 8 étapes datées quand leur ordre compte (dessinée à pas régulier, les dates écrites donnent les intervalles), portrait d'une personne importante peu médiatisée.
 - Le chiffre du jour : `echelle`, `points` ou `ecart` ; `barres` seulement avec une référence.
 - Comprendre : `cascade` pour un montant qui se décompose, `courbe` pour un prix ou un taux, `tableau` pour comparer plusieurs pays ou acteurs sur deux à quatre mesures (taux, inflation, change pour un carry trade), `matrice` pour situer des acteurs sur deux critères chiffrés.
 - Finance : toujours une `courbe` (au moins 5 points, annotation sur l'événement du jour).
@@ -69,6 +72,7 @@ IA
 
 ## Photos, portraits, logos
 
+- Édition du jour, quoi montrer : Monde, France, Brésil, Politique du Brésil : le lieu, le bâtiment de l'institution qui décide, ou le portrait de la personne qui décide. Finance : le siège de la banque centrale ou de l'entreprise, la place boursière, le port, la mine, l'usine. Comprendre : l'institution ou l'objet du mécanisme. Cinéma : le lieu de tournage, la salle, le studio (jamais d'affiche). Environnement : le site, l'espèce, l'installation mesurée. Architecture : le bâtiment.
 - Licences libres uniquement (Wikimedia Commons), chargées par `"url"`. Jamais une image de presse, une affiche de film, la capture d'un produit commercial ni la photo d'une célébrité.
 - Portrait (`"largeur": 360`) : une personne importante pour le sujet et peu médiatisée (un ministre des Finances africain, un juge, une chercheuse). Jamais Trump, Bolsonaro, Lula, Macron ni une figure vue partout. Légende : nom, fonction, pourquoi elle compte aujourd'hui.
 - Logo (`"largeur": 240`) : seulement pour une organisation peu connue dont le nom revient dans tout l'article.

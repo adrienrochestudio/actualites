@@ -21,7 +21,8 @@ def dessiner(b, t):
     tel = t.cible is TEL
     langue, unite = t.langue, b.get("unite", "")
     courte = len(unite) <= 4
-    items = b["items"]
+    # Lignes rangées de la plus forte à la plus faible seconde valeur, sauf ordre imposé ("ordre": "donne").
+    items = b["items"] if b.get("ordre") == "donne" else sorted(b["items"], key=lambda it: -float(it["a"]))
     accent = any(it.get("accent") for it in items)
     vals = [float(it[k]) for it in items for k in ("de", "a")]
     vmin, vmax = min(vals), max(vals)
@@ -46,29 +47,13 @@ def dessiner(b, t):
     def X(v):
         return x_trace0 + (float(v) - vmin) / etendue * (x_trace1 - x_trace0)
 
-    # Libellés des deux colonnes, au-dessus de la première ligne, alignés sur ses points.
-    premier = items[0]
-    xd, xa = X(premier["de"]), X(premier["a"])
-    sens = 1 if xa >= xd else -1
-    # Place disponible de chaque côté : le libellé de départ part vers l'extérieur, celui d'arrivée aussi.
-    dispo_de = (xd - 4 - MARGE_X) if sens > 0 else (t.L - MARGE_X - xd - 4)
-    dispo_a = (t.L - MARGE_X - xa - 4) if sens > 0 else (xa - 4 - MARGE_X)
-    col_de = "\n".join(t.couper(b["colonnes"][0], T_AXE, "texte", max(60, min(dispo_de, 200))))
-    col_a = "\n".join(t.couper(b["colonnes"][1], T_AXE, "gras", max(60, min(dispo_a, 200))))
-    h_cols = max(t.mesure(col_de, T_AXE)[1], t.mesure(col_a, T_AXE, "gras")[1])
-    bas_cols = y + h_cols
-    l_cd, l_ca = t.largeur(col_de, T_AXE), t.largeur(col_a, T_AXE, "gras")
-    if sens > 0:
-        x_cd = max(xd + 4, MARGE_X + l_cd)
-        x_ca = min(xa - 4, t.L - MARGE_X - l_ca)
-    else:
-        x_cd = min(xd - 4, t.L - MARGE_X - l_cd)
-        x_ca = max(xa + 4, MARGE_X + l_ca)
-    t.texte(x_cd, bas_cols, col_de, T_AXE, "texte", NOTE, ha="right" if sens > 0 else "left", va="bottom")
-    t.texte(x_ca, bas_cols, col_a, T_AXE, "gras", ENCRE, ha="left" if sens > 0 else "right", va="bottom")
-    t.ligne([(xd, bas_cols + 2), (xd, bas_cols + 9)], NOTE, 0.8)
-    t.ligne([(xa, bas_cols + 2), (xa, bas_cols + 9)], ENCRE, 0.8)
-    y = bas_cols + 14
+    # Légende en tête : cercle vide = première valeur, point plein = seconde, valable pour toutes les lignes.
+    y_leg = y + 9
+    t.point(MARGE_X + 5, y_leg, 9, "#ffffff", bord=NOTE, z=4)
+    r1 = t.texte(MARGE_X + 16, y_leg, b["colonnes"][0], T_AXE, "texte", NOTE, va="center")
+    t.point(r1.x1 + 29, y_leg, 11, "#8a8a8a" if any(it.get("accent") for it in items) else ENCRE, z=5)
+    t.texte(r1.x1 + 40, y_leg, b["colonnes"][1], T_AXE, "gras", ENCRE, va="center")
+    y = y_leg + 24
     rangs = []  # (ordonnée du trait, rectangles des textes de la ligne)
 
     for i, (it, (e_de, e_a)) in enumerate(zip(items, etiq)):

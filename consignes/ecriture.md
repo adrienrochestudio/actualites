@@ -10,7 +10,7 @@ Lues par les trois tâches. Condensé du skill `sans-trace-ia` : ne pas charger 
 - Au moins une comparaison (dans le temps, avec un autre pays, avec la France) et un ordre de grandeur rendu lisible.
 - Expliquer le pourquoi : la cause, le mécanisme, qui décide et dans quel intérêt. Des faits sans lien logique n'apprennent rien.
 - Le dernier paragraphe apporte encore un fait : une échéance datée, un chiffre de contexte. Jamais de conclusion générale ni de morale (« l'enjeu dépasse… », « se joue à l'échelle… », « reste à savoir… »).
-- La matière fixe la longueur. Pour atteindre une cible, ajouter des faits sourcés dans le corps du texte, jamais un paragraphe de remplissage à la fin.
+- Édition du jour : les longueurs sont des plafonds, couper plutôt qu'allonger (paragraphes de 50 mots au plus). Semaine et IA : la matière fixe la longueur ; pour atteindre une cible, ajouter des faits sourcés dans le corps du texte, jamais un paragraphe de remplissage à la fin.
 - Ne pas dire pourquoi un sujet est important : les faits le montrent.
 - Pas de redite : un chiffre n'apparaît qu'une fois par édition (hors Une et quiz). Un sujet récent n'est repris qu'avec un fait nouveau, dit dans le titre. `historique.py verifier` signale les deux.
 

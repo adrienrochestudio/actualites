@@ -246,44 +246,60 @@ def v_tableau_taux():
 
 # ---------------------------------------------------------------- jour fr
 
+def court(langue, mots):
+    """Remplissage de l'édition du jour : paragraphes de deux phrases, sous 50 mots."""
+    return remplir(langue, mots, par_paragraphe=2)
+
+
+def photo(legende, nature="photo"):
+    """Image d'essai locale (img/batiment.jpg ou img/portrait.jpg) ; une par rubrique d'actualité du jour."""
+    portrait = nature == "portrait"
+    return {"type": "image", "nature": nature, "fichier": "img/portrait.jpg" if portrait else "img/batiment.jpg",
+            "largeur": 360 if portrait else 1100, "legende": legende,
+            "credit": {"titre": "Image de test", "url": "https://commons.wikimedia.org/"}}
+
+
+# Édition du jour : 3 graphiques au plus, de types différents (cartes de lieux exceptées), une image par rubrique
+# d'actualité, longueurs plafonnées (publier.CIBLES). Les autres types sont dessinés par test_visuels depuis
+# tous_les_visuels().
+
 def jour_fr():
     r = []
     r.append({"etiquette": "Monde", "titre": "L'Europe signe avec l'Indonésie, qui garde son nickel brut",
               "blocs": [p("L'Union européenne et l'Indonésie ont signé le 21 novembre un accord de libre-échange "
                           "négocié pendant une décennie. Jakarta y garde le droit d'interdire l'export de minerai brut."),
-                        v_carte_indonesie(),
-                        p("Les fonderies tournent au charbon, ce qui pose un problème aux règles carbone européennes.")]
-              + remplir("fr", 420)
-              + [v_chronologie(), p("La ratification par le Parlement européen est attendue au printemps.")]
-              + remplir("fr", 80),
+                        photo("La fonderie de nickel de Morowali, sur l'île de Sulawesi."),
+                        p("Les fonderies tournent au charbon, ce qui pose un problème aux règles carbone européennes."),
+                        v_carte_indonesie()]
+              + court("fr", 200)
+              + [p("La ratification par le Parlement européen est attendue au printemps.")],
               "sources": [S_REUTERS, src("Commission européenne", "https://policy.trade.ec.europa.eu/")]})
     r.append({"etiquette": "France", "titre": "Prix du lait : la part de l'éleveur ne bouge pas malgré Egalim",
               "blocs": [p("Les négociations commerciales annuelles s'ouvrent avec une date avancée pour les petits "
                           "fournisseurs. Les éleveurs demandent que la loi Egalim soit enfin appliquée."),
+                        photo("Une salle de traite dans le Cantal."),
                         v_cascade(),
                         p("La marge des industriels reste la plus difficile à mesurer, faute de comptes détaillés.")]
-              + remplir("fr", 220)
-              + [{"type": "sous_titre", "texte": "Une concentration des logements loués qui pèse sur les loyers"},
-                 p("Une autre étude publiée la même semaine décrit la propriété des logements loués."),
-                 v_points(), p("La moitié du parc loué appartient ainsi à une petite minorité de ménages.")]
-              + remplir("fr", 60),
+              + court("fr", 120),
               "sources": [S_INSEE, src("Observatoire des prix et des marges", "https://observatoire-prixmarges.franceagrimer.fr/")]})
     r.append({"etiquette": "Brésil", "titre": "À Cubatão, la route de la Serra do Mar passe au péage sans barrière",
               "blocs": [p("Entre São Paulo et la côte, la concession remplace les cabines par des portiques. "
-                          "Les camions du port de Santos sont les premiers concernés."), v_carte_bresil()]
-              + remplir("fr", 330),
+                          "Les camions du port de Santos sont les premiers concernés."),
+                        photo("La route Anchieta dans la Serra do Mar."), v_carte_bresil()]
+              + court("fr", 170),
               "sources": [S_IBGE, src("Folha de S.Paulo", "https://www1.folha.uol.com.br/")]})
     r.append({"etiquette": "Le chiffre du jour", "titre": "6 000 MW",
               "blocs": [p("C'est la puissance demandée par un campus de calcul prévu en Arizona, selon le dossier "
-                          "déposé auprès du régulateur local."), v_echelle(),
+                          "déposé auprès du régulateur local."),
                         p("Le réseau régional n'a pas aujourd'hui de capacité disponible de cet ordre.")]
-              + remplir("fr", 200),
+              + court("fr", 90),
               "sources": [S_AIE, src("Arizona Corporation Commission", "https://azcc.gov/")]})
     r.append({"etiquette": "Comprendre", "titre": "Le carry trade, ou comment le yen finance les marchés",
               "blocs": [p("Emprunter là où l'argent est bon marché et placer là où il rapporte : le principe tient en "
-                          "une phrase, le risque en une autre."), v_tableau_taux(),
+                          "une phrase, le risque en une autre."),
+                        photo("Le siège de la Banque du Japon, à Tokyo."),
                         p("Tant que le yen reste faible, l'opération rapporte la différence de taux.")]
-              + remplir("fr", 620),
+              + court("fr", 290),
               "sources": [S_BCE, src("Banque des règlements internationaux", "https://www.bis.org/publ/qtrpdf/")]})
     r.append({"etiquette": "Finance", "titre": "Le yen au plus bas, Tokyo laisse filer",
               "blocs": [{"type": "liste", "items": ["Nikkei : clôture en hausse, porté par les exportateurs.",
@@ -291,27 +307,26 @@ def jour_fr():
                                                     "Pétrole : en légère baisse.",
                                                     "Or : nouveau record en séance."]},
                         p("Le yen a franchi un seuil que les marchés croyaient défendu par Tokyo."), v_courbe_yen(),
+                        photo("Katayama Satsuki, ministre des Finances du Japon.", "portrait"),
                         p("Le ministère des Finances n'a fait aucun commentaire depuis la réunion de la banque centrale.")]
-              + remplir("fr", 330),
+              + court("fr", 140),
               "sources": [S_BCE, S_REUTERS]})
     r.append({"etiquette": "Cinéma", "titre": "Les films français reprennent la tête des entrées",
               "blocs": [p("Le CNC publie son bilan provisoire de l'année : la part des films français progresse "
-                          "pour la troisième année."), v_empile(),
+                          "pour la troisième année."), photo("Une salle du cinéma Le Grand Rex, à Paris."),
                         p("La comédie porte la plus grande part de la hausse, loin devant le film d'auteur.")]
-              + remplir("fr", 270),
+              + court("fr", 130),
               "sources": [S_CNC, src("Le Film français", "https://www.lefilmfrancais.com/")]})
     r.append({"etiquette": "Environnement", "titre": "Les villes côtières s'enfoncent plus vite que prévu",
               "blocs": [p("Une équipe a mesuré par satellite l'affaissement du sol de vingt grandes villes côtières."),
-                        v_ecart(), p("L'écart vient surtout du pompage des nappes, absent des projections globales.")]
-              + remplir("fr", 300)
-              + [{"type": "suite", "titre": "Le chômage recule plus vite dans le Nordeste", "minutes": 1,
-                  "blocs": [p("Un autre jeu de données, publié la même semaine, compare les régions brésiliennes."),
-                            v_barres(), p("La hausse du salaire minimum explique une partie de l'écart.")]}],
+                        photo("Le front de mer de Jakarta, l'une des villes mesurées."),
+                        p("L'écart vient surtout du pompage des nappes, absent des projections globales.")]
+              + court("fr", 180),
               "sources": [S_NATURE, src("NASA Earth Observatory", "https://earthobservatory.nasa.gov/")]})
     r.append({"etiquette": "Carte expliquée", "titre": "Où le vent fait l'électricité",
               "blocs": [p("La carte montre la part du vent dans la production d'électricité de chaque pays."),
                         v_choroplethe(), p("Le nord de l'Europe se détache, comme l'Uruguay en Amérique du Sud.")]
-              + remplir("fr", 260),
+              + court("fr", 130),
               "sources": [S_OWID]})
     return {
         "langue": "fr", "date_texte": "Mercredi 2 décembre 2026",
@@ -345,45 +360,47 @@ def jour_pt():
     r = []
     r.append({"etiquette": "Mundo", "titre": "A Europa assina com a Indonésia, que mantém o níquel bruto",
               "blocs": [p("A União Europeia e a Indonésia assinaram em 21 de novembro um acordo de livre comércio."),
+                        photo("A fundição de níquel de Morowali, na ilha de Sulawesi."),
                         v_carte_indonesie("pt"), p("As fundições funcionam a carvão.")]
-              + remplir("pt", 480) + [v_chronologie("pt"), p("A ratificação é esperada na primavera europeia.")],
+              + court("pt", 230) + [p("A ratificação é esperada na primavera europeia.")],
               "sources": [S_REUTERS, src("Comissão Europeia", "https://policy.trade.ec.europa.eu/")]})
     r.append({"etiquette": "Brasil", "titre": "Em Cubatão, a estrada da Serra do Mar adota o pedágio sem cancela",
               "blocs": [p("Entre São Paulo e o litoral, a concessionária troca as cabines por pórticos."),
-                        v_carte_bresil("pt")] + remplir("pt", 330),
+                        photo("A rodovia Anchieta na Serra do Mar."), v_carte_bresil("pt")] + court("pt", 180),
               "sources": [S_IBGE, src("Folha de S.Paulo", "https://www1.folha.uol.com.br/")]})
     r.append({"etiquette": "França", "titre": "Preço do leite: a parte do produtor não muda",
               "blocs": [p("As negociações comerciais anuais começam com data antecipada para pequenos fornecedores."),
-                        v_cascade("pt"), p("A margem da indústria é a mais difícil de medir.")] + remplir("pt", 330),
+                        photo("Uma sala de ordenha no Cantal."),
+                        v_cascade("pt"), p("A margem da indústria é a mais difícil de medir.")] + court("pt", 150),
               "sources": [S_INSEE, src("Le Monde", "https://www.lemonde.fr/economie/")]})
     r.append({"etiquette": "Política brasileira", "titre": "O desemprego cai mais rápido no Nordeste",
-              "blocs": [p("O IBGE divulgou a pesquisa trimestral por região."), v_barres("pt"),
-                        p("O aumento do salário mínimo explica parte da diferença.")] + remplir("pt", 330),
+              "blocs": [p("O IBGE divulgou a pesquisa trimestral por região."),
+                        photo("A sede do IBGE, no Rio de Janeiro."), v_barres("pt"),
+                        p("O aumento do salário mínimo explica parte da diferença.")] + court("pt", 170),
               "sources": [S_IBGE, src("Agência Brasil", "https://agenciabrasil.ebc.com.br/")]})
     r.append({"etiquette": "O número do dia", "titre": "6 000 MW",
-              "blocs": [p("É a potência pedida por um campus de computação previsto no Arizona."), v_echelle("pt")]
-              + remplir("pt", 220),
+              "blocs": [p("É a potência pedida por um campus de computação previsto no Arizona.")]
+              + court("pt", 110),
               "sources": [S_AIE, src("Arizona Corporation Commission", "https://azcc.gov/")]})
     r.append({"etiquette": "Arquitetura", "titre": "Uma biblioteca de taipa no sertão",
               "blocs": [p("O edifício usa terra do próprio terreno e ventilação cruzada."),
-                        {"type": "image", "nature": "photo", "fichier": "img/batiment.jpg", "largeur": 1100,
-                         "legende": "A biblioteca vista do pátio, em novembro.",
-                         "credit": {"titre": "Foto de teste", "url": "https://commons.wikimedia.org/"}}]
-              + remplir("pt", 300),
+                        photo("A biblioteca vista do pátio, em novembro.")]
+              + court("pt", 150),
               "sources": [src("ArchDaily Brasil", "https://www.archdaily.com.br/"), S_IBGE]})
     r.append({"etiquette": "Cinema", "titre": "Os filmes franceses voltam à frente",
-              "blocs": [p("O CNC publicou o balanço provisório do ano."), v_empile("pt"),
-                        p("A comédia responde pela maior parte do aumento.")] + remplir("pt", 270),
+              "blocs": [p("O CNC publicou o balanço provisório do ano."), photo("Uma sala do cinema Le Grand Rex, em Paris."),
+                        p("A comédia responde pela maior parte do aumento.")] + court("pt", 150),
               "sources": [S_CNC, src("Le Film français", "https://www.lefilmfrancais.com/")]})
     r.append({"etiquette": "Meio ambiente", "titre": "Cidades costeiras afundam mais rápido que o previsto",
               "blocs": [p("Uma equipe mediu por satélite o afundamento do solo de vinte cidades costeiras."),
-                        v_ecart("pt"), p("A diferença vem sobretudo do bombeamento dos lençóis freáticos.")]
-              + remplir("pt", 360),
+                        photo("A orla de Jacarta, uma das cidades medidas."),
+                        p("A diferença vem sobretudo do bombeamento dos lençóis freáticos.")]
+              + court("pt", 190),
               "sources": [S_NATURE, src("NASA Earth Observatory", "https://earthobservatory.nasa.gov/")]})
     r.append({"etiquette": "Mapa explicado", "titre": "Onde o vento faz a eletricidade",
               "blocs": [p("O mapa mostra a participação do vento na geração de eletricidade de cada país."),
                         v_choroplethe("pt"), p("O norte da Europa se destaca, assim como o Uruguai.")]
-              + remplir("pt", 260),
+              + court("pt", 140),
               "sources": [S_OWID]})
     return {
         "langue": "pt", "date_texte": "Quarta-feira, 2 de dezembro de 2026",
@@ -405,6 +422,16 @@ def jour_pt():
              "Mais da metade da eletricidade dinamarquesa vem do vento."),
         ]),
     }
+
+
+def visuels_essai():
+    """Tous les visuels des fixtures, dans les deux langues, pour test_visuels (indépendamment des éditions)."""
+    sortie = []
+    for langue in ("fr", "pt"):
+        for f in (v_carte_indonesie, v_chronologie, v_choroplethe, v_empile, v_ecart, v_echelle, v_carte_bresil,
+                  v_cascade, v_barres, v_points):
+            sortie.append((f(langue), langue))
+    return sortie + [(v_courbe_yen(), "fr"), (v_tableau_taux(), "fr")]
 
 
 # ---------------------------------------------------------------- semaine fr

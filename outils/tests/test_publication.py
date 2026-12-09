@@ -26,6 +26,8 @@ OUTILS = os.path.dirname(ICI)
 RACINE = os.path.dirname(OUTILS)
 FIXTURES = os.path.join(ICI, "fixtures")
 sys.path.insert(0, OUTILS)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import fixtures  # noqa: E402
 
 import publier  # noqa: E402
 import visuels  # noqa: E402
@@ -71,6 +73,9 @@ def tous_les_visuels():
         ed = charger(nom)
         for b, _ in publier.visuels_de(ed, genre):
             vus.setdefault((b["type"], ed["langue"]), b)
+    # L'édition du jour n'a plus que 3 graphiques : les autres types viennent des constructeurs des fixtures.
+    for b, langue in fixtures.visuels_essai():
+        vus.setdefault((b["type"], langue), b)
     return vus
 
 
@@ -108,7 +113,7 @@ def test_visuels(dossier):
     verifier("10.0 pt" in problemes, "contrôle : texte sous 12 pt détecté")
     large_tableau = {"type": "tableau", "titre": "6 colonnes", "sources": [],
                      "colonnes": [{"nom": f"C{i}"} for i in range(6)],
-                     "lignes": [{"nom": "A", "valeurs": [1] * 6}, {"nom": "B", "valeurs": [2] * 6}]}
+                     "lignes": [{"nom": "A", "valeurs": [1] * 6}, {"nom": "B", "valeurs": [2] * 6}, {"nom": "C", "valeurs": [3] * 6}]}
     try:
         visuels.verifier(large_tableau)
         verifier(False, "tableau de 6 colonnes sans colonnes_tel refusé")
@@ -193,12 +198,24 @@ def test_controles():
     ed = copy.deepcopy(jour)
     ed["rubriques"][1]["blocs"].append(ancien_schema)
     verifier(refuse(ed, "jour", "cascade"), "type schema refusé, avec renvoi vers cascade, empile, tableau, matrice")
+    # Édition du jour (déc. 2026) : 3 graphiques au plus, de types différents ; une image par rubrique d'actualité ;
+    # longueurs plafonnées et paragraphes de 50 mots au plus.
     ed = copy.deepcopy(jour)
-    for r in ed["rubriques"]:
-        r["blocs"] = [b for b in r["blocs"] if b["type"] not in ("courbe", "empile", "ecart", "echelle", "cascade",
-                                                                 "points", "barres", "choroplethe", "suite", "tableau")]
-    verifier(any("type(s) différent(s)" in x for x in publier.controler(ed, "jour")),
-             "moins de 4 types de visuels dans l'édition du jour refusé")
+    ed["rubriques"][4]["blocs"].append(fixtures.v_points())
+    verifier(any("3 au plus" in x for x in publier.controler(ed, "jour")), "4 graphiques dans l'édition du jour refusés")
+    ed = copy.deepcopy(jour)
+    ed["rubriques"][4]["blocs"].append(fixtures.v_cascade())
+    verifier(any("même type" in x for x in publier.controler(ed, "jour")), "deux graphiques du même type refusés")
+    ed = copy.deepcopy(jour)
+    ed["rubriques"][0]["blocs"] = [b for b in ed["rubriques"][0]["blocs"] if b["type"] != "image"]
+    verifier(any("Monde : duo ou image obligatoire" in x for x in publier.controler(ed, "jour")),
+             "rubrique d'actualité sans image refusée")
+    ed = copy.deepcopy(jour)
+    ed["rubriques"][0]["blocs"] += fixtures.court("fr", 200)
+    verifier(any("Monde" in x and "couper" in x for x in publier.controler(ed, "jour")), "rubrique trop longue refusée")
+    ed = copy.deepcopy(jour)
+    ed["rubriques"][0]["blocs"].append(fixtures.p(" ".join(["mot"] * 60)))
+    verifier(any("plus de 50 mots" in x for x in publier.controler(ed, "jour")), "paragraphe de 60 mots refusé")
     p_voisin = {"type": "p", "texte": "Alexandrie s'enfonce de 6,4 mm par an, Lagos de 5,1 et Luanda de 4,2."}
     voisin = {"type": "barres", "titre": "Lagos et Luanda suivent Alexandrie à 5,1 et 4,2 mm",
               "sources": courbe["sources"], "items": [{"nom": "Alexandrie", "valeur": 6.4},

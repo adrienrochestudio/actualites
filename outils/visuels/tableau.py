@@ -8,7 +8,7 @@ Téléphone : quatre colonnes de valeurs au plus (`colonnes_tel` choisit lesquel
 from .commun import (ACCENT, ENCRE, FILET, MARGE_X, MARGE_Y, NOTE, T_AXE, T_ETIQUETTE, TEL, Rect, VisuelIllisible,
                      exiger, nombre_valide, valeur)
 
-MIN_LIGNES, MAX_LIGNES = 2, 10
+MIN_LIGNES, MAX_LIGNES = 3, 10
 MAX_COLONNES, MAX_COLONNES_TEL = 6, 4
 TEINTE_AVANT = "#f5edef"                                  # fond de la ligne ou de la colonne en avant
 TEINTES = ["#ffffff", "#f3e6e9", "#e5cbd1", "#d3a9b2"]    # échelle discrète, du plus faible au plus fort

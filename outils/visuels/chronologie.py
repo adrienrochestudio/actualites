@@ -1,4 +1,5 @@
-"""Chronologie à l'échelle : les dates sont placées selon le temps réel, pas à intervalles égaux.
+"""Chronologie à pas régulier : les événements sont espacés également, dans l'ordre ; les dates écrites
+donnent les intervalles. (L'échelle du temps réel laissait de grands vides et entassait les dates récentes.)
 
 Grand écran : axe horizontal, étiquettes au-dessus et au-dessous ; axe vertical si les dates sont trop serrées.
 Téléphone : axe vertical au-delà de trois événements, dates à gauche, textes à droite.
@@ -32,10 +33,25 @@ def _evenements(b, langue):
     return sorted(sortie, key=lambda e: e["d"])
 
 
-def _bornes(evs, periodes):
-    dates = [e["d"] for e in evs] + [lire_date(p[k]) for p in periodes for k in ("de", "a")]
-    dmin, dmax = min(dates), max(dates)
-    return dmin, dmax, max(1, (dmax - dmin).days)
+def _fraction(evs):
+    """Position d'une date entre 0 et 1 : chaque événement à intervalle égal du suivant, une date intermédiaire
+    (début ou fin de période) placée au prorata entre les deux événements qui l'encadrent."""
+    ds = sorted({e["d"] for e in evs})
+    n = len(ds)
+
+    def f(d):
+        if n == 1:
+            return 0.5
+        if d <= ds[0]:
+            return 0.0
+        if d >= ds[-1]:
+            return 1.0
+        for i in range(n - 1):
+            if ds[i] <= d <= ds[i + 1]:
+                ecart = (ds[i + 1] - ds[i]).days or 1
+                return (i + (d - ds[i]).days / ecart) / (n - 1)
+        return 1.0
+    return f
 
 
 def repartir(cibles, hauteurs, haut, ecart):
@@ -61,17 +77,17 @@ def repartir(cibles, hauteurs, haut, ecart):
 
 def verticale(b, t, evs):
     periodes = b.get("periodes") or []
-    dmin, dmax, jours = _bornes(evs, periodes)
+    frac = _fraction(evs)
     l_dates = max(t.largeur(e["date"], T_AXE, "gras") for e in evs)
     x_axe = MARGE_X + l_dates + 14
     x_texte = x_axe + 16
     largeur = t.L - MARGE_X - x_texte
     y0 = MARGE_Y + 8
-    hauteur_axe = max(260, 46 * len(evs))
+    hauteur_axe = max(120, 58 * (len(evs) - 1))
     y1 = y0 + hauteur_axe
 
     def Y(d):
-        return y0 + (d - dmin).days / jours * (y1 - y0)
+        return y0 + frac(d) * (y1 - y0)
 
     blocs = []
     for e in evs:
@@ -107,12 +123,12 @@ def verticale(b, t, evs):
 
 def horizontale(b, t, evs):
     periodes = b.get("periodes") or []
-    dmin, dmax, jours = _bornes(evs, periodes)
+    frac = _fraction(evs)
     largeur_etiquette = 130 if t.cible is TEL else 150
     x0, x1 = MARGE_X + 10, t.L - MARGE_X - 10
 
     def X(d):
-        return x0 + (d - dmin).days / jours * (x1 - x0)
+        return x0 + frac(d) * (x1 - x0)
 
     blocs = []
     for e in evs:
