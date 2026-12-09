@@ -1,7 +1,5 @@
 # Sujets de fond repérés pendant la semaine, pour l'édition du dimanche (14 jours)
 # Format : AAAA-MM-JJ | thème | piste | url
-2026-11-24 | Géopolitique | Pakistan : le projet de découpage des provinces et la résistance du PPP | https://asia.nikkei.com/politics/pakistan-s-push-to-split-provinces-hits-resistance-from-bhutto-s-party
-2026-11-24 | Politique du Brésil | Loi Enamed : l'article qui épargne 99 cursus de médecine mal évalués | https://www1.folha.uol.com.br/educacao/2026/11/artigo-incluido-sem-alarde-na-lei-do-enamed-livra-de-punicoes-99-cursos-de-medicina-mal-avaliados.shtml
 2026-11-25 | Géopolitique | Accord UE-Indonésie : ce que l'interdiction d'exporter le nickel brut change pour les batteries européennes | https://www.secnewgate.eu/eu-indonesia-deal-what-it-means-for-trade-palm-oil-and-nickel/
 2026-11-25 | Finance | Fonds cotés d'actifs privés : décotes, rachats périodiques et la demande de BlackRock à la SEC | https://financialnewswire.com.au/managed-accounts/etf-hybrid-sees-blackrock-push-further-into-private-markets/
 2026-11-25 | Environnement | Centrales à gaz derrière le compteur : 181 GW annoncés pour les data centers | https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/
@@ -44,3 +42,5 @@
 2026-12-07 | Environnement | Estuaire de la Seine : le projet Hydrolink combine modèles physiques et IA pour prévoir crues et nappes | https://theconversation.com/en-normandie-gerer-la-ressource-en-eau-et-prevenir-les-risques-dinondations-293483
 2026-12-08 | Finance | Sofica : le PLF 2027 proroge la réduction d'impôt jusqu'en 2029, le Sénat veut attendre une évaluation | https://www.senat.fr/rap/l26-156-21/l26-156-21_mono.html
 2026-12-08 | IA | La banque centrale australienne cite l'investissement dans les data centers parmi les causes de l'inflation | https://abc.net.au/news/2026-12-08/rba-interest-rates-asx-markets-live-updates/107469304
+2026-12-09 | IA | Le New York Times attaque SpaceXSI, la filiale IA de SpaceX, pour l'usage de ses articles | https://www.justsecurity.org/177080/early-edition-december-8-2026/
+2026-12-09 | Environnement | Les passages rapides de la sécheresse à l'excès d'eau dans les sols augmentent avec le réchauffement et pèsent sur la productivité des écosystèmes (Nature Climate Change, 4 décembre) | https://www.nature.com/articles/s41558-026-02819-2
