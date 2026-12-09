@@ -1,20 +1,5 @@
 # Journal d'exécution de la tâche Actualités (30 jours)
 # Format : AAAA-MM-JJ HH:MM (Paris) | étape | état ou cause
-2026-11-08 05:53 | 1. Historique | ok
-2026-11-08 05:54 | 2. Veille | veille du 07/11 10h53, plus de 12 h : complément WebSearch
-2026-11-08 06:05 | 3-4. Rédaction | base.json écrite, Cinéma changé (CNC octobre déjà traité le 4/11)
-2026-11-08 06:06 | 5. Contrôle FR | ok, audit 0 rouge
-2026-11-08 06:06 | 6. Préparer | ok, 156 textes
-2026-11-08 06:07 | 7. Traduction | ok, 156 textes
-2026-11-08 06:08 | 8. Contrôle PT | ok, audit 0 rouge
-2026-11-08 06:08 | 9. Publication | ok, fr et pt publiés à 06:08
-2026-11-08 06:08 | 10. Historique | ok
-2026-11-08 06:10 | Hebdo 1-5. Recherche | ok, 13 recherches
-2026-11-08 06:18 | Hebdo 6. Rédaction | ok, 7 dossiers
-2026-11-08 06:18 | Hebdo 7. Contrôle FR | ok, audit 0 rouge
-2026-11-08 06:23 | Hebdo 8. Contrôle PT | ok, audit 0 rouge
-2026-11-08 06:25 | Hebdo 9. Publication | ok, fr et pt publiés ; barres converties en images locales (publier.py semaine plante sur les items de barres)
-2026-11-08 06:25 | Hebdo 10. Historique | ok
 2026-11-09 05:54 | 0. accès | ok
 2026-11-09 05:54 | 1. historique | ok
 2026-11-09 05:56 | 2. veille | branche veille de 19 h (08/11 11h08), trop ancienne : WebSearch extended ; WebFetch refusé sur folha, lemonde, cnc, theverge, agenciabrasil, wikimedia, ourworldindata (ENOTFOUND ou refus)
@@ -327,3 +312,4 @@
 2026-12-08 06:04 | jour | 8 traduction pt | ok, 0 manque, 0 alerte rouge
 2026-12-08 06:05 | jour | 9 publication | ok, fr 8 articles et pt 7 articles en ligne (Cinéma et Architecture omises)
 2026-12-08 06:05 | jour | 10 historique | ok
+2026-12-09 05:53 | jour | 1 historique | ok
