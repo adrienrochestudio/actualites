@@ -1,8 +1,5 @@
 # Sujets de fond repérés pendant la semaine, pour l'édition du dimanche (14 jours)
 # Format : AAAA-MM-JJ | thème | piste | url
-2026-11-25 | Géopolitique | Accord UE-Indonésie : ce que l'interdiction d'exporter le nickel brut change pour les batteries européennes | https://www.secnewgate.eu/eu-indonesia-deal-what-it-means-for-trade-palm-oil-and-nickel/
-2026-11-25 | Finance | Fonds cotés d'actifs privés : décotes, rachats périodiques et la demande de BlackRock à la SEC | https://financialnewswire.com.au/managed-accounts/etf-hybrid-sees-blackrock-push-further-into-private-markets/
-2026-11-25 | Environnement | Centrales à gaz derrière le compteur : 181 GW annoncés pour les data centers | https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/
 2026-11-26 | Environnement | Nouvelle-Zélande : après l'abandon de la taxe sur le méthane agricole, tout miser sur les bolus, vaccins et inhibiteurs | https://www.lemonde.fr/planete/article/2026/11/25/pour-reduire-les-emissions-de-methane-de-son-betail-la-nouvelle-zelande-s-en-remet-entierement-a-la-technologie_6815047_3244.html
 2026-11-26 | Société | Bangladesh : le salaire minimum du textile passe de 12 500 à 17 000 takas, ce que cela change pour les ouvrières et les marques | https://www.aljazeera.com/news/2026/11/25/bangladesh-garment-workers-win-36-pay-rise-after-weeks-of-protest
 2026-11-26 | Géopolitique | Îles Salomon : le traité avec l'Australie et l'avenir du pacte de sécurité signé avec la Chine en 2022 | https://www.japantimes.co.jp/news/2026/11/25/asia-pacific/politics/australia-solomon-islands-pact-china/
@@ -44,3 +41,6 @@
 2026-12-08 | IA | La banque centrale australienne cite l'investissement dans les data centers parmi les causes de l'inflation | https://abc.net.au/news/2026-12-08/rba-interest-rates-asx-markets-live-updates/107469304
 2026-12-09 | IA | Le New York Times attaque SpaceXSI, la filiale IA de SpaceX, pour l'usage de ses articles | https://www.justsecurity.org/177080/early-edition-december-8-2026/
 2026-12-09 | Environnement | Les passages rapides de la sécheresse à l'excès d'eau dans les sols augmentent avec le réchauffement et pèsent sur la productivité des écosystèmes (Nature Climate Change, 4 décembre) | https://www.nature.com/articles/s41558-026-02819-2
+2026-12-10 | Politique du Brésil | Cide-Digital : la taxe de 5 % sur les grandes plateformes numériques au Sénat avant le 23 décembre | https://www12.senado.leg.br/noticias/materias/2026/12/10/aprovado-na-camara-projeto-com-medidas-fiscais-chega-ao-senado
+2026-12-10 | Géopolitique | Irak : le Premier ministre Ali al-Zaidi renonce au départ immédiat d'une milice pro-iranienne de son bastion | https://www.reuters.com/world/middle-east/
+2026-12-10 | Technologie | Micron publie ses résultats le 17 décembre : prix de la mémoire, marge brute visée de 86,25 % | https://www.fxleaders.com/news/2026/12/03/micron-earnings-preview-goldman-sachs-upgrades-mu-stock-to-buy-as-ceo-signals-tight-memory-supply-until-2028/
