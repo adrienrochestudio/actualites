@@ -319,3 +319,4 @@
 2026-12-10 06:01 | jour | 8 traduction pt | ok, audit pt 0 rouge
 2026-12-10 06:01 | jour | 9 publication | en attente de 7h40 : manques d'images (Commons injoignable) et de seconde source (France, Environnement), --forcer autorisé seulement après 7h40
 2026-12-10 07:41 | jour | 9 publication | ok, forcée à 7h41 : fr 6 articles, pt 5 articles, sans photos (Commons injoignable)
+2026-12-10 07:41 | jour | 10 historique | ok
