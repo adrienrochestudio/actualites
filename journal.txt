@@ -315,3 +315,4 @@
 2026-12-11 05:53 | jour | 1-2 historique et veille | historique ok ; veille du 04/12 05h36 (plus de 20 h) : recherches web en mode extended
 2026-12-11 05:57 | jour | 3 lectures | WebFetch bloqué (domaines hors réseau autorisé, Commons compris) ; 18 recherches + 1 demande GitHub Actions (10 pages lues) ; pas d'image possible
 2026-12-11 06:02 | jour | 5-7 rédaction et contrôle FR | ok ; sans image (Commons hors réseau), sans Environnement, Architecture ni Carte expliquée faute de source lisible
+2026-12-11 06:03 | jour | 8 traduction et contrôle pt | ok ; publication en attente de 7h40 (--forcer : images impossibles, Commons hors réseau)
