@@ -1,13 +1,5 @@
 # Journal d'exécution de la tâche Actualités (30 jours)
 # Format : AAAA-MM-JJ HH:MM (Paris) | étape | état ou cause
-2026-11-10 05:53 | 1. Historique | ok
-2026-11-10 05:54 | 2. Veille | branche veille du 09/11 12h17, plus de 12 h : recherche WebSearch
-2026-11-10 05:58 | 3. Pistes | ok
-2026-11-10 06:07 | 4-5. Rédaction et contrôle FR | ok
-2026-11-10 06:10 | 6-7. Préparation et traduction | ok
-2026-11-10 06:10 | 8. Contrôle pt | ok
-2026-11-10 06:10 | 9. Publication | ok, fr et pt du 2026-11-10 sur pages
-2026-11-10 06:11 | 10. Historique | ok
 2026-11-11 05:58 | 1 historique | ok
 2026-11-11 05:58 | 2 veille | branche veille du 10/11 11h58, plus de 12 h : recherche WebSearch
 2026-11-11 06:09 | 3 pistes | ok
@@ -320,3 +312,4 @@
 2026-12-10 06:01 | jour | 9 publication | en attente de 7h40 : manques d'images (Commons injoignable) et de seconde source (France, Environnement), --forcer autorisé seulement après 7h40
 2026-12-10 07:41 | jour | 9 publication | ok, forcée à 7h41 : fr 6 articles, pt 5 articles, sans photos (Commons injoignable)
 2026-12-10 07:41 | jour | 10 historique | ok
+2026-12-11 05:53 | jour | 1-2 historique et veille | historique ok ; veille du 04/12 05h36 (plus de 20 h) : recherches web en mode extended
