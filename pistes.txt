@@ -1,8 +1,5 @@
 # Sujets de fond repérés pendant la semaine, pour l'édition du dimanche (14 jours)
 # Format : AAAA-MM-JJ | thème | piste | url
-2026-11-26 | Environnement | Nouvelle-Zélande : après l'abandon de la taxe sur le méthane agricole, tout miser sur les bolus, vaccins et inhibiteurs | https://www.lemonde.fr/planete/article/2026/11/25/pour-reduire-les-emissions-de-methane-de-son-betail-la-nouvelle-zelande-s-en-remet-entierement-a-la-technologie_6815047_3244.html
-2026-11-26 | Société | Bangladesh : le salaire minimum du textile passe de 12 500 à 17 000 takas, ce que cela change pour les ouvrières et les marques | https://www.aljazeera.com/news/2026/11/25/bangladesh-garment-workers-win-36-pay-rise-after-weeks-of-protest
-2026-11-26 | Géopolitique | Îles Salomon : le traité avec l'Australie et l'avenir du pacte de sécurité signé avec la Chine en 2022 | https://www.japantimes.co.jp/news/2026/11/25/asia-pacific/politics/australia-solomon-islands-pact-china/
 2026-11-27 | IA | La FCC autorise SpaceX à lancer jusqu'à un million de satellites pour des centres de données spatiaux | https://www.theverge.com/
 2026-11-27 | Géopolitique | Accord de sécurité Australie-Îles Salomon, quatre ans après le pacte avec la Chine | https://www.lemonde.fr/international/article/2026/11/25/l-australie-et-les-iles-salomon-concluent-un-accord-securitaire-endiguant-l-influence-de-la-chine-dans-le-pacifique_6815126_3210.html
 2026-11-27 | Environnement | Sécheresse d'El Niño au Roraima : communautés isolées et rationnement de l'eau | https://www1.folha.uol.com.br/ambiente/2026/11/com-el-nino-seca-em-roraima-isola-comunidades-e-leva-a-racionamento-de-agua.shtml
@@ -44,3 +41,6 @@
 2026-12-10 | Politique du Brésil | Cide-Digital : la taxe de 5 % sur les grandes plateformes numériques au Sénat avant le 23 décembre | https://www12.senado.leg.br/noticias/materias/2026/12/10/aprovado-na-camara-projeto-com-medidas-fiscais-chega-ao-senado
 2026-12-10 | Géopolitique | Irak : le Premier ministre Ali al-Zaidi renonce au départ immédiat d'une milice pro-iranienne de son bastion | https://www.reuters.com/world/middle-east/
 2026-12-10 | Technologie | Micron publie ses résultats le 17 décembre : prix de la mémoire, marge brute visée de 86,25 % | https://www.fxleaders.com/news/2026/12/03/micron-earnings-preview-goldman-sachs-upgrades-mu-stock-to-buy-as-ceo-signals-tight-memory-supply-until-2028/
+2026-12-11 | Géopolitique | Le traité de partage des eaux du Gange entre l'Inde et le Bangladesh expire le 12 décembre ; Dacca veut une clause de garantie | https://riotimesonline.com/asia-intelligence-brief-thursday-december-10-2026
+2026-12-11 | Environnement | Taïwan : le parti au pouvoir renonce à la sortie du nucléaire après le référendum (7,43 millions de oui) | https://riotimesonline.com/asia-intelligence-brief-thursday-december-10-2026
+2026-12-11 | IA | Nscale met en pause son data center phare et Broadcom annonce 22,3 milliards de dollars de revenus de puces IA | https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high
