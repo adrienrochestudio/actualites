@@ -316,3 +316,4 @@
 2026-12-11 05:57 | jour | 3 lectures | WebFetch bloqué (domaines hors réseau autorisé, Commons compris) ; 18 recherches + 1 demande GitHub Actions (10 pages lues) ; pas d'image possible
 2026-12-11 06:02 | jour | 5-7 rédaction et contrôle FR | ok ; sans image (Commons hors réseau), sans Environnement, Architecture ni Carte expliquée faute de source lisible
 2026-12-11 06:03 | jour | 8 traduction et contrôle pt | ok ; publication en attente de 7h40 (--forcer : images impossibles, Commons hors réseau)
+2026-12-11 07:40 | jour | 9 publication | ok à 7h40 (--forcer, sans images)
