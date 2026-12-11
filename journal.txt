@@ -313,3 +313,4 @@
 2026-12-10 07:41 | jour | 9 publication | ok, forcée à 7h41 : fr 6 articles, pt 5 articles, sans photos (Commons injoignable)
 2026-12-10 07:41 | jour | 10 historique | ok
 2026-12-11 05:53 | jour | 1-2 historique et veille | historique ok ; veille du 04/12 05h36 (plus de 20 h) : recherches web en mode extended
+2026-12-11 05:57 | jour | 3 lectures | WebFetch bloqué (domaines hors réseau autorisé, Commons compris) ; 18 recherches + 1 demande GitHub Actions (10 pages lues) ; pas d'image possible
