@@ -1,0 +1,53 @@
+Titre : IBGE registra IPCA de 0,36% com alta de alimentos e acumulado de 4,82% em 12 meses
+Source : brasilinovador.com.br
+Adresse : https://brasilinovador.com.br/ibge-registra-ipca-de-036-com-alta-de-alimentos-e-acumulado-de-482-em-12-meses/
+Date : 2026-12-12
+Mots : 1194
+---
+O IBGE (Instituto Brasileiro de Geografia e Estatística) divulgou em 11 de dezembro de 2026 que o IPCA (Índice Nacional de Preços ao Consumidor Amplo), indicador oficial de inflação do país, atingiu 0,36% em novembro de 2026, elevando o acumulado em 12 meses para 4,82% e afastando o índice do teto da meta de 4,50% estabelecida pelo CMN (Conselho Monetário Nacional).
+Principais pontos
+- O IPCA de novembro de 2026 ficou em 0,36%, resultado idêntico à mediana projetada pelo mercado financeiro no relatório Focus do BC (Banco Central) de 7 de dezembro de 2026.
+- O acumulado de 12 meses avançou de 4,63% em outubro para 4,82% em novembro de 2026, marcando o terceiro mês consecutivo acima do limite superior da meta de 4,50% e o maior patamar desde setembro de 2025 (5,17%).
+- O grupo alimentação e bebidas apresentou variação de 1,70% no mês, a maior desde abril de 2022 (2,06%), respondendo integralmente pelo avanço do índice geral com impacto de 0,36 ponto percentual.
+- Para encerrar o ano de 2026 dentro do teto da meta de 4,50%, a inflação de dezembro não poderá ultrapassar 0,03%, enquanto o mercado financeiro projeta fechamento anual de 5,18%.
+Comportamento setorial e pressão climática nos alimentos em novembro de 2026
+A dinâmica inflacionária de novembro de 2026 demonstrou assimetria acentuada entre os nove grupos de produtos e serviços monitorados pelo levantamento oficial, abrangendo famílias com rendimentos de um a 40 salários mínimos em 16 localidades brasileiras. Quatro grupamentos registraram variação positiva, quatro apresentaram deflação e um permaneceu estável.
+O desempenho detalhado por grupo de despesa revela a concentração da pressão de custos no segmento alimentício, enquanto categorias ligadas ao varejo absorveram descontos sazonais da Black Friday:
+| Grupo de despesa | Variação mensal (%) | Impacto no IPCA (p.p.) | 
+|---|---|---|
+| Alimentação e bebidas | 1,70% | 0,36 | 
+| Despesas pessoais | 0,63% | 0,06 | 
+| Habitação | 0,31% | 0,05 | 
+| Comunicação | 0,53% | 0,02 | 
+| Educação | 0,00% | 0,00 | 
+| Vestuário | -0,09% | 0,00 | 
+| Artigos de residência | -0,61% | -0,02 | 
+| Saúde e cuidados pessoais | -0,31% | -0,04 | 
+| Transportes | -0,37% | -0,07 | 
+De acordo com Fernando Gonçalves, gerente da pesquisa no instituto estatístico, o choque nos alimentos decorre de anomalias climáticas associadas ao fenômeno El Niño, caracterizado pelo aquecimento anormal das águas do oceano Pacífico. O excesso de chuvas e calor atrasou a maturação de lavouras e restringiu a oferta agrícola e pecuária.
+Dentro do grupo alimentação e bebidas, a alimentação no domicílio avançou 2,01% em novembro de 2026, contra 0,91% da alimentação fora do domicílio. Os itens individuais que exerceram maior pressão sobre o orçamento familiar e a cadeia de suprimentos foram:
+- Tomate: alta de 43,36% no mês, impacto de 0,16 ponto percentual e variação acumulada de 172,04% ao longo de 2026.
+- Carnes: avanço de 3,54% em novembro, com impacto de 0,10 ponto percentual devido à restrição de oferta.
+- Cebola: elevação mensal de 18,40% e impacto de 0,04 ponto percentual.
+- Arroz: variação de 0,83%, representando impacto de 0,03 ponto percentual.
+- Leite longa vida: alta de 1,15% e impacto de 0,02 ponto percentual.
+Como a trajetória mensal e a política monetária afetam decisões corporativas?
+A trajetória recente do IPCA evidencia a volatilidade dos preços ao longo do segundo semestre de 2026, exigindo revisão contínua de contratos, repasses de custos e gestão de capital de giro pelas empresas.
+A evolução mensal consolidada nos últimos seis meses apurados demonstra a reversão da deflação observada no terceiro trimestre:
+| Mês de referência (2026) | Variação mensal do IPCA (%) | 
+|---|---|
+| Junho | 0,16% | 
+| Julho | 0,07% | 
+| Agosto | -0,32% | 
+| Setembro | 0,82% | 
+| Outubro | 0,14% | 
+| Novembro | 0,36% | 
+No plano monetário, a desagregação entre preços livres e regulados aponta sinais de persistência inflacionária. A inflação de serviços, segmento diretamente sensível ao nível de atividade econômica e à política de juros, acelerou de 0,11% em outubro para 0,37% em novembro de 2026. Já os preços monitorados, regidos por contratos públicos ou tarifas, passaram de -0,44% para 0,06% no mesmo intervalo.
+O índice de difusão, métrica que apura o percentual de subitens com aumento de preços dentre os 377 pesquisados, recuou de 61% em outubro para 58% em novembro de 2026, influenciado pelas liquidações do varejo em artigos de residência, vestuário e cuidados pessoais. Apesar do recuo na difusão, o patamar permanece elevado e sustenta a postura restritiva da autoridade monetária.
+No início da semana de divulgação do índice, o BC manteve a taxa Selic (taxa básica de juros da economia) em 13,75% ao ano, sinalizando preocupação com a ancoragem das expectativas inflacionárias. Para executivos e conselhos de administração, a manutenção dos juros nesse patamar encarece o custo de captação de recursos, restringe o crédito corporativo e eleva a taxa de desconto aplicada na avaliação de novos projetos de investimento.
+Adicionalmente, o regime de metas contínuas definido pelo CMN estabelece centro de 3,00% ao ano com intervalo de tolerância de 1,50 ponto percentual para cima ou para baixo (faixa entre 1,50% e 4,50%). O descumprimento formal ocorre caso a inflação acumulada em 12 meses supere o teto de 4,50% por seis meses consecutivos, prazo que já atingiu a metade em novembro de 2026.
+Análise Brasil Inovador
+O resultado de novembro de 2026 consolida um ambiente de dupla pressão para as lideranças empresariais no fechamento do exercício e no planejamento orçamentário de 2027: choque de oferta agrícola de origem climática combinado a uma política monetária contracionista prolongada. Embora as promoções da Black Friday tenham amortecido temporariamente os preços de bens duráveis e semiduráveis, a aceleração da inflação de serviços para 0,37% indica que a demanda doméstica e a indexação salarial continuam transmitindo inércia aos custos operacionais.
+No curto prazo, a margem matemática de apenas 0,03% em dezembro para evitar o estouro da meta anual de 4,50% é praticamente inatingível diante da sazonalidade de fim de ano e da projeção de mercado de 5,18% para 2026. Consequentemente, o mercado deve precificar a manutenção da taxa Selic em 13,75% por um horizonte mais extenso, postergando ciclos de afrouxamento monetário e exigindo disciplina rigorosa na gestão de caixa.
+Para cadeias produtivas intensivas em insumos agropecuários, varejo alimentar e alimentação fora do lar, a recorrência de eventos extremos ligados ao El Niño deixa de ser um risco episódico e passa a integrar o custo estrutural de operação. Empresas que dependem de commodities frescas e proteínas enfrentarão compressão de margens caso não possuam mecanismos ágeis de repasse de preços, diversificação geográfica de fornecedores ou contratos de proteção financeira.
+Nos setores de comércio e serviços, o esgotamento do efeito promocional de novembro tende a normalizar os preços de bens industriais na virada do ano, reduzindo o alívio observado em artigos de residência e vestuário. Diante do encarecimento do crédito e da perda de poder de compra das famílias causada pela alta nos itens básicos da cesta de consumo, a alocação de capital corporativo em 2027 deverá priorizar eficiência operacional, automação de processos e preservação de liquidez em detrimento de expansões alavancadas.

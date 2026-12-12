@@ -1,0 +1,20 @@
+https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/12/senado-aprova-verba-evita-shutdown-governo-eua
+   lectures/textes/b3aa491ed640.txt (413 mots)
+https://www.beloud.com/news/152024952
+   lectures/textes/eef7130db0fb.txt (73 mots)
+https://paraibaonline.com.br/educacao-e-ciencia/2026/12/11/pesquisa-desenvolvida-no-ces-ufcg-e-apresentada-em-brasilia-a-convite-do-mec/
+   lectures/textes/1e10d4dcba6c.txt (381 mots)
+https://gulfbusiness.com/en/2026/abu-dhabi/guggenheim-abu-dhabi-opens-today-with-tickets-priced-at-dhs70/
+   échec : HTTPError 403
+https://thenextweb.com/news/eu-digital-euro-legal-framework-agreement
+   lectures/textes/c77d555b1f70.txt (480 mots)
+https://brasilinovador.com.br/ibge-registra-ipca-de-036-com-alta-de-alimentos-e-acumulado-de-482-em-12-meses/
+   lectures/textes/029d95f73fa1.txt (1194 mots)
+https://www.scmp.com/news/asia/southeast-asia/article/3377678/thai-pm-anutin-wins-no-confidence-vote-parliament-over-corruption
+   lectures/textes/c6775f41e03e.txt (79 mots)
+https://thebrusselsbubble.substack.com/p/the-bubble-brief-11-december-2026
+   échec : robots.txt
+https://allafrica.com/stories/202612110141.html
+   lectures/textes/7a1b56c744df.txt (366 mots)
+https://havanatimes.org/news/international-news-briefs-for-friday-december-11-2026/
+   lectures/textes/765c990fe068.txt (2032 mots)
