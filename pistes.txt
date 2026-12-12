@@ -1,8 +1,5 @@
 # Sujets de fond repérés pendant la semaine, pour l'édition du dimanche (14 jours)
 # Format : AAAA-MM-JJ | thème | piste | url
-2026-11-27 | IA | La FCC autorise SpaceX à lancer jusqu'à un million de satellites pour des centres de données spatiaux | https://www.theverge.com/
-2026-11-27 | Géopolitique | Accord de sécurité Australie-Îles Salomon, quatre ans après le pacte avec la Chine | https://www.lemonde.fr/international/article/2026/11/25/l-australie-et-les-iles-salomon-concluent-un-accord-securitaire-endiguant-l-influence-de-la-chine-dans-le-pacifique_6815126_3210.html
-2026-11-27 | Environnement | Sécheresse d'El Niño au Roraima : communautés isolées et rationnement de l'eau | https://www1.folha.uol.com.br/ambiente/2026/11/com-el-nino-seca-em-roraima-isola-comunidades-e-leva-a-racionamento-de-agua.shtml
 2026-11-28 | Géopolitique | Ouganda et RDC : le retrait de Lubero, les messages de Muhoozi Kainerugaba et l'opération Shujaa | https://www.arabnews.com/world/uganda-to-withdraw-troops-from-dr-congo-amid-diplomatic-spat-3014265
 2026-11-28 | Société | Logement : plus de la moitié du parc locatif privé est détenue par des multipropriétaires | https://www.lemonde.fr/le-monde-evenements/article/2026/11/27/logement-plus-de-la-moitie-du-parc-prive-est-aux-mains-de-multiproprietaires_6815810_4333359.html
 2026-11-28 | Politique du Brésil | Lula envisage un ministère du gouvernement numérique pour centraliser les politiques de technologie | https://www1.folha.uol.com.br/mercado/2026/11/lula-avalia-criar-ministerio-com-foco-em-governo-digital-para-centralizar-politicas-de-tecnologia.shtml
@@ -44,3 +41,5 @@
 2026-12-11 | Géopolitique | Le traité de partage des eaux du Gange entre l'Inde et le Bangladesh expire le 12 décembre ; Dacca veut une clause de garantie | https://riotimesonline.com/asia-intelligence-brief-thursday-december-10-2026
 2026-12-11 | Environnement | Taïwan : le parti au pouvoir renonce à la sortie du nucléaire après le référendum (7,43 millions de oui) | https://riotimesonline.com/asia-intelligence-brief-thursday-december-10-2026
 2026-12-11 | IA | Nscale met en pause son data center phare et Broadcom annonce 22,3 milliards de dollars de revenus de puces IA | https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high
+2026-12-12 | IA | SpaceX obtient un premier zonage pour Colossus 3, data center de 6 GW et 50 milliards de dollars dans le comté de Cochise (Arizona), contre l'avis des habitants | https://www.democracynow.org/2026/12/11/headlines
+2026-12-12 | Géopolitique | Le Canada s'est doté de son propre service de renseignement extérieur, annonce Mark Carney | https://www.democracynow.org/2026/12/11/headlines

@@ -312,3 +312,4 @@
 2026-12-12 05:54 | jour | 1. Historique | ok
 2026-12-12 05:54 | jour | 2. Veille | branche veille du 04/12 05h36, plus de 20 h : recherche web en mode extended (18 au plus)
 2026-12-12 05:56 | jour | 3. Choix et plan | WebFetch bloqué (domaines hors réseau autorisé, Commons compris) : lectures par veille.py demander
+2026-12-12 05:57 | jour | 4. Pistes | ok
