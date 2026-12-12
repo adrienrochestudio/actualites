@@ -316,3 +316,4 @@
 2026-12-12 06:01 | jour | 5. Rédaction | ok, Cinéma omis (seul sujet lu déjà traité le 2/12), Carte expliquée omise (CSV OWID sans pays)
 2026-12-12 06:02 | jour | 6-7. Contrôle FR et relecture | ok, MANQUES restants : images (Commons injoignable) et seconde source pour 5 rubriques
 2026-12-12 06:03 | jour | 8. Traduction pt | ok
+2026-12-12 06:04 | jour | 9. Publication | en attente : MANQUES images (Commons injoignable) et sources, --forcer permis seulement après 7h40
