@@ -1,0 +1,491 @@
+/* Référence : apps de quotidiens de qualité (New York Times, The Economist, Financial Times) :
+   titres en graisse moyenne et coupe "display", séparation par l'espace plutôt que par des filets,
+   nom de rubrique en couleur au-dessus du titre, légendes en italique.
+   Une famille : Source Serif 4 variable (OFL, axe de taille optique), embarquée pour le hors ligne.
+   Couleurs : encre, gris de note, et le bordeaux du logo pour un seul rôle, le nom des rubriques. */
+@font-face { font-family: "Source Serif 4"; src: url("./fonts/source-serif-4-var.woff2") format("woff2"); font-weight: 200 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Source Serif 4"; src: url("./fonts/source-serif-4-var-italic.woff2") format("woff2"); font-weight: 200 900; font-style: italic; font-display: swap; }
+
+:root {
+  --encre: #121212;
+  --note: #666666;
+  --fond: #ffffff;
+  --marque: #6b1d2a;
+  --encart: #f3f2ef;
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --colonne: 640px;
+  --large: 880px;
+  --marge: 20px;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  background: var(--fond);
+  -webkit-text-size-adjust: 100%;
+  overscroll-behavior-y: none;
+  scroll-padding-top: calc(16px + env(safe-area-inset-top));
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: var(--fond);
+  color: var(--encre);
+  font-family: var(--serif);
+  font-feature-settings: "kern", "liga", "onum";
+  font-optical-sizing: auto;
+  -webkit-font-smoothing: antialiased;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+
+a { color: inherit; text-underline-offset: 2px; text-decoration-thickness: 1px; }
+a:focus-visible, button:focus-visible, summary:focus-visible, img:focus-visible {
+  outline: 2px solid var(--marque);
+  outline-offset: 3px;
+}
+
+/* Titre du journal : centré comme une manchette, double filet dessous */
+.titre-journal {
+  position: relative;
+  max-width: calc(var(--large) + 2 * var(--marge));
+  margin: 0 auto;
+  padding: 48px var(--marge) 0;
+  text-align: center;
+}
+
+/* Réglage discret au-dessus de la manchette : langue à droite. */
+.reglages {
+  position: absolute;
+  top: 4px;
+  left: var(--marge);
+  right: var(--marge);
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+.langues { display: flex; gap: 2px; }
+.discret {
+  font: 15px/20px var(--serif);
+  color: var(--note);
+  background: none;
+  border: 0;
+  padding: 12px 6px;
+  min-height: 44px;
+  cursor: pointer;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+}
+.langues .discret:last-child { margin-right: -6px; }
+.discret[aria-pressed="true"] { color: var(--encre); text-decoration-line: underline; }
+.marque { display: inline-flex; align-items: center; gap: 10px; }
+.marque canvas { display: block; width: 34px; height: 34px; }
+.marque h1 { font-size: 40px; line-height: 44px; font-weight: 640; margin: 0; letter-spacing: -0.015em; }
+.onglets {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 16px;
+  border-bottom: 1px solid #e3e3e3;
+}
+.onglets button {
+  font: 16px/20px var(--serif);
+  margin-bottom: -1px;
+  color: var(--note);
+  background: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  padding: 12px 2px 10px;
+  min-height: 44px;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.onglets button[aria-pressed="true"] { color: var(--encre); font-weight: 600; border-bottom-color: var(--encre); }
+.onglets button[hidden] { display: none; }
+
+/* Barre de rubriques : une ligne collée en haut pendant la lecture, qui défile horizontalement.
+   Rubrique en cours en bordeaux soulignée et centrée, rubriques lues en gris. Pas de filet :
+   un fondu blanc sous la barre efface le texte qui passe dessous. */
+.barre {
+  position: sticky;
+  top: env(safe-area-inset-top, 0px);
+  z-index: 3;
+  background: var(--fond);
+}
+.barre[hidden] { display: none; }
+.barre::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  height: 20px;
+  background: linear-gradient(to bottom, #ffffff, rgb(255 255 255 / 0));
+  pointer-events: none;
+}
+.barre ol {
+  position: relative;
+  display: flex;
+  gap: 22px;
+  margin: 0 auto;
+  padding: 0 var(--marge);
+  max-width: calc(var(--large) + 2 * var(--marge));
+  list-style: none;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.barre ol::-webkit-scrollbar { display: none; }
+/* Centrée tant qu'elle tient dans la largeur, calée à gauche dès qu'elle déborde. */
+.barre li:first-child { margin-left: auto; }
+.barre li:last-child { margin-right: auto; }
+.barre button {
+  font: 15px/20px var(--serif);
+  color: var(--encre);
+  white-space: nowrap;
+  background: none;
+  border: 0;
+  padding: 12px 0;
+  min-height: 44px;
+  cursor: pointer;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 2px;
+}
+.barre button.lu { color: var(--note); }
+.barre button[aria-current="location"] { color: var(--marque); text-decoration-line: underline; }
+
+.date {
+  max-width: calc(var(--colonne) + 2 * var(--marge));
+  margin: 0 auto;
+  padding: 6px var(--marge) 0;
+  font-size: 15px;
+  line-height: 22px;
+  color: var(--note);
+  text-align: center;
+}
+
+.journal {
+  max-width: calc(var(--colonne) + 2 * var(--marge));
+  margin: 0 auto;
+  padding: 8px var(--marge) 56px;
+}
+
+/* Tailles : titre 31, sous-titre 19, texte 18, note 15 (titre 27 et texte 17 sur téléphone).
+   Graisses : titres 540 en coupe display, intertitres 600, texte 400. Pas de gras lourd. */
+.titre { font-size: 31px; line-height: 37px; font-weight: 540; margin: 0; letter-spacing: -0.01em; }
+.sous-titre { font-size: 19px; line-height: 26px; font-weight: 600; margin: 28px 0 6px; }
+.texte {
+  font-size: 18px; line-height: 30px; margin: 0 0 15px;
+  /* Coupure des mots : seulement les mots longs, jamais deux lignes coupées de suite. */
+  hyphens: auto; -webkit-hyphens: auto;
+  hyphenate-limit-chars: 8 4 4; -webkit-hyphenate-limit-before: 4; -webkit-hyphenate-limit-after: 4;
+  -webkit-hyphenate-limit-lines: 1;
+}
+.note { font-size: 15px; line-height: 22px; color: var(--note); margin: 0; font-weight: 400; }
+.note a { color: var(--note); }
+figcaption.note, .chapo { font-style: italic; }
+.rubrique-nom { font-size: 15px; line-height: 20px; color: var(--marque); margin: 0 0 8px; font-weight: 600; }
+
+/* Encarts sur fond grisé : l'Actu, le chiffre du jour, le quiz. Angles droits, sans filet ni ombre. */
+.encart {
+  background: var(--encart);
+  padding: 26px 24px;
+}
+@media (max-width: 560px) {
+  .encart { margin-left: calc(-1 * var(--marge)); margin-right: calc(-1 * var(--marge)); padding: 24px var(--marge); }
+}
+.rubrique .chiffre-titre { font-size: 44px; line-height: 48px; padding-bottom: 14px; }
+@media (min-width: 960px) { .rubrique .chiffre-titre { font-size: 54px; line-height: 58px; } }
+.quiz-historique { padding-top: 4px; }
+.quiz-historique .note + .note { margin-top: 4px; }
+
+/* Actu du moment */
+.une { margin-top: 30px; }
+.une-texte { font-size: 22px; line-height: 33px; margin: 0 0 10px; font-weight: 400; }
+.une-titre { padding-bottom: 12px; }
+
+/* Rubriques du jour */
+.rubrique { padding-top: 64px; }
+.rubrique > .titre { padding-bottom: 20px; }
+.rubrique > .titre:has(+ .chapo) { padding-bottom: 12px; }
+.rubrique .chapo + .minutes { margin-top: -4px; }
+.minutes { padding-bottom: 18px; }
+.liste { padding-left: 14px; margin-bottom: 8px; }
+.sources { padding-top: 10px; }
+
+/* Figures */
+figure { margin: 8px 0 24px; }
+figure img { display: block; width: 100%; height: auto; cursor: zoom-in; }
+figcaption { padding-top: 8px; }
+figure.carte img { max-width: 100%; border: 1px solid #e2e2e2; }
+figure.photo:not(.large) img { max-width: 360px; }
+figure.portrait img { max-width: 170px; }
+
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 8px 0 24px; align-items: start; }
+.duo figure { margin: 0; }
+.duo figure img { max-width: none; }
+
+/* Visuels de données (PNG dessinés à la publication) : titre au-dessus, place réservée avant chargement. */
+.visuel { margin: 18px 0 28px; }
+.visuel-titre { font-size: 17px; line-height: 24px; font-weight: 600; margin: 0 0 10px; }
+.visuel picture { display: block; }
+.visuel img { display: block; width: 100%; height: auto; aspect-ratio: 1 / var(--ratio-tel); cursor: zoom-in; }
+@media (min-width: 640px) { .visuel img { aspect-ratio: 1 / var(--ratio); } }
+
+/* Étapes d'un mécanisme : liste numérotée, titre du pas puis détail. */
+.etapes { margin: 8px 0 22px; }
+.etapes-liste { list-style: none; counter-reset: pas; margin: 10px 0 0; padding: 0; }
+.etapes-liste li { counter-increment: pas; position: relative; padding-left: 34px; margin-bottom: 16px; }
+.etapes-liste li::before {
+  content: counter(pas);
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 18px;
+  line-height: 26px;
+  font-weight: 600;
+  color: var(--marque);
+  font-variant-numeric: lining-nums;
+}
+.etape-titre { font-size: 18px; line-height: 26px; font-weight: 600; margin: 0 0 2px; }
+.etapes-liste .texte { margin-bottom: 0; }
+
+/* Lire la suite : approfondissement replié. */
+.suite { margin: 4px 0 18px; }
+.suite summary { list-style: none; cursor: pointer; padding: 6px 0 10px; }
+.suite summary::-webkit-details-marker { display: none; }
+.suite-titre { display: block; font-size: 19px; line-height: 26px; font-weight: 600; margin-bottom: 4px; }
+.suite[open] summary { padding-bottom: 14px; }
+
+/* Brèves */
+.breves { padding-top: 72px; }
+.breves > .titre { padding-bottom: 6px; }
+.breve { padding: 22px 0 0; }
+.breve .rubrique-nom { margin-bottom: 6px; }
+.breve .texte { font-size: 17px; line-height: 27px; margin-bottom: 10px; }
+
+/* Édition de la semaine : dossiers repliés, chacun représenté par son image */
+.semaine-entete { padding: 36px 0 8px; }
+.dossier + .dossier { margin-top: 12px; }
+.dossier summary {
+  list-style: none;
+  cursor: pointer;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  padding: 24px 0;
+}
+.dossier summary::-webkit-details-marker { display: none; }
+.dossier .couverture {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  background: #ececec;
+}
+.dossier-entete .titre { padding-bottom: 10px; }
+.chapo { font-size: 18px; line-height: 28px; margin: 0 0 10px; }
+.ouvrir { text-decoration: underline; }
+.dossier[open] .ouvrir { text-decoration: none; }
+.dossier-corps { padding-bottom: 28px; }
+.dossier-corps > figcaption { padding: 0 0 18px; }
+
+.pied { padding-top: 64px; }
+
+/* Lien discret (historique du quiz) */
+.action-discrete {
+  font: inherit;
+  color: var(--note);
+  background: none;
+  border: 0;
+  padding: 10px 0;
+  min-height: 44px;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+.vide { padding-top: 28px; }
+
+/* Quiz de fin d'édition */
+.quiz { margin-top: 72px; }
+.quiz > .titre { padding-bottom: 6px; }
+.question { padding-top: 26px; }
+.question-texte { font-weight: 600; margin-bottom: 8px; }
+.choix { border-top: 1px solid #e3e3e3; }
+.choix-bouton {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  padding: 11px 0;
+  border: 0;
+  border-bottom: 1px solid #e3e3e3;
+  background: none;
+  text-align: left;
+  font: 17px/25px var(--serif);
+  color: var(--encre);
+  cursor: pointer;
+}
+.choix-bouton:disabled { cursor: default; color: var(--note); }
+.choix-bouton.juste { color: var(--marque); font-weight: 600; }
+.choix-bouton.faux { color: var(--encre); text-decoration: line-through; }
+.reponse .texte { margin: 12px 0 0; }
+.quiz-score { padding-top: 22px; }
+.pied .note + .note { margin-top: 6px; }
+
+/* Image agrandie */
+.zoom {
+  border: 0;
+  padding: 16px;
+  margin: 0;
+  width: 100vw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  background: var(--fond);
+  overflow: auto;
+}
+.zoom::backdrop { background: var(--fond); }
+.zoom img {
+  display: block;
+  max-width: 100%;
+  max-height: calc(100dvh - 120px);
+  margin: max(env(safe-area-inset-top), 24px) auto 12px;
+  object-fit: contain;
+  cursor: zoom-out;
+}
+.zoom p { max-width: var(--colonne); margin: 0 auto; font-style: italic; }
+.zoom iframe { display: none; width: 100%; height: calc(100dvh - 150px); border: 0; margin-top: max(env(safe-area-inset-top), 24px); }
+.zoom.interactif iframe { display: block; }
+.zoom.interactif img { display: none; }
+.fermer-zoom {
+  position: absolute;
+  top: calc(env(safe-area-inset-top) + 6px);
+  right: calc(env(safe-area-inset-right) + 8px);
+  min-height: 44px;
+  padding: 0 12px;
+  border: 0;
+  background: var(--fond);
+  font: 15px/20px var(--serif);
+  color: var(--encre);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* Voile du haut (téléphone) : sous l'heure et la batterie, fond plein, puis fondu sur 24 px :
+   le texte qui défile s'efface au lieu de passer sous les indicateurs. */
+.voile {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 3;
+  height: env(safe-area-inset-top, 0px);
+  background: var(--fond);
+  pointer-events: none;
+}
+.voile::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  height: 24px;
+  background: linear-gradient(to bottom, #ffffff, rgb(255 255 255 / 0));
+}
+@media (min-width: 960px) { .voile::after { display: none; } }
+
+/* Tirer pour actualiser : la page descend avec le doigt et découvre le globe au-dessus d'elle,
+   qui tourne vite pendant le chargement. Rien ne se superpose au titre. */
+.titre-journal, .barre, .date, .journal {
+  transform: translateY(var(--decalage, 0px));
+  transition: transform 0.22s ease;
+}
+html.glisse :is(.titre-journal, .barre, .date, .journal) { transition: none; }
+.tirer {
+  position: fixed;
+  z-index: 2;
+  top: calc(env(safe-area-inset-top, 0px) + 12px);
+  left: 0;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.18s ease;
+}
+.tirer.visible { opacity: 1; }
+.tirer canvas { display: block; }
+@media (prefers-reduced-motion: reduce) { .titre-journal, .barre, .date, .journal { transition: none; } }
+
+/* Bandeau de mise à jour */
+.maj {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px var(--marge);
+  background: var(--encre);
+  color: var(--fond);
+  font-size: 15px;
+}
+.maj[hidden] { display: none; }
+.maj button {
+  font: inherit;
+  color: var(--fond);
+  background: none;
+  border: 1px solid var(--fond);
+  padding: 8px 14px;
+  min-height: 44px;
+  cursor: pointer;
+}
+
+/* Téléphone : manchette plus petite, images bord à bord, duo empilé */
+@media (max-width: 560px) {
+  :root { --marge: 18px; }
+  .marque h1 { font-size: 34px; line-height: 38px; }
+  .titre { font-size: 27px; line-height: 33px; }
+  .texte { font-size: 17px; line-height: 28px; }
+  .une-texte { font-size: 19px; line-height: 29px; }
+  /* Les visuels restent dans la colonne : leurs étiquettes touchent le bord du PNG. */
+  figure.large, .dossier .couverture {
+    margin-left: calc(-1 * var(--marge));
+    margin-right: calc(-1 * var(--marge));
+    width: calc(100% + 2 * var(--marge));
+  }
+  figure.large figcaption { padding-left: var(--marge); padding-right: var(--marge); }
+  .duo { grid-template-columns: 1fr; }
+  figure.photo:not(.large) img { max-width: 100%; }
+}
+
+/* Ordinateur : modèle "colonne centrée" (app Le Monde). Une seule colonne de lecture centrée,
+   images à la largeur du texte, graphiques larges un peu plus larges que la colonne. */
+@media (min-width: 960px) {
+  :root { --colonne: 680px; --large: 920px; }
+  .titre-journal { padding-top: 40px; }
+  .reglages { top: 12px; }
+  .barre button { font-size: 16px; }
+  .marque h1 { font-size: 54px; line-height: 58px; }
+  .texte { font-size: 19px; line-height: 31px; }
+  .une-texte { font-size: 23px; line-height: 35px; }
+  .rubrique { padding-top: 80px; }
+  .rubrique > .titre { font-size: 36px; line-height: 42px; }
+  figure.carte img { max-width: 100%; }
+  figure.photo:not(.large) img { max-width: 420px; }
+  figure.portrait img { max-width: 200px; }
+  .duo figure.photo img { max-width: 100%; }
+  figure.large {
+    margin-left: calc((var(--colonne) - var(--large)) / 2);
+    margin-right: calc((var(--colonne) - var(--large)) / 2);
+  }
+  .breve .texte { font-size: 18px; line-height: 29px; }
+  .dossier summary { grid-template-columns: 320px 1fr; gap: 28px; align-items: start; }
+  .dossier .couverture { aspect-ratio: 4 / 3; }
+  .dossier-entete .titre { font-size: 32px; line-height: 38px; }
+}
