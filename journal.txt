@@ -1,14 +1,5 @@
 # Journal d'exécution de la tâche Actualités (30 jours)
 # Format : AAAA-MM-JJ HH:MM (Paris) | étape | état ou cause
-2026-11-11 05:58 | 1 historique | ok
-2026-11-11 05:58 | 2 veille | branche veille du 10/11 11h58, plus de 12 h : recherche WebSearch
-2026-11-11 06:09 | 3 pistes | ok
-2026-11-11 06:10 | 4 rédaction | ok, Architecture et Carte expliquée omises (Wikimedia, OWID, Wikipédia inaccessibles par WebFetch)
-2026-11-11 06:11 | 5 contrôle FR | ok, aucun manque, audit sans rouge
-2026-11-11 06:13 | 6-7 préparation et traduction | ok
-2026-11-11 06:14 | 8 contrôle PT | audit sans rouge ; manque 1 portrait ou logo côté pt (Wikimedia inaccessible pour vérifier un nom de fichier), publication forcée prévue à 7h40
-2026-11-11 07:41 | 9 publication | ok, fr et pt publiés à 7h41 avec --forcer (pt : 1 portrait ou logo sur 2)
-2026-11-11 07:41 | 10 historique | ok
 2026-11-12 05:55 | 1. Historique | ok
 2026-11-12 05:55 | 2. Veille | branche veille du 11/11 11h40, plus de 12 h : recherche WebSearch extended en complément
 2026-11-12 05:59 | 3. Pistes | ok (WebFetch bloqué sur tous les domaines, lectures remplacées par WebSearch extended)
@@ -318,3 +309,4 @@
 2026-12-11 06:03 | jour | 8 traduction et contrôle pt | ok ; publication en attente de 7h40 (--forcer : images impossibles, Commons hors réseau)
 2026-12-11 07:40 | jour | 9 publication | ok à 7h40 (--forcer, sans images)
 2026-12-11 07:40 | jour | 10 historique | ok
+2026-12-12 05:54 | jour | 1. Historique | ok
