@@ -315,3 +315,4 @@
 2026-12-12 05:57 | jour | 4. Pistes | ok
 2026-12-12 06:01 | jour | 5. Rédaction | ok, Cinéma omis (seul sujet lu déjà traité le 2/12), Carte expliquée omise (CSV OWID sans pays)
 2026-12-12 06:02 | jour | 6-7. Contrôle FR et relecture | ok, MANQUES restants : images (Commons injoignable) et seconde source pour 5 rubriques
+2026-12-12 06:03 | jour | 8. Traduction pt | ok
