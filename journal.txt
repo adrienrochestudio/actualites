@@ -318,3 +318,4 @@
 2026-12-12 06:03 | jour | 8. Traduction pt | ok
 2026-12-12 06:04 | jour | 9. Publication | en attente : MANQUES images (Commons injoignable) et sources, --forcer permis seulement après 7h40
 2026-12-12 07:41 | jour | 9. Publication | ok avec --forcer à 7h41 : sans images (Commons injoignable), Cinéma et Carte expliquée omis
+2026-12-12 07:41 | jour | 10. Historique | ok
