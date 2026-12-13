@@ -321,3 +321,4 @@
 2026-12-13 06:18 | semaine | 5-6. Rédaction et contrôle FR | 4 dossiers fr (Taïwan, tourbières, Smart Sampa, Nasdaq), 3 pt ; Canada, Sofica, architecture faute de matière lisible
 2026-12-13 06:21 | semaine | 7-8. Relecture et traduction | ok, hebdo-fr 4 dossiers, hebdo-pt 3 dossiers, construction locale sans manque
 2026-12-13 06:22 | jour | 4. Pistes | ok
+2026-12-13 06:23 | jour | 9. Publication | en attente de 7h40 pour --forcer : images Commons inaccessibles depuis la session
