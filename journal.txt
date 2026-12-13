@@ -317,3 +317,4 @@
 2026-12-13 06:05 | jour | 6. Contrôle FR | ok, MANQUES restants : images (Commons inaccessible), sources uniques Brésil, Chiffre, Architecture
 2026-12-13 06:06 | jour | 7. Relecture des faits | ok
 2026-12-13 06:08 | jour | 8. Traduction pt | ok
+2026-12-13 06:08 | semaine | 1-3. Historique, veille, choix | veille semaine absente (branche du 04/12) : sujets pris dans les pistes, recherches WebSearch
