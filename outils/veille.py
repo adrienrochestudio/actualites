@@ -15,9 +15,15 @@ Commandes de la tâche (genre : rien pour le jour, --ia, --semaine) :
   veille.py texte [--ia|--semaine] 12 31       texte intégral des articles 12 et 31
   veille.py demander URL [URL...]              lecture par GitHub Actions d'une page que WebFetch n'atteint pas
                                                (source primaire, PDF, CSV) : textes dans lectures/, 2 à 5 min
+  veille.py images "requête" ["requête"...]    images libres de Wikimedia Commons cherchées et téléchargées par
+                                               GitHub Actions : fichiers dans lectures/images/, crédits dans
+                                               lectures/images.json, 2 à 5 min (une requête : « Morowali nickel »
+                                               ou un nom de fichier exact « File:Banco Central do Brasil.jpg »)
+  veille.py relancer                           relance la veille par GitHub Actions et attend la nouvelle
+                                               branche veille (10 min au plus) : quand elle a plus de 20 heures
 Commandes de GitHub Actions :
   veille.py [--ia] [--heures 30] [--max 5] [--textes DOSSIER] [--liens F]   liste (et textes) sur la sortie
-  veille.py lire demandes.txt --sortie DOSSIER                                textes des adresses demandées
+  veille.py lire demandes.txt --sortie DOSSIER                                textes et images demandés
 Ligne de liste : "[n] titre | source | JJ/MM HHhMM | 1 240 mots" (ou la raison de l'absence de texte).
 """
 import argparse
@@ -405,16 +411,13 @@ def git(*a, check=True, entree=None):
     return subprocess.run(["git", *a], cwd=RACINE, check=check, capture_output=True, text=True, input=entree)
 
 
-def demander(urls):
-    """Pousse une demande sur la branche lecture-demande (commit au-dessus de main, pour que le workflow existe),
-    attend la réponse de GitHub Actions sur la branche lectures et l'écrit dans lectures/."""
-    urls = [u for u in urls if u.startswith("https://")][:10]
-    if not urls:
-        sys.exit("aucune adresse https")
-    num = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d%H%M%S") + "-" + ident(" ".join(urls))[:6]
+def pousser_demande(branche, lignes, message):
+    """Commit au-dessus de main (pour que le workflow existe) avec demandes.txt, poussé sur `branche`.
+    Rend le numéro de la demande, recopié en tête de la réponse."""
+    num = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d%H%M%S") + "-" + ident(" ".join(lignes))[:6]
     git("fetch", "-q", "origin", "main")
     base = git("rev-parse", "FETCH_HEAD").stdout.strip()
-    blob = git("hash-object", "-w", "--stdin", entree=f"# {num}\n" + "\n".join(urls) + "\n").stdout.strip()
+    blob = git("hash-object", "-w", "--stdin", entree=f"# {num}\n" + "\n".join(lignes) + "\n").stdout.strip()
     index = os.path.join(RACINE, ".git-index-demande")
     env = dict(os.environ, GIT_INDEX_FILE=index)
     try:
@@ -427,9 +430,21 @@ def demander(urls):
         if os.path.exists(index):
             os.remove(index)
     commit = git("-c", "user.name=Actualités", "-c", "user.email=actualites@users.noreply.github.com",
-                 "commit-tree", arbre, "-p", base, "-m", f"Lecture demandée {num}").stdout.strip()
-    git("push", "-q", "-f", "origin", f"{commit}:refs/heads/lecture-demande")
-    print(f"demande {num} envoyée ({len(urls)} adresse(s)), attente de GitHub Actions…", flush=True)
+                 "commit-tree", arbre, "-p", base, "-m", f"{message} {num}").stdout.strip()
+    git("push", "-q", "-f", "origin", f"{commit}:refs/heads/{branche}")
+    return num
+
+
+def demander(urls, images=()):
+    """Pousse une demande sur la branche lecture-demande, attend la réponse de GitHub Actions sur la branche
+    lectures et l'écrit dans lectures/ (textes, images/ et images.json)."""
+    urls = [u for u in urls if u.startswith("https://")][:10]
+    images = [q.strip() for q in images if q.strip()][:MAX_REQUETES_IMAGES]
+    if not urls and not images:
+        sys.exit("aucune adresse https ni requête d'image")
+    num = pousser_demande("lecture-demande", urls + [f"image: {q}" for q in images], "Lecture demandée")
+    print(f"demande {num} envoyée ({len(urls)} adresse(s), {len(images)} image(s)), attente de GitHub Actions…",
+          flush=True)
     for _ in range(26):  # environ 6 minutes
         time.sleep(15)
         if git("fetch", "-q", "origin", "lectures", check=False).returncode:
@@ -444,13 +459,94 @@ def demander(urls):
     sys.exit("pas de réponse de GitHub Actions après 6 minutes : continuer sans ces pages")
 
 
+def relancer():
+    """Relance la veille du jour par GitHub Actions (branche veille-demande) et attend la nouvelle branche veille."""
+    git("fetch", "-q", "origin", "veille", check=False)
+    avant = git("rev-parse", "FETCH_HEAD", check=False).stdout.strip()
+    num = pousser_demande("veille-demande", ["veille"], "Veille demandée")
+    print(f"veille {num} demandée, attente de GitHub Actions (10 min au plus)…", flush=True)
+    for _ in range(44):  # environ 11 minutes : la lecture des textes prend jusqu'à 8 min
+        time.sleep(15)
+        if git("fetch", "-q", "origin", "veille", check=False).returncode:
+            continue
+        if git("rev-parse", "FETCH_HEAD").stdout.strip() != avant:
+            print("nouvelle veille publiée : la récupérer (git fetch origin veille, worktree veille/)")
+            return
+    sys.exit("pas de nouvelle veille après 11 minutes : continuer avec la recherche web")
+
+
+# ---------- images libres (Wikimedia Commons), côté GitHub Actions ----------
+
+MAX_REQUETES_IMAGES = 12
+CANDIDATS_IMAGE = 3
+COMMONS = "https://commons.wikimedia.org/w/api.php"
+LICENCES_LIBRES = re.compile(r"^(cc[ -]?by|cc[ -]?zero|cc0|public domain|pd|gfdl|attribution|free art|ogl)", re.I)
+
+
+def _commons(params):
+    url = COMMONS + "?" + urllib.parse.urlencode(dict(params, format="json", formatversion=2))
+    req = urllib.request.Request(url, headers={"User-Agent": AGENT})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.load(r)
+
+
+def _sans_html(t):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", t or ""))).strip()
+
+
+def chercher_images(requete, dossier, prefixe):
+    """Jusqu'à 3 images libres pour une requête (ou un nom de fichier exact), téléchargées en 1100 px de large."""
+    if requete.lower().startswith(("file:", "fichier:")):
+        titres = ["File:" + requete.split(":", 1)[1].strip()]
+    else:
+        res = _commons({"action": "query", "list": "search", "srsearch": requete, "srnamespace": 6, "srlimit": 10})
+        titres = [h["title"] for h in res.get("query", {}).get("search", [])
+                  if h["title"].lower().endswith((".jpg", ".jpeg", ".png", ".webp", ".tif", ".tiff"))]
+    if not titres:
+        return [], "aucun résultat"
+    info = _commons({"action": "query", "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1100,
+                     "titles": "|".join(titres[:10])})
+    pages = {p["title"]: p for p in info.get("query", {}).get("pages", [])}
+    sortie = []
+    for titre in titres[:10]:
+        ii = (pages.get(titre) or {}).get("imageinfo") or []
+        if not ii:
+            continue
+        ii = ii[0]
+        meta = ii.get("extmetadata") or {}
+        licence = _sans_html((meta.get("LicenseShortName") or {}).get("value"))
+        if not LICENCES_LIBRES.match(licence):
+            continue
+        url = ii.get("thumburl") or ii.get("url")
+        ext = os.path.splitext(urllib.parse.urlsplit(url).path)[1].lower()
+        ext = ".png" if ext == ".png" else ".jpg"
+        nom = f"{prefixe}-{len(sortie) + 1}{ext}"
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": AGENT})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                donnees = r.read(MAX_OCTETS)
+        except Exception:
+            continue
+        with open(os.path.join(dossier, nom), "wb") as f:
+            f.write(donnees)
+        sortie.append({"requete": requete, "fichier": f"lectures/images/{nom}", "titre": titre,
+                       "page": ii.get("descriptionurl", ""), "auteur": _sans_html((meta.get("Artist") or {}).get("value"))[:120],
+                       "licence": licence, "description": _sans_html((meta.get("ImageDescription") or {}).get("value"))[:300],
+                       "largeur": ii.get("thumbwidth") or ii.get("width"), "hauteur": ii.get("thumbheight") or ii.get("height")})
+        if len(sortie) >= CANDIDATS_IMAGE:
+            break
+        time.sleep(0.5)
+    return sortie, "" if sortie else "aucune image sous licence libre"
+
+
 def lire_demandes(fichier, sortie):
     """Côté GitHub Actions : lit les adresses de demandes.txt et écrit sortie/textes/ et sortie/index.txt."""
     lignes = open(fichier, encoding="utf-8").read().splitlines()
     entete = lignes[0] if lignes and lignes[0].startswith("#") else "# ?"
     urls = [l.strip() for l in lignes if l.strip().startswith("https://")][:10]
+    requetes = [l.split(":", 1)[1].strip() for l in lignes if l.startswith("image:")][:MAX_REQUETES_IMAGES]
     lecteur = Lecteur(sortie, budget=240, max_texte=MAX_LECTURE)
-    res = lecteur.lire_tout([(u, u, "", urllib.parse.urlsplit(u).netloc) for u in urls])
+    res = lecteur.lire_tout([(u, u, "", urllib.parse.urlsplit(u).netloc) for u in urls]) if urls else {}
     with open(os.path.join(sortie, "demande.txt"), "w", encoding="utf-8") as f:
         f.write(entete + "\n" + "\n".join(urls) + "\n")
     with open(os.path.join(sortie, "index.txt"), "w", encoding="utf-8") as f:
@@ -458,6 +554,21 @@ def lire_demandes(fichier, sortie):
             r = res.get(u, {})
             f.write(f"{u}\n   " + (f"lectures/{r['fichier']} ({r['mots']} mots)" if r.get("fichier")
                                     else f"échec : {r.get('raison', '?')}") + "\n")
+        if requetes:
+            dossier = os.path.join(sortie, "images")
+            os.makedirs(dossier, exist_ok=True)
+            toutes = []
+            for i, q in enumerate(requetes, 1):
+                try:
+                    trouvees, raison = chercher_images(q, dossier, f"q{i}")
+                except Exception as exc:  # API indisponible : la requête suivante est tentée
+                    trouvees, raison = [], f"Commons : {exc.__class__.__name__}"
+                toutes += trouvees
+                f.write(f"image: {q}\n" + ("".join(f"   {t['fichier']}  {t['largeur']}x{t['hauteur']}  {t['titre']}"
+                                                    f"  ({t['licence']}, {t['auteur'][:40]})\n" for t in trouvees)
+                                           or f"   échec : {raison}\n"))
+            with open(os.path.join(sortie, "images.json"), "w", encoding="utf-8") as fj:
+                json.dump(toutes, fj, ensure_ascii=False, indent=1)
     print(open(os.path.join(sortie, "index.txt"), encoding="utf-8").read())
 
 
@@ -469,6 +580,10 @@ def main():
         return texte(sys.argv[2:])
     if cmd == ["demander"]:
         return demander(sys.argv[2:])
+    if cmd == ["images"]:
+        return demander([], sys.argv[2:])
+    if cmd == ["relancer"]:
+        return relancer()
     if cmd == ["lire"]:
         a = argparse.ArgumentParser()
         a.add_argument("fichier")

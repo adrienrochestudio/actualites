@@ -2,28 +2,31 @@ name: Veille
 # Le shell des tâches planifiées Claude n'atteint que GitHub : la veille (flux RSS et texte intégral des articles)
 # tourne ici et sa sortie est publiée sur la branche `veille` (un seul commit, réécrit à chaque passage).
 # Tâche servie (heure de Paris) : « Actualités » à 5h53 tous les jours, qui enchaîne l'IA le samedi et la semaine le dimanche.
-# Les horaires cron sont en UTC et GitHub les retarde souvent : plusieurs passages, le dernier avant la tâche fait foi.
+# Les horaires cron sont en UTC et GitHub les retarde souvent, parfois de plus de dix heures : chaque passage publie,
+# quelle que soit l'heure (déc. 2026 : un garde-fou horaire annulait les passages retardés, veille figée 9 jours).
+# Si la veille a plus de 20 heures au moment de la tâche, celle-ci la relance (veille.py relancer, branche veille-demande).
 #   UTC        hiver (UTC+1)   été (UTC+2)
 #   02:41      3h41            4h41
 #   03:23      4h23            5h23
 #   04:07      5h07            6h07   (en semaine, l'été : ignoré, après la tâche du jour)
 #   05:21      6h21            7h21   (samedi et dimanche ; l'été : ignoré, après la tâche)
-# Lecture à la demande : la tâche pousse demandes.txt sur la branche `lecture-demande` (veille.py demander),
-# ce workflow lit les pages et répond sur la branche `lectures`.
+# Lecture à la demande : la tâche pousse demandes.txt sur la branche `lecture-demande` (veille.py demander ou images),
+# ce workflow lit les pages, cherche et télécharge les images Wikimedia Commons, et répond sur la branche `lectures`.
 on:
   schedule:
     - cron: "41 2 * * *"
     - cron: "23 3 * * *"
     - cron: "7 4 * * *"
     - cron: "21 5 * * 6,0"
+    - cron: "13 */4 * * *"  # filet : un passage toutes les 4 heures, au cas où GitHub saute les autres
   workflow_dispatch:
   push:
-    branches: [lecture-demande]
+    branches: [lecture-demande, veille-demande]
 permissions:
   contents: write
 jobs:
   veille:
-    if: github.event_name != 'push'
+    if: github.event_name != 'push' || github.ref == 'refs/heads/veille-demande'
     runs-on: ubuntu-latest
     timeout-minutes: 40
     concurrency:
@@ -34,13 +37,8 @@ jobs:
         id: horaire
         run: |
           H=$(TZ=Europe/Paris date +%H%M); J=$(TZ=Europe/Paris date +%u)
-          echo "Paris : jour $J, $H"
-          LIMITE=0550; [ "$J" -ge 6 ] && LIMITE=0640
-          if [ "${{ github.event_name }}" = schedule ] && [ "$H" -ge "$LIMITE" ]; then
-            echo "Après la tâche du jour : passage ignoré"; echo "lancer=non" >> "$GITHUB_OUTPUT"
-          else
-            echo "lancer=oui" >> "$GITHUB_OUTPUT"; echo "jour=$J" >> "$GITHUB_OUTPUT"
-          fi
+          echo "Paris : jour $J, $H ($GITHUB_EVENT_NAME)"
+          echo "lancer=oui" >> "$GITHUB_OUTPUT"; echo "jour=$J" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v4
         if: steps.horaire.outputs.lancer == 'oui'
       - uses: actions/setup-python@v5
@@ -80,7 +78,7 @@ jobs:
           git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" veille:veille
 
   lecture:
-    if: github.event_name == 'push'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/lecture-demande'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     concurrency:
