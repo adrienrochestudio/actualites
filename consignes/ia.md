@@ -15,9 +15,15 @@ Lecteur : Adrien, qui travaille sur l'impact environnemental de l'IA et s'en ser
 - Aucune mention d'Ecoprod ni de ses publications.
 - Sur 4 semaines, chaque rubrique traite au moins une fois un sujet hors des États-Unis.
 
+## Images et explications
+
+- Chaque entreprise ou laboratoire qui est le sujet d'un article a son logo, et les personnes qui le dirigent ou qu'on cite ont leur portrait (Cognition et ses fondateurs, par exemple) : `veille.py images` (voir `visuels.md`, Photos), une seule demande groupée à l'étape 6, en `couverture` ou en `duo` dans le corps.
+- Un terme qui revient (modèle ouvert, poids, jetons, inférence, agent) est expliqué la première fois avec des chiffres : combien de modèles ouverts, leur part des téléchargements ou des usages, leur écart de performance mesuré avec les modèles fermés, ce qu'ils coûtent à faire tourner.
+- Modèle d'article (`FORMAT.md`) : `pourquoi` et `faits` en tête de chaque rubrique, `limites` à la fin, paragraphes de 60 mots au plus. Moins de texte d'un bloc : un chiffre en exergue (`chiffre`) et des intertitres rédigés toutes les 150 mots environ.
+
 ## Contenu, dans l'ordre
 
-`une` (100 à 150 mots) : la nouvelle de la semaine en 3 ou 4 phrases, avec un chiffre daté et sa source primaire. `titre` rédigé.
+`une` (100 à 150 mots) : la nouvelle de la semaine en 3 ou 4 phrases, avec un chiffre daté et sa source primaire. `titre` rédigé. Une publication de données environnementales par un grand laboratoire (OpenAI, Google, Anthropic, Mistral, Meta) dans la semaine passe en Une, et l'Environnement l'analyse.
 
 Puis les rubriques (`id`, `etiquette` exacte, `titre` rédigé, `chapo` de deux phrases avec un fait, `minutes` = mots du corps divisés par 200, arrondi). Approfondissements dans un bloc `suite` (« Lire la suite »). Des paragraphes écrits : `liste` seulement pour les repères et le tableau de bord.
 

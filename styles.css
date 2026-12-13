@@ -177,7 +177,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, img:focus-visible 
 .titre { font-size: 31px; line-height: 37px; font-weight: 540; margin: 0; letter-spacing: -0.01em; }
 .sous-titre { font-size: 19px; line-height: 26px; font-weight: 600; margin: 28px 0 6px; }
 .texte {
-  font-size: 18px; line-height: 30px; margin: 0 0 15px;
+  font-size: 18px; line-height: 30px; margin: 0 0 20px;
   /* Coupure des mots : seulement les mots longs, jamais deux lignes coupées de suite. */
   hyphens: auto; -webkit-hyphens: auto;
   hyphenate-limit-chars: 8 4 4; -webkit-hyphenate-limit-before: 4; -webkit-hyphenate-limit-after: 4;
@@ -207,12 +207,29 @@ figcaption.note, .chapo { font-style: italic; }
 .une-titre { padding-bottom: 12px; }
 
 /* Rubriques du jour */
-.rubrique { padding-top: 64px; }
+.rubrique { padding-top: 84px; }
 .rubrique > .titre { padding-bottom: 20px; }
 .rubrique > .titre:has(+ .chapo) { padding-bottom: 12px; }
 .rubrique .chapo + .minutes { margin-top: -4px; }
 .minutes { padding-bottom: 18px; }
 .liste { padding-left: 14px; margin-bottom: 8px; }
+
+/* Modèle d'article (FORMAT.md) : photo en tête, « Pourquoi ça compte », faits en tirets, chiffre en exergue,
+   « Oui, mais » en encart. Peu de texte d'un bloc, de l'air entre les éléments. */
+.tete { margin: 0 0 20px; }
+.libelle { font-weight: 600; }
+.pourquoi { font-size: 19px; line-height: 29px; margin: 0 0 22px; }
+.faits { margin: 0 0 26px; }
+.faits > .libelle { font-size: 15px; line-height: 20px; color: var(--marque); margin: 0 0 8px; }
+.fait { font-size: 18px; line-height: 28px; margin: 0 0 10px; padding-left: 14px; }
+.exergue { margin: 30px 0; }
+.exergue-valeur { font-size: 48px; line-height: 52px; font-weight: 540; color: var(--marque); margin: 0;
+  letter-spacing: -0.01em; }
+.exergue-texte { font-size: 17px; line-height: 24px; color: var(--note); margin: 6px 0 0; }
+.limites { background: var(--encart); padding: 20px 22px; margin: 30px 0 12px; font-size: 17px; line-height: 27px; }
+@media (max-width: 560px) {
+  .limites { margin-left: calc(-1 * var(--marge)); margin-right: calc(-1 * var(--marge)); padding: 20px var(--marge); }
+}
 .sources { padding-top: 10px; }
 
 /* Figures */

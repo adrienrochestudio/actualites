@@ -24,14 +24,14 @@ import os
 import sys
 
 ORDRE = {
-    "fr": ["Monde", "France", "Brésil", "Le chiffre du jour", "Comprendre", "Finance", "Cinéma", "Environnement",
-           "Carte expliquée"],
-    "pt": ["Monde", "Brésil", "France", "Politique du Brésil", "Le chiffre du jour", "Architecture", "Cinéma",
-           "Environnement", "Carte expliquée"],
+    "fr": ["L'événement", "Monde", "France", "Brésil", "Le chiffre du jour", "Comprendre", "Finance", "Patrimoine",
+           "Cinéma", "Environnement", "C'était mieux avant ?", "Carte expliquée"],
+    "pt": ["L'événement", "Monde", "Brésil", "France", "Politique du Brésil", "Le chiffre du jour", "Architecture",
+           "Cinéma", "Environnement", "Carte expliquée"],
 }
 # Étiquettes et noms de brèves connus : traduits ici, sans passer par la traduction.
 NOMS_PT = {
-    "Monde": "Mundo", "France": "França", "Brésil": "Brasil", "Politique du Brésil": "Política brasileira",
+    "L'événement": "O acontecimento", "Monde": "Mundo", "France": "França", "Brésil": "Brasil", "Politique du Brésil": "Política brasileira",
     "Le chiffre du jour": "O número do dia", "Le chiffre": "O número", "Comprendre": "Entender", "Finance": "Finanças",
     "Cinéma": "Cinema",
     "Environnement": "Meio ambiente", "Architecture": "Arquitetura", "Carte expliquée": "Mapa explicado",
@@ -116,6 +116,9 @@ def champs_blocs(blocs):
             if b.get("titre"):
                 yield b, "titre"
             yield from champs_blocs(b.get("blocs", []))
+        elif t == "chiffre":
+            yield b, "valeur"
+            yield b, "texte"
         elif t == "image":
             if b.get("legende"):
                 yield b, "legende"
@@ -138,9 +141,13 @@ def champs(ed, liste):
     for r in ed[liste]:
         if r["etiquette"] not in NOMS_PT:
             yield r, "etiquette"
-        for cle in ("titre", "chapo"):
+        for cle in ("titre", "chapo", "pourquoi"):
             if r.get(cle):
                 yield r, cle
+        for i in range(len(r.get("faits") or [])):
+            yield r["faits"], i
+        if r.get("limites"):
+            yield r, "limites"
         couv = r.get("couverture")
         if couv:
             if couv.get("type") in TYPES_VISUELS:

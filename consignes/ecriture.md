@@ -12,7 +12,13 @@ Lues par les trois tâches. Condensé du skill `sans-trace-ia` : ne pas charger 
 - Le dernier paragraphe apporte encore un fait : une échéance datée, un chiffre de contexte. Jamais de conclusion générale ni de morale (« l'enjeu dépasse… », « se joue à l'échelle… », « reste à savoir… »).
 - Édition du jour : les longueurs sont des plafonds, couper plutôt qu'allonger (paragraphes de 50 mots au plus). Semaine et IA : la matière fixe la longueur ; pour atteindre une cible, ajouter des faits sourcés dans le corps du texte, jamais un paragraphe de remplissage à la fin.
 - Ne pas dire pourquoi un sujet est important : les faits le montrent.
-- Pas de redite : un chiffre n'apparaît qu'une fois par édition (hors Une et quiz). Un sujet récent n'est repris qu'avec un fait nouveau, dit dans le titre. `historique.py verifier` signale les deux.
+- Pas de redite : un chiffre n'apparaît qu'une fois par édition (hors Une et quiz), une phrase ne redit pas le titre, le `pourquoi` ni un des `faits`. Un sujet récent n'est repris qu'avec un fait nouveau, dit dans le titre. `historique.py verifier` signale les deux.
+
+## Regard critique
+
+- Toute annonce (plan, loi, programme, accord, technologie, résultat d'entreprise) est jugée sur ses effets : est-ce que ça marche ailleurs ou avant, avec quels chiffres ; quel impact réel à l'échelle du problème (« 2 milliards, soit 3 % des besoins ») ; qui critique, nommé, et avec quel argument ; ce qui pourrait en faire une fausse bonne nouvelle (financement non voté, calendrier, effet d'annonce, précédent raté).
+- Beaucoup de chiffres ne font pas une analyse : chaque chiffre sert à répondre à la question de l'article. Un chiffre qui ne compare rien ni n'explique rien est coupé.
+- Dans l'édition du jour, ce regard va en priorité dans `limites` (« Oui, mais »).
 
 ## Sources
 
@@ -22,7 +28,7 @@ Lues par les trois tâches. Condensé du skill `sans-trace-ia` : ne pas charger 
 - Un fait de contexte durable (programme du FMI, gouvernement en place, part de marché, statut juridique) est vérifié sur une source de moins de 3 mois, jamais écrit de mémoire.
 - Sources en désaccord : trancher par la source primaire ; à défaut, retenir la plus sûre et le dire dans `note_sources`. Jamais « les chiffres varient selon les sources » ni « ce chiffre n'est pas confirmé » dans le texte : un chiffre non confirmé ne paraît pas.
 - Distinguer mesure, estimation et déclaration. Une estimation donne sa méthode ou sa fourchette.
-- `sources` : `titre` est le nom court du média ou de l'institution (« FMI », « Reuters »), un média une fois par article. Un calcul de la rédaction est signalé dans `note_sources`. Jamais un chiffre, une citation ou une source inventés.
+- `sources` : `titre` est le nom court du média ou de l'institution (« FMI », « Reuters »), un média une fois par article. Un calcul fait à partir des sources s'écrit simplement dans le texte (« soit environ 108 milliards de dollars »), sans le signaler : jamais « calcul de la rédaction », « selon nos calculs » ni leur traduction (`publier.py` les refuse). Jamais un chiffre, une citation ou une source inventés.
 
 ## Accès au web
 

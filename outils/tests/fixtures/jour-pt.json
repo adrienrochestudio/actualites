@@ -103,7 +103,14 @@
      "titre": "Comissão Europeia",
      "url": "https://policy.trade.ec.europa.eu/"
     }
-   ]
+   ],
+   "pourquoi": "O assunto toca um mercado acompanhado pela indústria europeia.",
+   "faits": [
+    "Primeiro fato, uma linha curta.",
+    "Segundo fato, uma linha curta.",
+    "Terceiro fato, uma linha curta."
+   ],
+   "limites": "O efeito real dependerá da aplicação, que nada garante ainda."
   },
   {
    "etiquette": "Brasil",
@@ -180,7 +187,14 @@
      "titre": "Folha de S.Paulo",
      "url": "https://www1.folha.uol.com.br/"
     }
-   ]
+   ],
+   "pourquoi": "O assunto toca um mercado acompanhado pela indústria europeia.",
+   "faits": [
+    "Primeiro fato, uma linha curta.",
+    "Segundo fato, uma linha curta.",
+    "Terceiro fato, uma linha curta."
+   ],
+   "limites": "O efeito real dependerá da aplicação, que nada garante ainda."
   },
   {
    "etiquette": "França",
@@ -273,7 +287,14 @@
      "titre": "Le Monde",
      "url": "https://www.lemonde.fr/economie/"
     }
-   ]
+   ],
+   "pourquoi": "O assunto toca um mercado acompanhado pela indústria europeia.",
+   "faits": [
+    "Primeiro fato, uma linha curta.",
+    "Segundo fato, uma linha curta.",
+    "Terceiro fato, uma linha curta."
+   ],
+   "limites": "O efeito real dependerá da aplicação, que nada garante ainda."
   },
   {
    "etiquette": "Política brasileira",
@@ -370,7 +391,14 @@
      "titre": "Agência Brasil",
      "url": "https://agenciabrasil.ebc.com.br/"
     }
-   ]
+   ],
+   "pourquoi": "O assunto toca um mercado acompanhado pela indústria europeia.",
+   "faits": [
+    "Primeiro fato, uma linha curta.",
+    "Segundo fato, uma linha curta.",
+    "Terceiro fato, uma linha curta."
+   ],
+   "limites": "O efeito real dependerá da aplicação, que nada garante ainda."
   },
   {
    "etiquette": "O número do dia",
@@ -461,7 +489,14 @@
      "titre": "IBGE",
      "url": "https://www.ibge.gov.br/estatisticas.html"
     }
-   ]
+   ],
+   "pourquoi": "O assunto toca um mercado acompanhado pela indústria europeia.",
+   "faits": [
+    "Primeiro fato, uma linha curta.",
+    "Segundo fato, uma linha curta.",
+    "Terceiro fato, uma linha curta."
+   ],
+   "limites": "O efeito real dependerá da aplicação, que nada garante ainda."
   },
   {
    "etiquette": "Cinema",
@@ -520,7 +555,14 @@
      "titre": "Le Film français",
      "url": "https://www.lefilmfrancais.com/"
     }
-   ]
+   ],
+   "pourquoi": "O assunto toca um mercado acompanhado pela indústria europeia.",
+   "faits": [
+    "Primeiro fato, uma linha curta.",
+    "Segundo fato, uma linha curta.",
+    "Terceiro fato, uma linha curta."
+   ],
+   "limites": "O efeito real dependerá da aplicação, que nada garante ainda."
   },
   {
    "etiquette": "Meio ambiente",
@@ -583,7 +625,14 @@
      "titre": "NASA Earth Observatory",
      "url": "https://earthobservatory.nasa.gov/"
     }
-   ]
+   ],
+   "pourquoi": "O assunto toca um mercado acompanhado pela indústria europeia.",
+   "faits": [
+    "Primeiro fato, uma linha curta.",
+    "Segundo fato, uma linha curta.",
+    "Terceiro fato, uma linha curta."
+   ],
+   "limites": "O efeito real dependerá da aplicação, que nada garante ainda."
   },
   {
    "etiquette": "Mapa explicado",

@@ -200,12 +200,27 @@ def test_controles():
     verifier(refuse(ed, "jour", "cascade"), "type schema refusé, avec renvoi vers cascade, empile, tableau, matrice")
     # Édition du jour (déc. 2026) : 3 graphiques au plus, de types différents ; une image par rubrique d'actualité ;
     # longueurs plafonnées et paragraphes de 50 mots au plus.
-    ed = copy.deepcopy(jour)
+    ed = copy.deepcopy(jour)  # 3 graphiques dans la fixture : 3 de plus en font 6
     ed["rubriques"][4]["blocs"].append(fixtures.v_points())
-    verifier(any("3 au plus" in x for x in publier.controler(ed, "jour")), "4 graphiques dans l'édition du jour refusés")
+    ed["rubriques"][6]["blocs"].append(fixtures.v_ecart())
+    ed["rubriques"][7]["blocs"].append(fixtures.v_echelle())
+    verifier(any("5 au plus" in x for x in publier.controler(ed, "jour")), "6 graphiques dans l'édition du jour refusés")
     ed = copy.deepcopy(jour)
-    ed["rubriques"][4]["blocs"].append(fixtures.v_cascade())
-    verifier(any("même type" in x for x in publier.controler(ed, "jour")), "deux graphiques du même type refusés")
+    ed["rubriques"][4]["blocs"] += [fixtures.v_points(), fixtures.v_ecart(), fixtures.v_echelle()]
+    verifier(any("par rubrique" in x for x in publier.controler(ed, "jour")), "3 graphiques dans une rubrique refusés")
+    ed = copy.deepcopy(jour)
+    ed["rubriques"][0].pop("pourquoi")
+    ed["rubriques"][0].pop("limites")
+    m = publier.controler(ed, "jour")
+    verifier(any("pourquoi obligatoire" in x for x in m) and any("limites obligatoire" in x for x in m),
+             "rubrique d'actualité sans « Pourquoi ça compte » ni « Oui, mais » refusée")
+    ed = copy.deepcopy(jour)
+    ed["rubriques"][0]["note_sources"] = "Le total est un calcul de la rédaction."
+    verifier(any("calcul de la rédaction" in x for x in publier.controler(ed, "jour")),
+             "mention « calcul de la rédaction » refusée")
+    ed = copy.deepcopy(jour)
+    ed["rubriques"][0]["blocs"].append({"type": "chiffre", "valeur": "24 %", "texte": " ".join(["mot"] * 14)})
+    verifier(refuse(ed, "jour", "chiffre en exergue"), "chiffre en exergue trop long refusé")
     ed = copy.deepcopy(jour)
     ed["rubriques"][0]["blocs"] = [b for b in ed["rubriques"][0]["blocs"] if b["type"] != "image"]
     verifier(any("Monde : duo ou image obligatoire" in x for x in publier.controler(ed, "jour")),

@@ -50,7 +50,7 @@ ENTETES = {
     "echeances.txt": "# Suites à reprendre. Format : AAAA-MM-JJ (date de l'échéance) | genre | ce qui doit arriver | url",
     "journal.txt": "# Journal d'exécution des tâches (30 jours). Format : AAAA-MM-JJ HH:MM (Paris) | tâche | étape | état",
 }
-A_NOTION = {"Comprendre", "Carte expliquée", "Architecture", "Le chiffre du jour"}
+A_NOTION = {"Comprendre", "Carte expliquée", "Architecture", "Le chiffre du jour", "Patrimoine", "C'était mieux avant ?"}
 ANCIENNES_IA = {"Intelligence artificielle", "IA, technique", "IA et technologie"}
 TACHES = {"jour", "semaine", "ia"}
 VIDES = set("""avec dans pour sans sous entre leur leurs mais plus moins comme apres avant depuis contre
@@ -226,7 +226,7 @@ def raisons(nouveau, ancien, banales=frozenset()):
 # ---------- lecture des contenus JSON ----------
 
 def textes_bloc(b):
-    for cle in ("texte", "titre", "legende", "detail"):
+    for cle in ("valeur", "texte", "titre", "legende", "detail"):
         if isinstance(b.get(cle), str):
             yield b[cle]
     for i in b.get("items", []) or []:
@@ -241,9 +241,9 @@ def textes_bloc(b):
 
 def corps(r):
     """Texte de la rubrique, sans les visuels de données (leurs valeurs sont dans le texte ou n'y sont pas)."""
-    morceaux = [r.get("chapo", "")]
+    morceaux = [r.get("chapo", ""), r.get("pourquoi", ""), *(r.get("faits") or []), r.get("limites", "")]
     for b in r.get("blocs", []):
-        if b.get("type") in ("p", "sous_titre", "liste", "etapes", "suite"):
+        if b.get("type") in ("p", "sous_titre", "liste", "etapes", "suite", "chiffre"):
             morceaux.extend(textes_bloc(b))
     return "\n".join(x for x in morceaux if x)
 

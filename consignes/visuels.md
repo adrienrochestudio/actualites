@@ -5,8 +5,10 @@ Les types et leurs champs sont dans `FORMAT.md` (Blocs d'image, Visuels de donn�
 ## Principe
 
 Deux familles, deux règles.
-- Photos, portraits, logos : une par rubrique d'actualité de l'édition du jour (voir Photos). Elle montre le lieu, l'objet ou la personne dont parle l'article.
-- Graphiques : un graphique prouve quelque chose que le texte ne montre pas (une série, une référence, une comparaison). Sinon, pas de graphique. Édition du jour : 3 au plus.
+- Photos, portraits, logos : une par rubrique d'actualité de l'édition du jour, en `couverture` (voir Photos). Elle montre le lieu, l'objet ou la personne dont parle l'article. Une personne ou une organisation qui revient dans l'article a son portrait ou son logo, dans le corps (`image` ou `duo`).
+- Graphiques : un graphique prouve quelque chose que le texte ne montre pas (une série, une référence, une comparaison). Sinon, pas de graphique. Édition du jour : 2 au plus par rubrique, 5 au plus par édition.
+- Plutôt que d'écrire une suite de chiffres (« en juin l'inflation était de…, en juillet… »), les mettre dans un graphique et commenter le mouvement en une phrase.
+- Chiffre en exergue (bloc `chiffre`) : un par article au plus, le chiffre central (« 24 % du cuivre mondial »). Pas un chiffre déjà en grand dans le titre (Chiffre du jour).
 
 ## Quand ne pas en mettre
 
@@ -28,7 +30,7 @@ Deux familles, deux règles.
 
 ## Variété
 
-- Édition du jour : 3 graphiques au plus, tous de types différents (cartes de lieux exceptées).
+- Édition du jour : 2 graphiques au plus par rubrique, 5 au plus par édition, 2 du même type au plus (cartes de lieux exceptées).
 - Semaine et IA : au moins 4 types différents parmi les visuels dessinés, 2 du même type au plus (cartes exceptées).
 - Une même rubrique ne reprend pas le type de visuel de la veille quand un autre convient.
 
@@ -42,7 +44,10 @@ Deux familles, deux règles.
 Jour
 - Une : une image seulement si elle nomme une personne ou une organisation peu connue (portrait, logo).
 - Monde, France, Brésil, Politique du Brésil : `carte` des lieux peu connus, `courbe` ou `barres` avec référence pour un indicateur, `chronologie` de 4 à 8 étapes datées quand leur ordre compte (dessinée à pas régulier, les dates écrites donnent les intervalles), portrait d'une personne importante peu médiatisée.
-- Le chiffre du jour : `echelle`, `points` ou `ecart` ; `barres` seulement avec une référence.
+- Le chiffre du jour : deux graphiques possibles, le chiffre dans sa série (`courbe` sur 10 ans ou plus, par exemple l'inflation mois par mois comparée aux années précédentes) et sa comparaison (`barres` d'autres pays, `ecart`, `echelle`, `points`).
+- L'événement : un graphique qui donne le recul (la série longue, le résultat comparé aux élections précédentes, la chute replacée dans l'historique).
+- Patrimoine : `courbe` (taux, rendements sur longue période), `cascade` (ce que coûte un achat immobilier, ce que rapporte un placement après frais et impôts), `tableau` (comparer des placements sur rendement, risque, fiscalité, disponibilité).
+- C'était mieux avant ? : une `courbe` longue obligatoire, une seconde (`barres`, `ecart`) si elle apporte une comparaison.
 - Comprendre : `cascade` pour un montant qui se décompose, `courbe` pour un prix ou un taux, `tableau` pour comparer plusieurs pays ou acteurs sur deux à quatre mesures (taux, inflation, change pour un carry trade), `matrice` pour situer des acteurs sur deux critères chiffrés.
 - Finance : toujours une `courbe` (au moins 5 points, annotation sur l'événement du jour).
 - Cinéma : `courbe` (fréquentation, production), `cascade` (plan de financement d'un film), `empile` (parts de marché).
@@ -77,4 +82,4 @@ IA
 - Portrait (`"largeur": 360`) : une personne importante pour le sujet et peu médiatisée (un ministre des Finances africain, un juge, une chercheuse). Jamais Trump, Bolsonaro, Lula, Macron ni une figure vue partout. Légende : nom, fonction, pourquoi elle compte aujourd'hui.
 - Logo (`"largeur": 240`) : seulement pour une organisation peu connue dont le nom revient dans tout l'article.
 - Photo pleine largeur (`"largeur": 1100`) : un lieu, un bâtiment, un objet technique (data center, puce, port, mine).
-- Recherche sur Commons avec WebFetch (pas curl) : `https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=NOM&srnamespace=6&srlimit=5&format=json`, puis `https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=1100&format=json&titles=File:...` ; utiliser `thumburl` (`iiurlwidth=500` pour un portrait ou un logo), auteur et licence dans `credit`. Si Commons ne répond pas, la page Wikipédia du sujet (WebFetch) donne le nom du fichier de son illustration. `veille.py demander` ne marche pas sur l'API Commons (robots.txt). Pas plus de deux tentatives par image.
+- La tâche n'atteint pas Wikimedia Commons : les images passent par GitHub Actions. `python3 outils/veille.py images "requête" ...` (12 requêtes au plus par demande, deux demandes au plus par édition) cherche l'image principale de la page Wikipédia du sujet puis Commons, ne garde que les licences libres et télécharge jusqu'à 3 candidats par requête dans `lectures/images/`, avec auteur, licence et page dans `lectures/images.json`. Requêtes : le nom propre exact (personne, bâtiment, site, organisation), ou `File:<nom exact>` quand on le connaît. Regarder le candidat (Read) avant de le prendre. Dans le JSON : `"fichier": "lectures/images/q1-1.jpg"`, `credit` = `{"titre": "<auteur>, <licence>", "url": "<page>"}`.

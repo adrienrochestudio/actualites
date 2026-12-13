@@ -60,7 +60,7 @@ FICHIERS_APP = [
     "icons/icon-512-maskable.png", "textes.js", "globe.js", "suivi.js", "geo/terre.json",
     "fonts/source-serif-4-var.woff2", "fonts/source-serif-4-var-italic.woff2", "fonts/LICENSE-OFL.txt",
 ]
-BLOCS_TEXTE = {"p", "sous_titre", "liste", "etapes", "suite"}
+BLOCS_TEXTE = {"p", "sous_titre", "liste", "etapes", "suite", "chiffre"}
 BLOCS_IMAGE = {"image", "duo"}
 VISUELS = set(visuels.TYPES)
 TYPES = BLOCS_TEXTE | BLOCS_IMAGE | VISUELS
@@ -153,6 +153,7 @@ TYPO_FR = [
     (re.compile(r" »"), NBSP + "»"),
 ]
 CHAMPS_TEXTE = {"texte", "titre", "legende", "chapo", "detail", "valeur", "nom", "colonnes", "note_sources",
+                "pourquoi", "faits", "limites",
                 "items", "date_texte", "date_texte_semaine", "semaine_texte", "question", "choix", "explication"}
 
 
@@ -226,6 +227,12 @@ def verifier_bloc(b, ou, dans_suite=False):
             erreur(f"{ou} : bloc suite vide")
         for x in b["blocs"]:
             verifier_bloc(x, ou, dans_suite=True)
+    elif t == "chiffre":
+        if not str(b.get("valeur", "")).strip() or not str(b.get("texte", "")).strip():
+            erreur(f"{ou} : chiffre = {{\"valeur\": \"24 %\", \"texte\": \"du cuivre mondial\"}}")
+        if len(str(b["valeur"])) > CHIFFRE_MAX or mots(b["texte"]) > CHIFFRE_TEXTE_MAX:
+            erreur(f"{ou} : chiffre en exergue : valeur de {CHIFFRE_MAX} caractères et texte de "
+                   f"{CHIFFRE_TEXTE_MAX} mots au plus (« {b['valeur']} {b['texte'][:40]} »)")
     elif t == "etapes":
         pas = b.get("pas") or []
         if len(pas) < 2 or not all(isinstance(p, dict) and p.get("titre") and p.get("detail") for p in pas):
@@ -272,6 +279,15 @@ def verifier(ed, genre):
                 erreur(f"{liste[:-1]} sans {cle} : {ou}")
         if "a_retenir" in r:
             erreur(f"{ou} : « À retenir » n'existe plus (champ a_retenir à retirer)")
+        for cle in ("pourquoi", "limites"):
+            if cle in r and not (isinstance(r[cle], str) and r[cle].strip()):
+                erreur(f"{ou} : {cle} est une phrase (texte non vide)")
+        if "faits" in r and not (isinstance(r["faits"], list) and all(isinstance(x, str) and x.strip()
+                                                                       for x in r["faits"])):
+            erreur(f"{ou} : faits = [\"une ligne\", ...]")
+        couv = r.get("couverture")
+        if genre != "semaine" and couv and (couv.get("type", "image") != "image" or not (couv.get("url") or couv.get("fichier"))):
+            erreur(f"{ou} : couverture = bloc image (photo, portrait ou logo) avec url ou fichier")
         verifier_sources(r.get("sources"), ou)
         if genre == "semaine":
             couv = r.get("couverture")
@@ -482,16 +498,26 @@ CIBLES = {
     "Comprendre": 400, "Entender": 400, "Finance": 250, "Finanças": 250, "Cinéma": 200, "Cinema": 200,
     "Environnement": 250, "Meio ambiente": 250, "Architecture": 200, "Arquitetura": 200,
     "Carte expliquée": 200, "Mapa explicado": 200,
+    "L'événement": 350, "O acontecimento": 350, "Patrimoine": 250, "C'était mieux avant ?": 200,
 }
 TAUX_LONGUEUR = 0.75
 TAUX_LONGUEUR_MAX = 1.15
 MOTS_PARAGRAPHE_JOUR = 50
 # Une image (photo, portrait ou logo, bloc image ou duo) par rubrique d'actualité ; carte expliquée : sa carte.
-_AVEC_IMAGE = ["Monde", "Mundo", "France", "França", "Brésil", "Brasil", "Politique du Brésil", "Política brasileira",
+_AVEC_IMAGE = ["L'événement", "O acontecimento", "Patrimoine", "Monde", "Mundo", "France", "França", "Brésil", "Brasil", "Politique du Brésil", "Política brasileira",
                "Comprendre", "Entender", "Finance", "Finanças", "Cinéma", "Cinema", "Environnement", "Meio ambiente",
                "Architecture", "Arquitetura"]
 IMAGE_OBLIGATOIRE = {e: {"image", "duo"} for e in _AVEC_IMAGE}
 IMAGE_OBLIGATOIRE.update({"Carte expliquée": {"image", "choroplethe"}, "Mapa explicado": {"image", "choroplethe"}})
+# Modèle Axios (déc. 2026) : « Pourquoi ça compte », faits en tirets, « Oui, mais » (limites, critiques).
+AXIOS = set(_AVEC_IMAGE)
+IDEES_RECUES = {"C'était mieux avant ?"}  # faits = arguments chiffrés, limites = ce qui est vrai, une courbe longue
+POURQUOI_MAX, FAIT_MAX, LIMITES_MAX = 30, 25, 70
+FAITS_MIN, FAITS_MAX = 3, 5
+CHIFFRE_MAX, CHIFFRE_TEXTE_MAX = 12, 10
+GRAPHIQUES_PAR_RUBRIQUE = 2
+MENTIONS_INTERDITES = ("calcul de la rédaction", "calculs de la rédaction", "cálculo da redação",
+                       "cálculos da redação", "selon nos calculs", "segundo nossos cálculos")
 FINANCE = {"Finance", "Finanças"}
 NATURES = {"portrait", "logo", "donnees", "photo"}
 
@@ -510,7 +536,7 @@ TOLERANCE_LONGUEUR = 0.9  # sous 90 % du bas de la fourchette : manque
 # Visuels (audit C, 7.4).
 TITRE_MAX = 90
 MIN_TYPES_JOUR = 4  # semaine et IA (conseil)
-MAX_GRAPHIQUES_JOUR = 3  # édition du jour : graphiques dessinés, cartes de lieux exceptées, tous de types différents
+MAX_GRAPHIQUES_JOUR = 5  # édition du jour : graphiques dessinés, cartes de lieux exceptées ; 2 par rubrique au plus
 MAX_MEME_TYPE = 2
 TAUX_RECOUVREMENT = 0.6
 MIN_POINTS_COURBE = 5
@@ -524,7 +550,7 @@ def mots(texte):
 
 def mots_corps(r):
     """Mots du corps d'un article, conteneurs `suite` et `etapes` compris."""
-    n = 0
+    n = mots(r.get("pourquoi", "")) + mots(r.get("limites", "")) + sum(mots(x) for x in r.get("faits") or [])
     for b in tous_blocs(r["blocs"]):
         if b["type"] in ("p", "sous_titre"):
             n += mots(b.get("texte", ""))
@@ -643,8 +669,6 @@ def controler_visuels(ed, genre):
     if genre == "jour" and len(graphiques) > MAX_GRAPHIQUES_JOUR:
         m.append(f"visuels : {len(graphiques)} graphiques ({', '.join(graphiques)}), "
                  f"{MAX_GRAPHIQUES_JOUR} au plus par édition du jour")
-    if genre == "jour" and len(set(graphiques)) < len(graphiques):
-        m.append("visuels : deux graphiques du même type dans l'édition du jour")
     return m
 
 
@@ -675,9 +699,32 @@ def controler_jour(ed):
             m.append(f"{r['etiquette']} : {len(longs)} paragraphe(s) de plus de {MOTS_PARAGRAPHE_JOUR} mots "
                      f"({', '.join(map(str, longs))})")
         types = {b["type"] for b in tous_blocs(r["blocs"])}
+        if (r.get("couverture") or {}).get("url") or (r.get("couverture") or {}).get("fichier"):
+            types.add("image")
         exige = IMAGE_OBLIGATOIRE.get(r["etiquette"])
         if exige and not types & exige:
-            m.append(f"{r['etiquette']} : {' ou '.join(sorted(exige))} obligatoire")
+            m.append(f"{r['etiquette']} : {' ou '.join(sorted(exige))} obligatoire (photo en tête : couverture)")
+        e = r["etiquette"]
+        graphiques = [b["type"] for b in tous_blocs(r["blocs"]) if b["type"] in VISUELS and b["type"] != "carte"]
+        if len(graphiques) > GRAPHIQUES_PAR_RUBRIQUE:
+            m.append(f"{e} : {len(graphiques)} graphiques, {GRAPHIQUES_PAR_RUBRIQUE} au plus par rubrique")
+        if e in AXIOS or e in IDEES_RECUES:
+            faits = r.get("faits") or []
+            if e in AXIOS and not r.get("pourquoi"):
+                m.append(f"{e} : pourquoi obligatoire (« Pourquoi ça compte », une phrase)")
+            elif mots(r.get("pourquoi", "")) > POURQUOI_MAX:
+                m.append(f"{e} : pourquoi de {mots(r['pourquoi'])} mots, {POURQUOI_MAX} au plus")
+            if not FAITS_MIN <= len(faits) <= FAITS_MAX:
+                m.append(f"{e} : faits : {len(faits)} ligne(s), de {FAITS_MIN} à {FAITS_MAX}")
+            longs = [x for x in faits if mots(x) > FAIT_MAX]
+            if longs:
+                m.append(f"{e} : {len(longs)} fait(s) de plus de {FAIT_MAX} mots")
+            if not r.get("limites"):
+                m.append(f"{e} : limites obligatoire (« Oui, mais » : efficacité, critiques, ce qui peut décevoir)")
+            elif mots(r["limites"]) > LIMITES_MAX:
+                m.append(f"{e} : limites de {mots(r['limites'])} mots, {LIMITES_MAX} au plus")
+        if e in IDEES_RECUES and not graphiques:
+            m.append(f"{e} : une courbe longue (ou un autre graphique) obligatoire")
         if r["etiquette"] not in ("Carte expliquée", "Mapa explicado") and len(r.get("sources", [])) < 2:
             m.append(f"{r['etiquette']} : au moins deux sources")
     for el in images(ed, "jour"):
@@ -729,6 +776,10 @@ def controler_ia(ed):
 def controler(ed, genre="jour"):
     """Liste des manques d'un contenu (vide si tout va bien)."""
     m = []
+    brut = json.dumps(ed, ensure_ascii=False).lower()
+    for mention in MENTIONS_INTERDITES:
+        if mention in brut:
+            m.append(f"mention « {mention} » interdite : écrire le calcul simplement (« soit environ… »)")
     if genre == "jour":
         m += controler_jour(ed) + controler_quiz(ed)
     elif genre == "ia":
@@ -776,7 +827,8 @@ def texte(ed):
                    (ed["une"].get("image") or {}).get("legende", "")]
     for r in ed.get("rubriques", []) + ed.get("sujets", []):
         couv = r.get("couverture") or {}
-        lignes += [r["titre"], r.get("chapo", "")]
+        lignes += [r["titre"], r.get("chapo", ""), r.get("pourquoi", "")] + list(r.get("faits") or [])
+        lignes.append(r.get("limites", ""))
         lignes += list(textes_visuel(couv)) if couv.get("type") in VISUELS else [couv.get("legende", "")]
         for b in tous_blocs(r["blocs"]):
             t = b["type"]
@@ -788,6 +840,8 @@ def texte(ed):
                 lignes += [b.get("titre", "")] + [f"{p.get('titre', '')}. {p.get('detail', '')}" for p in b.get("pas", [])]
             elif t == "suite":
                 lignes.append(b.get("titre", ""))
+            elif t == "chiffre":
+                lignes.append(f"{b.get('valeur', '')} {b.get('texte', '')}")
             elif t == "image":
                 lignes.append(b.get("legende", ""))
             elif t == "duo":

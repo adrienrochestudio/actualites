@@ -119,7 +119,7 @@ struct Bloc: Codable, Hashable {
     /// Types que VueBloc affiche (FORMAT.md). Un autre type n'est pas affiché par l'app :
     /// le contrôle (Controle/main.swift) et outils/verifier_app.py échouent s'il apparaît.
     static let typesAffiches: Set<String> = [
-        "p", "sous_titre", "liste", "etapes", "suite", "image", "duo",
+        "p", "sous_titre", "liste", "chiffre", "etapes", "suite", "image", "duo",
         "courbe", "barres", "ecart", "cascade", "points", "echelle", "surfaces", "empile",
         "chronologie", "carte", "choroplethe", "matrice", "tableau",
     ]
@@ -129,6 +129,8 @@ struct Bloc: Codable, Hashable {
 
     let type: String
     let texte: String?
+    /// Bloc "chiffre" : la valeur en exergue (« 24 % »), texte = ce qu'elle mesure.
+    let valeur: String?
     /// Titre d'un visuel, d'un bloc etapes ou d'une suite.
     let titre: String?
     let items: [String]?
@@ -179,6 +181,7 @@ struct Bloc: Codable, Hashable {
         let c = try decoder.container(keyedBy: CodingKeys.self)
         type = try c.decode(String.self, forKey: .type)
         texte = c.souple(String.self, .texte)
+        valeur = c.souple(String.self, .valeur)
         titre = c.souple(String.self, .titre)
         items = c.textes(.items)
         elements = c.tolerant([Element].self, .elements)
@@ -201,11 +204,15 @@ struct Bloc: Codable, Hashable {
 }
 
 /// Rubrique du jour, dossier de la semaine ou rubrique de la veille IA.
-/// chapo : dossiers et IA ; couverture : dossiers ; minutes : IA ; a_retenir : anciennes éditions seulement.
+/// chapo : dossiers et IA ; couverture : photo en tête (jour) ou couverture (dossiers) ; minutes : IA ;
+/// pourquoi, faits, limites : modèle d'article (FORMAT.md) ; a_retenir : anciennes éditions seulement.
 struct Article: Codable, Hashable, Identifiable {
     let etiquette: String
     let titre: String
     let chapo: String?
+    let pourquoi: String?
+    let faits: [String]?
+    let limites: String?
     let minutes: Int?
     let couverture: Element?
     let blocs: [Bloc]
@@ -219,6 +226,9 @@ struct Article: Codable, Hashable, Identifiable {
         etiquette = try c.decode(String.self, forKey: .etiquette)
         titre = try c.decode(String.self, forKey: .titre)
         chapo = c.souple(String.self, .chapo)
+        pourquoi = c.souple(String.self, .pourquoi)
+        faits = c.textes(.faits)
+        limites = c.souple(String.self, .limites)
         minutes = c.souple(Int.self, .minutes)
         couverture = c.souple(Element.self, .couverture)
         blocs = c.tolerant([Bloc].self, .blocs) ?? []

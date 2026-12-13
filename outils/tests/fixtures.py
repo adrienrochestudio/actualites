@@ -251,6 +251,27 @@ def court(langue, mots):
     return remplir(langue, mots, par_paragraphe=2)
 
 
+AXIOS = {
+    "fr": {"pourquoi": "Le sujet touche un marché que suivent les industriels européens.",
+           "faits": ["Premier fait, une ligne courte.", "Deuxième fait, une ligne courte.",
+                     "Troisième fait, une ligne courte."],
+           "limites": "L'effet réel dépendra de la mise en œuvre, que rien ne garantit encore."},
+    "pt": {"pourquoi": "O assunto toca um mercado acompanhado pela indústria europeia.",
+           "faits": ["Primeiro fato, uma linha curta.", "Segundo fato, uma linha curta.",
+                     "Terceiro fato, uma linha curta."],
+           "limites": "O efeito real dependerá da aplicação, que nada garante ainda."},
+}
+
+
+def modele(rubriques, langue):
+    """Champs du modèle d'article (pourquoi, faits, limites) sur les rubriques d'actualité."""
+    import publier  # noqa: E402  (import tardif, comme dans ia_fr)
+    for r in rubriques:
+        if r["etiquette"] in publier.AXIOS:
+            r.update(json.loads(json.dumps(AXIOS[langue])))
+    return rubriques
+
+
 def photo(legende, nature="photo"):
     """Image d'essai locale (img/batiment.jpg ou img/portrait.jpg) ; une par rubrique d'actualité du jour."""
     portrait = nature == "portrait"
@@ -295,9 +316,10 @@ def jour_fr():
               + court("fr", 90),
               "sources": [S_AIE, src("Arizona Corporation Commission", "https://azcc.gov/")]})
     r.append({"etiquette": "Comprendre", "titre": "Le carry trade, ou comment le yen finance les marchés",
+              "couverture": photo("Le siège de la Banque du Japon, à Tokyo."),
               "blocs": [p("Emprunter là où l'argent est bon marché et placer là où il rapporte : le principe tient en "
                           "une phrase, le risque en une autre."),
-                        photo("Le siège de la Banque du Japon, à Tokyo."),
+                        {"type": "chiffre", "valeur": "4 points", "texte": "d'écart de taux entre le dollar et le yen"},
                         p("Tant que le yen reste faible, l'opération rapporte la différence de taux.")]
               + court("fr", 290),
               "sources": [S_BCE, src("Banque des règlements internationaux", "https://www.bis.org/publ/qtrpdf/")]})
@@ -332,7 +354,7 @@ def jour_fr():
         "langue": "fr", "date_texte": "Mercredi 2 décembre 2026",
         "une": {"texte": "Le Japon laisse filer le yen : la monnaie a franchi mardi le seuil de 156 yens pour un "
                          "dollar, sans intervention de Tokyo.", "sources": [S_REUTERS]},
-        "rubriques": r,
+        "rubriques": modele(r, "fr"),
         "breves": [{"rubrique": "Europe", "items": ["Lisbonne, mardi : le métro annonce une ligne circulaire.",
                                                      "Varsovie, lundi : le budget de la défense atteint un record."],
                     "sources": [S_REUTERS]},
@@ -406,7 +428,7 @@ def jour_pt():
         "langue": "pt", "date_texte": "Quarta-feira, 2 de dezembro de 2026",
         "une": {"texte": "O Japão deixa o iene cair: a moeda passou na terça-feira de 156 ienes por dólar.",
                 "sources": [S_REUTERS]},
-        "rubriques": r,
+        "rubriques": modele(r, "pt"),
         "breves": [{"rubrique": "Europa", "items": ["Lisboa, terça-feira: o metrô anuncia uma linha circular.",
                                                      "Varsóvia, segunda-feira: o orçamento de defesa bate recorde."],
                     "sources": [S_REUTERS]}],

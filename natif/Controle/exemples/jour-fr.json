@@ -35,6 +35,11 @@
      "texte": "Le week-end des 28 et 29 novembre, des clients de banques ghanéennes ont trouvé leurs applications en panne, leurs virements bloqués et leurs portefeuilles de mobile money inaccessibles. Certains établissements ont d'abord parlé de maintenance, d'autres de problème technique. Le dimanche 29 novembre, la Banque du Ghana a donné une autre explication : des cyberattaques visaient plusieurs secteurs de l'économie, dont des entités du système financier."
     },
     {
+     "type": "chiffre",
+     "valeur": "24 %",
+     "texte": "du cuivre mondial"
+    },
+    {
      "type": "p",
      "texte": "La banque centrale a pris dans le même communiqué une mesure rare. Elle a abaissé temporairement les plafonds quotidiens de retrait et de virement, sur les comptes bancaires comme sur les portefeuilles de mobile money, ces comptes logés dans un téléphone qui servent au Ghana à payer un taxi, un loyer ou un salaire. Les agents de mobile money, les petits commerçants qui changent l'argent du téléphone en billets, ont eux aussi des plafonds quotidiens et mensuels. Un client qui doit sortir plus que le plafond doit se présenter en agence pour une vérification d'identité."
     },
@@ -149,7 +154,14 @@
      "titre": "FMI",
      "url": "https://www.imf.org/en/Countries/GHA"
     }
-   ]
+   ],
+   "pourquoi": "Le Chili produit environ un quart du cuivre mondial.",
+   "faits": [
+    "Fait un, sur une ligne.",
+    "Fait deux, sur une ligne.",
+    "Fait trois, sur une ligne."
+   ],
+   "limites": "Le nouveau président n'a pas de majorité au Sénat."
   },
   {
    "etiquette": "France",

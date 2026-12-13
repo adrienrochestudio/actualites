@@ -1,6 +1,6 @@
 # Édition de la semaine : consignes
 
-Tâche « Actualités », le dimanche, une fois l'édition du jour en ligne : cinq dossiers de fond par profil, affichés jusqu'au dimanche suivant dans l'onglet Hebdomadaire. Le lecteur les ouvre quand il a le temps : ce sont des articles longs, qui expliquent un sujet complexe jusqu'au bout.
+Tâche « Actualités », le dimanche, une fois l'édition du jour en ligne : sept dossiers de fond pour Adrien et cinq pour Ana, affichés jusqu'au dimanche suivant dans l'onglet Hebdomadaire. Le lecteur les ouvre quand il a le temps : ce sont des articles longs, qui expliquent un sujet complexe jusqu'au bout.
 
 Fichiers à lire : celui-ci, `consignes/ecriture.md`, `consignes/visuels.md`. Ne charger aucun skill. Format du JSON : `FORMAT.md` (hebdo.json).
 
@@ -9,17 +9,19 @@ Une seule rédaction en français (`hebdo-base.json`), les dossiers d'Ana tradui
 ## Ligne éditoriale
 
 - Hors du flux habituel (pas Trump, Bolsonaro, Ukraine, Iran sauf événement exceptionnel), pas d'alarmisme, l'impact réel d'abord : décisions, budgets, technologies, matières premières, infrastructures, sciences, régions peu couvertes.
-- Chaque dossier part d'un fait des 7 derniers jours et traite la question de fond qui est derrière.
+- Chaque dossier part d'un fait des 7 derniers jours et traite la question de fond qui est derrière. Patrimoine et Présidentielle 2027 peuvent partir d'une question (« Comment commencer en bourse avec 200 euros par mois ? ») quand la semaine n'apporte pas de fait.
 - Un dossier ne refait pas un sujet de l'édition du jour de la semaine avec les mêmes faits : il va plus loin (source primaire lue en entier, histoire, chiffres que le jour n'a pas donnés) ou choisit un autre sujet.
 - L'IA a son édition du samedi : pas de dossier IA ici.
 
-## Sept dossiers, un par thème (`"profils"` obligatoire)
+## Neuf dossiers, un par thème (`"profils"` obligatoire)
 
 - Géopolitique ou géoéconomie : `["fr", "pt"]`
 - Énergie, climat ou environnement : `["fr", "pt"]`
 - Société, science ou culture (dont cinéma et audiovisuel, plutôt France) : `["fr", "pt"]`
 - Finance ou économie, un mécanisme (dette, monnaie, marchés, fiscalité, assurance, commerce) : `["fr"]`
 - Technologie et industrie hors IA (énergie, espace, santé, matériaux, télécoms, transports, puces hors IA) : `["fr"]`
+- Patrimoine (Adrien) : une question d'argent personnel traitée à fond, en France : se lancer en bourse (PEA, ETF, frais, fiscalité, combien et comment commencer), acheter ou investir dans l'immobilier (budget, crédit, frais, rendement réel après impôts), gérer son épargne, se préparer à une crise. Chiffres en vigueur, exemples chiffrés, risques et frais. Sources : AMF, Banque de France, service-public.fr, impots.gouv.fr, notaires de France. Pas de conseil sur un produit commercial nommé : `["fr"]`
+- Présidentielle 2027 (Adrien) : pas les promesses de campagne. Un candidat déclaré ou probable, ou un thème (fiscalité des entreprises, retraites, énergie, dette), traité par les données : ce que la personne ou son parti a voté (scrutins publics de l'Assemblée nationale, du Sénat, du Parlement européen), ce qu'elle a fait au pouvoir quand elle y a été, le coût et l'effet chiffrés de ses propositions par des organismes indépendants (Institut Montaigne, OFCE, Cour des comptes, Conseil d'orientation des retraites, Institut des politiques publiques), ce que ça changerait pour les entreprises et les ménages. Même exigence pour tous les candidats, sans prendre parti ; un candidat différent chaque semaine. Sources primaires : nosdeputes.fr, assemblee-nationale.fr, senat.fr, publications des organismes cités : `["fr"]`
 - Architecture ou urbanisme : `["pt"]`
 - Politique du Brésil (institutions, lois, budget, réformes ; pas de petites phrases) : `["pt"]`
 
@@ -29,7 +31,8 @@ Une seule rédaction en français (`hebdo-base.json`), les dossiers d'Ana tradui
 - Une question centrale, à laquelle le titre répond. Au moins une source primaire lue en entier (rapport, texte de l'accord ou de la loi, étude, données), citée en premier dans `sources`.
 - `chapo` : deux phrases qui disent l'enjeu avec un fait. Pas de question.
 - Pas de plan imposé : les parties suivent le sujet. Une partie sur la suite seulement s'il existe des échéances datées, dites avec leur date.
-- `couverture` obligatoire et au moins deux visuels de données dans le corps (`visuels.md`).
+- `couverture` obligatoire et au moins deux visuels de données dans le corps (`visuels.md`). Photos, portraits et logos par `veille.py images` (une seule demande groupée pour tous les dossiers, à l'étape 4) : un portrait pour chaque personne au centre d'un dossier, un logo pour chaque organisation peu connue.
+- Modèle d'article (`FORMAT.md`) : `pourquoi` et 3 à 5 `faits` en tête, `limites` à la fin (regard critique, `ecriture.md`), un chiffre en exergue (`chiffre`), des intertitres toutes les 200 mots environ et des paragraphes de 70 mots au plus. Le lecteur doit pouvoir parcourir le dossier en diagonale.
 - Pas de bloc « À retenir ».
 
 ## Déroulé
@@ -54,5 +57,5 @@ Relance : une exécution lancée alors que l'édition de la semaine est déjà e
 
 Aucun mail ni message, jamais : tout passe par l'app et par la notification de fin de tâche.
 - Accès git refusé : ne rien publier ; finir par le message d'erreur git exact.
-- Un dossier sans matière sourcée : le profil concerné en publie quatre.
+- Un dossier sans matière sourcée : le profil concerné en publie un de moins.
 - Échec complet : finir par une phrase qui donne la cause. L'édition de la semaine précédente reste en ligne.

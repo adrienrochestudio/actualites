@@ -7,7 +7,7 @@ Tout nouveau type de bloc s'ajoute ici d'abord, puis des trois côtés. `outils/
 
 Sur la branche `pages`, pour chaque profil (`fr` Adrien, `pt` Ana) :
 - `{profil}/edition/edition.json` : édition du jour (onglet Quotidien).
-- `{profil}/hebdo/hebdo.json` : 5 dossiers de la semaine (onglet Hebdomadaire).
+- `{profil}/hebdo/hebdo.json` : dossiers de la semaine, 7 pour `fr` et 5 pour `pt` (onglet Hebdomadaire).
 - `fr/ia/ia.json` : veille IA de la semaine (onglet IA), profil `fr` seulement. Absent pour `pt` : l'onglet IA n'apparaît pas.
 
 Les images de chaque contenu sont dans `img/` à côté du JSON.
@@ -19,7 +19,8 @@ Les images de chaque contenu sont dans `img/` à côté du JSON.
   "langue": "fr" | "pt",
   "date_texte": "Mercredi 2 décembre 2026",
   "une": {"texte", "image"?: bloc image, "sources"},
-  "rubriques": [{"etiquette", "titre", "blocs": [...], "sources", "note_sources"?}],
+  "rubriques": [{"etiquette", "titre", "couverture"?: bloc image (photo en tête), "pourquoi"?, "faits"?, "limites"?,
+                 "blocs": [...], "sources", "note_sources"?}],
   "breves": [{"rubrique", "items": ["..."], "sources"}],
   "quiz": [{"question", "choix": ["..."], "reponse": index, "explication"}]   5 questions
 }
@@ -56,11 +57,21 @@ Ajoutés par `publier.py` à chaque contenu : `date` (AAAA-MM-JJ), `publie` (hor
 - `sources` : `[{"titre": "nom court du média", "url": "https://..."}]`. URL https obligatoire.
 - Textes en texte brut, sans gras ni `**`.
 
+## Modèle d'article (déc. 2026, inspiré d'Axios : court, aéré, lisible en diagonale)
+
+Champs d'article facultatifs pour les trois contenus, obligatoires pour les rubriques d'actualité du jour (`publier.py`) :
+- `couverture` : bloc image (photo, portrait ou logo) affiché en tête, au-dessus de l'étiquette. Semaine : peut aussi être un visuel de données.
+- `pourquoi` : une phrase, 30 mots au plus. Affichée sous le titre, précédée de « Pourquoi ça compte » (pt : « Por que importa »).
+- `faits` : 3 à 5 lignes de 25 mots au plus. Affichées en tirets sous « Les faits » (pt : « Os fatos »).
+- `limites` : 70 mots au plus. Affiché après le corps, précédé de « Oui, mais » (pt : « Sim, mas ») : efficacité réelle, critiques, ce qui peut décevoir. Dans « C'était mieux avant ? » : ce qui est vrai dans l'idée reçue.
+Ordre d'affichage : couverture, étiquette, titre, pourquoi, faits, blocs, limites, sources.
+
 ## Blocs de texte
 
 - `p` : `{"texte"}`
 - `sous_titre` : `{"texte"}` (titre rédigé, jamais une étiquette)
 - `liste` : `{"items": ["..."]}`
+- `chiffre` : `{"valeur": "24 %", "texte": "du cuivre mondial"}`. Chiffre en exergue, en grand : valeur de 12 caractères au plus, texte de 10 mots au plus.
 - `etapes` : `{"titre"?, "pas": [{"titre", "detail"}]}`. Mécanisme linéaire en texte natif, liste numérotée. Jamais d'image.
 - `suite` : `{"titre"?, "minutes"?, "blocs": [...]}`. Approfondissement replié derrière « Lire la suite » (web : `<details>`, Mac : bouton qui déplie). Ne contient pas d'autre `suite`.
 

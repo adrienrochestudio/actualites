@@ -99,7 +99,14 @@
      "titre": "Commission européenne",
      "url": "https://policy.trade.ec.europa.eu/"
     }
-   ]
+   ],
+   "pourquoi": "Le sujet touche un marché que suivent les industriels européens.",
+   "faits": [
+    "Premier fait, une ligne courte.",
+    "Deuxième fait, une ligne courte.",
+    "Troisième fait, une ligne courte."
+   ],
+   "limites": "L'effet réel dépendra de la mise en œuvre, que rien ne garantit encore."
   },
   {
    "etiquette": "France",
@@ -188,7 +195,14 @@
      "titre": "Observatoire des prix et des marges",
      "url": "https://observatoire-prixmarges.franceagrimer.fr/"
     }
-   ]
+   ],
+   "pourquoi": "Le sujet touche un marché que suivent les industriels européens.",
+   "faits": [
+    "Premier fait, une ligne courte.",
+    "Deuxième fait, une ligne courte.",
+    "Troisième fait, une ligne courte."
+   ],
+   "limites": "L'effet réel dépendra de la mise en œuvre, que rien ne garantit encore."
   },
   {
    "etiquette": "Brésil",
@@ -261,7 +275,14 @@
      "titre": "Folha de S.Paulo",
      "url": "https://www1.folha.uol.com.br/"
     }
-   ]
+   ],
+   "pourquoi": "Le sujet touche un marché que suivent les industriels européens.",
+   "faits": [
+    "Premier fait, une ligne courte.",
+    "Deuxième fait, une ligne courte.",
+    "Troisième fait, une ligne courte."
+   ],
+   "limites": "L'effet réel dépendra de la mise en œuvre, que rien ne garantit encore."
   },
   {
    "etiquette": "Le chiffre du jour",
@@ -306,21 +327,26 @@
   {
    "etiquette": "Comprendre",
    "titre": "Le carry trade, ou comment le yen finance les marchés",
+   "couverture": {
+    "type": "image",
+    "nature": "photo",
+    "fichier": "img/batiment.jpg",
+    "largeur": 1100,
+    "legende": "Le siège de la Banque du Japon, à Tokyo.",
+    "credit": {
+     "titre": "Image de test",
+     "url": "https://commons.wikimedia.org/"
+    }
+   },
    "blocs": [
     {
      "type": "p",
      "texte": "Emprunter là où l'argent est bon marché et placer là où il rapporte : le principe tient en une phrase, le risque en une autre."
     },
     {
-     "type": "image",
-     "nature": "photo",
-     "fichier": "img/batiment.jpg",
-     "largeur": 1100,
-     "legende": "Le siège de la Banque du Japon, à Tokyo.",
-     "credit": {
-      "titre": "Image de test",
-      "url": "https://commons.wikimedia.org/"
-     }
+     "type": "chiffre",
+     "valeur": "4 points",
+     "texte": "d'écart de taux entre le dollar et le yen"
     },
     {
      "type": "p",
@@ -376,7 +402,14 @@
      "titre": "Banque des règlements internationaux",
      "url": "https://www.bis.org/publ/qtrpdf/"
     }
-   ]
+   ],
+   "pourquoi": "Le sujet touche un marché que suivent les industriels européens.",
+   "faits": [
+    "Premier fait, une ligne courte.",
+    "Deuxième fait, une ligne courte.",
+    "Troisième fait, une ligne courte."
+   ],
+   "limites": "L'effet réel dépendra de la mise en œuvre, que rien ne garantit encore."
   },
   {
    "etiquette": "Finance",
@@ -522,7 +555,14 @@
      "titre": "Reuters",
      "url": "https://www.reuters.com/markets/"
     }
-   ]
+   ],
+   "pourquoi": "Le sujet touche un marché que suivent les industriels européens.",
+   "faits": [
+    "Premier fait, une ligne courte.",
+    "Deuxième fait, une ligne courte.",
+    "Troisième fait, une ligne courte."
+   ],
+   "limites": "L'effet réel dépendra de la mise en œuvre, que rien ne garantit encore."
   },
   {
    "etiquette": "Cinéma",
@@ -577,7 +617,14 @@
      "titre": "Le Film français",
      "url": "https://www.lefilmfrancais.com/"
     }
-   ]
+   ],
+   "pourquoi": "Le sujet touche un marché que suivent les industriels européens.",
+   "faits": [
+    "Premier fait, une ligne courte.",
+    "Deuxième fait, une ligne courte.",
+    "Troisième fait, une ligne courte."
+   ],
+   "limites": "L'effet réel dépendra de la mise en œuvre, que rien ne garantit encore."
   },
   {
    "etiquette": "Environnement",
@@ -636,7 +683,14 @@
      "titre": "NASA Earth Observatory",
      "url": "https://earthobservatory.nasa.gov/"
     }
-   ]
+   ],
+   "pourquoi": "Le sujet touche un marché que suivent les industriels européens.",
+   "faits": [
+    "Premier fait, une ligne courte.",
+    "Deuxième fait, une ligne courte.",
+    "Troisième fait, une ligne courte."
+   ],
+   "limites": "L'effet réel dépendra de la mise en œuvre, que rien ne garantit encore."
   },
   {
    "etiquette": "Carte expliquée",

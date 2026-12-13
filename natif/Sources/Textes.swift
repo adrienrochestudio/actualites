@@ -25,6 +25,10 @@ struct Textes {
     let aLaUne: String
     let enBref: String
     let aRetenir: String
+    /// Modèle d'article : « Pourquoi ça compte », « Les faits », « Oui, mais ».
+    let pourquoi: String
+    let faits: String
+    let limites: String
     let source: String
     let sources: String
     let versionInteractive: String
@@ -77,6 +81,9 @@ struct Textes {
         aLaUne: "À la une",
         enBref: "En bref",
         aRetenir: "À retenir",
+        pourquoi: "Pourquoi ça compte",
+        faits: "Les faits",
+        limites: "Oui, mais",
         source: "Source : ",
         sources: "Sources : ",
         versionInteractive: "Version interactive",
@@ -119,6 +126,9 @@ struct Textes {
         aLaUne: "Manchete",
         enBref: "Em resumo",
         aRetenir: "Para guardar",
+        pourquoi: "Por que importa",
+        faits: "Os fatos",
+        limites: "Sim, mas",
         source: "Fonte: ",
         sources: "Fontes: ",
         versionInteractive: "Versão interativa",

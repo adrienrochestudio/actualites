@@ -383,6 +383,13 @@ struct VueBloc: View {
             VStack(alignment: .leading, spacing: 8) {
                 ForEach(b.items ?? [], id: \.self) { Paragraphe(t: "- \($0)").padding(.leading, 14) }
             }
+        case "chiffre":
+            // Chiffre en exergue : la valeur en grand, sa légende dessous.
+            VStack(alignment: .leading, spacing: 4) {
+                Text(b.valeur ?? "").font(Style.titre(grandEcran ? 52 : 46)).foregroundStyle(Style.marque)
+                Text(b.texte ?? "").font(Style.serif(16)).foregroundStyle(Style.note).fixedSize(horizontal: false, vertical: true)
+            }
+            .padding(.vertical, 14)
         case "image":
             Figure(element: b.commeElement)
         case "duo":
@@ -414,15 +421,48 @@ struct VueBloc: View {
 }
 
 /// Corps commun aux rubriques du jour et aux dossiers de la semaine.
+/// Paragraphe précédé d'un libellé en gras : « Pourquoi ça compte : … », « Oui, mais : … ».
+struct Etiquetee: View {
+    let libelle: String
+    let texte: String
+    var taille: CGFloat = 17
+    var body: some View {
+        (Text(libelle + "\u{00A0}: ").font(Style.serif(taille, gras: true)) + Text(texte).font(Style.serif(taille)))
+            .foregroundStyle(Style.encre).lineSpacing(taille * 0.4)
+            .fixedSize(horizontal: false, vertical: true)
+            .textSelection(.enabled)
+    }
+}
+
+/// Haut d'article du modèle (FORMAT.md) : « Pourquoi ça compte », puis les faits en tirets.
+struct ResumeArticle: View {
+    @Environment(\.textes) var t
+    let a: Article
+    var body: some View {
+        VStack(alignment: .leading, spacing: 18) {
+            if let p = a.pourquoi, !p.isEmpty { Etiquetee(libelle: t.pourquoi, texte: p, taille: 18) }
+            if let f = a.faits, !f.isEmpty {
+                VStack(alignment: .leading, spacing: 8) {
+                    Text(t.faits).font(Style.petit()).fontWeight(.semibold).foregroundStyle(Style.marque)
+                    ForEach(f, id: \.self) { Paragraphe(t: "- \($0)").padding(.leading, 14) }
+                }
+            }
+        }
+    }
+}
+
 struct CorpsArticle: View {
     @Environment(\.grandEcran) var grandEcran
     @Environment(\.textes) var t
     let a: Article
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 14) {
+        VStack(alignment: .leading, spacing: 18) {
             ForEach(Array(a.blocs.enumerated()), id: \.offset) { _, b in
                 VueBloc(b: b)
+            }
+            if let l = a.limites, !l.isEmpty {
+                Etiquetee(libelle: t.limites, texte: l, taille: 16).encart().padding(.top, 8)
             }
             if let r = a.a_retenir {
                 Text(t.aRetenir).font(Style.sousTitre()).foregroundStyle(Style.encre).padding(.top, 10)
@@ -450,18 +490,21 @@ struct VueRubrique: View {
                 }
                 .encart()
             } else {
-                VStack(alignment: .leading, spacing: 16) {
+                VStack(alignment: .leading, spacing: 20) {
+                    // Photo en tête (modèle d'article) ; Figure choisit la taille selon la nature (photo, portrait, logo).
+                    if let c = r.couverture, c.chemin != nil, !c.estCarte { Figure(element: c) }
                     VStack(alignment: .leading, spacing: 6) {
                         NomRubrique(t: r.etiquette)
                         Text(r.titre).font(Style.titre(grandEcran ? 28 : 26)).foregroundStyle(Style.encre).fixedSize(horizontal: false, vertical: true)
                         if let ch = r.chapo, !ch.isEmpty { Paragraphe(t: ch, italique: true) }
                         if let m = r.minutes, m > 0 { Note(t.dureeLecture(m)) }
                     }
+                    ResumeArticle(a: r)
                     CorpsArticle(a: r)
                 }
             }
         }
-        .padding(.top, grandEcran ? 80 : 64)
+        .padding(.top, grandEcran ? 96 : 76)
     }
 }
 
@@ -662,6 +705,7 @@ struct VueSemaine: View {
 
             if ouvert {
                 if let c = s.couverture, let l = legende(c, t) { Note(attribue: l, italique: true) }
+                ResumeArticle(a: s)
                 CorpsArticle(a: s)
             }
         }

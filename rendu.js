@@ -215,6 +215,12 @@ function construireBloc(b, { dansSuite }) {
       for (const item of b.items ?? []) d.append(el("p", "texte liste", `- ${item}`));
       return d;
     }
+    case "chiffre": {
+      // Chiffre en exergue : la valeur en grand, sa légende dessous.
+      const d = el("div", "exergue");
+      d.append(el("p", "exergue-valeur", b.valeur), el("p", "exergue-texte", b.texte));
+      return d;
+    }
     case "etapes":
       return etapes(b);
     case "suite":
@@ -242,12 +248,33 @@ function bloc(b, options = {}) {
   return n;
 }
 
+// Modèle d'article (FORMAT.md) : « Pourquoi ça compte », faits en tirets, « Oui, mais ».
+function etiquetee(classe, libelle, texte) {
+  const p = el("p", classe);
+  p.append(el("span", "libelle", `${libelle}\u00a0: `), document.createTextNode(texte));
+  return p;
+}
+
+function resume(r) {
+  const frag = document.createDocumentFragment();
+  if (r.pourquoi) frag.append(etiquetee("pourquoi", t("pourquoi"), r.pourquoi));
+  const faits = Array.isArray(r.faits) ? r.faits.filter((x) => typeof x === "string" && x) : [];
+  if (faits.length) {
+    const d = el("div", "faits");
+    d.append(el("p", "libelle", t("faits")));
+    for (const f of faits) d.append(el("p", "fait", `- ${f}`));
+    frag.append(d);
+  }
+  return frag;
+}
+
 function corps(r) {
   const frag = document.createDocumentFragment();
   for (const b of Array.isArray(r.blocs) ? r.blocs : []) {
     const n = bloc(b);
     if (n) frag.append(n);
   }
+  if (r.limites) frag.append(etiquetee("limites", t("limites"), r.limites));
   // Ancien champ, plus publié : affiché seulement s'il est présent.
   if (r.a_retenir) frag.append(el("h3", "sous-titre", t("aRetenir")), el("p", "texte", r.a_retenir));
   const fin = ligneSources(r.sources, r.note_sources);
@@ -276,9 +303,14 @@ const CHIFFRE = new Set(["Le chiffre du jour", "O número do dia", "Le chiffre",
 
 function entete(r) {
   const frag = document.createDocumentFragment();
+  // Photo en tête (modèle d'article) : grande pour une photo, petite pour un portrait ou un logo.
+  if (r.couverture && (r.couverture.src || r.couverture.url) && !r.couverture.ratio) {
+    frag.append(figure(r.couverture, genre(r.couverture) === "photo" ? "large tete" : "tete"));
+  }
   frag.append(el("p", "rubrique-nom", r.etiquette), el("h2", "titre", r.titre));
   if (r.chapo) frag.append(el("p", "chapo", r.chapo));
   if (Number.isFinite(r.minutes) && r.minutes > 0) frag.append(el("p", "note minutes", t("minutes")(r.minutes)));
+  frag.append(resume(r));
   return frag;
 }
 
@@ -409,7 +441,7 @@ function semaine(heb) {
     const contenu = el("div", "dossier-corps");
     const l = sujet.couverture ? legende(sujet.couverture) : null;
     if (l) contenu.append(l);
-    contenu.append(corps(sujet));
+    contenu.append(resume(sujet), corps(sujet));
     contenu.lastElementChild.dataset.fin = id;
     d.append(resume, contenu);
     d.addEventListener("toggle", (e) => {
