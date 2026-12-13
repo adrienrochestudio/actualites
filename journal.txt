@@ -314,3 +314,4 @@
 2026-12-13 05:54 | jour | 2. Veille | branche veille du 04/12 05h36, plus de 20 heures : recherches WebSearch extended (18 max)
 2026-12-13 05:56 | jour | 3. Choix | WebFetch indisponible (hôtes hors réseau autorisé) : lectures par veille.py demander
 2026-12-13 06:04 | jour | 4-5. Rédaction | base.json écrit
+2026-12-13 06:05 | jour | 6. Contrôle FR | ok, MANQUES restants : images (Commons inaccessible), sources uniques Brésil, Chiffre, Architecture
