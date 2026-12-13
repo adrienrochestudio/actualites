@@ -312,3 +312,4 @@
 2026-12-12 07:41 | jour | 10. Historique | ok
 2026-12-13 05:54 | jour | 1. Historique | ok
 2026-12-13 05:54 | jour | 2. Veille | branche veille du 04/12 05h36, plus de 20 heures : recherches WebSearch extended (18 max)
+2026-12-13 05:56 | jour | 3. Choix | WebFetch indisponible (hôtes hors réseau autorisé) : lectures par veille.py demander
