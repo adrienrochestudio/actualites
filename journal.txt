@@ -311,3 +311,4 @@
 2026-12-12 07:41 | jour | 9. Publication | ok avec --forcer à 7h41 : sans images (Commons injoignable), Cinéma et Carte expliquée omis
 2026-12-12 07:41 | jour | 10. Historique | ok
 2026-12-13 05:54 | jour | 1. Historique | ok
+2026-12-13 05:54 | jour | 2. Veille | branche veille du 04/12 05h36, plus de 20 heures : recherches WebSearch extended (18 max)
