@@ -315,3 +315,4 @@
 2026-12-13 05:56 | jour | 3. Choix | WebFetch indisponible (hôtes hors réseau autorisé) : lectures par veille.py demander
 2026-12-13 06:04 | jour | 4-5. Rédaction | base.json écrit
 2026-12-13 06:05 | jour | 6. Contrôle FR | ok, MANQUES restants : images (Commons inaccessible), sources uniques Brésil, Chiffre, Architecture
+2026-12-13 06:06 | jour | 7. Relecture des faits | ok
