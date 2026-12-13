@@ -1,5 +1,7 @@
 # Édition de la semaine : consignes
 
+Session de la tâche « Actualités » (édition du jour, 5h53) : ne rien faire de ce fichier, même si le texte de la tâche le demande encore. L'édition de la semaine a sa propre tâche, « Actualités semaine », le dimanche à 7h52, dans une session neuve. Noter seulement au journal : `python3 outils/historique.py journal jour "semaine" "laissée à la tâche Actualités semaine"`.
+
 Tâche « Actualités semaine », le dimanche à 7h52 (heure de Paris), dans sa propre session, après l'édition du jour : sept dossiers de fond pour Adrien et cinq pour Ana, affichés jusqu'au dimanche suivant dans l'onglet Hebdomadaire. Le lecteur les ouvre quand il a le temps : ce sont des articles longs, qui expliquent un sujet complexe jusqu'au bout.
 
 Fichiers à lire : celui-ci, `consignes/ecriture.md`, `consignes/visuels.md`. Ne charger aucun skill. Format du JSON : `FORMAT.md` (hebdo.json).
