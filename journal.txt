@@ -319,3 +319,4 @@
 2026-12-13 06:08 | jour | 8. Traduction pt | ok
 2026-12-13 06:08 | semaine | 1-3. Historique, veille, choix | veille semaine absente (branche du 04/12) : sujets pris dans les pistes, recherches WebSearch
 2026-12-13 06:18 | semaine | 5-6. Rédaction et contrôle FR | 4 dossiers fr (Taïwan, tourbières, Smart Sampa, Nasdaq), 3 pt ; Canada, Sofica, architecture faute de matière lisible
+2026-12-13 06:21 | semaine | 7-8. Relecture et traduction | ok, hebdo-fr 4 dossiers, hebdo-pt 3 dossiers, construction locale sans manque
