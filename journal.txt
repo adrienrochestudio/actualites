@@ -325,3 +325,4 @@
 2026-12-13 07:40 | jour | 9. Publication | ok à 7h40 avec --forcer (aucune image : Commons inaccessible ; sources uniques Brésil, Chiffre, Architecture)
 2026-12-13 07:40 | jour | 10. Historique | ok
 2026-12-13 07:41 | semaine | 9. Publication | ok, fr 4 dossiers, pt 3
+2026-12-13 07:41 | semaine | 10. Historique | ok
