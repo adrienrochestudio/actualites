@@ -324,3 +324,4 @@
 2026-12-13 06:23 | jour | 9. Publication | en attente de 7h40 pour --forcer : images Commons inaccessibles depuis la session
 2026-12-13 07:40 | jour | 9. Publication | ok à 7h40 avec --forcer (aucune image : Commons inaccessible ; sources uniques Brésil, Chiffre, Architecture)
 2026-12-13 07:40 | jour | 10. Historique | ok
+2026-12-13 07:41 | semaine | 9. Publication | ok, fr 4 dossiers, pt 3
