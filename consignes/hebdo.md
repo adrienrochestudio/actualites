@@ -1,6 +1,6 @@
 # Édition de la semaine : consignes
 
-Tâche « Actualités », le dimanche, une fois l'édition du jour en ligne : sept dossiers de fond pour Adrien et cinq pour Ana, affichés jusqu'au dimanche suivant dans l'onglet Hebdomadaire. Le lecteur les ouvre quand il a le temps : ce sont des articles longs, qui expliquent un sujet complexe jusqu'au bout.
+Tâche « Actualités semaine », le dimanche à 7h52 (heure de Paris), dans sa propre session, après l'édition du jour : sept dossiers de fond pour Adrien et cinq pour Ana, affichés jusqu'au dimanche suivant dans l'onglet Hebdomadaire. Le lecteur les ouvre quand il a le temps : ce sont des articles longs, qui expliquent un sujet complexe jusqu'au bout.
 
 Fichiers à lire : celui-ci, `consignes/ecriture.md`, `consignes/visuels.md`. Ne charger aucun skill. Format du JSON : `FORMAT.md` (hebdo.json).
 
@@ -31,23 +31,31 @@ Une seule rédaction en français (`hebdo-base.json`), les dossiers d'Ana tradui
 - Une question centrale, à laquelle le titre répond. Au moins une source primaire lue en entier (rapport, texte de l'accord ou de la loi, étude, données), citée en premier dans `sources`.
 - `chapo` : deux phrases qui disent l'enjeu avec un fait. Pas de question.
 - Pas de plan imposé : les parties suivent le sujet. Une partie sur la suite seulement s'il existe des échéances datées, dites avec leur date.
-- `couverture` obligatoire et au moins deux visuels de données dans le corps (`visuels.md`). Photos, portraits et logos par `veille.py images` (une seule demande groupée pour tous les dossiers, à l'étape 4) : un portrait pour chaque personne au centre d'un dossier, un logo pour chaque organisation peu connue.
+- `couverture` obligatoire et au moins deux visuels de données dans le corps (`visuels.md`). Photos, portraits et logos par un sous-agent (Agent, `model: "sonnet"`) qui fait une seule demande groupée `veille.py images` pour tous les dossiers, à l'étape 4, et rend les blocs image en JSON : un portrait pour chaque personne au centre d'un dossier, un logo pour chaque organisation peu connue.
 - Modèle d'article (`FORMAT.md`) : `pourquoi` et 3 à 5 `faits` en tête, `limites` à la fin (regard critique, `ecriture.md`), un chiffre en exergue (`chiffre`), des intertitres toutes les 200 mots environ et des paragraphes de 70 mots au plus. Le lecteur doit pouvoir parcourir le dossier en diagonale.
 - Pas de bloc « À retenir ».
+
+## Économie de jetons
+
+Le coût d'une exécution vient surtout de la relecture du contexte à chaque étape : moins d'étapes et un contexte plus court.
+- Lire peu : `veille.py texte` rend les 800 premiers mots (`--complet` seulement pour l'article principal d'une rubrique) ; une page lue par `demander` se lit par `veille.py extrait lectures/<fichier> [--cherche "mot"]`, jamais en entier. Pas de `cat` sur un texte long.
+- Grouper : plusieurs commandes indépendantes dans un même appel, une seule demande `demander`, une seule demande `images`.
+- Corriger sur place : après la première écriture du JSON, chaque correction (MANQUES, audit, relecture) se fait par Edit ciblé sur le passage concerné, jamais en réécrivant le fichier entier.
+- Sous-agents (outil Agent, `model: "sonnet"`), qui partent d'un contexte vide : la traduction portugaise et le choix des images (voir le déroulé). Leur donner les fichiers et la consigne exacte, pas l'historique de la session.
 
 ## Déroulé
 
 Dépendances : `pip install pillow matplotlib` si l'import échoue. Au plus 30 recherches web et 32 lectures de page (WebFetch ou adresses demandées) ; les textes de la veille ne comptent pas.
 
 0. Journal : à chaque étape terminée et à tout arrêt, `python3 outils/historique.py journal semaine "<étape>" "<ok, ou cause exacte>"`.
-1. Historique et veille : `git fetch origin +historique:refs/remotes/origin/historique`, `git worktree add -B historique historique origin/historique` ; `git fetch origin veille && git worktree add veille FETCH_HEAD`. Puis `python3 outils/historique.py pistes` (sujets repérés pendant la semaine) et `python3 outils/historique.py notions --semaine` (dossiers des 6 derniers mois, à ne pas refaire).
+1. Historique et veille : `git fetch origin +historique:refs/remotes/origin/historique`, `git worktree add -B historique historique origin/historique` ; `git fetch origin veille && git worktree add veille FETCH_HEAD` (si `veille/semaine.txt` manque ou a plus de 30 heures : `python3 outils/veille.py relancer`, puis récupérer de nouveau la branche). Puis `python3 outils/historique.py pistes` (sujets repérés pendant la semaine) et `python3 outils/historique.py notions --semaine` (dossiers des 6 derniers mois, à ne pas refaire).
 2. Date du jour (dimanche), fuseau Europe/Paris. `date_texte` : « Dimanche 6 décembre 2026 ». `date_texte_semaine` : la semaine qui commence le lendemain, « Semaine du 7 décembre 2026 ».
 3. Choix des sept sujets à partir des pistes et de `veille/semaine.txt` (texte intégral : `python3 outils/veille.py texte --semaine <numéros>`). Pour chaque sujet, `python3 outils/historique.py proche "sujet envisagé"`, puis une ligne dans `plan.txt` : thème, question, information centrale, source primaire.
 4. Recherche : sources primaires par WebFetch ; celles qui échouent, en une seule `python3 outils/veille.py demander URL...` lancée tôt. WebSearch en vagues parallèles pour le reste.
 5. Rédaction de `hebdo-base.json` en français, avec le champ `profils` de chaque dossier. Puis `python3 outils/historique.py verifier hebdo-base.json --semaine` : changer ce qui est signalé PROCHE sans fait nouveau, retirer les DOUBLONS INTERNES.
-6. Contrôle FR : `python3 outils/publier.py semaine hebdo-base.json --texte`, compléter les MANQUES selon `ecriture.md`, puis l'audit sur le .txt (`--lang fr`) et la correction des alertes rouges.
+6. Contrôle FR : `python3 outils/publier.py semaine hebdo-base.json --texte`, compléter les MANQUES selon `ecriture.md` par Edit ciblés, puis l'audit sur le .txt (`--lang fr`) et la correction des alertes rouges.
 7. Relecture des faits : chaque chiffre, date et nom contre la source lue. Retirer ce qui n'est pas vérifiable.
-8. `python3 outils/profils.py preparer hebdo-base.json --semaine` (écrit `hebdo-fr.json` et `a-traduire.json`), traduction dans `traduit.json` (règles de `ecriture.md`), `python3 outils/profils.py assembler hebdo-base.json traduit.json --semaine` (écrit `hebdo-pt.json`). Contrôle `--texte` et audit `--lang pt` sur `hebdo-pt.json`.
+8. `python3 outils/profils.py preparer hebdo-base.json --semaine` (écrit `hebdo-fr.json` et `a-traduire.json`), traduction dans `traduit.json` par un sous-agent (Agent, `model: "sonnet"`, mêmes règles que pour le jour : `quotidien.md`, étape 8), `python3 outils/profils.py assembler hebdo-base.json traduit.json --semaine` (écrit `hebdo-pt.json`). Contrôle `--texte` et audit `--lang pt` sur `hebdo-pt.json`.
 9. Publication des deux profils en un envoi : `python3 outils/publier.py semaine hebdo-fr.json hebdo-pt.json --pousser`. Le script reprend les autres contenus déjà en ligne.
 10. Historique : `python3 outils/historique.py ajouter hebdo-base.json --semaine`, puis `python3 outils/historique.py envoyer`.
 

@@ -33,7 +33,7 @@ Lues par les trois tâches. Condensé du skill `sans-trace-ia` : ne pas charger 
 ## Accès au web
 
 - Le shell de la tâche n'atteint que GitHub et les dépôts de paquets : c'est normal.
-- La veille (branche `veille`) donne le texte intégral de la plupart des articles listés : `python3 outils/veille.py texte [--ia|--semaine] <numéros>`. Lire ces textes avant d'écrire : c'est la matière principale. Un article marqué « sans texte » se lit avec WebFetch ou se remplace.
+- La veille (branche `veille`) donne le texte intégral de la plupart des articles listés : `python3 outils/veille.py texte [--ia|--semaine] <numéros>` (800 premiers mots ; `--complet` pour l'article principal seulement). Lire ces textes avant d'écrire : c'est la matière principale. Un article marqué « sans texte » se lit avec WebFetch ou se remplace.
 - Une page hors veille (source primaire, rapport ou article de recherche en PDF, données CSV d'Our World in Data) : WebFetch d'abord. S'il échoue, `python3 outils/veille.py demander URL...` : GitHub Actions lit jusqu'à 10 adresses et répond en 2 à 5 minutes dans `lectures/`. Regrouper les adresses en une seule demande, lancée avant la rédaction. Pour un article de recherche, demander le PDF.
 - WebSearch : `mode: "extended"` pour l'actualité datée, requêtes précises, lancées en parallèle dans un seul tour. Elle sert à trouver l'adresse d'une source, qu'on lit ensuite.
 - Une page refusée : passer à une autre source, ne pas insister.

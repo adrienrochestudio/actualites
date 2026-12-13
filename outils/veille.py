@@ -12,7 +12,10 @@ La tâche récupère la branche dans le dossier veille/ et lit tout avec les com
 
 Commandes de la tâche (genre : rien pour le jour, --ia, --semaine) :
   veille.py lien [--ia|--semaine] 12 31        adresse et fichier texte des articles 12 et 31
-  veille.py texte [--ia|--semaine] 12 31       texte intégral des articles 12 et 31
+  veille.py texte [--ia|--semaine] 12 31       début des articles 12 et 31 (800 mots ; --complet pour tout,
+                                               --mots N pour une autre limite) : économise les jetons
+  veille.py extrait FICHIER [--mots N]         début d'un texte lu (lectures/…, 1 500 mots par défaut) ;
+                                               --cherche "mot" pour les seuls paragraphes qui le contiennent
   veille.py demander URL [URL...]              lecture par GitHub Actions d'une page que WebFetch n'atteint pas
                                                (source primaire, PDF, CSV) : textes dans lectures/, 2 à 5 min
   veille.py images "requête" ["requête"...]    images libres de Wikimedia Commons cherchées et téléchargées par
@@ -395,16 +398,60 @@ def lien(args):
                                          "  pas de texte intégral"))
 
 
+def limite_mots(args, defaut):
+    """--complet : pas de limite ; --mots N : N mots ; sinon `defaut`. Rend (limite, arguments restants)."""
+    if "--complet" in args:
+        return None, [a for a in args if a != "--complet"]
+    if "--mots" in args:
+        i = args.index("--mots")
+        return int(args[i + 1]), args[:i] + args[i + 2:]
+    return defaut, args
+
+
+def couper(contenu, limite):
+    mots_ = contenu.split()
+    if limite is None or len(mots_) <= limite:
+        return contenu
+    # Coupe au mot près mais garde les retours à la ligne du début.
+    garde, n = [], 0
+    for ligne in contenu.splitlines():
+        m = len(ligne.split())
+        if n + m > limite:
+            garde.append(" ".join(ligne.split()[: max(0, limite - n)]))
+            break
+        garde.append(ligne)
+        n += m
+    return "\n".join(garde) + f"\n[… {len(mots_) - limite} mots de plus : --complet, ou extrait --cherche]"
+
+
 def texte(args):
+    limite, args = limite_mots(args, 800)
     genre, nums = genre_et_nums(args)
     liens = charger_liens(genre)
     for n in nums:
         v = liens.get(n)
         if isinstance(v, dict) and v.get("texte"):
             print(f"===== [{n}] =====")
-            print(open(os.path.join(VEILLE, v["texte"]), encoding="utf-8").read())
+            print(couper(open(os.path.join(VEILLE, v["texte"]), encoding="utf-8").read(), limite))
         else:
             print(f"===== [{n}] pas de texte intégral : {v['url'] if isinstance(v, dict) else v} =====")
+
+
+def extrait(args):
+    """Début d'un texte lu par `demander` (rapports, PDF de 50 000 mots) ou paragraphes qui contiennent un mot."""
+    limite, args = limite_mots(args, 1500)
+    cherche = None
+    if "--cherche" in args:
+        i = args.index("--cherche")
+        cherche, args = args[i + 1].lower(), args[:i] + args[i + 2:]
+    for chemin in args:
+        contenu = open(chemin if os.path.isabs(chemin) else os.path.join(RACINE, chemin), encoding="utf-8").read()
+        print(f"===== {chemin} ({len(contenu.split())} mots) =====")
+        if cherche:
+            paras = [p for p in re.split(r"\n\s*\n", contenu) if cherche in p.lower()]
+            print(couper("\n\n".join(paras) or "(aucun paragraphe)", limite))
+        else:
+            print(couper(contenu, limite))
 
 
 def git(*a, check=True, entree=None):
@@ -605,6 +652,8 @@ def main():
         return lien(sys.argv[2:])
     if cmd == ["texte"]:
         return texte(sys.argv[2:])
+    if cmd == ["extrait"]:
+        return extrait(sys.argv[2:])
     if cmd == ["demander"]:
         return demander(sys.argv[2:])
     if cmd == ["images"]:

@@ -1,6 +1,6 @@
 # Édition IA : consignes
 
-Tâche « Actualités », le samedi, une fois l'édition du jour en ligne : la veille IA de la semaine, en français, profil `fr` seulement, affichée jusqu'au samedi suivant dans l'onglet IA. Environ 5 000 mots, 25 minutes de lecture.
+Tâche « Actualités IA », le samedi à 7h52 (heure de Paris), dans sa propre session, après l'édition du jour : la veille IA de la semaine, en français, profil `fr` seulement, affichée jusqu'au samedi suivant dans l'onglet IA. Environ 5 000 mots, 25 minutes de lecture.
 
 Fichiers à lire : celui-ci, `consignes/ecriture.md`, `consignes/visuels.md`, `consignes/voix.txt`. Ne charger aucun skill. Format du JSON : `FORMAT.md` (ia.json).
 
@@ -47,6 +47,14 @@ Puis les rubriques (`id`, `etiquette` exacte, `titre` rédigé, `chapo` de deux 
 
 Suite des éditions précédentes : une échéance passée (`echeances --ia`) qui a donné un résultat entre dans la rubrique concernée, en un paragraphe daté.
 
+## Économie de jetons
+
+Le coût d'une exécution vient surtout de la relecture du contexte à chaque étape : moins d'étapes et un contexte plus court.
+- Lire peu : `veille.py texte` rend les 800 premiers mots (`--complet` seulement pour l'article principal d'une rubrique) ; une page lue par `demander` se lit par `veille.py extrait lectures/<fichier> [--cherche "mot"]`, jamais en entier. Pas de `cat` sur un texte long.
+- Grouper : plusieurs commandes indépendantes dans un même appel, une seule demande `demander`, une seule demande `images`.
+- Corriger sur place : après la première écriture du JSON, chaque correction (MANQUES, audit, relecture) se fait par Edit ciblé sur le passage concerné, jamais en réécrivant le fichier entier.
+- Sous-agents (outil Agent, `model: "sonnet"`), qui partent d'un contexte vide : la traduction portugaise et le choix des images (voir le déroulé). Leur donner les fichiers et la consigne exacte, pas l'historique de la session.
+
 ## Déroulé
 
 Dépendances : `pip install pillow matplotlib` si l'import échoue. Au plus 24 recherches web et 40 lectures de page (WebFetch ou adresses demandées), dont au moins 6 sources primaires lues en entier (une par rubrique et le texte de la voix) ; les textes de la veille ne comptent pas.
@@ -54,12 +62,12 @@ Dépendances : `pip install pillow matplotlib` si l'import échoue. Au plus 24 r
 0. Journal : à chaque étape terminée et à tout arrêt, `python3 outils/historique.py journal ia "<étape>" "<ok, ou cause exacte>"`.
 1. Date du jour (samedi), fuseau Europe/Paris. `date_texte` : « Samedi 5 décembre 2026 ». `semaine_texte` : les sept jours qui finissent la veille, « Semaine du 28 novembre au 4 décembre 2026 ».
 2. Historique : `git fetch origin +historique:refs/remotes/origin/historique`, `git worktree add -B historique historique origin/historique`. Puis `python3 outils/historique.py notions --ia` (sujets, mécanismes et voix récents), `python3 outils/historique.py echeances --ia` et `python3 outils/historique.py pistes` (les pistes IA de la semaine).
-3. Veille : `git fetch origin veille && git worktree add veille FETCH_HEAD`, puis lire `veille/ia.txt` (sa première ligne donne l'heure ; sources primaires en tête de chaque rubrique). Si le fichier manque ou a plus de 30 heures : WebSearch en mode extended, deux requêtes par rubrique, et le noter au journal.
+3. Veille : `git fetch origin veille && git worktree add veille FETCH_HEAD`, puis lire `veille/ia.txt` (sa première ligne donne l'heure ; sources primaires en tête de chaque rubrique). Si le fichier manque ou a plus de 30 heures : `python3 outils/veille.py relancer`, puis récupérer de nouveau la branche ; seulement si la relance échoue, WebSearch en mode extended, deux requêtes par rubrique, et le noter au journal.
 4. Plan : pour chaque rubrique, le sujet, la question, l'information centrale et la source primaire, dans `plan.txt` ; `python3 outils/historique.py proche "sujet envisagé"` en cas de doute. Lire les textes retenus : `python3 outils/veille.py texte --ia <numéros>`. Sources primaires hors veille : WebFetch, puis celles qui échouent en une seule `python3 outils/veille.py demander URL...` lancée maintenant (PDF pour les articles de recherche).
 5. Repères de la semaine précédente : `git fetch origin pages && git show FETCH_HEAD:fr/ia/ia.json | python3 -c "import json,sys; r=[x for x in json.load(sys.stdin)['rubriques'] if x['id']=='environnement'][0]; print(next((b['items'] for b in r['blocs'] if b['type']=='liste'), 'aucun'))"` (rien la première semaine).
-6. Recherche complémentaire en vagues parallèles : sources primaires, chiffres récents, portrait de la voix, données des visuels. La Chine, le Golfe, l'Inde et l'Afrique sont mal couverts par les flux : les chercher exprès.
+6. Recherche complémentaire en vagues parallèles : sources primaires, chiffres récents, données des visuels. Logos et portraits par un sous-agent (Agent, `model: "sonnet"`) qui fait une seule demande `veille.py images` et rend les blocs image en JSON (règles de `visuels.md`, Photos). La Chine, le Golfe, l'Inde et l'Afrique sont mal couverts par les flux : les chercher exprès.
 7. Rédaction de `ia.json` selon `FORMAT.md`. Puis `python3 outils/historique.py verifier ia.json --ia` : changer ce qui est signalé PROCHE sans fait nouveau, retirer les DOUBLONS INTERNES.
-8. Contrôle : `python3 outils/publier.py ia ia.json --texte`. Compléter ce qu'il liste en MANQUES selon `ecriture.md` et relancer jusqu'à zéro. Puis l'audit : `python3 .claude/skills/sans-trace-ia/scripts/audit.py ia.txt --lang fr`, et la correction des alertes rouges dans le JSON.
+8. Contrôle : `python3 outils/publier.py ia ia.json --texte`. Compléter ce qu'il liste en MANQUES selon `ecriture.md`, par Edit ciblés, et relancer jusqu'à zéro. Puis l'audit : `python3 .claude/skills/sans-trace-ia/scripts/audit.py ia.txt --lang fr`, et la correction des alertes rouges dans le JSON.
 9. Relecture des faits : chaque chiffre, date et nom contre une source lue cette semaine ; l'année de chaque donnée ; chaque bonne réponse du quiz. Retirer ce qui n'est pas vérifiable.
 10. Publication : `python3 outils/publier.py ia ia.json --pousser`. `--forcer` seulement pour un manque de matière (une rubrique sans assez de faits sourcés cette semaine), après deux recherches supplémentaires ; jamais pour les visuels, le quiz ou la longueur, qui se corrigent toujours.
 11. Historique : `python3 outils/historique.py ajouter ia.json --ia`. Pour chaque échéance datée annoncée dans l'édition (vote, décision, publication attendue) : `python3 outils/historique.py echeance AAAA-MM-JJ "ce qui doit arriver" "url" --ia`. Puis `python3 outils/historique.py envoyer`.

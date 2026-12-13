@@ -10,12 +10,13 @@ App de lecture installable sur iPhone et Mac, lisible hors ligne, en trois ongle
 - `veille` : flux du jour, de la semaine et de l'IA avec le texte intégral des articles, produits par GitHub Actions juste avant chaque tâche (`.github/workflows/veille.yml`, `outils/veille.py`, flux dans `consignes/veille.txt`).
 - `lecture-demande` et `lectures` : lecture à la demande d'une page que la tâche n'atteint pas (`outils/veille.py demander`).
 
-## Une tâche planifiée Claude Code, « Actualités », ce dépôt attaché
+## Trois tâches planifiées Claude Code, chacune dans une session neuve (heure de Paris)
 
-Chaque jour à 5h53 (Paris), dans cet ordre :
-- tous les jours : édition du jour fr et pt (`consignes/quotidien.md`) ;
-- le samedi, ensuite : édition IA en français, environ 5 000 mots (`consignes/ia.md`) ;
-- le dimanche, ensuite : 7 dossiers, 5 par profil (`consignes/hebdo.md`).
+- « Actualités », tous les jours à 5h53 : édition du jour fr et pt (`consignes/quotidien.md`) ;
+- « Actualités IA », le samedi à 7h52 : édition IA en français, environ 5 000 mots (`consignes/ia.md`) ;
+- « Actualités semaine », le dimanche à 7h52 : 7 dossiers pour fr, 5 pour pt (`consignes/hebdo.md`).
+Sessions séparées pour ne pas relire le contexte de l'édition du jour à chaque étape (déc. 2026 : coût en jetons).
+Traduction pt et choix des images par des sous-agents Sonnet ; lecture plafonnée (`veille.py texte`, `extrait`).
 
 Règles communes : `consignes/ecriture.md` (écriture, sources, accès au web, traduction) et `consignes/visuels.md`. Personnes suivies pour La voix de la semaine : `consignes/voix.txt`. Les tâches ne chargent aucun skill ; le dépôt fournit l'audit `.claude/skills/sans-trace-ia` (fr, en, pt-BR). Aucune tâche n'envoie de mail.
 
