@@ -490,18 +490,43 @@ def _commons(params):
         return json.load(r)
 
 
+def _image_de_page(requete):
+    """Image principale de la page Wikipédia la plus proche de la requête (fr, puis en, puis pt) : le portrait
+    d'une personne, le logo d'une organisation, la photo d'un lieu. Rend (« File:… », titre de la page) ou None."""
+    for langue in ("fr", "en", "pt"):
+        url = f"https://{langue}.wikipedia.org/w/api.php?" + urllib.parse.urlencode(
+            {"action": "query", "generator": "search", "gsrsearch": requete, "gsrlimit": 1, "prop": "pageimages",
+             "piprop": "name", "format": "json", "formatversion": 2})
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": AGENT}), timeout=30) as r:
+                pages = json.load(r).get("query", {}).get("pages", [])
+        except Exception:
+            continue
+        for p in pages:
+            if p.get("pageimage"):
+                return "File:" + p["pageimage"].replace("_", " "), f"{langue}.wikipedia : {p.get('title')}"
+    return None
+
+
 def _sans_html(t):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", t or ""))).strip()
 
 
 def chercher_images(requete, dossier, prefixe):
     """Jusqu'à 3 images libres pour une requête (ou un nom de fichier exact), téléchargées en 1100 px de large."""
+    origine = {}
     if requete.lower().startswith(("file:", "fichier:")):
         titres = ["File:" + requete.split(":", 1)[1].strip()]
     else:
+        titres = []
+        page = _image_de_page(requete)
+        if page:
+            titres.append(page[0])
+            origine[page[0]] = page[1]
         res = _commons({"action": "query", "list": "search", "srsearch": requete, "srnamespace": 6, "srlimit": 10})
-        titres = [h["title"] for h in res.get("query", {}).get("search", [])
-                  if h["title"].lower().endswith((".jpg", ".jpeg", ".png", ".webp", ".tif", ".tiff"))]
+        titres += [h["title"] for h in res.get("query", {}).get("search", [])
+                   if h["title"].lower().endswith((".jpg", ".jpeg", ".png", ".webp", ".tif", ".tiff", ".svg"))
+                   and h["title"] not in titres]
     if not titres:
         return [], "aucun résultat"
     info = _commons({"action": "query", "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1100,
@@ -519,7 +544,7 @@ def chercher_images(requete, dossier, prefixe):
             continue
         url = ii.get("thumburl") or ii.get("url")
         ext = os.path.splitext(urllib.parse.urlsplit(url).path)[1].lower()
-        ext = ".png" if ext == ".png" else ".jpg"
+        ext = ".png" if ext == ".png" else ".jpg"  # les SVG (logos) sont servis en PNG par thumburl
         nom = f"{prefixe}-{len(sortie) + 1}{ext}"
         try:
             req = urllib.request.Request(url, headers={"User-Agent": AGENT})
@@ -530,6 +555,7 @@ def chercher_images(requete, dossier, prefixe):
         with open(os.path.join(dossier, nom), "wb") as f:
             f.write(donnees)
         sortie.append({"requete": requete, "fichier": f"lectures/images/{nom}", "titre": titre,
+                       "trouvee": origine.get(titre, "recherche Commons"),
                        "page": ii.get("descriptionurl", ""), "auteur": _sans_html((meta.get("Artist") or {}).get("value"))[:120],
                        "licence": licence, "description": _sans_html((meta.get("ImageDescription") or {}).get("value"))[:300],
                        "largeur": ii.get("thumbwidth") or ii.get("width"), "hauteur": ii.get("thumbheight") or ii.get("height")})
@@ -565,7 +591,8 @@ def lire_demandes(fichier, sortie):
                     trouvees, raison = [], f"Commons : {exc.__class__.__name__}"
                 toutes += trouvees
                 f.write(f"image: {q}\n" + ("".join(f"   {t['fichier']}  {t['largeur']}x{t['hauteur']}  {t['titre']}"
-                                                    f"  ({t['licence']}, {t['auteur'][:40]})\n" for t in trouvees)
+                                                    f"  ({t['licence']}, {t['auteur'][:40]} ; {t['trouvee']})\n"
+                                                    for t in trouvees)
                                            or f"   échec : {raison}\n"))
             with open(os.path.join(sortie, "images.json"), "w", encoding="utf-8") as fj:
                 json.dump(toutes, fj, ensure_ascii=False, indent=1)
