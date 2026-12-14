@@ -320,3 +320,4 @@
 2026-12-14 05:53 | jour | 0 accès | ok
 2026-12-14 05:54 | jour | 1 historique | ok
 2026-12-14 05:54 | jour | 2 veille | ok, veille de 21h04
+2026-12-14 06:05 | jour | 3-5 plan, pistes, images | ok ; Architecture omise (aucun sujet avec texte et photo libre) ; France sans photo après deux demandes

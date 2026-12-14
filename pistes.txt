@@ -1,8 +1,5 @@
 # Sujets de fond repérés pendant la semaine, pour l'édition du dimanche (14 jours)
 # Format : AAAA-MM-JJ | thème | piste | url
-2026-11-29 | Environnement | Naufrage du Med Emre au large d'Ibiza : pourquoi la Méditerranée concentre les risques de marée noire | https://www.euronews.com/2026/11/26/vulnerable-waters-spain-scrambles-to-stop-huge-oil-spill-after-ship-sinks-near-ibiza
-2026-11-29 | Société | Hong Kong, un an après Wang Fuk Court : 168 morts, 120 recommandations et des règles qui reprennent un audit de 2013 | https://news.tvb.com/sc/1208657-WangFukCourtfireoneyearonGovtfirerulesecho2013audit
-2026-11-29 | IA | Data centers au Brésil : ressources locales et retombées, selon Nina da Hora | https://c-level.folha.uol.com.br/ia/2026/11/data-centers-usam-recursos-brasileiros-sem-contribuir-para-desenvolvimento-do-pais-diz-nina-da-hora.shtml
 2026-11-30 | Finance | Faillite de United Fidelity Bank (Evansville) : la septième de l'année aux États-Unis, ce que révèle le crédit des banques régionales | https://finance.yahoo.com/economy/policy/articles/federal-regulators-shut-6-billion-021546864.html
 2026-11-30 | IA | Google à Farciennes : l'eau de la Sambre, le permis annulé et la bataille wallonne des data centers | https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row
 2026-12-01 | Géopolitique | Sénégal : dissolution possible de l'Assemblée et programme FMI de 2,2 milliards de dollars | https://bloomberg.com/news/articles/2026-11-30/senegal-s-faye-leaves-snap-election-on-table-in-budget-standoff
@@ -42,3 +39,6 @@
 2026-12-12 | Géopolitique | Le Canada s'est doté de son propre service de renseignement extérieur, annonce Mark Carney | https://www.democracynow.org/2026/12/11/headlines
 2026-12-13 | Architecture | Kigali : Adjaye transforme la prison « 1930 » en cathédrale de 7 360 places et lieu de mémoire | https://www.archdaily.com/1190005/mater-misericordiae-cathedral-by-adjaye-associates-transforms-former-1930-prison-site-in-kigali-rwanda
 2026-12-13 | Géopolitique | Serbie : l'usine d'explosifs Prva Iskra de Barič, fournisseur de la chaîne de défense européenne, après les explosions du 12 décembre | https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications
+2026-12-14 | IA | Corée du Sud : le service public gratuit « AI for Everyone » confié à Kakao, KT et SK Telecom, lancé le 15 décembre | https://asia.nikkei.com/spotlight/your-week-in-asia/asia-s-policy-rate-decisions-g20-in-miami-sara-duterte-s-verdict
+2026-12-14 | Finance | Semaine des banques centrales : la Banque du Japon vers 1,5 %, BCE et Banque d'Angleterre le 17 décembre, compte rendu du Copom le 15 | https://www.riotimesonline.com/brazil-central-bank-minutes-rate-week-december-2026/
+2026-12-14 | Environnement | Pérou : les bofedales, zones humides d'altitude, comme réserve d'eau après la fonte des glaciers | https://www.infobae.com/peru/2026/12/12/la-crisis-blanca-de-los-andes-peru-ha-perdido-cerca-del-60-de-sus-glaciares-y-enfrenta-una-severa-amenaza-hidrica/
