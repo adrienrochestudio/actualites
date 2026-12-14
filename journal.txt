@@ -325,3 +325,4 @@
 2026-12-14 06:09 | jour | 6-7 contrôle et relecture FR | ok ; manques restants : France sans photo, une seule source pour Brésil, Patrimoine, Cinéma
 2026-12-14 06:12 | jour | 8 traduction pt | ok
 2026-12-14 07:41 | jour | 9 publication | ok, --forcer à 7h41 : France sans photo, une source pour Brésil, Patrimoine, Cinéma ; Architecture omise
+2026-12-14 07:41 | jour | 10 historique | ok
