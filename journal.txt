@@ -322,3 +322,4 @@
 2026-12-14 05:54 | jour | 2 veille | ok, veille de 21h04
 2026-12-14 06:05 | jour | 3-5 plan, pistes, images | ok ; Architecture omise (aucun sujet avec texte et photo libre) ; France sans photo après deux demandes
 2026-12-14 06:08 | jour | 5 bis rédaction | ok
+2026-12-14 06:09 | jour | 6-7 contrôle et relecture FR | ok ; manques restants : France sans photo, une seule source pour Brésil, Patrimoine, Cinéma
