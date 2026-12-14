@@ -1,14 +1,5 @@
 # Journal d'exécution de la tâche Actualités (30 jours)
 # Format : AAAA-MM-JJ HH:MM (Paris) | étape | état ou cause
-2026-11-13 05:54 | 1. Historique | ok
-2026-11-13 05:54 | 2. Veille | veille du 12/11 11h52, plus de 12 h : recherche WebSearch en complément
-2026-11-13 06:05 | 3. Pistes | ok
-2026-11-13 06:05 | 4. Rédaction | ok, Cinéma omis (sujet CNC déjà traité, aucune autre matière lisible : WebFetch bloqué sur presque tous les sites)
-2026-11-13 06:05 | 5. Contrôle FR | ok, audit 0 rouge
-2026-11-13 06:07 | 6-7. Préparation et traduction | ok
-2026-11-13 06:08 | 8. Contrôle PT | ok, audit 0 rouge
-2026-11-13 06:08 | 9. Publication | ok, fr et pt en ligne
-2026-11-13 06:08 | 10. Historique | ok
 2026-11-14 05:53 | 1. Historique | ok
 2026-11-14 05:53 | 2. Veille | veille du 13/11 11h49, plus de 12 h : recherche WebSearch
 2026-11-14 05:57 | 2. Veille | WebFetch bloqué (ENOTFOUND) sauf anthropic.com : contenu par WebSearch, 27 recherches
@@ -326,3 +317,4 @@
 2026-12-13 07:40 | jour | 10. Historique | ok
 2026-12-13 07:41 | semaine | 9. Publication | ok, fr 4 dossiers, pt 3
 2026-12-13 07:41 | semaine | 10. Historique | ok
+2026-12-14 05:53 | jour | 0 accès | ok
