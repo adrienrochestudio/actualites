@@ -326,3 +326,4 @@
 2026-12-15 06:09 | jour | 6 controle fr | ok
 2026-12-15 06:09 | jour | 7 relecture | ok
 2026-12-15 06:12 | jour | 8 traduction pt | ok
+2026-12-15 07:41 | jour | 9 publication | ok, --forcer à 7h41 : Environnement sans photo libre, une seule source sur 5 rubriques
