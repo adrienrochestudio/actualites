@@ -1,13 +1,5 @@
 # Journal d'exécution de la tâche Actualités (30 jours)
 # Format : AAAA-MM-JJ HH:MM (Paris) | étape | état ou cause
-2026-11-14 05:53 | 1. Historique | ok
-2026-11-14 05:53 | 2. Veille | veille du 13/11 11h49, plus de 12 h : recherche WebSearch
-2026-11-14 05:57 | 2. Veille | WebFetch bloqué (ENOTFOUND) sauf anthropic.com : contenu par WebSearch, 27 recherches
-2026-11-14 05:57 | 3. Pistes | ok
-2026-11-14 06:03 | 5. Contrôle FR | ok
-2026-11-14 06:05 | 6-7. Préparation et traduction | ok
-2026-11-14 06:05 | 9. Publication | ok fr+pt, 06:06 Paris
-2026-11-14 06:05 | 10. Historique | ok
 2026-11-15 05:53 | 1. Historique | ok
 2026-11-15 05:53 | 2. Veille | branche veille du 14/11 11h04, plus de 12 h : recherches WebSearch en complément
 2026-11-15 05:58 | 3. Pistes | ok
@@ -326,3 +318,4 @@
 2026-12-14 06:12 | jour | 8 traduction pt | ok
 2026-12-14 07:41 | jour | 9 publication | ok, --forcer à 7h41 : France sans photo, une source pour Brésil, Patrimoine, Cinéma ; Architecture omise
 2026-12-14 07:41 | jour | 10 historique | ok
+2026-12-15 05:55 | jour | 1-2 historique et veille | ok
