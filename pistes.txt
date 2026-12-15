@@ -1,7 +1,5 @@
 # Sujets de fond repérés pendant la semaine, pour l'édition du dimanche (14 jours)
 # Format : AAAA-MM-JJ | thème | piste | url
-2026-11-30 | Finance | Faillite de United Fidelity Bank (Evansville) : la septième de l'année aux États-Unis, ce que révèle le crédit des banques régionales | https://finance.yahoo.com/economy/policy/articles/federal-regulators-shut-6-billion-021546864.html
-2026-11-30 | IA | Google à Farciennes : l'eau de la Sambre, le permis annulé et la bataille wallonne des data centers | https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row
 2026-12-01 | Géopolitique | Sénégal : dissolution possible de l'Assemblée et programme FMI de 2,2 milliards de dollars | https://bloomberg.com/news/articles/2026-11-30/senegal-s-faye-leaves-snap-election-on-table-in-budget-standoff
 2026-12-01 | Environnement | Les data centers d'Île-de-France face au réseau électrique | https://www.lemonde.fr/economie/article/2026/11/30/ia-comment-l-essor-exponentiel-des-data-centers-en-ile-de-france-devient-un-enjeu-energetique-et-environnemental-majeur_6816599_3234.html
 2026-12-01 | Politique du Brésil | Dette brute du Brésil à 83,7 % du PIB, plus haut niveau en cinq ans | https://www1.folha.uol.com.br/mercado/2026/11/divida-bruta-do-brasil-sobe-a-837-do-pib-em-outubro-nivel-mais-alto-em-cinco-anos-mostra-bc.shtml
@@ -42,3 +40,6 @@
 2026-12-14 | IA | Corée du Sud : le service public gratuit « AI for Everyone » confié à Kakao, KT et SK Telecom, lancé le 15 décembre | https://asia.nikkei.com/spotlight/your-week-in-asia/asia-s-policy-rate-decisions-g20-in-miami-sara-duterte-s-verdict
 2026-12-14 | Finance | Semaine des banques centrales : la Banque du Japon vers 1,5 %, BCE et Banque d'Angleterre le 17 décembre, compte rendu du Copom le 15 | https://www.riotimesonline.com/brazil-central-bank-minutes-rate-week-december-2026/
 2026-12-14 | Environnement | Pérou : les bofedales, zones humides d'altitude, comme réserve d'eau après la fonte des glaciers | https://www.infobae.com/peru/2026/12/12/la-crisis-blanca-de-los-andes-peru-ha-perdido-cerca-del-60-de-sus-glaciares-y-enfrenta-una-severa-amenaza-hidrica/
+2026-12-15 | Finance | Banques systémiques : le FSB maintient 29 G-SIB, deux changent de catégorie de surcharge | https://www.fsb.org/press/press-releases/
+2026-12-15 | IA | G20 de Miami : Burnham pousse un accord sur l'IA, États-Unis et Chine réticents | https://www.theguardian.com/world
+2026-12-15 | Environnement | AOP (champagne, comté) demandent d'assouplir leurs cahiers des charges face au réchauffement | https://www.lemonde.fr/planete/
