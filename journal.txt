@@ -319,3 +319,4 @@
 2026-12-14 07:41 | jour | 9 publication | ok, --forcer à 7h41 : France sans photo, une source pour Brésil, Patrimoine, Cinéma ; Architecture omise
 2026-12-14 07:41 | jour | 10 historique | ok
 2026-12-15 05:55 | jour | 1-2 historique et veille | ok
+2026-12-15 05:58 | jour | 3 plan | ok
