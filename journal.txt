@@ -325,3 +325,4 @@
 2026-12-15 06:09 | jour | 5bis redaction | ok
 2026-12-15 06:09 | jour | 6 controle fr | ok
 2026-12-15 06:09 | jour | 7 relecture | ok
+2026-12-15 06:12 | jour | 8 traduction pt | ok
