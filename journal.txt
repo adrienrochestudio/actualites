@@ -318,3 +318,4 @@
 2026-12-16 06:01 | jour | 3-4. plan et pistes | ok ; Cour des comptes écartée (sources trop maigres)
 2026-12-16 06:10 | jour | 5-6. rédaction et contrôle FR | ok ; Comprendre sans image (aucun siège de la Banque centrale du Brésil trouvé après deux demandes)
 2026-12-16 06:10 | jour | 7. relecture des faits | ok
+2026-12-16 06:14 | jour | 8. traduction pt | ok ; publication en attente de 7h40 (--forcer pour l'image manquante de Comprendre)
