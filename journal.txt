@@ -1,21 +1,5 @@
 # Journal d'exécution de la tâche Actualités (30 jours)
 # Format : AAAA-MM-JJ HH:MM (Paris) | étape | état ou cause
-2026-11-15 05:53 | 1. Historique | ok
-2026-11-15 05:53 | 2. Veille | branche veille du 14/11 11h04, plus de 12 h : recherches WebSearch en complément
-2026-11-15 05:58 | 3. Pistes | ok
-2026-11-15 06:02 | 4. Rédaction | ok
-2026-11-15 06:03 | 5. Contrôle FR | ok, France et Cinéma omises (sujets déjà traités, budget de recherche épuisé, sites de presse inaccessibles)
-2026-11-15 06:04 | 6. Préparation des profils | ok
-2026-11-15 06:05 | 7. Traduction | ok
-2026-11-15 06:06 | 8. Contrôle PT | ok
-2026-11-15 06:06 | 9. Publication | ok, fr 9 rubriques et pt 7 rubriques en ligne à 06:06
-2026-11-15 06:06 | 10. Historique | ok
-2026-11-15 06:13 | Hebdo 6-7. Rédaction et contrôle FR | ok, 7 dossiers
-2026-11-15 06:17 | Hebdo 8. Traduction et contrôle PT | ok, 5 dossiers
-2026-11-15 06:17 | Hebdo 9. Publication | ok, fr 5 dossiers et pt 5 dossiers
-2026-11-15 06:17 | Hebdo 10. Historique | ok
-2026-11-15 06:17 | Hebdo 9. Publication | échec : publier.py semaine plante sur les blocs barres (items en dict) ; barres remplacées par des cartes, nouvel essai
-2026-11-15 06:19 | Hebdo 9-10. Publication et historique | ok, semaine publiée (fr 5, pt 5 dossiers), éditions du jour conservées
 2026-11-16 05:53 | 1. Historique | ok
 2026-11-16 05:54 | 2. Veille | branche veille du 15/11 11h39, plus de 12 h : recherches WebSearch extended
 2026-11-16 05:58 | 3. Pistes | ok, 3 pistes
@@ -328,3 +312,4 @@
 2026-12-15 06:12 | jour | 8 traduction pt | ok
 2026-12-15 07:41 | jour | 9 publication | ok, --forcer à 7h41 : Environnement sans photo libre, une seule source sur 5 rubriques
 2026-12-15 07:42 | jour | 10 historique | ok
+2026-12-16 05:54 | jour | 0. accès | ok
