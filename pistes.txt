@@ -1,10 +1,5 @@
 # Sujets de fond repérés pendant la semaine, pour l'édition du dimanche (14 jours)
 # Format : AAAA-MM-JJ | thème | piste | url
-2026-12-02 | Géopolitique | Inde : le redécoupage de la Lok Sabha de 550 à 850 sièges et le poids des États du Sud | https://www.tbsnews.net/world/south-asia/indias-lok-sabha-passes-bill-expand-parliament-reserve-seats-women-1620301
-2026-12-02 | Environnement | Taxe carbone aux frontières : 417 produits en aval ajoutés, ce que paieront les importateurs à partir de 2028 | https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/
-2026-12-02 | Géopolitique | Inde : la Lok Sabha passe à 824 sièges, parts figées sur 1971 jusqu'en 2051, Sud surreprésenté | https://prsindia.org/billtrack/the-delimitation-second-bill-2026
-2026-12-02 | IA | Cyberattaques assistées par IA contre le Canada, le ministère britannique des pensions et la Commission européenne | https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack
-2026-12-02 | Finance | Le financement du capex IA d'Amazon : 97 Md$ d'obligations, prêt de 17,5 Md$, convertible de 13 Md$, 80 Md$ adossés aux équipements | https://finance.yahoo.com/markets/stocks/amazon-selling-first-convertible-bonds-150820287.html
 2026-12-03 | Environnement | ASNR : fonctionnement des réacteurs au-delà de 60 ans, consultation publique close le 2 décembre 2026 | https://lenergeek.com/2026/12/02/nucleaire-negawatt-fermeture-centrales-2060/
 2026-12-03 | IA | Le département de la Justice américain assigne Nvidia dans les enquêtes sur la contrebande de puces | https://news.sbs.co.kr/english/article.do?news_id=N1008875923
 2026-12-03 | Politique du Brésil | Nouveau paquet d'ajustement fiscal : plafonner les amendements parlementaires impositifs avant la fin de l'année | https://www.radiopampa.com.br/presidente-do-senado-diz-que-lula-concordou-em-deixar-indicacao-ao-supremo-para-2027-e-sinaliza-votacao-de-novo-ajuste-fiscal-neste-ano/
@@ -43,3 +38,5 @@
 2026-12-16 | Géopolitique | Sous-préfectures : la Cour des comptes veut resserrer d'ici 2028 un réseau de 232 sites figé depuis 1926 | https://www.lemonde.fr/economie-francaise/
 2026-12-16 | IA | Commission européenne : le Quality Jobs Act interdit le licenciement décidé par un algorithme (48 millions de travailleurs sous gestion algorithmique) | https://www.eubusiness.com/employment/algorithmic-sacking-to-be-banned-under-eus-new-quality-jobs-act/
 2026-12-16 | Finance | Banque de France et Euroclear lancent le 15 décembre une infrastructure pour les titres de dette à court terme | https://www.titrespresse.com/33006902603/reseau-siecle-cour
+2026-12-17 | IA | Un vice-président de la Fed alerte sur le risque de l'essor de l'IA pour la stabilité financière | https://www1.folha.uol.com.br/mercado/
+2026-12-17 | Géopolitique | L'ONU sans successeur désigné à Guterres : impasse historique du Conseil de sécurité | https://www1.folha.uol.com.br/mundo/
