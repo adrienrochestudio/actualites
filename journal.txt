@@ -1,12 +1,5 @@
 # Journal d'exécution de la tâche Actualités (30 jours)
 # Format : AAAA-MM-JJ HH:MM (Paris) | étape | état ou cause
-2026-11-16 05:53 | 1. Historique | ok
-2026-11-16 05:54 | 2. Veille | branche veille du 15/11 11h39, plus de 12 h : recherches WebSearch extended
-2026-11-16 05:58 | 3. Pistes | ok, 3 pistes
-2026-11-16 06:05 | 4-5. Rédaction et contrôle FR | ok (Carte expliquée omise : WebFetch bloqué, pas de données fiables)
-2026-11-16 06:07 | 6-8. Profils et traduction | ok
-2026-11-16 06:08 | 9. Publication | ok, fr et pt en ligne
-2026-11-16 06:08 | 10. Historique | ok
 2026-11-17 05:54 | 1 historique | ok
 2026-11-17 05:55 | 2 veille | veille du 16/11 11h56, plus de 12 h : complément par WebSearch
 2026-11-17 05:59 | 3 pistes | en cours
@@ -321,3 +314,4 @@
 2026-12-16 06:14 | jour | 8. traduction pt | ok ; publication en attente de 7h40 (--forcer pour l'image manquante de Comprendre)
 2026-12-16 07:41 | jour | 9. publication | ok à 07h40 avec --forcer (Comprendre sans image) ; Cinéma, Finance publiés, Océanie retirée des brèves
 2026-12-16 07:41 | jour | 10. historique | ok
+2026-12-17 05:53 | jour | 1 historique | ok
