@@ -320,3 +320,4 @@
 2026-12-17 06:09 | jour | 5-6 rédaction et contrôle FR | ok, 6 recherches de plus que le plafond pour trouver des secondes sources
 2026-12-17 06:09 | jour | 7 relecture des faits | ok
 2026-12-17 06:12 | jour | 8-9 traduction et publication | ok, fr et pt en ligne
+2026-12-17 06:12 | jour | 10 historique | ok

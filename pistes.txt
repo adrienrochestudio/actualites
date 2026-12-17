@@ -40,3 +40,4 @@
 2026-12-16 | Finance | Banque de France et Euroclear lancent le 15 décembre une infrastructure pour les titres de dette à court terme | https://www.titrespresse.com/33006902603/reseau-siecle-cour
 2026-12-17 | IA | Un vice-président de la Fed alerte sur le risque de l'essor de l'IA pour la stabilité financière | https://www1.folha.uol.com.br/mercado/
 2026-12-17 | Géopolitique | L'ONU sans successeur désigné à Guterres : impasse historique du Conseil de sécurité | https://www1.folha.uol.com.br/mundo/
+2026-12-17 | Géopolitique | L'ONU ne parvient pas à désigner le successeur d'Antonio Guterres, une impasse inédite | https://www1.folha.uol.com.br/mundo/2026/12/em-impasse-historico-onu-nao-consegue-eleger-proximo-secretario-geral.shtml
