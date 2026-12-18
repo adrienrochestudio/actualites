@@ -1,15 +1,5 @@
 # Journal d'exécution de la tâche Actualités (30 jours)
 # Format : AAAA-MM-JJ HH:MM (Paris) | étape | état ou cause
-2026-11-17 05:54 | 1 historique | ok
-2026-11-17 05:55 | 2 veille | veille du 16/11 11h56, plus de 12 h : complément par WebSearch
-2026-11-17 05:59 | 3 pistes | en cours
-2026-11-17 05:59 | 3 pistes | ok, 3 pistes
-2026-11-17 06:04 | 4 redaction | ok, sans Cinéma (CNC d'octobre déjà traité) ni Carte expliquée (OWID et Wikimedia injoignables)
-2026-11-17 06:04 | 5 controle fr | ok
-2026-11-17 06:06 | 6-7 profils traduction | ok
-2026-11-17 06:08 | 8 controle pt | MANQUE pt : 0 portrait/logo (Wikimedia injoignable par WebFetch et shell) ; envoi --forcer programmé à 7h41
-2026-11-17 07:41 | 9 publication | ok, fr et pt en un envoi à 7h41 (--forcer : pt sans portrait ni logo)
-2026-11-17 07:41 | 10 historique | ok
 2026-11-18 05:54 | 1. Historique | ok
 2026-11-18 05:54 | 2. Veille | branche veille du 17/11 12h40 (plus de 12 h) : lue, complétée par WebSearch extended
 2026-11-18 05:59 | 3. Pistes | ok
@@ -321,3 +311,4 @@
 2026-12-17 06:09 | jour | 7 relecture des faits | ok
 2026-12-17 06:12 | jour | 8-9 traduction et publication | ok, fr et pt en ligne
 2026-12-17 06:12 | jour | 10 historique | ok
+2026-12-18 05:53 | jour | 0 accès | ok
