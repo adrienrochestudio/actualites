@@ -313,3 +313,4 @@
 2026-12-19 05:54 | jour | 1. Historique | ok
 2026-12-19 05:57 | jour | 3. Choix et plan | ok
 2026-12-19 05:57 | jour | 4. Pistes | ok
+2026-12-19 06:06 | jour | 6. Contrôle FR | ok, images manquantes : Monde, Finance, Politique du Brésil (fichiers écrasés), Architecture, Patrimoine ; une seule source pour 6 rubriques
