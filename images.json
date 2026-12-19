@@ -1,0 +1,110 @@
+[
+ {
+  "requete": "Nathan Lambert",
+  "fichier": "lectures/images/q1-1.jpg",
+  "titre": "File:Nathan Ngoy USMNT v Belgium Mar 28 2026-190 (cropped).jpg",
+  "trouvee": "fr.wikipedia : Nathan Ngoy",
+  "page": "https://commons.wikimedia.org/wiki/File:Nathan_Ngoy_USMNT_v_Belgium_Mar_28_2026-190_(cropped).jpg",
+  "auteur": "Bryan Berlin",
+  "licence": "CC BY-SA 4.0",
+  "description": "Cristian Roldan during USMNT v Belgium on March 28 2026 at Mercedes-Benz Stadium in Atlanta, Georgia",
+  "largeur": 1100,
+  "hauteur": 1674
+ },
+ {
+  "requete": "Character.ai",
+  "fichier": "lectures/images/q3-1.png",
+  "titre": "File:Character.ai Wikipe-tan convo.png",
+  "trouvee": "pt.wikipedia : Character.ai",
+  "page": "https://commons.wikimedia.org/wiki/File:Character.ai_Wikipe-tan_convo.png",
+  "auteur": "SelfCloak",
+  "licence": "CC BY-SA 4.0",
+  "description": "Screenshot of a conversation with Wikipe-tan on Character.ai",
+  "largeur": 1100,
+  "hauteur": 1233
+ },
+ {
+  "requete": "Andrew N. Ferguson",
+  "fichier": "lectures/images/q4-1.jpg",
+  "titre": "File:Sarah, Duchess of York, Gahanga Cricket Stadium 1 (October 2017) (cropped).jpg",
+  "trouvee": "fr.wikipedia : Sarah Ferguson",
+  "page": "https://commons.wikimedia.org/wiki/File:Sarah,_Duchess_of_York,_Gahanga_Cricket_Stadium_1_(October_2017)_(cropped).jpg",
+  "auteur": "Mugisha Don de Dieu",
+  "licence": "CC BY 2.0",
+  "description": "Sarah Ferguson in Rwanda during the launch of Gahanga Cricket Stadium",
+  "largeur": 1100,
+  "hauteur": 1338
+ },
+ {
+  "requete": "Environmental Integrity Project",
+  "fichier": "lectures/images/q5-1.jpg",
+  "titre": "File:GasStationHiroshima.jpg",
+  "trouvee": "fr.wikipedia : Lobby des industries des énergies fossiles",
+  "page": "https://commons.wikimedia.org/wiki/File:GasStationHiroshima.jpg",
+  "auteur": "Fg2",
+  "licence": "Public domain",
+  "description": "Gas station in Hiroshima, [[3-chōme-2-29 Ōtemachi, Naka Ward, Hiroshima, 730-0051]], Japan. I took the photo.",
+  "largeur": 1100,
+  "hauteur": 733
+ },
+ {
+  "requete": "Homer City Generating Station",
+  "fichier": "lectures/images/q6-1.jpg",
+  "titre": "File:GRES-2.jpg",
+  "trouvee": "fr.wikipedia : Liste des plus hautes cheminées",
+  "page": "https://commons.wikimedia.org/wiki/File:GRES-2.jpg",
+  "auteur": "Dutchbelted5",
+  "licence": "Public domain",
+  "description": "Chimney of Ekibastuz GRES-2 Power Station in Kazakhstan",
+  "largeur": 1100,
+  "hauteur": 1382
+ },
+ {
+  "requete": "Centre national du cinéma et de l'image animée",
+  "fichier": "lectures/images/q7-1.jpg",
+  "titre": "File:Paris department land cover location map.jpg",
+  "trouvee": "pt.wikipedia : Centre national du cinéma et de l'image animée",
+  "page": "https://commons.wikimedia.org/wiki/File:Paris_department_land_cover_location_map.jpg",
+  "auteur": "Eric Gaba",
+  "licence": "CC BY-SA 3.0",
+  "description": "Blank land cover map of the city and department of Paris, France, as in January 2012, for geo-location purpose, with distinct boundaries for departments and arrondissements.",
+  "largeur": 1100,
+  "hauteur": 716
+ },
+ {
+  "requete": "Centre national du cinéma et de l'image animée",
+  "fichier": "lectures/images/q7-2.png",
+  "titre": "File:CNC-Logo.svg",
+  "trouvee": "recherche Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:CNC-Logo.svg",
+  "auteur": "Centre national du cinéma et de l’image animée",
+  "licence": "Public domain",
+  "description": "Logo des Centre national du cinéma et de l’image animée",
+  "largeur": 1100,
+  "hauteur": 237
+ },
+ {
+  "requete": "Centre national du cinéma et de l'image animée",
+  "fichier": "lectures/images/q7-3.jpg",
+  "titre": "File:Batterie de Bois-d'Arcy, entrée.jpg",
+  "trouvee": "recherche Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Batterie_de_Bois-d%27Arcy,_entr%C3%A9e.jpg",
+  "auteur": "Pascal3012",
+  "licence": "CC BY-SA 4.0",
+  "description": "Batterie de Bois-d'Arcy, entrée.",
+  "largeur": 1100,
+  "hauteur": 825
+ },
+ {
+  "requete": "Georgia Public Service Commission",
+  "fichier": "lectures/images/q8-1.jpg",
+  "titre": "File:Jon Ossoff Senate Portrait 2021.jpg",
+  "trouvee": "fr.wikipedia : Jon Ossoff",
+  "page": "https://commons.wikimedia.org/wiki/File:Jon_Ossoff_Senate_Portrait_2021.jpg",
+  "auteur": "U.S. Senate Photographic Studio",
+  "licence": "Public domain",
+  "description": "The Official Senate Portrait of Jon Ossoff, Senator from Georgia",
+  "largeur": 1100,
+  "hauteur": 1375
+ }
+]

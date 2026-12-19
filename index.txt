@@ -1,0 +1,18 @@
+image: Nathan Lambert
+   lectures/images/q1-1.jpg  1100x1674  File:Nathan Ngoy USMNT v Belgium Mar 28 2026-190 (cropped).jpg  (CC BY-SA 4.0, Bryan Berlin ; fr.wikipedia : Nathan Ngoy)
+image: Kyutai
+   échec : aucune image sous licence libre
+image: Character.ai
+   lectures/images/q3-1.png  1100x1233  File:Character.ai Wikipe-tan convo.png  (CC BY-SA 4.0, SelfCloak ; pt.wikipedia : Character.ai)
+image: Andrew N. Ferguson
+   lectures/images/q4-1.jpg  1100x1338  File:Sarah, Duchess of York, Gahanga Cricket Stadium 1 (October 2017) (cropped).jpg  (CC BY 2.0, Mugisha Don de Dieu ; fr.wikipedia : Sarah Ferguson)
+image: Environmental Integrity Project
+   lectures/images/q5-1.jpg  1100x733  File:GasStationHiroshima.jpg  (Public domain, Fg2 ; fr.wikipedia : Lobby des industries des énergies fossiles)
+image: Homer City Generating Station
+   lectures/images/q6-1.jpg  1100x1382  File:GRES-2.jpg  (Public domain, Dutchbelted5 ; fr.wikipedia : Liste des plus hautes cheminées)
+image: Centre national du cinéma et de l'image animée
+   lectures/images/q7-1.jpg  1100x716  File:Paris department land cover location map.jpg  (CC BY-SA 3.0, Eric Gaba ; pt.wikipedia : Centre national du cinéma et de l'image animée)
+   lectures/images/q7-2.png  1100x237  File:CNC-Logo.svg  (Public domain, Centre national du cinéma et de l’image  ; recherche Commons)
+   lectures/images/q7-3.jpg  1100x825  File:Batterie de Bois-d'Arcy, entrée.jpg  (CC BY-SA 4.0, Pascal3012 ; recherche Commons)
+image: Georgia Public Service Commission
+   lectures/images/q8-1.jpg  1100x1375  File:Jon Ossoff Senate Portrait 2021.jpg  (Public domain, U.S. Senate Photographic Studio ; fr.wikipedia : Jon Ossoff)
