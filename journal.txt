@@ -317,3 +317,4 @@
 2026-12-19 06:07 | jour | 7. Relecture des faits | ok
 2026-12-19 06:09 | jour | 8. Traduction pt | ok, audit pt 0 rouge
 2026-12-19 06:10 | jour | 9. Publication | en attente de 7h40 pour --forcer : Patrimoine et Architecture (pt) sans image après deux demandes, une seule source pour Brésil, Politique du Brésil, Chiffre du jour, Patrimoine
+2026-12-19 07:42 | jour | 9. Publication | ok avec --forcer à 7h41 : Patrimoine et Architecture sans image, 4 rubriques à source unique, Cinéma omis (sujet du 2 décembre)
