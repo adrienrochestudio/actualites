@@ -320,3 +320,4 @@
 2026-12-19 07:42 | jour | 9. Publication | ok avec --forcer à 7h41 : Patrimoine et Architecture sans image, 4 rubriques à source unique, Cinéma omis (sujet du 2 décembre)
 2026-12-19 07:42 | jour | 10. Historique | ok
 2026-12-19 07:53 | ia | 1-3 date, historique, veille | ok, veille de 06h08
+2026-12-19 08:02 | ia | 4 plan et lectures | ok, demande lancée
