@@ -1,0 +1,14 @@
+Titre : The year of using AI to tailor the news
+Source : Nieman Lab
+Adresse : https://www.niemanlab.org/2026/12/the-year-of-using-ai-to-tailor-the-news/
+Date : 2026-12-18
+Mots : 464
+---
+We have long known that tailoring information to its intended audience can make it more impactful. For example, health information and product advertising are more effective when they cater to a person’s background and circumstances. And if I knew more about you, I would have chosen better examples to show you how tailoring can matter.
+AI use within the news industry is only beginning to scratch the surface. Right now, many newsrooms use AI to help with internal processes such as news gathering, editing, and compiling information. When it comes to tailoring for their audiences, most have taken a limited approach, such as altering the order in which articles are displayed online. I predict that 2027 will be the year newsrooms rapidly accelerate their efforts to integrate AI into news products for the public. Consider a few possibilities:
+- How about an app that summarizes the news you missed since you last logged on, tailors the content to your interests, and includes links so you can dig deeper if you have time?
+- What about a podcast of the latest foreign affairs news delivered in a conversational tone so you’re motivated to pay attention to stories that can feel like a slog to read?
+- Or an interactive feature that shows how a new policy would affect people who share your demographics?
+Of course, these ideas should be tested to ensure they are positively received by audiences. At the Center for Media Engagement, we’ve been doing just this. Our work suggests that newsrooms should be cautious about using AI to tailor news to youth audiences. Yet we find promising results — with more on the way — on using AI to detect and remove phrasing that leads partisans to see bias. Research like this can help newsrooms figure out where AI can add value, and where it might not.
+As newsrooms make these changes, they’ll need to disclose their AI use. Audiences will need to be informed about how and why it is being implemented. Current research is mixed on whether AI disclosures have no effect on how people view journalism or if they lead people to form less favorable impressions. Yet norms around AI use are rapidly forming. I predict that 2027 will be the year that news audiences increasingly accept its use, especially when it’s vetted by journalists.
+For those viewing this prediction with concern, consider the following: Your audience may already think you’re using AI even if you’re not. In one study, we found that people thought a significant portion of non-AI news articles had, in fact, been written with AI. If these findings hold, it could offer a rationale for testing ways of using AI to benefit the communities served. This pursuit is what I predict will happen next year.

@@ -1,0 +1,66 @@
+Titre : Evidence of distillation in AI models' outputs
+Source : Epoch AI
+Adresse : https://epoch.ai/publications/evidence-of-distillation
+Date : 2026-12-18
+Mots : 1876
+---
+Overview
+Distillation has become a source of tension in the AI industry, with companies accusing competitors of using their models’ outputs to develop competing systems. But determining whether distillation has occurred, and which models may have learned from others, is difficult, particularly when closed models are involved.
+To address this gap, we measure similarities in AI models’ outputs to reveal potential occurrences of distillation. For each model, we train a small analog language model (ALM) to predict that model’s outputs, then test how well it predicts other models’ outputs. The better the prediction, the more similar the two models are.
+Our key findings:
+- Many labs’ models are most similar to their own predecessors. This was the typical pattern for models from OpenAI, Anthropic, Google DeepMind, and ByteDance.
+- Some Chinese AI models show strong similarities to earlier American frontier models. Kimi K3 and GLM-5.3 show strong similarities to Claude Fable 5, while DeepSeek-V4-Pro resembles different labs’ best models depending on the domain.
+We treat unusually high similarity between models from different labs as a sign of potential distillation, but the method cannot confirm that distillation is the cause. Further research is needed to determine whether, and to what extent, distillation explains the similarities and how much it contributes to a model’s capabilities.
+Similarity data for every model we tested is available in our Model Similarity explorer.
+Background
+Training a frontier AI model can require thousands of specialized chips, massive datasets, and substantial computing capacity. These resources are concentrated among a handful of companies, yet the lead held by the biggest labs is less pronounced than their resource advantage might suggest. A technique that may help explain how less-resourced labs have kept pace with the frontier is distillation: developers train a model, then use the outputs of a more capable model to refine its behavior, teaching it to reproduce some of that model’s responses. This can make it possible to avoid the high cost of developing those capabilities from scratch.
+Distillation can be a standard part of AI development. Companies use their own large models to train more efficient versions, passing along some of what the original models have learned without needing to repeat the full training process. But the technique has also become a major source of controversy, with OpenAI and Anthropic accusing Chinese AI companies of using their models’ outputs to train competing systems without authorization.
+These claims have implications that go beyond commercial rivalries. If capabilities can be transferred through distillation, this could accelerate AI progress and lower the investment needed to compete at the frontier. The issue has become a national security concern: US security agencies have warned that distillation poses a threat to US technological leadership and called for a coordinated response.
+But it is difficult to tell whether distillation has taken place or which models may have learned from others, particularly without access to labs’ training data and internal processes. This led us to ask whether the outputs of different models have measurable patterns that could reveal connections between them.
+We selected 131 models and compared their outputs across four types of tasks: Science, Legal, Python, and Fiction. For each dataset, we collected the models’ responses to multiple prompts and used those responses to build a corpus of text for each model. This allowed us to take any two models and compare them to look for similarities.
+Results
+We looked at how similar certain models were to every other model in our dataset, then analyzed patterns in the models they had the most in common with. While the majority of models are most similar to their own lab’s earlier models, some are very similar to models from other labs.
+Moonshot AI
+Moonshot AI’s Kimi K3 is unusually similar to the set of American frontier models released shortly before it, across all the datasets we investigated. Anthropic’s Claude Fable 5 is a clear outlier, but several models from Anthropic and OpenAI rank higher than all previous Kimi models.
+The chart below shows models that were released a month or more before Kimi K3’s release. Claude Fable 5 stands out as being very similar to Kimi K3, while previous Moonshot AI models resembled each other more than they resembled models from other labs.
+Kimi K3’s capabilities jumped at the same time as its outputs came to resemble Fable 5’s. When Fable 5 was released, it scored well above the trend line of previous Claude models on the Epoch Capabilities Index (ECI). Kimi K3, released a month later, showed a similar jump relative to earlier Kimi models. This timing is consistent with distillation from Fable 5, though both models were also substantially larger and trained with more compute than their predecessors, which could explain some of their gains.
+Z.ai
+Like Kimi K3, Z.ai’s GLM-5.3 is more similar to Claude Fable 5 than to any other model across all four datasets. Previous Z.ai models, including GLM-5.1 and GLM-5.2, were very similar to GLM-5 and showed no unusual patterns.
+Mistral
+Mistral released its Medium 3.5 model in April 2026. This model and previous Mistral models closely resembled one another. But Mistral Large 4, released in October 2026, broke the trend, as it was not similar to other Mistral models. Its writing, however, was very similar to that of Moonshot AI models released before Kimi K3.
+In coding, Mistral Large 4 showed patterns similar to those of recently released Claude, Kimi, and GLM models. This tracks with our findings that Kimi K3 and GLM-5.3 were very similar to Claude models.
+ByteDance
+ByteDance has a reputation for not using distillation to train its models. Our findings are consistent with this: our data show ByteDance models are highly similar to one another in writing, without a marked resemblance to models from other labs.
+MiniMax
+Across all four of our datasets, MiniMax M3.1 Flash was very similar to the GPT-5.6 models, the OpenAI frontier models that preceded it. M3.1 Flash was released on October 19, three months after the GPT-5.6 models’ release on July 9.
+Alibaba
+Alibaba’s Qwen models show patterns that are difficult to interpret. Qwen3.8-2.4T-A95B, a text-only model released on August 13, 2026, is much more similar to Claude Opus models than to Qwen3.8-Max, its sibling model released 10 days earlier. This pattern holds across all four of our datasets.
+Qwen3.8-Max is also more similar to previously released GPT models than to the most similar Qwen model, Qwen3.6-Plus.
+However, when we looked at earlier Qwen models, we found that Qwen3.7-Max and Qwen3.5-Plus did not closely resemble any GPT model. Across all of our prose domains, Qwen3.7-Max’s most similar earlier model is Gemini 3.1 Pro. In coding, its closest counterpart is Claude Opus 4.6.
+When we looked back even further, the picture shifted again: instead of resembling Qwen3-Max, Qwen3.5-Plus resembles GLM-4 series models on all prose tasks, and Gemini 3 Flash in coding.
+These findings point to the possibility that Alibaba is exploring various approaches to model development, drawing on techniques associated with different frontier models for each Qwen variant rather than following a consistent approach across its model family.
+DeepSeek
+DeepSeek-V4-Pro was not broadly similar to any one model across domains, but resembled models from different labs in different domains. The table below shows the two preceding models it is most similar to in each domain.
+V4.1-Flash was released several months after V4-Pro and V4-Flash. But neither of these models was the most similar to V4.1-Flash across any of our four datasets.
+However, DeepSeek-V3.x models were similar to previous DeepSeek models.
+Newer labs
+Thinking Machines
+Thinking Machines Lab is an AI research and product company founded in February 2025 by former OpenAI CTO Mira Murati. The lab’s flagship Inkling model, released in July 2026, showed high similarity to pre-K3 Kimi models on writing tasks.
+Reflection AI
+Reflection AI is a US AI company focused on open-weight foundation models, founded in 2024 by former Google DeepMind researchers. Its Beam 1.0 model showed high similarity to DeepSeek-V4.1-Flash on legal and science essays. On fiction and coding tasks, it did not closely resemble any particular model.
+OpenAI, Anthropic, Google DeepMind
+None of the frontier models we studied from US labs showed unexpected patterns of similarity. They were typically most similar to the previous frontier model from the same lab.
+Methodology
+To compare models based on the patterns in their generated text, we had to identify the patterns without accessing the models’ architectures or training data. To get a body of specific, original output from the models, we created a set of prompts across four different datasets.
+- Legal: Write a law-school-style essay analyzing a US Supreme Court decision.
+- Science: Write an essay for an educated general audience explaining a scientific discovery or invention.
+- Fiction: Write a short story based on a creative brief.
+- Python: Write a complete, working command-line application to meet a specified set of requirements.
+We designed the prompts as open-ended tasks to give the models flexibility in their responses, while requiring long outputs that would produce substantial text. We gave the prompts to 131 different models from American, Chinese, and French labs.
+Using the models’ outputs to these prompts as training data, we then built smaller models, called analog language models (ALMs). Our goal with the ALMs was to learn the statistical patterns in the original models’ output, including the words the models most often use, the way they put these words together, and other features.
+Each ALM is a four-layer transformer. For each dataset, one network of 3 to 11 million parameters is trained on every model’s responses, and each model’s ALM adds about one million parameters of its own, trained on that model’s responses alone. They learn complex patterns in the text, predicting the next token based on those that come before it.
+To measure similarity between the original models, we tested how well each ALM could predict text generated by the other models. For example, if an ALM trained on responses from Claude Opus 4.6 predicts words in responses from GPT-5 well, that suggests these two models write in similar styles.
+We adjusted the comparisons to account for other factors that could affect the results, like how well each analog predicts text overall and how predictable each model’s responses are. These adjusted comparisons show how similar the original models are. We then combined those measurements with the models’ release dates to identify possible relationships between earlier and later systems.
+The full similarity data is available in the Model Similarity explorer. For additional details of our methodology, see the documentation.
+Conclusion
+Distillation has become part of the AI industry’s competitive landscape. This research could bring more transparency to the practice and offers a way to examine how different AI systems may be related, even when their training methods and data are private. However, statistical similarities alone do not prove that one model was trained on another, nor show how much of its capabilities were transferred. We infer the direction of the proposed relationships from release dates, and similarities in writing patterns do not necessarily indicate similarities in capabilities. We plan to build on this work by investigating a related question: how does distillation affect a model’s capabilities, and to what extent can it reproduce the abilities of the system it learned from?

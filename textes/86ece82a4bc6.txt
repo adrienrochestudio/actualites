@@ -1,0 +1,14 @@
+Titre : Data centers are fueling a boom in off-grid gas plants. Here’s where.
+Source : Canary Media
+Adresse : https://www.canarymedia.com/articles/data-centers/off-grid-gas-plants-map-us
+Date : 2026-12-18
+Mots : 356
+---
+Data centers are fueling a boom in off-grid gas plants. Here’s where.
+See more from Canary Media’s “Chart of the Week” column.
+Patience is a virtue — one that data center developers in the U.S. don’t seem to have.
+In their hurry to satiate the AI boom’s computing needs, many companies are looking to skip the line for grid connection and instead rely on gas-fired power plants built expressly for their data centers. A new report by the Environmental Integrity Project identifies 130 proposals for these “behind-the-meter” gas plants in the U.S. — 76% more than there were in the watchdog group’s analysis this past spring.
+It’s unlikely that all these plans will come to fruition: The mad dash to profit from the AI boom has spurred a number of proposals that are likely more wishful thinking than reality — after all, actually building a multibillion-dollar power plant is harder than announcing one.
+But still, the proposals are alarming for those of us who value clean air and climate action. Gas is already a dirty fuel, and a supply chain crunch has lots of developers reaching for less-efficient, even more polluting types of turbines. The Environmental Integrity Project says that if all 130 of the plants above are built, they could emit more planet-warming pollution each year than Canada did in 2024. They’ll also spew lots of pollutants that contribute to smog and lung disease.
+Some states will bear more of the brunt of these behind-the-meter facilities than others. Projects are concentrated in areas that produce a lot of natural gas, like Appalachia and Texas. The Lone Star State is far and away the top state for proposals, according to the Environmental Integrity Project. Texas has 53 data center gas plants planned within its borders; the state with the next most plans, Utah, has only 13 proposals.
+There is a way to curb this explosion in gas power plans: Decision-makers could embrace policies that require data centers to procure clean power instead. It’s an idea that’s gaining momentum in some states — but it’ll need a whole lot more traction to actually keep emissions in check.

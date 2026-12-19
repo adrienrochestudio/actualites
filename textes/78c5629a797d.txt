@@ -1,0 +1,11 @@
+Titre : Amid Nvidia scandal, Trump administration blacklists Megaspeed unit
+Source : SCMP Tech
+Adresse : https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit
+Date : 2026-12-19
+Mots : 157
+---
+Amid Nvidia scandal, Trump administration blacklists Megaspeed unit
+The US Commerce Department, which oversees export controls, added ‌47 companies to its entity list, including three Chinese firms
+An Indonesian unit of Singaporean cloud firm Megaspeed was among dozens of companies added to a trade blacklist by the Trump administration on Friday, as it seeks to crack down on chip smuggling to China amid a scandal engulfing Nvidia.
+The US Commerce Department, which oversees export controls, added ‌47 entities to the entity list, including three Chinese firms, over national security and diversion concerns, according to a Federal Register notice published on Friday.
+Megaspeed’s Indonesian unit, known as Megaspeed International Indonesia, was one of a number of regional cloud firms added due to the “significant risk” of them “being or becoming involved in the diversion of advanced computing commodities to end uses and end users of concern”, including by providing lots of compute to “remote end ‌users of concern”.

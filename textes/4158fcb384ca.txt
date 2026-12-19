@@ -1,0 +1,32 @@
+Titre : Chips smuggled to China are a shrinking share of global compute after peaking in early 2025
+Source : Epoch AI
+Adresse : https://epoch.ai/data-insights/china-chip-smuggling-shrinking-share
+Date : 2026-12-14
+Mots : 735
+---
+Epoch's work is free to use, distribute, and reproduce provided the source and authors are credited under the Creative Commons BY license.
+Learn more about this graph
+We estimate how much of the world’s new AI computing power reached China each quarter, and through which route, using data from our AI Chip Imports dataset. Computing power is measured using H100-equivalent units (H100e), the number of Nvidia H100 chips that would deliver the same performance. Each route is shown as a share of all H100e delivered that quarter.
+China’s chips fall into three categories:
+- Domestic GPUs: designed by Chinese companies – Huawei and Cambricon – and manufactured in China.
+- Licensed imports: chips that could be exported to China legally, such as Nvidia’s China-specific A800, H800 and H20, and the H200s under US licenses.
+- Unlicensed imports: our estimate of AI hardware arriving in China that is beyond what the licensed chips can account for.
+All the figures come from our AI Chip Imports dataset, which combines national customs records with our AI Chip Sales data. The explorer’s methodology explains how we use ordinary computer trade to estimate the amount of AI computing power each country imports. We use its quarterly estimates for China from mid-2023 without any further adjustments.
+China’s unlicensed imports are the dollar value of AI hardware in China’s customs records beyond what licensed chips could have accounted for. We convert that value into chips by assuming they follow the mix of Nvidia models sold elsewhere, at a premium over their usual price (see methodology for more information on our approach).
+The table below shows these steps for each period: the estimated value of the AI chips in China’s customs records, the value of the licensed chips we subtract, the excess that remains, and the premium we divide it by before converting it into H100e.
+| Period | AI chips in China’s customs records ($B) | Licensed chips ($B) | Main licensed chips | Excess ($B) | Premium | Excess imports (thousand H100e) | 
+|---|---|---|---|---|---|---|
+| 2023 H2 | 3.4 | 2.7 | A800, H800 | 0.7 | 1.00–1.29× | 28 | 
+| 2024 H1 | 4.6 | 2.1 | H20 | 2.5 | 1.29× | 102 | 
+| 2024 H2 | 13.8 | 10.9 | H20 | 2.8 | 1.29× | 118 | 
+| 2025 H1 | 15.2 | 7.7 | H20 | 7.5 | 1.13× | 409 | 
+| 2025 H2 | 5.7 | 0.4 | H20, MI308X | 5.4 | 1.13× | 236 | 
+| 2026 H1 | 5.9 | 0.7 | H200, MI308X | 5.2 | 1.20× | 282 | 
+| 2026 H2* | 3.6 | 1.9 | H200 | 1.7 | 1.59× | 55 | 
+*Third quarter only; our data end in September 2026.
+For each quarter, we divide the H100e in each group by the H100e that arrived worldwide in that quarter. Where the text covers several quarters, e.g. “in 2025”, we aggregate them. China’s excess imports were 8.5% of world arrivals in the first half of 2025, and 56% of everything China acquired, including domestic chips. They then fell to 1.9% in the second quarter of 2026 and 0.8% in the third.
+Our estimates account only for hardware recorded by China; chips brought in undeclared or declared as other goods are missed, and so are those whose declared dollar value is a small fraction of the true value. A falling share of global compute could therefore also reflect better concealment rather than less smuggling.
+Converting customs dollars into compute depends on the price premium we assume for diverted chips. In the first half of 2026 we assume they cost 1.20× their usual price. Reports suggest that smuggled servers had doubled in price by mid-2026, but we cannot tell how much of that markup appears in the values declared to customs. From the third quarter of 2026 we therefore use 1.59×, which puts the number of chips halfway between two cases: the full 2.35× resale markup is declared, or none of it is and the premium stays at 1.20×. That quarter’s excess is 0.8% of world arrivals, against 0.5% and 1.0% in those two cases. If the smuggled hardware were older than Nvidia’s average, it would also amount to fewer H100e.
+Download this data
+Explore this data
+Where AI chips go, estimated from national customs records: cumulative trade value, chip units, and H100-equivalents per destination country.

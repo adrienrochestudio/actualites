@@ -1,0 +1,41 @@
+Titre : Georgia Regulators Are Beginning to Push Back on Data Center Boom
+Source : Inside Climate News
+Adresse : https://insideclimatenews.org/news/17122026/georgia-regulators-consider-data-center-moratorium/
+Date : 2026-12-17
+Mots : 1183
+---
+Georgia has become one of the country’s leading markets for data center development, and the industry’s growth shows little sign of slowing.
+But growing concerns over electricity costs and the demands of powering the industry’s expansion are prompting a closer look at that growth. The Public Service Commission recently voted to make data centers pay their share of fuel costs, while Gov.-elect Keisha Lance Bottoms has pledged to pause new development.
+According to a Pew Research assessment in early 2026, Georgia ranked fifth in the country for data center development when accounting for both operational and planned projects. That growth has been fueled by tax exemptions and a utility that has routinely supported the industry by providing and pledging additional energy capacity.
+Most recently, the PSC approved nearly 10 gigawatts of new generating capacity for Georgia Power, largely to meet anticipated demand from data centers. About 60 percent of the expansion is expected to come from natural gas. The utility is also planning up to 6 gigawatts to be added by 2032. 
+If all 16 GW are realized, the generating capacity of the state’s largest utility would more than double.
+Since Georgia’s data center industry took off, consumer advocates have been concerned that costs to pay for additional infrastructure and fuel needs are being passed onto residential customers.
+Georgia Power assured them data centers were paying their share.
+“In the spring, we noticed something wasn’t adding up,” said Marqus Cole, organizing director at Georgia Interfaith Power and Light, a nonprofit environmental justice group. “What has come out in the past few months was a confirmation that data centers weren’t paying their fair share.”
+After concerns were raised, the commission agreed to examine Georgia Power’s real-time pricing program.
+Real-time pricing is a rate structure in which electricity prices fluctuate based on the cost of providing power, rather than paying a set rate. It is used by some of Georgia Power’s largest customers, including data centers. Commission staff found that Georgia Power did not charge these customers for several fuel-related expenses, including the cost of transporting and storing natural gas, coal-related expenses, some labor costs and costs for firing up power plants.
+Those expenses were instead covered by small commercial and residential customers. PSC staff estimated that this amounted to nearly $329 million between 2023 and 2025.
+The PSC voted unanimously on Tuesday to require Georgia Power’s largest customers to pay their share of fuel costs. The decision will take effect on Jan. 1 and is expected to reduce the share of fuel costs paid by residential and small business customers.
+“These are not only costs data centers weren’t paying and regular people were,” Cole said, noting that those costs were “associated with continued fossil fuel usage as well.”
+Georgia Power, in a statement said that “we are pleased with the decision by the Georgia Public Service Commission on real-time pricing . The agreement we reached with PSC staff provides greater transparency that costs attributable to large-load customers are recovered from those customers. Large-load customer growth is benefiting our existing customers, not burdening them.”
+Calls to Rein In Data Center Growth
+Georgians gathered Thursday for an event outside the state capital building to celebrate Bottoms’ promise to implement a data center moratorium in the state upon taking office next month.
+She first announced the promise during her campaign and has doubled-down since.
+“Let’s have a full discussion on how we responsibly move forward as a state. Will that be a month-long moratorium? Will that be a year-long moratorium?” Bottoms said during a CNN interview on Dec. 9. “That remains to be seen, but we wanna make sure that we are doing right by the communities that are being impacted.”
+This story is funded by readers like you.
+Our nonprofit newsroom provides award-winning climate coverage free of charge and advertising. We rely on donations from readers like you to keep going. Please donate now to support our work.
+Donate Now
+Advocates hope a data center moratorium will last long enough to give lawmakers time to consider new legislation to keep pace with the industry’s growth. During the legislative session beginning in January, lawmakers are expected to revisit a bipartisan proposal to end tax exemptions for data centers.
+They also hope a pause would give the PSC time to improve transparency and oversight of data center development. After winning two more PSC seats in November’s midterm elections, Democrats will control the panel regulating utilities for the first time in 30 years by a 3-2 margin.
+Advocates and incoming commissioners have raised concerns that Georgia Power is investing too heavily in expanding the grid with natural gas to serve an industry whose future growth remains uncertain. They worry that if the expected demand does not materialize, customers could be left paying for infrastructure the state no longer needs.
+Advocates also want the state to examine the environmental impacts of data center development, including increased electricity demand, water use and pollution from the power plants built to serve it.
+“Between data center and Georgia Power lobbyists, we are outgunned and outmanned in the state House, so we are excited we are starting off on a good foot,” said Jennette Gayer, state director at Environment Georgia, one of the groups that organized the event. “Her promise is a good start.”
+Gayer said the coalition believes the election made it clear that frustration over data centers is widespread and comes from both sides of the aisle.
+How much data center growth will ultimately be reined in remains to be seen, but the PSC’s decision and commitments from incoming leaders have signaled a turning point in Georgia’s approach to data centers.
+About This Story
+Perhaps you noticed: This story, like all the news we publish, is free to read. That’s because Inside Climate News is a 501c3 nonprofit organization. We do not charge a subscription fee, lock our news behind a paywall, or clutter our website with ads. We make our news on climate and the environment freely available to you and anyone who wants it.
+That’s not all. We also share our news for free with scores of other media organizations around the country. Many of them can’t afford to do environmental journalism of their own. We’ve built bureaus from coast to coast to report local stories, collaborate with local newsrooms and co-publish articles so that this vital work is shared as widely as possible.
+Two of us launched ICN in 2007. Six years later we earned a Pulitzer Prize for National Reporting, and now we run the oldest and largest dedicated climate newsroom in the nation. We tell the story in all its complexity. We hold polluters accountable. We expose environmental injustice. We debunk misinformation. We scrutinize solutions and inspire action.
+Donations from readers like you fund every aspect of what we do. If you don’t already, will you support our ongoing work, our reporting on the biggest crisis facing our planet, and help us reach even more readers in more places?
+Please take a moment to make a tax-deductible donation. Every one of them makes a difference.
+Thank you,

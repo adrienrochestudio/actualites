@@ -1,0 +1,14 @@
+Titre : ☕️ Mozilla permet d’installer la version que l’on souhaite de Firefox sur Linux
+Source : Next
+Adresse : https://next.ink/brief-article/mozilla-permet-dinstaller-la-version-que-lon-souhaite-de-firefox-sur-linux/
+Date : 2026-12-18
+Mots : 232
+---
+Mozilla permet d’installer la version que l’on souhaite de Firefox sur Linux
+Firefox est l’une des applications à avoir le plus rapidement mis en place un équivalent Snap sur Ubuntu. Au dam d’une partie des utilisateurs, qui reprochent à ce format de conteneur une lenteur au démarrage, une consommation supérieure d’espace disque et un contrôle trop présent de Canonical.
+Mozilla propose donc depuis le 15 décembre une ligne de commande à tout faire :
+curl https://linux.firefox.com/ | sh
+La commande exécute un script chargé de définir quelle installation de Firefox correspond le mieux sur le système où il est lancé. Sur toutes les distributions dérivées de Debian (dont Ubuntu), le script récupère un paquet DEB en priorité. Sur les distributions utilisant RPM (Fedora, Red Hat, openSUSE…), le script récupère le paquet correspondant. Si ni DEB ni RPM ne sont possibles, le script se rabat en priorité sur Snap, puis Flatpak et enfin sur l’archive tarball.
+Outre la possibilité de récupérer une version standard, la commande peut être personnalisée pour imposer ses choix. On peut ainsi ajouter « --install-method » à la fin de la commande puis compléter avec apt, rpm, snap, flatpak ou tarball. On peut également ajouter « --channel » et compléter avec beta, nightly, esr ou devedition.
+Par exemple, la commande suivante déclenche l’installation de Firefox ESR en .deb sur Ubuntu :
+curl https://linux.firefox.com/ | sh --install-method deb --channel esr

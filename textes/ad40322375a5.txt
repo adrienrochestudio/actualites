@@ -1,0 +1,14 @@
+Titre : Tencent WorkBuddy Integrates Alibaba's 2.4-Trillion-Parameter Qwen4-Max Model
+Source : Pandaily
+Adresse : https://pandaily.com/tencent-workbuddy-integrates-alibaba-qwen4-max-model
+Date : 2026-08-28
+Mots : 348
+---
+Tencent WorkBuddy Integrates Alibaba's 2.4-Trillion-Parameter Qwen4-Max Model
+Tencent's AI office agent WorkBuddy integrated Alibaba's 2.4-trillion-parameter Qwen4-Max model with native vision and a 1-million-token context window, prioritizing subscribers first.
+Tencent's AI workplace agent WorkBuddy announced on December 19 that it has officially integrated Alibaba's latest flagship foundation model, Qwen4-Max, into its built-in model lineup, extending cross-ecosystem model aggregation across China's major enterprise AI suites.
+Qwen4-Max, the newest generation in Alibaba's Qwen family, features 2.4 trillion parameters, native visual understanding, and support for a 1-million-token context window. Inside WorkBuddy, those capabilities are designed to support complex workplace workflows that span lengthy documents, multi-file repositories, spreadsheets, and visual materials within a single session without requiring users to split inputs across separate tools.
+According to the announcement reported by IT Home, access to Qwen4-Max on WorkBuddy is initially prioritized for paying subscribers due to tight compute resources. Tencent said availability will gradually expand to all users as additional inference capacity comes online, reflecting the high serving demand associated with frontier-scale trillion-parameter models.
+The addition deepens WorkBuddy's positioning as a model-agnostic desktop agent rather than a closed showcase for a single vendor's models. Prior to integrating Qwen4-Max, WorkBuddy had already added built-in support for models from multiple independent Chinese AI labs, including DeepSeek-V4.1-Flash, MiniMax-M4, GLM-5.4, GLM-5.3, and Kimi-K3.1-Pro, allowing users to switch models inside the same workspace depending on latency, reasoning depth, and cost.
+WorkBuddy's rapid integration of a rival hyperscaler's flagship model underscores a broader shift in China's enterprise AI market, where application-layer agents compete on workflow execution, security sandboxes, tool orchestration, and cost-efficient model routing rather than locking users into one proprietary foundation model. By combining Tencent's workplace software distribution with third-party frontier models from Alibaba, DeepSeek, MiniMax, Zhipu AI, and Moonshot AI, WorkBuddy enables enterprise teams and individual professionals to match specific tasks — from long-context analysis to multimodal reasoning — with the most suitable model inside a single interface.
+SEE ALSO: Tencent Launches WorkBuddy Code 5.0 With Security Sandbox, Goal Mode and Browser Use | Alibaba Opens Qwen4-Max Preview on Token Plan, With a 1M-Token Context Until November 25

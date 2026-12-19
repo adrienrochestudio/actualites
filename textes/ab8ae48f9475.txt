@@ -1,0 +1,29 @@
+Titre : AL Interview: Robert Mahari, Head of Claude for Legal
+Source : Artificial Lawyer
+Adresse : https://www.artificiallawyer.com/2026/12/17/al-interview-robert-mahari-head-of-claude-for-legal/
+Date : 2026-12-17
+Mots : 734
+---
+Anthropic made a major splash when it launched into the legal vertical. In this AL Interview, Robert Mahari, Head of Claude for Legal, and who joined this August, responds to some key questions about what is being developed and where things are heading now in terms of overall strategy.
+First, congrats on artifacts (launched in October). Can you please explain how they work?
+An artifact is an interactive tool a lawyer can open, work in, and share. It isn’t an agent. One of the biggest benefits of artifacts is that lawyers can adapt them to how their team works and share them across the business.
+For example, a general counsel can tell Claude where the company operates, and the artifact ranks new employment laws by impact and links each one to its source. The lawyer can check the source, ask Claude a follow-up, and assign the next step to a colleague. The lawyer stays in control throughout.
+How do artifacts handle token use? How do you make sure you only use tokens where needed?
+Artifacts are part of Claude, so there is no separate tool or license to buy. And because artifacts pre-define the steps of a task in advance, the cost of running one is more predictable and often less than when starting from scratch.
+How is the legal vertical project going?
+We have a dedicated legal team, and since May we’ve been building with in-house teams, firms, and partners. We launched 32 legal artifacts on October 28 including artifacts focused on access to justice and some built by partners. We’re hearing from customers every day that they are customizing these to create tools that work in their organization.
+How many lawyers are now using Claude for Legal?
+Claude for Legal has been adopted by both in-house counsel, like Accenture, and by law firms, like Quinn Emanuel.
+What is the wider strategy for legal? How much of the legal tech market does Anthropic want to take? I.e. is this just a sideline for the company, or is legal a really major growth area?
+Legal is a priority for us. Since we launched Claude for Legal in May, legal teams have asked for simpler setup and easier ways to work with colleagues, and artifacts are our answer. We also see real potential to help more people get legal help. The artifacts launch includes a program that gives legal aid groups, law schools, and public interest organizations Claude access to build artifacts for their communities. We also announced a legal ambassadors program, a community for legal professionals who build with Claude to share their work and learn from each other.
+People like using Claude and its related tools, but will you be offering lawyers more dedicated support and for example forward deployed engineers? I.e. many firms and legal teams need more hands-on help to really use AI.
+We support firms as they roll out Claude, including through implementation partners. Many businesses also find Claude for Legal simple to set up themselves, and we have multiple resources that take them from security review through a pilot to a full rollout.
+Why don’t you just buy one of the major legal AI companies? Would that not accelerate your legal AI strategy?
+As a platform company, we’re focused on building the best foundation for legal tech companies and in-house teams to build on. We build our own products, and we also work with legal tech companies through connectors and our gallery, where they can feature their own artifacts. Ultimately, we want to help customers choose what fits their work best.
+With OpenAI, Google and Microsoft now also offering their own legal AI tools, how does Anthropic differentiate itself? What’s its advantage compared to those companies?
+What sets Claude apart for legal teams is the whole package: our models, the Claude platform, artifacts, connectors to the tools lawyers already use, and our approach to safety, all in one place. Legal work does not happen in a vacuum: Claude provides the tools needed for an entire organization to collaborate and for legal teams to be more deeply embedded in the business.
+Thanks very much Robert and congrats on the growth.
+You can find more about Claude for Legal here.
+—
+P.S. talking of other major AI companies operating in the legal vertical, here’s an AL Interview recorded this week with Jason Boehmig, who is leading OpenAI’s legal vertical project.
+–

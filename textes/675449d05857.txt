@@ -1,0 +1,10 @@
+Titre : A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All? -- by Tianyu Fan, Pascual Restrepo
+Source : NBER
+Adresse : https://www.nber.org/papers/w36136
+Date : 2026-12-14
+Mots : 136
+---
+A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All?
+AI can automate some components of a job but not all, leaving workers to decide what to delegate. We develop a theory of partial automation. Who wins depends not on how much of a job is automated but on which components are. Automating core components, where the return to job-specific skill is steepest, brings commoditization, as wages compress and top incumbents lose. Automating peripheral components brings winner-takes-all, as wages disperse and top incumbents gain. Using large language models to measure the coreness and automation exposure of O*NET tasks, we find support for the theory in 1980--2020 and forecast AI's effects.
+- 
+      Copy CitationTianyu Fan and Pascual Restrepo, "A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All?," NBER Working Paper 36136 (2026), https://doi.org/10.3386/w36136.Download Citation

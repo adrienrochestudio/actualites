@@ -1,0 +1,124 @@
+Titre : AL Interview: Jason Boehmig – OpenAI + Astra for Law
+Source : Artificial Lawyer
+Adresse : https://www.artificiallawyer.com/2026/12/16/al-interview-jason-boehmig-openai-astra-for-law/
+Date : 2026-12-16
+Mots : 10642
+---
+In this in-depth Artificial Lawyer interview with Jason Boehmig, who is heading OpenAI’s Astra for Law, we explore many important questions, such as: is OpenAI going to displace legal AI companies? Who is Astra for Law primarily for? And what is the strategic goal?
+Boehmig and AL explore what a lot of people in the sector are thinking about with regard to this giant of the AI world now entering the legal field. Here are some key topics we look at:
+- Is Astra for Law going to eat the market space that legal AI companies occupy? The answer is: no. OpenAI wants to provide a development platform for lawyers. He also differentiates what they are doing in legal from what Anthropic is doing, and notes that they are not seeking to build legal tools, but rather allow others, such as LegalQuants, to provide those as plugins, or let lawyers at firms build what they want using Astra – but that would not necessarily conflict with highly developed legal tech products.
+- How big is the Astra for Law team going to be? For now it’s relatively compact, with some additional Forward Deployed Engineer support, but don’t expect a huge legal vertical department at OpenAI. Boehmig notes that he really likes teams when they’re smaller than 150 people.
+- Who is Astra for Law for? It’s for lawyers and their tech teams who want to build. OpenAI’s LLMs in general are used by legal tech companies too – and they remain an important constituency, but the real aim is to help lawyers inhouse or at law firms – or in the A2J field – develop AI tools that help them to do their work.
+- Why is OpenAI doing legal? Boehmig notes that aside from the immediate reasons, e.g. LLMs fit well with the law, he was friends with Sam Altman back when he was at Y Combinator and they stayed in touch. In the interview he explains how he made the move from Ironclad to OpenAI as the AI company looked at legal.
+- How good at legal work can Astra for Law get? He underlines that Astra already has a special configuration for legal work and that provides really good results. In fact, new benchmark data shows the latest model version, via Astra for Law, is hitting very high levels of relative performance for legal tasks compared to other models.
+- Could Astra for Law tap a ton of legal data, e.g. from Thomson Reuters and LexisNexis, and become incredibly more powerful? Boehmig says he doesn’t believe so, this is because the law is just so broad, super-complex and multi-faceted, that just more and more legal data won’t on its own lead to a legal AI capability that can do everything. You’ll still need expert lawyers with great human skills and empathy to do the work.
+- However, Boehmig says we may see a world where lawyers are empowered to operate more as generalists who can apply their legal skills to many different areas of law, this is because AI has helped to handle much of the routine workflows in various practice areas.
+- And we discuss much more! Many thanks to him for the interview.
+To watch the video, you can play inside the page, or go direct to the AL TV Channel.
+—
+AI Transcript
+Richard Tromans (00:07.835)
+Hey everybody, Richard Tromans here again, Artificial Lawyer TV, doing another special interview. This time we’re talking to none other than Jason Boehmig, who is leading the OpenAI Legal project, which we can call Astra for Law…..
+Jason Boehmig (00:26.188)
+we could call it the legal industry or legal vertical. but one of the products we have is Astra for Law. Yeah.
+Richard Tromans (00:31.749)
+Fantastic, fantastic. Well, good to speak again. Jason and I have spoken a few times over the years, particularly when he was at Ironclad. So let’s get into this. why did you make the move from Ironclad, very successful company, to which you created to open AI?
+Jason Boehmig (00:51.597)
+Yeah. So the really short answer is I was planning on taking a step back. You know, I’d been CEO at Ironclad for eleven years, seen incredible growth and and really change in the industry over that time. Started in my in my spare bedroom in Petrero Hill when I quit my law firm job. And legal tech wasn’t really a thing. there weren’t really venture backed.
+legal technology companies. There were some really pioneers like the relativities of the world, but the, you know, Silicon Valley venture capitalists weren’t yet excited about legal tech. And it really got to see that through the full cycle. And we all know where we are today on that one. company had grown to seven hundred plus employees, hundreds of millions of dollars of revenue global scale. And I
+I just was feeling like the problems that I was working on were not necessarily really important problems for the company, but not necessarily the ones that I was like passionate about solving. You know, what should our head count be in Europe next year versus like a dev center in South America and really technical important stuff, but less of the building stuff zero to one that I love. And felt like it was a great time to do a CEO transition when the company is really healthy. was fortunate to bring in Dan Springer and
+DocuSign CEO who took the company, that company public, and I’d known for about eight years. And I had a two-year-old, or I have a two-year-old. So at the time I had a newborn. So I was like, I’m gonna take a step back. I’m gonna like take a couple of years, figure out what I want to do next, if anything. and you know, the the AI thing just just sort of nerd-sniped me, as we say in here in Silicon Valley. I just got so interested in it.
+And it really returned me to the founding moment of Ironclad. So, like the founding moment of Ironcloud was Ironclad.ai, which was an assistant that you would CC on an email address, and it would help you do anything that you need to do in it on that transaction, much like a person would. lots of twists and turns. Like obviously Ironclad’s an enterprise contract lifecycle management system now. It’s a little different than that. But I felt like there was this moment of like, huh, the thing I quit my job to do, I actually could go.
+Jason Boehmig (03:14.169)
+do at at a at a lab. And I I known Sam actually since I was in Y Combinator in 2015. I’ve known Jason Kwan. Jason Kwan was like coun counsel advised. It was his first year as president. So his first year at Y Combinator, huge thing because Paul Graham was was transitioning away from leading Y Combinator that year. And so
+Richard Tromans (03:23.055)
+really? really. was w what what was his role then when you when you first met him?
+Right.
+Jason Boehmig (03:43.747)
+Got to know Sam. Sam had I had stayed in touch over our Ironclad journey. He did a like fun thing helping us with some marketing stuff and drove a Rivian around San Francisco one time, like talking about AI when were at Ironclad. And and I also knew Jason Kwan, who’s started as general counsel here, but is now our chief strategy officer way back to when we were both law firm associates and we were working on the Y Combinator Safe.
+together like open source financing docs. So I just knew folks over here and I was like, you guys thinking about doing anything? And it, you know, as things often go, one thing led to another. And I was really fortunate to to be able to be the first hire into legal vertical here and have the opportunity to build out the team in a zero to one way. So felt like it was really an opportunity to do the zero to one stuff I I get I love doing.
+at a incredible scale and with a incredible technology behind it. I said I was gonna do a short answer, that was the the long answer. So
+Richard Tromans (04:41.873)
+Fantastic. No, no, that’s that’s a great answer. That’s a great answer. And also it revealed the fact that you, you know, you knew Sam early on. 2016, if I remember correctly, was around the time when OpenAI got going. Because I remember reading one of the sort of historical tomes on it, and I was amazed to think that they got started around the time that Artificial Lawyer got started. So I was beavering away writing about natural language processing.
+Jason Boehmig (04:50.604)
+Yeah.
+Richard Tromans (05:11.087)
+There was a bunch people in California where I was visiting quite often, probably just down the road, who were already building generative AI or trying to.
+Jason Boehmig (05:11.096)
+Yeah.
+Jason Boehmig (05:14.477)
+Yeah.
+Jason Boehmig (05:19.331)
+Yeah. Yeah, that’s that’s amazing. I I actually you’re right now that you say that. And it was I I actually remember first hearing about OpenAI because I think Sam was doing Y Combinator and OpenAI at the same time in a very like Sam fashion, doing two really ambitious things. and yeah, that’s amazing. I I I forgotten that you started around six twenty sixteen too.
+That’s cool. Something was in something was in the water then.
+Richard Tromans (05:50.319)
+Yeah, yeah. It’s yeah, a lot of things happened that yeah. So what so that’s that’s how we got to where we are today. Now and we also l talked a little bit about, you know, the the history of open AI. Why does open AI want to do legal? No, it’s a one trillion dollar industry, everyone knows that. America is five hundred billion of that. and again a large chunk of that is commercial work, corporate work. it’s text heavy.
+Large language models connect obviously very closely with text, language understanding. So from the outside looking in, you can say, Yes, I I see the connection, this makes sense. But why does a multi billion dollar company want to get into the weeds of legal? Why does it want to get into legal?
+Jason Boehmig (06:36.279)
+Yeah. So it’s a great question. And and honestly, it’s a a question I asked in my interview process because I I wanted to understand that and you know, if I’m gonna commit in the way that I like to commit to something, I w I wanna it was really important to me to see that the company I was joining was as committed to the legal industry as I am. And there’s different ways to think about going into legal too. I was really looking for a fit that had the lawyer at the center of things.
+I think that’s really important. And really was pleasantly surprised. and I shouldn’t say surprised. I was it was great to see that that is how the OpenAI leadership team was thinking about legal is in a human-centered, lawyer-centered way and in a big ambitious way of a first class product and research initiative, not as kind of a an afterthought.
+I think there’s really two reasons, and and when I talk to my team, one of the things that I say is really special about our opportunity is first and foremost, it’s one of the most mission-aligned things we can do. And the openAI mission is ensure that AGI benefits all of humanity. There there’s a tremendous amount of benefit that we can give to humanity by creating
+legal intelligence and deploying that in a responsible, people-centric way. we can do great for the legal profession and the million lawyers in the in the US and and bigger amount around the world. We can also do a lot of good in the world for folks that don’t have adequate legal representation by scaling their ability to to access justice. And I I know in the legal industry we’ve talked about the access to justice problem for so long.
+I really feel like we finally have a solution here. it’s gonna take a lot of work to deploy it in the right way, but it’s incredibly mission aligned for the company. and I would say if we if we made zero dollars on it, we should still do it at OpenAI. And I feel that commitment from the leadership. what’s really cool and fun is we don’t have to make zero dollars from this. It’s a huge commercial opportunity at the same time.
+Jason Boehmig (08:58.639)
+And as you said, like you rattled off some stats, there’s a lot of money spent on legal services yeah, around the world and particularly by corporations. And I think what’s really special about this opportunity to me is those are fun problems for me to work on, like they’re difficult, they’re complex problems, and we have a lot of of ability to do good in the world. And we like to win, you know. there’s a there’s a scoreboard when you’re doing commercial stuff too. So that’s fun.
+Richard Tromans (09:04.612)
+Ido was, yeah.
+Richard Tromans (09:28.421)
+Well let me let me was let me ask you what is the over I mean, obviously we can’t talk ten, twenty years down the line, but let’s talk two or three years if that’s possible. So you’ve got a team, how big is the team today? And how big will it be in next couple of years? And if I may add a third question to that, is who are your ideal customers once you’ve built this team out?
+Jason Boehmig (09:50.477)
+Yeah. I might answer that like the other way. so to kind of starting with with how we think about who we’re building for. I think of us as building for builders. And what that means is like we’re more of an infrastructure provider. we’re gonna create a great set of capability. And what is really special about folks that want to build on the open AI capability.
+Is you can build whatever you dream. And you know, we’ve got these law firms we work with. We’ve public case studies with Sullivan Cromwell, with Cooley, with Ropes and Gray. What they’ve done is taken something that they would have built from scratch, and they’ve built on the OpenAI platform, and they’ve been able to build it in like 30 days in some cases or less. And it’s this really interesting,
+kind of hybrid approach of they’re obviously buying the capability from OpenAI, but they’re assembling it very quickly because of our capability into a custom product experience that they own and only exists within the context of their firm. So that’s what’s really I think unique about OpenAI. And of course like the other side of that is the legal tech ecosystem. We power a
+really large percentage of the legal tech ecosystem. I I hopefully we can give more stats in the future, but I don’t wanna, you know, overstep my my boundary here, but we power a lot of the legal tech ecosystem. And it that’s really special. Yeah.
+Richard Tromans (11:20.719)
+Yeah.
+Richard Tromans (11:30.769)
+Well, I mean I would imagine virtually every major legal tech company or legal AI company in the world is using open AI at some point. They may be they may be routing through different models, but they all be using you at some point, definitely.
+Jason Boehmig (11:42.723)
+That’s that feels accurate. and so we have this amazing ecosystem built on top of our product as well. and th those folks are incredible builders. And I I’ve really enjoyed the chance to we’re gonna talk about the legal tech ecosystem that we’ve seen grow up. It’s so fun. Like I I’ve I’m I love that I’m in a world where I can talk to other legal tech founders and like see how I can help them. it’s a really great place to be in the ecosystem where
+you’re you’re sort of providing that capability.
+Richard Tromans (12:12.514)
+Well let’s just just briefly let’s just do the numbers of staff and we’ll get into into the meat of all of this. But first of all, just staff. How many t how many team members are you today on legal?
+Jason Boehmig (12:25.143)
+Yeah, so in the EPD org we are 12 people. so that’s engineering, product, and design.
+Richard Tromans (12:31.073)
+Twelve people. And how many people do you plan to be in the next say 18 months, two years during
+Jason Boehmig (12:37.133)
+I think that’s a really interesting question. the I I love a like twenty, thirty person team. I think it’s just so effective. And I think that it’s possible to stay at a smaller team size in today’s world. So it’s my objective to keep the team relatively small. one, it’s
+Richard Tromans (12:50.533)
+Yeah.
+Richard Tromans (13:04.293)
+Right.
+Jason Boehmig (13:06.743)
+If I think back to the ironclad growth stage, I think my favorite time of the company was probably like twenty-five to a hundred and fifty in terms of just ease of management. There’s just not that many layers. You know what everyone’s working on. You can have a really, really, really high talent bar. and so I I wanna stay in that zone. with a bias for saying small.
+Richard Tromans (13:15.567)
+No.
+Richard Tromans (13:28.441)
+Yeah. Yeah. So you’re you’re not you’re not gonna try and build Accenture for you know if you do then someone else will do that, but y you’re not gonna build that internally.
+Jason Boehmig (13:37.869)
+Yeah. Right. So and with that being said, like we do have other teams within the OpenAI universe that are are there to, you know, support clients. We have this company called DeployCo. And Deploy Co is basically for deployed engineers at scale that engage with our customers. And there is a dedicated team in DeployCo.
+of legal focused forward deployed engineers. So there’s other resources outside of our team that
+Richard Tromans (14:15.313)
+If I can ask how many people in the FDE team do legal stuff?
+Jason Boehmig (14:20.979)
+I’d say right now between so we have a a smaller product focused forward deployed engineering team that reports into me actually, and then we have a dedicated team that’s in our deployment company. our team, our product focused legal forward deployed engineer team.
+Richard Tromans (14:29.925)
+Yeah.
+Jason Boehmig (14:48.201)
+is four people right now. We have a few open roles on that. I’m actually not sure exactly how many are in the deploy co, but the idea behind deploy co is they can scale up almost infinitely as needed with customer demand.
+Richard Tromans (15:03.385)
+Yeah, you know, like say if like if AT and T, which was publicly mentioned, suddenly said, Hey, we really need more bodies on this, you could open AI could throw them at them if if you needed to to do that. Gotcha.
+Jason Boehmig (15:15.501)
+That’s the idea behind Diploroco. Yeah. So these are are folks that are sort of like trained on our technology, our experts at implementing it. And it is a really interesting motion. And sometimes I have to like untrain myself from the SaaS world that I grew up in. because, you know, in the SaaS world, it’s really important to communicate what your product can and can’t do in the sales process.
+And you know, you want to really closely scope it so that the deployment goes well and you want to communicate what it can and can’t do. And you want to be really honest about that. And you want to make sure the customer is like really understanding of that. And it’s it’s just as much about understanding the customer need as it is communicating your capabilities. Here it’s it’s almost feels like cheating because you can go talk to the customer and you’re like, so what would you like to do? And you can hear their wildest dreams and you’re like, great.
+Richard Tromans (16:09.585)
+And you can just build it.
+Yeah.
+Jason Boehmig (16:13.763)
+We can have that to you in three weeks. and you just it’s just literally like asking people what they dream of is is sort of the deployment process here.
+Richard Tromans (16:25.541)
+Wow. Well okay, let’s talk about this bit, because you know, what is the product? You know, as someone who works, you know, basically as a market analyst effectively, you know, if you’re an artificial lawyer, I mean what is the product? So the so okay, you so you got your case, so we got our models, we’ve got our customers out there who can do a certain degree of work themselves, they can build agents, they can build skills.
+You know, they can build workflows, they can connect it to their own context, they can do all these things, which is great. And then you’ve got your ecosystem which plugs in, you’ve got your various different companies, you’ve got your legal data suppliers and all of that. Is that really the goal to just you know, you you know, like OpenAI and Astra for law will generate some agents, some skills, which you can then take off the shelf and customize. But broadly, they’re gonna engineer their own things.
+Or is the idea that you’ve built this, you know, core and it’s you know clearly working well, but you’ll now start to grow and you’ll that that could you
+[texte coupé]

@@ -1,0 +1,14 @@
+Titre : X-Humanoid Unveils Wheeled Humanoid Robot for Industrial Work and Three Core Embodied AI Models
+Source : Pandaily
+Adresse : https://pandaily.com/x-humanoid-unveils-wheeled-humanoid-robot-embodied-ai-stack
+Date : 2026-08-28
+Mots : 345
+---
+X-Humanoid Unveils Wheeled Humanoid Robot for Industrial Work and Three Core Embodied AI Models
+X-Humanoid unveiled its third-generation mass-production wheeled humanoid robot for industrial work alongside Pelican-VL 3.0, TG-WGI, and Pelican-Unify 2.0 in Beijing.
+The Beijing Innovation Center of Humanoid Robotics, known as X-Humanoid, unveiled its third-generation mass-production general-purpose wheeled humanoid robot on December 19 at its Global Ecosystem Conference in Beijing, alongside three core embodied AI technologies: Pelican-VL 3.0, TG-WGI, and Pelican-Unify 2.0.
+Distinct from X-Humanoid's bipedal Embodied TianGong 3.0 platform, the new wheeled humanoid robot is positioned as "built for real work," according to Sina Tech. It targets practical industrial environments including manufacturing lines, logistics and warehousing, power grid inspection, and research laboratories. X-Humanoid emphasized high reliability, strong manipulation performance, low deployment barriers, and scalable delivery, framing the hardware as a core platform for moving embodied AI from technical demonstrations into routine industrial operations.
+At the event, X-Humanoid Chief Technology Officer Tang Jian introduced the three software releases and outlined a dual-track technical roadmap for embodied intelligence. Tang said the field will operate along two parallel architectural paths over the long term: a hierarchical "brain-cerebellum" architecture pairing vision-language models (VLM) with vision-language-action (VLA) models, and a world-model track combining world foundation models (WFM) with world action models (WAM).
+According to Tang, the VLA-based hierarchical approach is better suited for specialized skills in structured and semi-structured industrial or special-purpose environments, whereas WFM and WAM world models target broader generalization across unstructured commercial and household settings.
+X-Humanoid's three releases map directly onto both tracks. Pelican-VL 3.0, a multimodal model at the 100-billion-parameter scale, pairs with TG-WGI to form the center's hierarchical VLM-plus-VLA stack; X-Humanoid noted that TG-WGI topped NVIDIA's RoboLab global robot foundation model leaderboard earlier this month. Meanwhile, Pelican-Unify 2.0 serves as the core release for its world-model track, building on the Pelican-Unify family that the center reported recently ranked first across five major industry benchmarks.
+SEE ALSO: X-Humanoid's TG-WGI-RSI Tops Robot Foundation Model Track on NVIDIA RoboLab Leaderboard | X-Humanoid Sets Out Its Roadmap for a Unified Embodied Model and Self-Evolving Robot Policies

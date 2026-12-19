@@ -1,0 +1,44 @@
+Titre : Comparatif géant d’une centaine d’IA pour coder en local : les petits modèles jusqu’à 5B
+Source : Next
+Adresse : https://next.ink/268951/comparatif-geant-de-100-ia-pour-coder-en-local-on-debute-avec-les-modeles-jusqua-5b/
+Date : 2026-12-18
+Mots : 740
+---
+Comparatif géant d’une centaine d’IA pour coder en local : les petits modèles jusqu’à 5B
+Faites chauffer le GPU !
+Le 18 décembre à 17h24
+Next vous propose un comparatif géant d’une centaine de modèles d’IA génératives pour coder en local. Nous avons développé notre protocole maison, sur des exercices qui ne sont pas publiés sur Internet afin d’éviter la « triche ». Dans cette première partie, nous attaquons avec une première série d’une quinzaine de modèles de 5 milliards de paramètres maximum.
+Comparatif géant d’une centaine d’IA pour coder en local : les petits modèles jusqu’à 5B
+Next vous propose un comparatif géant d’une centaine de modèles d’IA génératives pour coder en local. Nous avons développé notre protocole maison, sur des exercices qui ne sont pas publiés sur Internet afin d’éviter la « triche ». Dans cette première partie, nous attaquons avec une première série d’une quinzaine de modèles de 5 milliards de paramètres maximum.
+Nous avons déjà détaillé notre protocole de test, ses limitations, et l’objectif de ce comparatif. En résumé, il s’agit d’utiliser quelques benchmarks publics, mais surtout de s’appuyer sur des exercices maison, non publiés, avec des vérifications manuelles, assistées dans certains cas par des IA. Le but est d’éviter à chacun de multiplier les tests dans son coin et de mutualiser le travail pour en faire profiter la communauté.
+- Comment Next teste les IA qui génèrent du code : scripts, Rust piégé, assembleur, debug…
+- [Tuto] Utiliser des IA génératives en local et influence du GPU sur les performances
+- [Tuto] Agents IA : installer le harnais Pi.dev ou sa version dopée aux hormones Oh My Pi
+Dans ce premier article, nous attaquons avec des modèles de 1 à 5 milliards de paramètres, tous avec une quantification sur 4 bits. L’espace mémoire occupé par le modèle est donc un peu supérieur au nombre de paramètres divisé par deux. Ministral-3 3B occupe par exemple 2,1 Go, Qwen3.5-4B est à 2,7 Go.
+Programme du jour : DeepSeek, Qwen, Llama, Ministral, SmolLM…
+Ce sont de petits modèles pour commencer, puis nous irons progressivement vers des modèles de plusieurs dizaines de milliards de paramètres. Les tests ont été faits sur un GPU RTX 4080 de NVIDIA, avec 16 Go de mémoire vive. C’est largement suffisant, le plus gros modèle du jour n’occupe que 3,3 Go, il tient donc largement sur des GPU plus modestes.
+Voici la liste des modèles testés dans cette première partie :
+- DeepSeek-Coder 1.3B : 1,3 milliard de paramètres, quantification Q4_K_M (sans réflexion)
+- Qwen2.5-Coder 1.5B : 1,8 milliard de paramètres, quantification Q4_K_M (sans réflexion)
+- SmolLM3 3B : 3,1 milliards de paramètres, quantification Q4_K_M (sans réflexion)
+- SmolLM3 3B : 3,1 milliards de paramètres, quantification Q4_K_M (avec réflexion)
+- Llama 3.2 3B : 3,2 milliards de paramètres, quantification Q4_K_M (sans réflexion)
+- Qwen2.5-Coder 3B : 3,4 milliards de paramètres, quantification Q4_K_M (sans réflexion)
+- Ministral 3 3B : 3,4 milliards de paramètres, quantification Q4_K_M (sans réflexion)
+- Phi-4 Mini : 3,8 milliards de paramètres, quantification Q4_K_M (sans réflexion)
+- Qwen3 4B : 4,0 milliards de paramètres, quantification Q4_K_M (sans réflexion)
+- Qwen3 4B : 4,0 milliards de paramètres, quantification Q4_K_M (avec réflexion)
+- Qwen3.5 4B : 4,2 milliards de paramètres, quantification Q4_K_M Unsloth (sans réflexion)
+- Qwen3.5 4B : 4,2 milliards de paramètres, quantification Q4_K_M Unsloth (avec réflexion)
+- Gemma 4 E2B : 4,6 milliards de paramètres, quantification Q4_0 QAT (sans réflexion)
+- Gemma 4 E2B : 4,6 milliards de paramètres, quantification Q4_0 QAT (avec réflexion)
+Notre grand tableau récap : un modèle sort déjà du lot
+Avant d’entrer dans le détail de la dizaine de tests passés par chaque modèle, voici déjà un tableau récapitulatif des scores.
+Les quatre premières colonnes correspondent aux résultats des tests sur HumanEval et notre script d’installation maison d’un VPS, avec un code couleur pour trier plus rapidement les bons des mauvais.
+Pour le reste, une coche « ✓ » signale que le test est arrivé à son terme sans encombre… Oui, elles ne sont pas nombreuses pour le moment, mais il s’agit ici de petits modèles. La suite arrive rapidement avec des modèles de 5 à 10 milliards de paramètres, au moins 10 milliards et plus si affinités.
+libre de ton, sans pub et sans reproche.
+Accédez en illimité aux articles
+Profitez d'un média expert et unique
+Intégrez la communauté et prenez part aux débats
+Partagez des articles premium à vos contacts
+expert et sans pub.

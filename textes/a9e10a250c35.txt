@@ -1,0 +1,114 @@
+Titre : Artificial Lawyer Predictions 2027 – Part Two
+Source : Artificial Lawyer
+Adresse : https://www.artificiallawyer.com/2026/12/16/artificial-lawyer-predictions-2027-part-two/
+Date : 2026-12-16
+Mots : 6651
+---
+Welcome to Part Two of Artificial Lawyer’s landmark annual predictions, featuring a range of views from experts across the sector. There are two questions: what will the legal market look like in 2037; and what will happen in legal AI next year? Part One is here.
+These predictions will hopefully provide everyone with much to consider over the holidays, as Artificial Lawyer too heads off for the Christmas break from Dec 17 to Jan 6. So, let’s begin!
+–
+Paulina Grnarova, CEO, DeepJudge
+What will the legal market look like in 10 years – i.e. 2037 ?
+By 2037 every firm and every client have the same models. A firm that only uses AI produces what its client, or any other firm, could produce alone, so it has converged to the mean. The firms that win are the ones that have captured what they know and how they operate. Their lawyers draw on the experience of the entire firm as readily as on their own. Context is the asset. Models are cheap.
+And, what will happen next year in legal AI?
+In 2027 firms will look hard for ways to differentiate, and many will explore productizing their knowledge. That puts KM back in the spotlight, this time as strategy rather than support. Firms will also become far more data-driven. What they learn from past matters will shape how they price, staff, and run the business. And firms and legal departments will get better at cutting through the marketing noise, asking what’s actually in production, and what it actually does.
+–
+Jen Berrent CEO, Covenant
+What will the legal market look like in 2037?
+By 2037, the legal market will be organized around specialization. A small group of very large global firms will handle the most complex cross-border and bet-the-company matters. Much of the rest of the market will belong to specialist firms built on AI, each focused on a practice area and known by name within it. Repeatable legal work will be delivered by technology and priced as a fixed fee, and the billable hour will survive mainly in high-end advisory work. A firm’s most valuable asset will be its data: every deal it has closed and every term it has negotiated, structured so clients can query it on demand. Lawyers will spend their time on judgment, negotiation and relationships. The best partners will practice on platforms that provide technology, brand and operations, and they’ll own more of the economics of their practice.
+What will happen next year in legal AI?
+In 2027, fixed pricing will become the default for repeatable legal work. AI has made that work faster and more consistent, and clients will expect pricing to reflect that. Institutional investors in particular will push for fixed fees on standard reviews and negotiations, and they’ll favor firms that can show them their terms across every deal they’ve done. Firms built on AI can meet that expectation profitably because their workflows were designed for it. Those firms will also become a draw for senior lawyers who want better technology and more ownership of what they build. Expect 2027 to bring the first real wave of law firm partners moving to AI-native platforms.
+David Wang, Chief Innovation Officer, Cooley
+One prediction for legal AI in 2027: It’s going to get more intense. We will see real winners and losers in the marketplace that will go beyond press and into business realities.
+As for 2037, I predict that artisanal legal service delivery will be marketed just like handmade craft goods at the high end, that we will think of the median attorney’s average days work in much the same way we think about outsourcing something to document processing, but there will still be just as many lawyers as there is today, doing very different tasks, still representing clients.
+—
+Scott Stevenson, CEO, Spellbook
+Where the legal market is headed by 2037?
+Agents will negotiate more deals than humans within the next decade, since AI-native businesses will move too fast for anything else.
+On what’s next for legal AI in 2027?
+Contract AI outgrows legal AI, sending a contract that AI hasn’t checked becomes the careless choice, and NDAs become the first contracts agents negotiate with each other.
+—
+Melina Efstathiou, LegalDataIntelligence
+What will the legal market look like in 2037?
+By 2037, “eDiscovery” will be a word you have to explain to trainees, the way we explain fax machines. Data won’t be a specialist service bolted onto disputes. Legal Data Intelligence will be a core function in every serious firm and legal department, as standard as finance.
+The pyramid will have turned into a diamond. Machines will do first-pass review, first drafts and triage. The middle of the profession will grow, made up of people who supervise, validate and defend what the machines produce. The real crisis won’t be job losses. It will be how we train judgement in lawyers who never did the grunt work that used to build it.
+Disclosure disputes will move away from “what’s relevant?” and towards “prove your model got it right.” Provenance and audit trails will matter more than how many documents you reviewed.
+The biggest change won’t happen at the top of the market. It will happen at the bottom: employment claims, DSARs, consumer and regulatory complaints. Those backlogs will finally be triaged at scale, and access to justice will improve more in that decade than in the previous fifty.
+The billable hour will survive, but it will no longer be the default for anything data-heavy.
+What will happen next year in legal AI?
+2027 will be generative AI’s Pyrrho moment. A court in England and Wales will give a substantive endorsement to AI-assisted disclosure review, just as it did for TAR in 2016.
+It will also be the year agentic AI leaves the demo stage, and the first public story of an agent making an error on a live matter will follow. That will move AI governance from the innovation committee to the boardroom. Responsibility, accountability and control (my RAC Framework™) will stop being a nice-to-have.
+Expect three more things:
+– Clients will ask for AI-use disclosures in panel reviews.
+– Professional indemnity insurers will start asking AI governance questions at renewal.
+– Contracts will start to fight over getting your data back from AI vendors, not just over keeping it safe.
+There will be at least one major consolidation among legal AI vendors. Firms will learn that their competitive edge is in their own data, not in the tool they bought.
+—
+Beau Wysong, CMO, Opus2
+What will the legal market look like in 10 years – i.e. 2037?
+The accelerating pace of change means that discussions of the 2037 legal market could realistically include navigating off-planet data jurisdiction; partner-only, AI-native law firm structures; and alternative fee arrangements as standard. While possible, these predictions are harder to pin down than the one I’d offer: In 2037, excellence in execution is no longer an advantage, but human connection and creativity are.
+Because everyone has AI, workflows can easily be automated and scaled, research is returned in seconds, and facts are surfaced instantly, then all of these things become standard. What will differentiate firms is their people. Experience and expertise will be crucial, but so will the ability to meaningfully connect with clients, develop creative case narratives, and collaborate with teams. Firms that hire for these soft skills, emotional intelligence, and technology aptitude will thrive.
+And, what will happen next year in legal AI?
+In 2027, legal teams will refine their AI strategy, focusing on measuring value, managing costs, and maximizing impact across a suite of available AI options. For firms, this will take shape in dozens of ways including reducing functionality overlap, training more efficient and effective token use, and matching workflows to the best tools for the job.
+Forthcoming research from Ari Kaplan Advisors supports this shift, indicating that 100% of law firm participants adopted new AI tools in the past year, but 47% do not intend to invest in new tools next year. This presents an opportunity for legal AI solutions to align development with client demand by designing agents that optimize token usage, enabling MCP connections, supporting greater predictability and transparency in AI costs, offering ongoing training, and ensuring real-time collaboration across teams.
+Adam Nguyen, CEO, eBrevia
+What will the legal market look like in 10 years – i.e. 2037 ?
+I think that by 2037, the legal market will be much larger than it is today, but law firms will capture a smaller proportion of it. AI will unlock huge latent demand for legal services that has been unmet because of the high costs of access.
+Corporate legal departments will take on or reclaim a significant amount of work previously outsourced to law firms. What’s more interesting is that much of what we currently consider legal work will no longer be performed within the legal department itself. Legal intelligence (e.g., data from contracts) will be embedded directly into business operations, allowing commercial and other non-legal teams to make decisions and manage risk without involving lawyers. Lawyers will still be needed, but legal knowledge will be much more accessible and widely operationalized.
+There will be less distinction between law firms, tech companies and alternative legal service providers. Top lawyers will continue to command premiums for their expert judgment and strategy, but the traditional law firm pyramid will flatten. The billable hour will survive in some form, but it will no longer be the dominant economic model for legal services. The greatest change will not be how lawyers work, but the access non-lawyers will have to legal intelligence and how routinely it informs business decisions.
+And, what will happen next year in legal AI?
+During the last few years, legal AI spend has been driven by organizations’ fear of being left behind, but managing partners, CEOs, GCs, and others are beginning to ask for evidence that AI adoption is generating measurable economic returns. So 2027 will be the year legal AI moves from FOMO to ROI.
+Also, underlying AI capabilities will become more commoditized, and differentiation will come less from access to the “best” models and more from proprietary institutional knowledge and domain expertise, as well as workflows and integrations into business processes and systems.
+We’ll see consolidation among legal AI providers and more demand for point or customized AI solutions rather than simply providing another general-purpose AI interface. Legal AI’s adoption will also shift more from law firms to corporates, where the incentives to automate legal work are higher. Pursuit of value and ROI will be the theme of 2027.
+—
+Isabel Parker, Chief Innovation Officer, White & Case
+What will the legal market look like in 10 years – i.e. 2037 ?
+By 2037 there will be 20 law firms left on Earth, each with a dozen equity partners paid $500m a year for forty minutes of judgement a day. Human associates (few in number) will command football-sized transfer fees. Agent swarms will do everything else, billed by the hour as digital FTEs.
+And, what will happen next year in legal AI?
+2027 will be the year we unlock our knowledge to make it accessible to AI tools, and then have to lock it down against AI-enabled attack. My prediction is that most firms will spend more next year on cleaning up and protecting their data than they do on tokens.
+–
+Matt Pollins, Vice President, Lupl / Elevate
+What will the legal market look like in 2037?
+There is more legal work but a much smaller share of it goes to traditional law firms. AI made most legal work cheaper, so more work goes through legal review, but “run the company” work is now handled mostly via software. On the other hand, there’s more “bet the company” work to keep big law firms busy. AI has reshaped the global economy and in many ways society, leading to more M&A, labour disputes, insolvencies, data breaches and litigation. Hourly billing survives for most of this work. With fewer, more senior experts on each matter, partner rates go through the roof. Outlook is still the first app lawyers open each day.
+And what will happen next year in legal AI?
+The first warning indicators for law firms begin to flicker. It starts with rate pressure in exposed practice areas and clients holding onto more work. Firms that see this is a structural shift begin to redesign pricing and delivery around AI and automate the back office. The 2027 equivalent of the “we’re rolling out AI” press release is the “we’re moving to fixed fees” press release. 10+ firms announce AI-native or productised service divisions, and a handful of these secure outside capital. The AI Firm Index passes 100 firms. At least one is acquired by a larger firm. Microsoft Copilot makes a comeback.
+–
+Raymond Blyd, LegalComplex
+What will the legal market look like in 10 years?
+The legal market arguably takes a 5% to 10% cut of every major money transaction globally. Any substantial deal or dispute needs legal support. While contract and conflict volumes remain stable, their value grows. Therefore, the legal market grows too.
+The real question is who captures most of this windfall: lawyers or legal AI. Investors are betting on AI. Legal AI can only win if lawmakers change who is allowed to practise law, but that may never happen. So by 2037, I expect the number of lawyers and legal engineers to grow, while many other professions face job losses.
+What will happen next year in legal AI?
+Funding will grind to a halt if inflation and interest rates keep rising. We’re currently witnessing a flood of AI vibe-coding startups collapsing because they can’t keep raising funds. If your growth is not organic but fuelled by VC capital, you are in for a rough 2027. Legal engineers, law firms, legal marketing and legal (data) training will enjoy a very good year.
+—
+Katja Nikolaus, Co-Founder, June
+What will the legal market look like in 2037?
+Take today’s architecture ten years forward, and by 2037 the question is no longer whether legal runs like finance or sales. That has long been normal. The question is what follows from it for the market.
+The market will no longer split between law firms and legal departments, between large and small, or between human and machine. It will split between those who operate a legal system and those who buy access to one. Law has become infrastructure.
+Three developments drive this. First, the matter runs itself: in standardised proceedings, the process is largely machine to machine. The agent files the claim, the systems on the other side and at the court triage it, and a human decides the exceptions. Second, the pyramid tips over: the work at the base runs in the system, and value is created at the top, in judgement and in what is genuinely new. Good legal judgement becomes more expensive, not cheaper. Third, the business model follows the outcome: clients pay for the resolved case, not for the time spent.
+Here is how it unfolds. In 2027 the new legal stack takes shape. In the early 2030s it becomes the standard, and work reorganises around the matter. By 2037 the market is defined by one question: who operates the system.
+What will happen next year in legal AI?
+In 2027, legal AI stops being a chat window next to the work. Teams working the case don’t want another assistant. They want a Legal Agent that knows the matter: today’s post, the running deadline, who is responsible. For that to happen, two things that have so far been thought of separately have to come together: the Legal LLM and the Legal Operations Platform as System of Record.
+The reason: however smart a model is, without access to an organisation’s own knowledge it is blind, and only the platform opens that access. As the System of Record, it holds the matters, deadlines and workflows, and it is what makes an organisation’s entire body of knowledge usable for an external LLM. Through open standards such as MCP, the models connect exactly there, and in 2027 the first legal departments and law firms will let them not only read but also write, with clear permissions, approvals and a complete audit trail.
+That shifts the buying decision. General counsel and partners will stop asking which model is the smartest and start asking which system their processes and data run on. The winners will be those who connect both sides rather than play them off against each other.
+The idea behind it: legal ends up set up like every other core department, with an operating system underneath on which the work runs, and intelligence on top. It used to be practice management software for the process and legal literature for the knowledge. In 2027 it is a Legal Operations Platform and a Legal LLM.
+–
+Jake Sendar, CEO, Walton
+What will the legal market look like in 10 years – i.e. 2037 ?
+It’s hard for me to predict what the world will look like in 10 weeks, let alone 10 years. So much of what the legal market will look like depends on how far AI advances and how it’s regulated. We’re still figuring out the limits of the technology. If law turns out to be more like software engineering and mathematics, the future might be bleak for lawyers. Generally available AI systems could be better at practicing law than any human lawyer. I don’t necessarily subscribe to this view, but it’s certainly within the realm of possibility.
+We could also run up against fundamental limits to the technology that keep it from overtaking human lawyers, especially where there isn’t necessarily a right or wrong answer or where success depends on relationships, emotion, trust, or persuasion.
+The good (or bad) news is that regardless of which direction things go, I think we’ll know a lot sooner than 2037.
+What will happen next year in legal AI?
+We’re going to see some big law firms separate themselves from the pack. They’ll trust AI with even their most complex work, and AI will be the engine that drives that work, not just a tool. They’ll measure everything. Costs will become predictable, and fixed-fee pricing will become practical. Some services will become fully productized.
+For these firms, the changes will be transformational. They’ll finally capture the full benefits of AI without the tension between the billable hour and AI-driven efficiency. They may even gain recognition for their mastery of AI, just as some firms today are known for their elite M&A or litigation practices.
+It’s easier said than done, but I predict at least a handful of firms will pull it off.
+Helena Hallgarn, Virtual Intelligence VQ AB
+What will the legal market look like in 10 years – i.e. 2037 ? 
+I believe the most interesting question is not what law firms will look like in 2037, but who will actually be delivering legal services.
+By then, the boundaries between traditional law firms, legal tech companies, AI providers and other professional services firms will have become increasingly blurred. Many routine legal services will be automated and integrated directly into clients’ business processes.
+Traditional law firms will remain important, particularly for complex matters requiring strategic judgment and human expertise, but they will be just one part of a much broader legal services market. We will see new competitors, new business models and fundamentally different ways of creating value.
+The winners in 2037 will be those who move from putting out fires to preventing them from starting. They will be proactive business partners who anticipate risks, prevent legal problems and help clients move forward with confidence.
+Because in 2037, the most valuable legal problem will be the one that never arises.
+And, what will happen next year in legal AI? 
+I expect 2027 to be the year when agentic AI truly begins to transform legal workflows.
+We will move beyond AI tools that simply respond to prompts, towards systems that can execute complex legal processes, coordinate tasks and interact with existing legal technology. This could mean AI handling
+[texte coupé]

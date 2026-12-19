@@ -1,0 +1,25 @@
+Titre : Large AI data centers reach 100 MW in a median of 2.5 years, but timelines vary widely
+Source : Epoch AI
+Adresse : https://epoch.ai/data-insights/ai-data-center-build-times
+Date : 2026-12-14
+Mots : 789
+---
+Epoch's work is free to use, distribute, and reproduce provided the source and authors are credited under the Creative Commons BY license.
+Learn more about this graph
+Data comes from Epoch’s AI Data Centers dataset, which records per-facility milestones of operational capacity over time. We track AI data center construction and measure how long it takes to reach 100 MW of operational IT power capacity from the first construction activity.
+IT power is the power capacity available to chips, servers, and other IT equipment, excluding cooling and other overhead. We usually estimate IT power from satellite imagery, public disclosures, and permitting documents.
+We use 100 MW as a threshold because it is high enough to exclude smaller, less significant AI facilities and low enough to include most sites in our dataset, giving a reasonable sample size. Measuring time to a fixed level, instead of to full build-out, allows comparison across campuses with very different final sizes.
+We analyzed all AI data centers in our dataset that started construction in 2022 or later and plan to reach 100 MW of IT power allocated to AI. The dataset contains 65 such centers: 54 in the US, 6 in China, 3 in Malaysia, 1 in the UAE, and 1 in Portugal. Of these, 42 data centers had reached 100 MW by December 1, 2026, and 23 were projected to reach 100 MW later. We exclude pre-2022 projects because construction practices and scale have changed since the AI investment boom. We also exclude centers that are not expected to reach 100 MW.
+For each facility, we track the first construction activity, usually land clearing, and the earliest point at which IT power reaches 100 MW. Additional details on our data collection process, methodology, and limitations can be found in the AI data centers dataset documentation.
+Because 23 sites had not reached 100 MW by December 1, 2026, we used a Kaplan-Meier estimator, a technique for analyzing data where some outcomes haven’t happened yet. Sites that reached 100 MW by the cutoff date were counted based on their actual build times, while sites that had not yet reached the threshold were counted based on time elapsed so far, without relying on projected completion dates. This avoids error from projections which may systematically underestimate construction times. Additionally, some projections only include a final completion date and planned capacity, so they may not show when a site first passes 100 MW.
+The estimated median time to reach 100 MW is 31 months (90% CI: 28 to 33). The middle 50% falls between 25 and 39 months. Only two sites, Colossus 1 and Colossus 2, reached 100 MW in under a year. An estimated 41% (90% CI: 24% to 52%) reach 100 MW at least a year earlier or later than the median: about one in six are faster by one year or more, and about one in four are slower by one year or more.
+Two of the three fastest sites, Colossus 1 and CoreWeave Helios, are conversions or expansions of existing facilities. Two of the five slowest sites that have already reached 100 MW, Meta’s Temple and Kuna data centers, were paused in late 2022 so Meta could redesign them for AI workloads.
+Code for the analysis can be found in this notebook.
+Satellite imagery is intermittent, and cloud cover can obscure sites, limiting the precision of construction start dates. These dates reflect the earliest evidence of construction and therefore the latest possible start date, so measured build times may be biased downward.
+The time from first construction activity to 100 MW is not a uniform measure of construction speed. Some facilities reuse existing buildings or expand existing campuses, which can shorten timelines considerably. For example, SpaceXSI converted an existing facility to build Colossus 1, the fastest site in our sample.
+The Kaplan-Meier estimator assumes that sites yet to reach 100 MW will progress at the same rate as sites previously observed at the same stage of construction. If newer sites are being built faster or slower, the estimate will be biased accordingly. Only 13 sites have been under construction for more than three years, so estimates at the slow end are uncertain.
+Our model to estimate IT power carries uncertainty. We expect a given IT power estimate to be accurate within a factor of 1.4×, and an operational date to be within ±6 months of the actual date, 80% of the time. View our data documentation for more details.
+The sample is heavily concentrated in the United States, so the estimates may not generalize to build times elsewhere.
+Download this data
+Explore this data
+Open database of AI data centers using satellite and permit data to show AI compute, power use, and construction timelines.

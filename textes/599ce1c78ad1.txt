@@ -1,0 +1,36 @@
+Titre : Buying Legal AI Starts Before the Demo
+Source : Artificial Lawyer
+Adresse : https://www.artificiallawyer.com/2026/12/16/buying-legal-ai-starts-before-the-demo/
+Date : 2026-12-16
+Mots : 866
+---
+By Suzanna O’Donohue, LexisNexis.
+A demo shows what a tool can do. Your baseline tells you whether it matters to your business.
+I really appreciated the candor expressed recently by legal ops leaders on the topic of AI evaluation during a session of the LexisNexis Legal Operations Advisory Board. One of the lessons they shared about evaluating AI applies to decision makers before any vendor says hello.
+Here’s what happens. Many in-house teams get the same instruction: You need to bring in AI and get more efficient. The directive usually arrives with a deadline. It rarely specifies a defined problem.
+The demos get booked under pressure, and the vendor may end up setting most of the agenda. The legal team’s mistake is walking in without knowing which performance area to improve. So the flashiest feature may win but have little to do with the work piling up on your desk.
+Outside research findings support this concern. MinterEllison notes that vendor demos tend to show ideal scenarios rather than the complexity of your legal environment. In Axiom’s 2026 In-House Legal AI Report, only 11% of legal teams ran a rigorous evaluation with defined criteria before selecting tools, and 28% said their tools covered narrower use cases than expected. Across industries, Gartner found that at least half of generative AI projects were abandoned after proof of concept. Top reasons why some generative AI projects failed were poor use-case selection and lack of business value.
+What to settle before the first demo
+Start with what you want to fix. Which work takes the longest? Which repeats most often? Which drives outside counsel spend? What would your sales and finance teams say legal should do faster? Then ask the people who do the work.
+From there, write down four things:
+- One or two priority problems: Choose measurable work that repeats often. Recurring reports are a good place to start.
+- A realistic baseline: Record internal hours per task, outside counsel spend on that work, error and rework rates, and turnaround time. Every calculation of return on investment later rests on these numbers.
+- The outcome you want: Saving time is one option. Lower outside counsel spend, more consistent quality and wider expertise for the business are other outcomes to consider. Pick yours and agree with leadership on how success will be judged.
+- The constraints a tool must meet: List your privacy and data residency rules, must-have integrations, approvals and budget. Treat the privacy, integration and approval requirements as pass/fail gates. A purchase may need sign-off from four separate bodies: AI, cybersecurity, finance and risk. Better to learn that on day one.
+Those four items change the conversation. You ask each vendor how the product handles your priority problem against your baseline and within your constraints. When you hear “We can do that,” then ask about a customer using it that way today. This amounts to turning reassurance into evidence. And because every vendor gets the same questions, your team has a clear basis for comparing very different products.
+Of course, this takes discipline when a deadline is looming and a polished demo is already on the calendar. While the pressure is real, a defined problem is what makes the decision defensible to approvers later.
+Where to go from here
+Defining the work is step 1 of 7. Our guide, Buying Legal AI With Confidence, takes you from a broad mandate to a decision you can defend and value you can measure. It covers mapping your starting point, choosing the type of tool, building a scoring rubric, running a pilot and planning to track value. Download the guide for the full seven-step framework.
+Where Protégé In-House fits
+If your priority problems involve contract work, collaboration or compliance, take a look at Protégé™ In-House from LexisNexis®. It’s a legal AI platform built for corporate legal departments. What I find exciting is how it brings authoritative LexisNexis content together with your own documents, playbooks and standards in one connected environment.
+Teams can compare agreements, analyze clauses or draft from approved templates and prior work. Legal professionals review agentic approaches and refine AI output before it’s used. Protégé In-House can also help turn legal analysis into practical business guidance to help you expand insight.
+To address customer business constraints, LexisNexis applies privacy-by-design principles and never uses customer data to train AI models. You can hold it to high standards. We’d be happy to be part of that conversation. Explore Protégé In-House.
+If your team is working through this now, I’d love to hear how you’re approaching it. Define the work first. Then the demo has a job to do.
+About the author: Suzanna O’Donohue is VP of Corporate Legal Sales at LexisNexis.
+Sources:
+- MinterEllison, AI for in-house legal teams: evaluating the technology, Dec. 4, 2025.
+- Axiom, How to Implement Legal AI: 5 Principles for In-House Teams, July 2026 (citing the 2026 Axiom In-House Legal AI Report).
+- Gartner, Why 50% of GenAI Projects Fail, January 2026.
+- LexisNexis, Buying Legal AI With Confidence, drawn from a session of the Legal Operations Advisory Board, November 2026.
+—
+[ This is a sponsored thought leadership article by LexisNexis for Artificial Lawyer. ]

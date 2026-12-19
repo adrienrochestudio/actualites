@@ -1,0 +1,15 @@
+Titre : Anthropic diz que ampliou limitações do Claude em pesquisas de inteligência artificial
+Source : Folha Mercado
+Adresse : https://c-level.folha.uol.com.br/ia/2026/12/anthropic-diz-que-ampliou-limitacoes-do-claude-em-pesquisas-de-inteligencia-artificial.shtml
+Date : 2026-12-19
+Mots : 366
+---
+Reuters A Anthropic afirmou nesta sexta-feira (18) que está ampliando as salvaguardas para o uso do Claude em pesquisas sobre inteligência artificial. A empresa também diz que bloqueará pesquisas de pré-treinamento em seu próximo lançamento Opus para grandes modelos de linguagem (LLMs). As medidas pretendem evitar avanços rápidos e difíceis de controlar na IA.
+De acordo com a nova política, o Claude recusará solicitações relacionadas ao pré-treinamento, a primeira etapa da criação de grandes modelos de linguagem. As áreas bloqueadas incluem dados de treinamento, tokenizadores, arquiteturas de modelos, otimizadores e escalonamento em modelos de todos os tamanhos.
+A Anthropic afirmou que também mudará a forma como treina seus modelos disponibilizados publicamente, para que eles evoluam mais lentamente nesse tipo de tarefa. A empresa pretende impedir que os novos modelos avancem muito além das capacidades do Claude Opus 5.5 nessa área.
+A Anthropic está limitando os recursos de pesquisa em IA do Claude para lidar com a questão dos "multiplicadores de computação", melhorias algorítmicas que permitem aos desenvolvedores treinar um modelo com menor poder computacional.
+Leia mais
+A empresa avalia que os chips são produzidos em um pequeno número de fábricas especializadas e que é relativamente fácil controlar sua distribuição, mas os multiplicadores de computação são ideias que podem se disseminar por meio de artigos publicados, materiais vazados, códigos compartilhados ou da mudança de emprego de pesquisadores. Uma vez que se tornam públicos, não há como retirá-los de circulação.
+A empresa também alertou que a IA está cada vez melhor em encontrar esses atalhos, de modo que um trabalho que antes exigia mais de um ano de especialistas poderá em breve ser realizado por um modelo em apenas algumas horas.
+A Anthropic afirmou que não bloqueará todas as pesquisas em IA e declarou que não são alvo as atividades de programação e aprendizado de máquina em modelos que não sejam LLMs, incluindo modelos financeiros, sistemas de recomendação ou ferramentas de prevenção a fraudes.
+A Anthropic também adiou em pelo menos seis semanas sua próxima grande rodada de pré-treinamento e está testando um período de espera de 14 dias antes de usar qualquer novo modelo avançado para ajudar a desenvolver seus sucessores, uma medida voltada à autoaperfeiçoamento recursivo.

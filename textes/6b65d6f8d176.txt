@@ -1,0 +1,11 @@
+Titre : ☕️ Google lance un modèle à poids ouverts en biomédecine
+Source : Next
+Adresse : https://next.ink/brief-article/google-lance-un-modele-a-poids-ouverts-en-biomedecine/
+Date : 2026-12-18
+Mots : 162
+---
+Google lance un modèle à poids ouverts en biomédecine
+On a beaucoup parlé des avancées de détection en imagerie médicale grâce à l’IA générative, même si on a pu observer que le revers de la médaille pouvait être une baisse des capacités de détection par le personnel médical. Les fabricants de matériel vont pouvoir maintenant intégrer un modèle à poids ouvert mis en ligne par Google. L’entreprise vient de sortir « EmbeddingGemma for Biomedicine ».
+Ce modèle, disponible sur Hugging Face s’appuie sur EmbeddingGemma 2, modèle multimodal de 740 millions de paramètres publié fin octobre et créé pour être embarqué au moins dans un ordinateur portable ou dans un smartphone.
+EmbeddingGemma for Biomedicine a été afiné notamment pour traiter de l’imagerie médicale, que ce soit de la radiologie, la mammographie, l’histopathologie, l’ophtalmologie ou la dermatologie.
+Mais il doit aussi être capable de traiter des données scientifiques ainsi que des dossiers médicaux cliniques, de la littérature ou de l’analyse transcriptomique sans être connecté.

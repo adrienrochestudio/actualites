@@ -1,0 +1,163 @@
+Veille IA du 19/12/2026 15h10 (heure de Paris), 168 dernières heures
+
+## Recherche et données
+[1] Evidence of distillation in AI models' outputs | Epoch AI | 18/12 01h00 | 1 876 mots
+[2] GPT-6.3 Astra beats average human players in Slay the Spire 2's Dread Mode, but trails the top human | Epoch AI | 17/12 01h00 | 966 mots
+[3] Testing the limits of inference scaling for research mathematics | Epoch AI | 16/12 01h00 | 5 097 mots
+[4] Large AI data centers reach 100 MW in a median of 2.5 years, but timelines vary widely | Epoch AI | 14/12 01h00 | 789 mots
+[5] Chips smuggled to China are a shrinking share of global compute after peaking in early 2025 | Epoch AI | 14/12 01h00 | 735 mots
+[6] Briefing Chat: What's in store for AI in 2027? | Nature | 18/12 01h00 | 42 mots
+[7] Five AI discoveries from the world’s biggest machine-learning conference | Nature | 18/12 01h00 | 1 002 mots
+[8] Retinas, robots and rainforests: experts explain a year of remarkable science | Nature | 17/12 01h00 | 55 mots
+[9] Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them | Nature | 17/12 01h00 | 888 mots
+[10] AI flags hundreds of papers with data seemingly created by random number generators | Nature | 17/12 01h00 | 986 mots
+[11] Forecast Information: A Practitioner’s Guide to Incorporating AI Predictions Into Empirical Measurement -- by Ryan E. Kessler, Dmitry Taubin | NBER | ? | 257 mots
+[12] A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All? -- by Tianyu Fan, Pascual Restrepo | NBER | ? | 136 mots
+[13] The Effects of Teacher-Facing Generative AI: National K-12 Evidence -- by Christopher Campos, Eric Chyn, Ryan Lee, John Singleton | NBER | ? | 304 mots
+
+## Laboratoires
+[14] Expanding our safeguards on AI research | Anthropic | 18/12 01h00 | 1 659 mots
+[15] Advancing the Model Hardware Standard with Arm | Anthropic | 16/12 01h00 | 461 mots
+[16] Disrupting a deceptive recruitment operation | Anthropic | 15/12 01h00 | 5 519 mots
+[17] Policy principles for embedding independent evaluators in frontier AI companies | Anthropic | 15/12 01h00 | 2 896 mots
+[18] Staying in the loop: Measuring human oversight of agent-mediated AI research | OpenAI | 18/12 12h30 | 1 916 mots
+[19] How we built Intelligent UI in ChatGPT | OpenAI | 18/12 09h00 | 2 731 mots
+[20] Introducing GPT-Live-1.2 with full-duplex video | OpenAI | 18/12 09h00 | 1 451 mots
+[21] How a small wealth firm puts ChatGPT, Codex, and dots to work | OpenAI | 18/12 01h00 | 1 401 mots
+[22] Qodo reviews code 1.5x as fast with 50% fewer tokens | OpenAI | 18/12 01h00 | 1 065 mots
+[23] Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 | Google DeepMind | 16/12 21h03 | 1 343 mots
+[24] Advancing frontier cyber defense with Gemini Titanium | Google DeepMind | 16/12 17h00 | 2 091 mots
+[25] Lyria 4: Evolving music generation into co-production | Google DeepMind | 15/12 19h01 | 1 186 mots
+[26] How Gemini 4 is helping scientists accelerate their research | Google DeepMind | 15/12 18h53 | 1 688 mots
+[27] Gemini Decision 2: A frontier decision model | Google DeepMind | 15/12 10h55 | 869 mots
+[28] Google’s 2026 year in review: Research breakthroughs for the agentic era | Google AI | 18/12 17h00 | 2 901 mots
+[29] Introducing EmbeddingGemma for Biomedicine | Google AI | 17/12 18h00 | 979 mots
+[30] Try the new Google Finance app on iOS for real-time market data and instant insights. | Google AI | 17/12 18h00 | 163 mots
+[31] What artists taught us about creative tools in 2026 | Google AI | 17/12 15h00 | 1 245 mots
+[32] A more helpful creative agent in Google Flow | Google AI | 15/12 19h00 | 347 mots
+[33] Mistral 5. Nano and Flash | Mistral AI | 17/12 13h00 | 1 940 mots
+[34] Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters | Hugging Face | 18/12 06h00 | 2 888 mots
+[35] The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level | Hugging Face | 18/12 01h00 | 3 057 mots
+[36] Adding segmentation and text-free pointing to vLLM for Molmo 3 | Hugging Face | 17/12 20h24 | 2 996 mots
+[37] Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch | Hugging Face | 17/12 18h52 | 923 mots
+[38] Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness | Hugging Face | 17/12 01h00 | 2 181 mots
+[39] Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents | NVIDIA | 17/12 18h00 | 4 264 mots
+[40] What Should Companies Invest in When AI Models Keep Getting Better? | NVIDIA | 14/12 18h00 | 993 mots
+
+## Environnement
+[41] Textile et Cuir 2050 Quelle place dans la décarbonation de l’économie ? | The Shift Project | 14/12 17h35 | 936 mots
+[42] Sponsored: Rethinking the inner workings of the data center | Data Center Dynamics | 19/12 10h00 | 1 660 mots
+[43] Four Nokia execs to depart amid disagreements with CEO - report | Data Center Dynamics | 18/12 19h00 | 376 mots
+[44] GPUs in Greenhouses | Data Center Dynamics | 18/12 18h00 | 1 870 mots
+[45] Indonesia's MettaDC partners with local real estate firm for two data center projects | Data Center Dynamics | 18/12 17h29 | 419 mots
+[46] Gov't data centers launch in India and South Korea | Data Center Dynamics | 18/12 17h27 | 352 mots
+[47] Alabama Regulators Wrote New Data Center Rules. Average Alabamians Had Little Say. | Inside Climate News | 18/12 11h00 | 2 677 mots
+[48] Georgia Regulators Are Beginning to Push Back on Data Center Boom | Inside Climate News | 18/12 00h36 | 1 183 mots
+[49] Data centers are fueling a boom in off-grid gas plants. Here’s where. | Canary Media | 18/12 09h30 | 356 mots
+[50] Vinci, Bouygues et Eiffage chargés par EDF de construire les six premiers réacteurs nucléaires de nouvelle génération | Le Monde Planète | 18/12 19h26 | sans texte (lecture automatique interdite par le site)
+[51] « J’ai un peu lâché, mais pas complètement » : dans le Limousin, une ferme offre aux paysans épuisés une journée de répit | Le Monde Planète | 18/12 06h00 | sans texte (lecture automatique interdite par le site)
+[52] Face aux 82 data centers imposés par Macron, la résistance prend de l'ampleur | Reporterre | 17/12 17h41 | sans texte (robots.txt)
+[53] Enfouir les déchets nucléaires et accueillir un data center : le sacrifice d'un territoire | Reporterre | 16/12 16h07 | sans texte (robots.txt)
+[54] Intelligence artificielle : tout comprendre à cette bombe écologique | Reporterre | 13/12 07h00 | sans texte (robots.txt)
+[55] Gas plants planned for US data centers could rival Canada’s emissions | Grist | 18/12 10h45 | 785 mots
+[56] The deadly pollution behind America’s data center boom, in 4 charts | Grist | 17/12 10h15 | 1 030 mots
+
+## Prospective
+[57] What’s Next for AI, Creators, Robotics and Addressing Big Tech’s Image Problems at CES | Variety | 18/12 17h45 | 412 mots
+[58] Charlamagne Tha God Talks AI, Midterm Politics and Trump, Media Consolidation and the Death of Monoculture: ‘All That Infrastructure Means N | Variety | 17/12 23h03 | 696 mots
+[59] Bankruptcy Court Approves Sale of Character.ai’s Chatbot Business for Almost $25 Million in Cash | Variety | 17/12 18h59 | 457 mots
+[60] 7 Defining Moments From a Decade of Explosive Growth for the Livestreaming Industry and How AI Will Change Things | Variety | 17/12 18h20 | 1 263 mots
+[61] Andrew Garfield Says Making ‘Artificial’ Without AI “Re-Upped My Passion For Life” | Deadline | 19/12 00h55 | 487 mots
+[62] Kanye West Asked a Giant Robot Bianca Censori to Name His Next Album — and It Had Notes | The Hollywood Reporter | 18/12 23h55 | 347 mots
+[63] The mushy middle won’t survive the AI era | Nieman Lab | 18/12 16h33 | 427 mots
+[64] Great newsroom AI leaders zero in on the unsexy stuff | Nieman Lab | 18/12 16h33 | 610 mots
+[65] Who will pay for the information AI cannot produce? | Nieman Lab | 18/12 16h33 | 1 021 mots
+[66] The year of using AI to tailor the news | Nieman Lab | 18/12 16h32 | 464 mots
+[67] Fact-checkers get the AI programmer treatment | Nieman Lab | 17/12 14h46 | 594 mots
+[68] The Artificial Lawyer Christmas Message | Artificial Lawyer | 17/12 12h15 | 1 695 mots
+[69] AL Interview: Robert Mahari, Head of Claude for Legal | Artificial Lawyer | 17/12 09h01 | 734 mots
+[70] Buying Legal AI Starts Before the Demo | Artificial Lawyer | 16/12 12h03 | 866 mots
+[71] AL Interview: Jason Boehmig – OpenAI + Astra for Law | Artificial Lawyer | 16/12 10h12 | 10 642 mots
+[72] Artificial Lawyer Predictions 2027 – Part Two | Artificial Lawyer | 16/12 08h42 | 6 651 mots
+
+## Finance
+[73] Santa Claude is coming to town. No more checking it twice | Financial Times IA | 19/12 06h00 | sans texte (HTTPError 403)
+[74] ‘The truth is too ominous for our brains’: Simon Rich on his OpenAI movie Artificial | Financial Times IA | 19/12 06h00 | sans texte (HTTPError 403)
+[75] How AI is warping the job market for software developers | Financial Times IA | 19/12 06h00 | sans texte (HTTPError 403)
+[76] Trump holds meeting with feuding cabinet members Lutnick and Bessent | Financial Times IA | 19/12 00h46 | sans texte (HTTPError 403)
+[77] Robinhood users trading with Grok AI can opt out of human controls | Financial Times IA | 18/12 19h34 | sans texte (HTTPError 403)
+[78] China’s Wang Warns Against Unchecked AI Development, Competition | Bloomberg Technology | 19/12 12h03 | sans texte (HTTPError 403)
+[79] Taiwan to Probe Firms Sanctioned by US Over Chip Diversion | Bloomberg Technology | 19/12 09h44 | sans texte (HTTPError 403)
+[80] Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan | Bloomberg Technology | 19/12 03h00 | sans texte (HTTPError 403)
+[81] Global Funds Bet on ‘New India’ in Search of Growth Beyond AI | Bloomberg Technology | 19/12 01h00 | sans texte (HTTPError 403)
+[82] Nvidia’s Madison Huang Turns on Charm to Rebuild Father’s Status | Bloomberg Technology | 19/12 00h46 | sans texte (HTTPError 403)
+[83] NetApp Builds Out Lustre Storage As AI, HPC Workload Demands Grow | The Next Platform | 18/12 16h10 | sans texte (robots.txt)
+[84] The New CIO Mandate: Closing the Gap Between AI Ambition and Execution | The Next Platform | 17/12 01h00 | sans texte (pas de texte lisible)
+[85] To Infinity And Beyond With AI Server Spending! | The Next Platform | 15/12 02h46 | sans texte (robots.txt)
+[86] Burnham pushes AI sovereignty in 10-year plan for UK | Sifted | 17/12 16h26 | 349 mots
+[87] ‘You couldn’t build this in San Francisco’: How AI agent startup Viktor went from near-collapse to $2bn unicorn | Sifted | 17/12 06h00 | 855 mots
+[88] The 2027 burn list: Claude dependency, ever-younger founders, and doom-mongering billionaires | Sifted | 16/12 11h40 | 988 mots
+[89] Efficiency over scale: How European AI startups are rethinking sovereignty | Sifted | 15/12 12h58 | 1 308 mots
+
+## Fonctionnement
+[90] Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap | Sebastian Raschka | 19/12 13h51 | 5 657 mots
+[91] California Compels Big Tech to Label Media to Reveal Deepfakes | IEEE Spectrum IA | 19/12 15h00 | 889 mots
+[92] Could Hardwired Hardware Pause Frontier AI Development? | IEEE Spectrum IA | 17/12 15h00 | 1 140 mots
+[93] The Solution to AI Slop Code May Be Formal Verification | IEEE Spectrum IA | 16/12 17h00 | 1 300 mots
+[94] Chinese Startup Builds AI Micro-Models for 2G Phones, Small Robots | IEEE Spectrum IA | 15/12 14h00 | 1 040 mots
+[95] How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors | IEEE Spectrum IA | 15/12 10h00 | 1 054 mots
+[96] MSI PRO MAX EDGE AI+ Review: Ryzen AI to the Max | ServeTheHome | 15/12 00h16 | 1 356 mots
+
+## Actualité
+[97] IA et mathématiques : « Un résultat n’existe vraiment que s’il est adopté par la communauté scientifique » | Le Monde IA | 19/12 14h00 | sans texte (lecture automatique interdite par le site)
+[98] « De la mémoire à l’écrit », de Michael Clanchy : histoire d’une grande rupture | Le Monde IA | 19/12 07h00 | sans texte (lecture automatique interdite par le site)
+[99] Washington place sur liste noire Megaspeed Indonésie, au cœur du scandale Nvidia | Le Monde IA | 18/12 21h46 | sans texte (lecture automatique interdite par le site)
+[100] « Les exigences de preuve s’appliquent à tous les produits de santé, et il n’y a aucune raison d’en dispenser l’IA et les outils numériques  | Le Monde IA | 18/12 11h30 | sans texte (lecture automatique interdite par le site)
+[101] Octave Klaba, fondateur d’OVHcloud : « On n’a pas d’autre choix que de maîtriser nos technologies en Europe » | Le Monde IA | 18/12 08h07 | sans texte (lecture automatique interdite par le site)
+[102] Flock : au pied l’IA ! | Next | 19/12 13h37 | 144 mots
+[103] Rachat de SFR : engagements signés, y compris avec les syndicats | Next | 19/12 10h07 | 829 mots
+[104] Comparatif géant d’une centaine d’IA pour coder en local : les petits modèles jusqu’à 5B | Next | 18/12 17h24 | 740 mots
+[105] ☕️ Mozilla permet d’installer la version que l’on souhaite de Firefox sur Linux | Next | 18/12 17h17 | 232 mots
+[106] ☕️ Google lance un modèle à poids ouverts en biomédecine | Next | 18/12 17h02 | 162 mots
+[107] These 10 charts show what changed in AI in 2026 | MIT Technology Review | 17/12 10h40 | 1 712 mots
+[108] Bots have taken over the internet. The data confirms it | MIT Technology Review | 16/12 15h00 | 995 mots
+[109] Modernizing enterprise infrastructure for AI | MIT Technology Review | 16/12 14h30 | 420 mots
+[110] Making data security an advantage in the AI era | MIT Technology Review | 16/12 14h00 | 2 709 mots
+[111] AI taught robots to think. Now they need to learn to move. | MIT Technology Review | 15/12 09h24 | 1 204 mots
+[112] Mom sues Google, says Gemini urged teen daughter to run away | Ars Technica IA | 18/12 22h59 | 256 mots
+[113] Drone swarm talks like dolphins to hide military comms while hunting subs | Ars Technica IA | 18/12 18h59 | 256 mots
+[114] Anthropic wants to solve biology. It needs scientists’ help. | Ars Technica IA | 18/12 18h00 | 269 mots
+[115] Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen | Ars Technica IA | 18/12 17h33 | 277 mots
+[116] OpenAI reportedly delays smart speaker as it mulls potential business use | Ars Technica IA | 17/12 22h45 | 200 mots
+[117] This is how smaller nations can check the AI superpowers | Rest of World | 17/12 12h00 | 1 051 mots
+[118] Chinese researcher uses OpenAI to crack encryption maths before being banned | SCMP Tech | 19/12 03h00 | 101 mots
+[119] Amid Nvidia scandal, Trump administration blacklists Megaspeed unit | SCMP Tech | 18/12 19h52 | 157 mots
+[120] China turns to AI to fight fraud, deep fakes as scammers exploit same tech | SCMP Tech | 18/12 08h30 | 109 mots
+[121] Rift erupts in Washington over decision to spare China’s DeepSeek, CXMT from blacklist | SCMP Tech | 18/12 07h00 | 102 mots
+[122] Alibaba’s HappyWan model powers AI revenue as Chinese tech giant surpasses growth target | SCMP Tech | 18/12 06h27 | 133 mots
+[123] South Carolina County Bypasses Moratorium, Approves 3 New Data Centers | 404 Media | 18/12 15h41 | 624 mots
+[124] Podcast: Meta’s Secret Plan to Destroy Millions of Books to Train AI | 404 Media | 17/12 18h29 | 171 mots
+[125] Family Claims Their Relatives Blew $6 Million on Fake AI Sexbot Empire | 404 Media | 17/12 16h12 | 525 mots
+[126] ‘Avengers Doomsday’ Aesthetic Feels like AI Slop | 404 Media | 17/12 15h52 | 1 330 mots
+[127] ‘No One Can Hack Microfilm:’ Kodak Resurrects 500-Year Analog Archival Format Amid AI Threat | 404 Media | 16/12 15h45 | 394 mots
+[128] Of course AI can’t make GTA VI | The Verge IA | 19/12 15h00 | 1 168 mots
+[129] Our favorite Installer things of 2026 | The Verge IA | 19/12 14h00 | 1 753 mots
+[130] ChatGPT’s Skydive voice control is now on Windows | The Verge IA | 19/12 00h04 | 194 mots
+[131] FTC and DOJ say that reverse acquihires need to go through antitrust review | The Verge IA | 18/12 23h37 | 228 mots
+[132] Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’ | The Verge IA | 18/12 14h00 | 745 mots
+[133] X-Humanoid Unveils Wheeled Humanoid Robot for Industrial Work and Three Core Embodied AI Models | Pandaily | 19/12 07h44 | 345 mots
+[134] Tencent WorkBuddy Integrates Alibaba's 2.4-Trillion-Parameter Qwen4-Max Model | Pandaily | 19/12 07h44 | 348 mots
+[135] Physis Unveils PhysisSilicon World Model Framework Cutting Simulated SGT Chip Resistance 51.7% | Pandaily | 19/12 07h44 | 364 mots
+[136] Bilibili Completes Native Training of IndexTTS 2.5 on Huawei Ascend, Lifting Throughput 64.61% | Pandaily | 19/12 07h43 | 373 mots
+[137] MiniMax Details Finance Last Exam Benchmark Testing AI Agents on Senior Review | Pandaily | 19/12 03h06 | 402 mots
+
+## Voix
+[138] Search open data portals and import data into Datasette (Datasette Advent Day 18) | Simon Willison | 18/12 22h31 | 143 mots
+[139] datasette-import-from-url 0.1a1 | Simon Willison | 18/12 20h58 | 65 mots
+[140] ijson-pyodide 3.6.0.post1 | Simon Willison | 18/12 18h30 | 139 mots
+[141] datasette-unsafe-root-for-all 0.1a0 | Simon Willison | 18/12 16h33 | 116 mots
+[142] Quoting Hang Xu | Simon Willison | 18/12 09h03 | 138 mots
+[143] Can you trust Hugging Face downloads as a metric of success? | Interconnects (Nathan Lambert) | 15/12 13h02 | 835 mots
+[144] Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertai | Interconnects (Nathan Lambert) | 14/12 14h46 | 1 321 mots
+
+144 articles, 121 avec texte intégral, 0 écarté(s) car déjà traités ; flux en échec : Import AI (HTTPError 403), Gary Marcus (HTTPError 403), ChinAI (Jeffrey Ding) (HTTPError 403)

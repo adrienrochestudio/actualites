@@ -1,0 +1,79 @@
+Titre : ECB wage tracker at 2.7% in 2027
+Source : BCE
+Adresse : https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html
+Date : 2026-12-18
+Mots : 2122
+---
+- PRESS RELEASE
+ECB wage tracker at 2.7% in 2027
+18 December 2026
+- ECB wage tracker updated with wage agreements signed up to end of November 2026; forward-looking horizon extended to end of 2027
+- Headline ECB wage tracker at 2.7% in 2027, up from 2.3% in 2026, as dampening effect of one-off payments in 2024 fades
+- ECB wage tracker with unsmoothed one-off payments at 2.7% in 2027, unchanged from 2026
+The European Central Bank (ECB) headline wage tracker, which covers active collective bargaining agreements with one-off payments smoothed over 12 months, indicates negotiated wage growth of 2.7% in 2027 (based on a coverage of 30.6% of employees in participating countries). The headline wage tracker increased from 2.3% in 2026 (based on a coverage of 47.5%). The relatively low figure for 2026 reflects a base effect: one-off payments made in the second half of 2024 and smoothed over the following 12 months into 2025 raise the base for the 2026 growth rates. This effect fades in 2027.
+Compared with the November 2026 data release, the headline wage tracker was revised upwards by 0.1 percentage points for the first quarter of 2027 and by 0.3 percentage points for the third quarter of 2027. Both upward revisions reflected the impact of new agreements signed in the last month. The forward-looking horizon has been extended to the end of December 2027.
+The ECB wage tracker with unsmoothed one-off payments stands at 2.8% for the first half of 2027, easing slightly to 2.6% for the second half of the year. The wage tracker excluding one-off payments is slightly higher at 2.9% for the first half of 2027 and is at 2.6% for the second half of the year. For 2027, the ECB wage tracker averages 2.7% with unsmoothed one-off payments and 2.8% excluding one-off payments, indicating a broadly stable negotiated wage outlook in comparison with 2026.
+Employee coverage for 2027 stands at 37.1% in the first quarter, 32.5% in the second quarter, 27.7% in the third quarter and 25.2% in the fourth quarter. The employee coverage is still limited in 2027, especially for the second half of the year, but it will steadily increase over time as more wage agreements are signed. The employee coverage for 2026 (at 47.5%) and 2027 (at 30.6%) is broadly similar to that recorded at the same time last year, as indicated in the December 2025 data release. See Chart 1 and Table 1 for further details.
+In this latest release, the easing of the wage tracker indicators through 2027 should be interpreted with caution, owing to the drop in coverage from the first quarter to the fourth quarter. Agreements yet to be signed or incorporated into the ECB wage tracker will provide a fuller picture of wage developments in several countries in subsequent releases.
+The headline ECB wage tracker is better suited to describing quarterly or monthly dynamics in negotiated wages as it smooths one-off payments over time. By contrast, the ECB wage tracker with unsmoothed one-off payments is better suited to describing yearly dynamics in negotiated wages.
+Overall, the ECB wage tracker may be subject to revision, and the forward-looking component should not be interpreted as a forecast, as it only captures information that is currently available for active collective bargaining agreements. Moreover, the ECB wage tracker does not perfectly track the indicator of negotiated wage growth, which is aggregated for the euro area based on country-level data on negotiated wage growth (see Chart 1, left panel). Therefore, deviations from the indicator of negotiated wage growth are to be expected over time.
+For a more comprehensive assessment of wage developments in the euro area, please refer to the December 2026 Eurosystem staff macroeconomic projections for the euro area, which indicate a yearly growth rate of compensation per employee of 3.4% in 2026 and 3.7% in 2027. Compensation per employee can increase through wage drift, not just through negotiated wages, while agreements yet to be signed may further alter the outlook for negotiated wages in the coming months.
+The ECB publishes four wage tracker indicators for the aggregate of the nine participating euro area countries on the ECB Data Portal.
+Chart 1
+ECB wage tracker: forward-looking signals and revisions to the previous data release
+| Indicators between January 2025 and December 2027 | Revisions to previous data release | 
+|---|---|
+| (left-hand scale: yearly growth rates, percentages; right-hand scale: percentage share of employees) | (percentage points) | 
+Sources: ECB calculations based on data provided by the Nationale Bank van België/Banque nationale de Belgique, the Belgian Federal Public Service Employment, Labour and Social Dialogue, the Belgian National Social Security Office, the Deutsche Bundesbank, the Bank of Greece, the Banco de España, the Banque de France, the Banca d’Italia, the Dutch employers’ association AWVN, the Oesterreichische Nationalbank, Suomen Pankki – Finlands Bank, the Confederation of Finnish Industries, Statistics Finland and Eurostat. The indicator of negotiated wage growth is calculated using data from the Belgian Federal Public Service Employment, Labour and Social Dialogue, the Deutsche Bundesbank, the Spanish Ministry of Labour and Social Economy, the Banque de France, the Italian National Institute of Statistics (ISTAT), Statistics Netherlands, Statistics Austria, Statistics Finland, Haver Analytics and Eurostat.
+Notes: Dashed lines denote forward-looking information (which is not yet available for the indicator of negotiated wage growth). The latest observations are for December 2027 for the ECB wage tracker indicators (left panel), September 2026 for the indicator of negotiated wage growth (left panel) and September 2027 for revisions to the previous data release (right panel).
+What do the four different indicators show?
+- The headline ECB wage tracker is a tracker of negotiated wage growth that includes collectively agreed one-off payments, such as those related to inflation compensation, bonuses or back-dated pay, which are smoothed over 12 months.
+- The ECB wage tracker excluding one-off payments reflects the extent of structural (or permanent) negotiated wage increases.
+- The ECB wage tracker with unsmoothed one-off payments is constructed using a methodology that, in terms of both data sources and statistical methodology, is conceptually similar to, but not necessarily the same as, that used for the ECB indicator of negotiated wage growth.
+- The share of employees covered is the percentage of employees across the participating countries that are directly covered by ECB wage tracker data. This indicator provides information on the representativeness of the underlying (negotiated) wage growth signals obtained from the set of wage tracker indicators for the aggregate of the participating countries. Employee coverage differs across countries and within each country over time (more details can be found in Table 2).
+Table 1
+ECB wage tracker summary
+(percentages)
+|  | ECB wage tracker |  |  | Coverage | 
+|---|---|---|---|---|
+|  | Headline indicator | With unsmoothed one-off payments | Excluding one-off payments | Share of employees | 
+| 2013-25 | 2.3 | 2.3 | 2.2 | 51.0 | 
+| 2026 | 2.3 | 2.7 | 2.6 | 47.5 | 
+| 2027 | 2.7 | 2.7 | 2.8 | 30.6 | 
+| Q1 2026 | 1.8 | 2.9 | 2.7 | 48.5 | 
+| Q2 2026 | 1.9 | 2.4 | 2.4 | 48.1 | 
+| Q3 2026 | 2.5 | 2.7 | 2.6 | 47.0 | 
+| October 2026 | 2.8 | 2.8 | 2.8 | 46.8 | 
+| November 2026 | 2.8 | 2.5 | 2.7 | 46.7 | 
+| December 2026 | 2.8 | 2.7 | 2.7 | 46.3 | 
+| January 2027 | 2.7 | 2.2 | 2.8 | 37.3 | 
+| February 2027 | 2.8 | 2.8 | 2.9 | 37.2 | 
+| March 2027 | 3.0 | 3.5 | 3.0 | 36.8 | 
+| Q2 2027 | 2.8 | 2.9 | 2.9 | 32.5 | 
+| Q3 2027 | 2.7 | 2.6 | 2.7 | 27.7 | 
+| Q4 2027 | 2.5 | 2.5 | 2.6 | 25.2 | 
+Sources: ECB calculations based on data provided by the Nationale Bank van België/Banque nationale de Belgique, the Belgian Federal Public Service Employment, Labour and Social Dialogue, the Belgian National Social Security Office, the Deutsche Bundesbank, the Bank of Greece, the Banco de España, the Banque de France, the Banca d’Italia, the Dutch employers’ association AWVN, the Oesterreichische Nationalbank, Suomen Pankki – Finlands Bank, the Confederation of Finnish Industries, Statistics Finland and Eurostat. 
+Notes: ECB wage tracker indicators reflect yearly growth in negotiated wages as a percentage. Coverage is defined as the share of employees in participating countries as a percentage. Rows with values in italics and bold refer to the forward-looking aspect of the respective indicators. Data are subject to revision. 
+Table 2
+Employee coverage by country
+(share of employees in each country, percentages)
+|  | Belgium | Germany | Greece | Spain | France | Italy | Netherlands | Austria | Finland | Euro area | 
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2013-25 | 38.7 | 42.8 | 18.5 | 61.6 | 52.9 | 51.9 | 63.9 | 75.5 | 65.9 | 51.0 | 
+| 2026 | 44.7 | 45.8 | 22.8 | 38.6 | 50.4 | 48.6 | 60.4 | 74.0 | 62.2 | 47.5 | 
+| 2027 | 44.9 | 34.4 | 13.6 | 15.2 | 18.9 | 43.7 | 42.8 | 36.1 | 59.9 | 30.6 | 
+| Q1 2026 | 44.4 | 46.0 | 23.1 | 40.6 | 52.3 | 49.1 | 61.0 | 75.7 | 62.6 | 48.5 | 
+| Q2 2026 | 44.8 | 46.0 | 22.9 | 39.6 | 51.6 | 48.9 | 60.8 | 74.1 | 62.9 | 48.1 | 
+| Q3 2026 | 44.8 | 45.8 | 22.6 | 37.2 | 49.0 | 48.8 | 60.0 | 73.7 | 62.2 | 47.0 | 
+| Q4 2026 | 44.9 | 45.5 | 22.6 | 37.0 | 48.6 | 47.8 | 59.8 | 72.6 | 61.3 | 46.6 | 
+| Q1 2027 | 45.0 | 42.0 | 14.7 | 16.4 | 33.1 | 45.3 | 48.3 | 47.6 | 60.7 | 37.1 | 
+| Q2 2027 | 45.0 | 35.3 | 13.3 | 15.7 | 24.6 | 44.1 | 47.4 | 38.3 | 60.2 | 32.5 | 
+| Q3 2027 | 44.9 | 31.3 | 13.3 | 14.5 | 11.8 | 42.9 | 40.5 | 33.8 | 59.4 | 27.7 | 
+| Q4 2027 | 44.9 | 29.0 | 13.3 | 14.2 | 6.3 | 42.5 | 35.0 | 24.9 | 59.3 | 25.2 | 
+Sources: ECB calculations based on data provided by the Nationale Bank van België/Banque nationale de Belgique, the Belgian Federal Public Service Employment, Labour and Social Dialogue, the Belgian National Social Security Office, the Deutsche Bundesbank, the Bank of Greece, the Banco de España, the Banque de France, the Banca d’Italia, the Dutch employers’ association AWVN, the Oesterreichische Nationalbank, Suomen Pankki – Finlands Bank, the Confederation of Finnish Industries, Statistics Finland and Eurostat.
+Notes: The euro area aggregate comprises the nine participating wage tracker countries. The coverage shows the relative strength of wage signals for each country and the euro area. The historical average is calculated from January 2015 for Finland and January 2016 for Greece. For the other countries, it is calculated from January 2013 to December 2025. Rows with values in italics and bold refer to the forward-looking aspect of the indicator. Data are subject to revision.
+For media queries, please contact Benoit Deeg, tel.: +491721683704
+Notes:
+- The ECB wage tracker is the result of a Eurosystem partnership currently comprising the ECB and nine euro area national central banks: the Nationale Bank van België/Banque nationale de Belgique, the Deutsche Bundesbank, the Bank of Greece, the Banco de España, the Banque de France, the Banca d’Italia, De Nederlandsche Bank, the Oesterreichische Nationalbank and Suomen Pankki – Finlands Bank. It is based on a highly granular database of active collective bargaining agreements for Belgium, Germany, Greece, Spain, France, Italy, the Netherlands, Austria and Finland. The wage tracker can be used to help assess wage pressures in the euro area.
+- The wage tracker methodology uses a double aggregation approach. First, it aggregates the highly granular information on collective bargaining agreements and constructs the wage tracker indicators at the country level using information on the employee coverage within each country. Second, it uses this information to construct the aggregate for the euro area using time-varying weights based on the total compensation of employees among the participating countries.
+- Given that the forward-looking nature of the tracker is dependent on the underlying collective bargaining agreements database, the wage signals should always be considered conditional on the information available at any given point in time and thus subject to revision. This is particularly relevant at the turn of the year, as many agreements are signed or renewed in the first quarter in some countries.

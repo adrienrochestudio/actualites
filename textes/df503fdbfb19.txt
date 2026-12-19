@@ -1,0 +1,19 @@
+Titre : datasette-unsafe-root-for-all 0.1a0
+Source : Simon Willison
+Adresse : https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/
+Date : 2026-12-18
+Mots : 116
+---
+18th December 2026
+A really simple Datasette plugin - here's the full implementation:
+from datasette import hookimpl
+@hookimpl
+def actor_from_request():
+    return {"id": "root"}
+I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins:
+uvx --with datasette-unsafe-root-for-all datasette
+Recent articles
+- GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026
+- dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026
+- A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026
+- Lenny's Podcast: Coding is solved—now what do we do? - 29th November 2026
