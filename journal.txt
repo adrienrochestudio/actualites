@@ -316,3 +316,4 @@
 2026-12-19 06:06 | jour | 6. Contrôle FR | ok, images manquantes : Monde, Finance, Politique du Brésil (fichiers écrasés), Architecture, Patrimoine ; une seule source pour 6 rubriques
 2026-12-19 06:07 | jour | 7. Relecture des faits | ok
 2026-12-19 06:09 | jour | 8. Traduction pt | ok, audit pt 0 rouge
+2026-12-19 06:10 | jour | 9. Publication | en attente de 7h40 pour --forcer : Patrimoine et Architecture (pt) sans image après deux demandes, une seule source pour Brésil, Politique du Brésil, Chiffre du jour, Patrimoine
