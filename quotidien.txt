@@ -1,12 +1,5 @@
 # Historique de la newsletter Actualités (60 derniers jours, une ligne par rubrique)
 # Format : AAAA-MM-JJ | rubrique | sujet | notion expliquée ou villes cartographiées
-2026-10-19 | une | Bercy réunit commerçants, banques et assureurs après les pillages du samedi |
-2026-10-19 | monde | Minerais africains : transformation locale (Xi/Botswana, compacts Banque mondiale, alliance égyptienne, Inde) | Gaborone
-2026-10-19 | chiffre | AIE : demande mondiale de pétrole -2,6 Mb/j en 2026 |
-2026-10-19 | comprendre | Dette des data centers IA : SPV hors bilan, crédit privé, spread, CDS (Meta El Paso, CoreWeave) | notions : SPV, titrisation, spread, CDS ; El Paso
-2026-10-19 | finance | Brent 109,86 $, Nasdaq -4,5 %, taux US 10 ans, or | notion : valeur refuge et rendement obligataire ; Yanbu
-2026-10-19 | ia | DeepSeek V4.1 Flash open weights, Mistral Large 4, Haiku 5.5 | Hangzhou
-2026-10-19 | cinema | CNC septembre 2026 : 8,88 M entrées, cumul +25,3 % |
 2026-10-25 | une | Ebola : Kenya 9 cas, Nigeria, essai Tumaini à Bunia |
 2026-10-25 | monde | Inde « superpuissance du raffinage » (visite Rubio, exportations +37 %) | Jamnagar
 2026-10-25 | chiffre | CNUCED : 3 800 Md$ d'exportations liées à la biodiversité |
@@ -696,3 +689,17 @@
 2026-12-18 | Architecture | À Miami, la tour Waldorf Astoria de Carlos Ott atteint 320 mètres, une première en Floride |  | carlos ott, etats-unis, floride, foster, greybrook, hilton, miami, partners, pmg, waldorf astoria | 1049;90%
 2026-12-18 | C'était mieux avant ? | « Avant, les catastrophes naturelles tuaient moins » |  | avant, em-dat, xxe | 26747morts;29988morts;436192;472400;5071
 2026-12-18 | Carte expliquée | L'alcool en Europe : 16,8 litres d'alcool pur par adulte en Roumanie, 10,32 en France, 1,69 en Turquie |  | data, europe, france, georgie, lettonie, oms, organisation, our world, roumanie, turquie | 10,68;14,41;12,87;11,84;10,32;15,06;11,73;10,54;1,69;5,81;9,16;1,71;8,88;16,8;0,5
+2026-12-19 | une | Le Conseil de sécurité de l'ONU a adopté vendredi 18 décembre, à New York, par 13 voix et deux abstentions, celles de la |  | conseil, onu, new york, russie, chine, france | 7500
+2026-12-19 | L'événement | Le Sénat philippin destitue Sara Duterte et la rend inéligible à vie, alors qu'elle menait la course à la présidentielle de 2028 |  | chambre, chine, davao, duterte, la haye, pekin, rodrigo duterte, sara duterte, sebastian duterte, senat | 
+2026-12-19 | Monde | Maurice annonce une feuille de route avec Londres pour lui rendre les Chagos dans les deux mois | Diego Garcia, Port-Louis | chagos, chagossiens, diego garcia, etat, londres, maurice, navin ramgoolam, parlement, premier, washington | 129M
+2026-12-19 | France | EDF confie pour 12 milliards d'euros le génie civil des six EPR2 à Vinci, Bouygues, Eiffage, NGE et Razel-Bec |  | bouygues, bugey, eiffage, epr2, framatome, gravelines, nge, penly, razel-bec, vinci | 26,8%;9,8%;12Md
+2026-12-19 | Brésil | Le salaire minimum brésilien passera à 1 743 reais en janvier, avec le plus fort gain réel permis par la règle |  | brasilia, bruno moretti, congres, dieese, inpc, inss, jair bolsonaro, lula, pib, plan | 1743reais;122reais;79reais;4,89%;70,8%;7,5%;2,5%;100%;40%
+2026-12-19 | Politique du Brésil | Le Congrès interdit de geler les crédits des universités fédérales et de la Défense civile en 2027 |  | congres, defense, eduardo gomes, gomes, ldo, lindbergh farias, lula, parti | 108,5Md;73,2Md;2,3Md;5,7Md;1,9Md;13Md
+2026-12-19 | Le chiffre du jour | 2,7 % : C'est la hausse des salaires négociés que prévoit pour 2027 l'indicateur de suivi des salaires de la Banque centrale européenne (BCE), publié vendredi 18 décembre, contre 2,3 % en 2026. |  | banque, bce, eurosysteme | 47,5%;30,6%;2,7%;2,8%;3,7%;2,3%;0,7
+2026-12-19 | Comprendre | La Fed veut indexer plus de vingt seuils en dollars, figés depuis des années, sur la taille de l'économie |  | bowman, congres, dodd-frank, fed, federal register, michael barr, pib, reserve | 
+2026-12-19 | Finance | Brasília sauve la banque publique BRB avec un prêt de 3 milliards de reais de la Caixa et reprend ses dettes |  | banco master, brb, caixa, cour, daniel vorcaro, etat, finances, luiz fux, new york, stf | 49574,63;24888,18;8154,31;7301,33;12,2Md;0,99%;6,5Md;1,92%;1,46%;1,23%;24Md
+2026-12-19 | Patrimoine | Un parent peut donner 131 865 euros à chacun de ses enfants tous les quinze ans sans droits de donation |  |  | 200000€;100000€;527460€;131865€;31865€;18194€;15933€;45%;20%
+2026-12-19 | Environnement | Le monde brûle un record de 8,9 milliards de tonnes de charbon en 2026, à cause du gaz bloqué à Ormuz |  | aie, co2, coal, gnl, moyen-orient, ormuz | 8,64Md;8,94Md;8834M;6052M;8,9Md;0,3%;1,2%;65M;15M;80M;27M
+2026-12-19 | Architecture | À Busan, l'opéra de Snøhetta doit ouvrir en 2027, quinze ans après le concours |  | archdaily, busan, coree, hangzhou, oslo, snøhetta, sud, zaha hadid architects | 4,4Md;1,3M
+2026-12-19 | C'était mieux avant ? | « Avant les vaccins et les antibiotiques, les enfants étaient plus résistants » |  | avant, data, france, our world, xixe | 27,32%;22,4%;0,42%;5,71%;0,43%;1816
+2026-12-19 | Carte expliquée | L'énergie par habitant : 37 613 kWh en France, 31 815 en Chine, 278 au Burundi |  | americain, burundi, chine, chinois, data, francais, france, islande, our world, qatar | 199256kwh;37613kwh;20942kwh;4430kwh;7419kwh;312kwh;25991;33183;14609;31815
