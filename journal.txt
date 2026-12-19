@@ -323,3 +323,4 @@
 2026-12-19 08:02 | ia | 4 plan et lectures | ok, demande lancée
 2026-12-19 08:05 | ia | 6 recherche et images | ok, un seul logo trouvé (CNC)
 2026-12-19 08:11 | ia | 7-9 rédaction, contrôle, relecture | ok
+2026-12-19 08:12 | ia | 10 publication | ok
