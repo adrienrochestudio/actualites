@@ -312,3 +312,4 @@
 2026-12-18 06:13 | jour | 10 historique | ok
 2026-12-19 05:54 | jour | 1. Historique | ok
 2026-12-19 05:57 | jour | 3. Choix et plan | ok
+2026-12-19 05:57 | jour | 4. Pistes | ok
