@@ -1,14 +1,5 @@
 # Journal d'exécution de la tâche Actualités (30 jours)
 # Format : AAAA-MM-JJ HH:MM (Paris) | étape | état ou cause
-2026-11-19 05:54 | 0. accès git | ok
-2026-11-19 05:54 | 1. historique | ok
-2026-11-19 05:54 | 2. veille | branche veille du 18/11 12h28, plus de 12 h : bascule WebSearch extended
-2026-11-19 05:58 | 3. pistes | ok
-2026-11-19 06:04 | 4-5. base.json et contrôle FR | ok, aucun manque, audit 0 rouge
-2026-11-19 06:06 | 6-7. preparer et traduction | ok, 172 textes
-2026-11-19 06:08 | 8. édition pt | ok, aucun manque, audit 0 rouge
-2026-11-19 06:09 | 9. publication | ok, fr et pt du 2026-11-19 sur pages
-2026-11-19 06:09 | 10. historique | ok
 2026-11-20 05:54 | 1 historique | ok
 2026-11-20 05:54 | 2 veille | veille du 19/11 12h25, plus de 12 h : complement WebSearch
 2026-11-20 05:58 | 3 pistes | ok, 3 pistes
@@ -325,3 +316,4 @@
 2026-12-19 08:11 | ia | 7-9 rédaction, contrôle, relecture | ok
 2026-12-19 08:12 | ia | 10 publication | ok
 2026-12-19 08:12 | ia | 11 historique | ok
+2026-12-20 05:54 | jour | 1 historique | ok
