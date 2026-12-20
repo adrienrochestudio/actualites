@@ -334,3 +334,4 @@
 2026-12-20 08:15 | semaine | rédaction et contrôle FR | ok
 2026-12-20 08:16 | semaine | relecture des faits | ok
 2026-12-20 08:18 | semaine | traduction | ok
+2026-12-20 08:27 | semaine | publication | ok, fr 7 dossiers, pt 5
