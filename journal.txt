@@ -326,3 +326,4 @@
 2026-12-20 06:13 | jour | 8 traduction | ok
 2026-12-20 06:17 | jour | 9 publication | ok, fr et pt publiés
 2026-12-20 06:17 | jour | 10 historique | ok
+2026-12-20 06:17 | jour | semaine | laissée à la tâche Actualités semaine
