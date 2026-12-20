@@ -1,8 +1,5 @@
 # Sujets de fond repérés pendant la semaine, pour l'édition du dimanche (14 jours)
 # Format : AAAA-MM-JJ | thème | piste | url
-2026-12-05 | IA | Lettre de Bill Gates au Congrès (4/12) : l'IA bientôt meilleure que les humains pour la plupart des tâches | https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html
-2026-12-05 | IA | OpenAI à 50 milliards de dollars de revenu annualisé fin novembre, 20 % sous son objectif interne (WSJ) | https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html
-2026-12-05 | Société | Correctionnalisation des crimes : enquête 2017-2025 sur les crimes jugés comme délits | https://theconversation.com/maquiller-un-crime-en-delit-quand-la-justice-bricole-faute-de-place-dans-les-tribunaux-293560
 2026-12-06 | Géopolitique | Éthiopie : la réforme constitutionnelle du 3 décembre fusionne Premier ministre et président, supprime le droit de sécession et ouvre la terre à la privatisation partielle | https://www.rfi.fr/fr/afrique/20261204-%C3%A9thiopie-gr%C3%A2ce-%C3%A0-une-r%C3%A9forme-de-la-constitution-abiy-ahmed-cumulera-les-postes-de-premier-ministre-et-de-pr%C3%A9sident
 2026-12-06 | IA | OpenAI : revenu annualisé de 50 milliards de dollars fin novembre, 20 % sous l'objectif interne, Oracle perd 9,44 % | https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html
 2026-12-06 | Environnement | Tourbières drainées : 2,7 % du réchauffement d'origine humaine selon une étude de Nature | https://www.reading.ac.uk/news/2026/Research-News/Fossil-CO2-emissions-decrease-in-2026
@@ -41,3 +38,5 @@
 2026-12-19 | Géopolitique | Japon : refonte de la politique de sécurité présentée comme défensive (déc. 2026) | https://www.lemonde.fr/international/
 2026-12-19 | Environnement | Fonds pertes et dommages : premiers financements, 84 millions de dollars pour cinq pays | https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261218-changement-climatique-les-premiers-financements-du-fonds-pertes-et-dommages-sont-une-goutte-d-eau
 2026-12-19 | IA | Fisc Brasil : l'UFMG simule la propagation des incendies avec le supercalculateur Soberano | https://www1.folha.uol.com.br/ambiente/2026/12/nova-plataforma-permite-identificar-incendios-florestais-no-pais-em-tempo-real.shtml
+2026-12-20 | Finance | La Banque du Japon relève ses taux vendredi 18 décembre, après la BCE et la Fed ; la Banque d'Angleterre surprend par un statu quo | https://www.boursorama.com/bourse/actualites/l-europe-finit-en-hausse-assimilant-les-dernieres-donnees-de-l-annee-83656051a25f639b5bcc2216b1728662
+2026-12-20 | Géopolitique | Mer Noire : primes d'assurance risque de guerre et renouvellement des réassurances londoniennes au 1er janvier 2027, couloir du Danube | https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo
