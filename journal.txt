@@ -334,3 +334,4 @@
 2026-12-21 06:08 | jour | 7 relecture des faits | ok
 2026-12-21 06:10 | jour | 8 traduction pt | ok
 2026-12-21 06:10 | jour | 9 publication | ok, fr et pt en ligne
+2026-12-21 06:12 | jour | 10 historique | ok
