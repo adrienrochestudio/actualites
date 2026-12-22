@@ -1,8 +1,5 @@
 # Sujets de fond repérés pendant la semaine, pour l'édition du dimanche (14 jours)
 # Format : AAAA-MM-JJ | thème | piste | url
-2026-12-07 | Finance | Nasdaq ouvre une séance de nuit (21h-4h) et passe à 23 heures de cotation par jour, cinq jours par semaine | https://www.moneytimes.com.br/tempo-real-ibovespa-4-12-26-lils-davs/
-2026-12-07 | Politique du Brésil | Smart Sampa : fuite de données de 11 mois, inquiry de la Polícia Civil et demande de suspension par Lapin et Coalizão Negra | https://www1.folha.uol.com.br/cotidiano/2026/12/prefeitura-de-sp-lanca-nova-central-do-smart-sampa-no-palacio-dos-correios-no-centro.shtml
-2026-12-07 | Environnement | Estuaire de la Seine : le projet Hydrolink combine modèles physiques et IA pour prévoir crues et nappes | https://theconversation.com/en-normandie-gerer-la-ressource-en-eau-et-prevenir-les-risques-dinondations-293483
 2026-12-08 | Finance | Sofica : le PLF 2027 proroge la réduction d'impôt jusqu'en 2029, le Sénat veut attendre une évaluation | https://www.senat.fr/rap/l26-156-21/l26-156-21_mono.html
 2026-12-08 | IA | La banque centrale australienne cite l'investissement dans les data centers parmi les causes de l'inflation | https://abc.net.au/news/2026-12-08/rba-interest-rates-asx-markets-live-updates/107469304
 2026-12-09 | IA | Le New York Times attaque SpaceXSI, la filiale IA de SpaceX, pour l'usage de ses articles | https://www.justsecurity.org/177080/early-edition-december-8-2026/
@@ -39,3 +36,5 @@
 2026-12-20 | Géopolitique | Mer Noire : primes d'assurance risque de guerre et renouvellement des réassurances londoniennes au 1er janvier 2027, couloir du Danube | https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo
 2026-12-21 | IA | Le Sénat américain adopte le CHIP Security Act, le AI Overwatch Act et le MATCH Act après l'affaire Nvidia | https://elpais.com/us/2026-12-20/el-senado-de-ee-uu-aprueba-nuevos-controles-a-la-exportacion-de-chips-tras-el-escandalo-de-nvidia.html
 2026-12-21 | Environnement | Kapôt Nhĩnore : la terre réclamée par Raoni déclarée, 259 propriétés CAR superposées, déforestation de 4 178 à 58 000 ha | https://www1.folha.uol.com.br/cotidiano/2026/12/terras-kayapos-incluem-area-reivindicada-por-raoni-com-demarcacao-pendente.shtml
+2026-12-22 | IA | OpenAI arrête un modèle après qu'il a créé un monde virtuel pour un « mariage » | https://www.bbc.co.uk/news/articles/
+2026-12-22 | Géopolitique | La route maritime du Nord dans la stratégie chinoise de diversification | https://theconversation.com/
