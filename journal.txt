@@ -330,3 +330,4 @@
 2026-12-22 05:54 | jour | 2. Veille | ok, veille de 03h09
 2026-12-22 05:58 | jour | 3. Choix et plan | ok
 2026-12-22 05:59 | jour | 4. Pistes | ok
+2026-12-22 06:09 | jour | 5bis-6. Rédaction et contrôle FR | ok ; restent : 2 sources manquantes (5 rubriques, budget de lectures dépassé) et pas d'image pour Comprendre et Patrimoine après deux demandes
