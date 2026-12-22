@@ -332,3 +332,4 @@
 2026-12-22 05:59 | jour | 4. Pistes | ok
 2026-12-22 06:09 | jour | 5bis-6. Rédaction et contrôle FR | ok ; restent : 2 sources manquantes (5 rubriques, budget de lectures dépassé) et pas d'image pour Comprendre et Patrimoine après deux demandes
 2026-12-22 06:09 | jour | 7. Relecture des faits | ok
+2026-12-22 06:11 | jour | 8. Traduction pt | ok, audit pt 100/100
