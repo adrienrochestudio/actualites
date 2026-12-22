@@ -335,3 +335,4 @@
 2026-12-22 06:11 | jour | 8. Traduction pt | ok, audit pt 100/100
 2026-12-22 06:11 | jour | 9. Publication | attente de 7h40 pour --forcer : 5 rubriques à une seule source, Comprendre et Patrimoine sans image
 2026-12-22 07:42 | jour | 9. Publication | ok à 7h42 avec --forcer : France, Brésil, Politique du Brésil, Cinéma, Environnement à une seule source (budget de lectures dépassé) ; Comprendre et Patrimoine sans image après deux demandes
+2026-12-22 07:42 | jour | 10. Historique | ok
