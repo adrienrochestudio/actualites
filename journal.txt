@@ -328,3 +328,4 @@
 2026-12-23 06:09 | jour | 5 rédaction | ok
 2026-12-23 06:11 | jour | 6-7 contrôle FR et relecture | ok
 2026-12-23 06:11 | jour | 4 pistes | ok
+2026-12-23 06:14 | jour | 8 traduction pt | ok
