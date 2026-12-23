@@ -330,3 +330,4 @@
 2026-12-23 06:11 | jour | 4 pistes | ok
 2026-12-23 06:14 | jour | 8 traduction pt | ok
 2026-12-23 06:15 | jour | 9 publication | ok, fr 12 articles, pt 10 articles
+2026-12-23 06:15 | jour | 10 historique | ok
