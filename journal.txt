@@ -1,19 +1,5 @@
 # Journal d'exécution de la tâche Actualités (30 jours)
 # Format : AAAA-MM-JJ HH:MM (Paris) | étape | état ou cause
-2026-11-22 05:54 | 1. Historique | ok
-2026-11-22 05:54 | 2. Veille | veille du 21/11 11h52, plus de 12 h : complément par WebSearch
-2026-11-22 05:57 | 3. Pistes | ok, 3 pistes
-2026-11-22 06:03 | 4. Rédaction | ok, Cinéma changé (CNC octobre déjà traité)
-2026-11-22 06:05 | 5. Contrôle FR | ok, 0 manque, audit 0 rouge (publier.py lancé via copie locale sans adresse e-mail, bloqué sinon par le filtre de confidentialité)
-2026-11-22 06:05 | 6. Préparer | ok
-2026-11-22 06:07 | 7. Traduction | ok, 188 textes
-2026-11-22 06:07 | 8. Assemblage pt | ok, 0 manque, audit pt 0 rouge
-2026-11-22 06:08 | 9. Publication | ok, fr et pt en ligne (via copie locale de publier.py sans adresse e-mail)
-2026-11-22 06:08 | 10. Historique | ok
-2026-11-22 06:18 | Hebdo 7. Contrôle FR | ok, 7 dossiers, audit 0 rouge
-2026-11-22 06:22 | Hebdo 8. Traduction pt | ok, 267 textes, audit pt 0 rouge
-2026-11-22 06:24 | Hebdo 9. Publication | ok, fr et pt en ligne (barres remplacées : publier.py plante sur les barres en mode semaine)
-2026-11-22 06:24 | Hebdo 10. Historique | ok
 2026-11-23 05:53 | 1. Historique | ok
 2026-11-23 05:54 | 2. Veille | branche veille datée du 22/11 12h01 (plus de 12 h) : bascule sur WebSearch extended
 2026-11-23 05:56 | 2. Recherche | WebFetch refusé sur presque tous les sites (ENOTFOUND : lemonde, bbc, folha, senat.fr, cnc.fr, commons, ourworldindata) ; seul anthropic.com passe : rédaction sur WebSearch extended (18 max)
@@ -336,3 +322,4 @@
 2026-12-22 06:11 | jour | 9. Publication | attente de 7h40 pour --forcer : 5 rubriques à une seule source, Comprendre et Patrimoine sans image
 2026-12-22 07:42 | jour | 9. Publication | ok à 7h42 avec --forcer : France, Brésil, Politique du Brésil, Cinéma, Environnement à une seule source (budget de lectures dépassé) ; Comprendre et Patrimoine sans image après deux demandes
 2026-12-22 07:42 | jour | 10. Historique | ok
+2026-12-23 05:53 | jour | 0 accès | ok
