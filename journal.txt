@@ -323,3 +323,4 @@
 2026-12-22 07:42 | jour | 9. Publication | ok à 7h42 avec --forcer : France, Brésil, Politique du Brésil, Cinéma, Environnement à une seule source (budget de lectures dépassé) ; Comprendre et Patrimoine sans image après deux demandes
 2026-12-22 07:42 | jour | 10. Historique | ok
 2026-12-23 05:53 | jour | 0 accès | ok
+2026-12-23 05:53 | jour | 1 historique | ok
