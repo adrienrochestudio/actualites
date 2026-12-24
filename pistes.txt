@@ -1,7 +1,5 @@
 # Sujets de fond repérés pendant la semaine, pour l'édition du dimanche (14 jours)
 # Format : AAAA-MM-JJ | thème | piste | url
-2026-12-09 | IA | Le New York Times attaque SpaceXSI, la filiale IA de SpaceX, pour l'usage de ses articles | https://www.justsecurity.org/177080/early-edition-december-8-2026/
-2026-12-09 | Environnement | Les passages rapides de la sécheresse à l'excès d'eau dans les sols augmentent avec le réchauffement et pèsent sur la productivité des écosystèmes (Nature Climate Change, 4 décembre) | https://www.nature.com/articles/s41558-026-02819-2
 2026-12-10 | Politique du Brésil | Cide-Digital : la taxe de 5 % sur les grandes plateformes numériques au Sénat avant le 23 décembre | https://www12.senado.leg.br/noticias/materias/2026/12/10/aprovado-na-camara-projeto-com-medidas-fiscais-chega-ao-senado
 2026-12-10 | Géopolitique | Irak : le Premier ministre Ali al-Zaidi renonce au départ immédiat d'une milice pro-iranienne de son bastion | https://www.reuters.com/world/middle-east/
 2026-12-10 | Technologie | Micron publie ses résultats le 17 décembre : prix de la mémoire, marge brute visée de 86,25 % | https://www.fxleaders.com/news/2026/12/03/micron-earnings-preview-goldman-sachs-upgrades-mu-stock-to-buy-as-ceo-signals-tight-memory-supply-until-2028/
@@ -39,3 +37,6 @@
 2026-12-23 | Technologie | Des puces Nvidia retrouvées dans des drones iraniens visant les forces américaines au Moyen-Orient, selon le New York Times | https://www.lemonde.fr/international/
 2026-12-23 | Société | Mers en Chine : trois cas à Urumqi sans lien avec un voyage, virus proche de celui des chameaux du Kazakhstan, huit jours avant l'alerte à l'OMS | https://www1.folha.uol.com.br/mundo/2026/12/china-registra-tres-casos-de-mers-e-confirma-primeira-morte-em-11-anos.shtml
 2026-12-23 | Environnement | En France, des data centers lorgnent le réseau gazier pour obtenir plus vite leur électricité | https://www.lemonde.fr/economie-francaise/
+2026-12-24 | Finance | Les entreprises publiques locales chinoises ont annulé 120 milliards de yuans d'émissions obligataires depuis novembre | https://asia.nikkei.com/business/markets/china-debt-crunch/china-s-local-state-owned-enterprises-scrap-18bn-in-bond-sales
+2026-12-24 | IA | Le Congrès américain vote à l'unanimité une loi de contrôle des exportations de puces d'IA vers la Chine, Trump n'a pas encore signé | https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce
+2026-12-24 | Environnement | L'UE applique son règlement contre la déforestation importée révisé à partir du 30 décembre | https://www.eubusiness.com/environment/revised-eu-rules-on-deforestation-enter-into-force/
