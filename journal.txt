@@ -323,3 +323,4 @@
 2026-12-23 06:15 | jour | 10 historique | ok
 2026-12-24 05:54 | jour | 1-2 historique et veille | ok
 2026-12-24 06:01 | jour | 3-4 plan et pistes | ok ; Patrimoine, C'était mieux avant ? et Architecture omis faute de source lisible
+2026-12-24 06:08 | jour | 5-7 rédaction, contrôle FR, relecture | ok
