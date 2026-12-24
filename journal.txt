@@ -329,3 +329,4 @@
 2026-12-24 08:18 | jour | 0-1 relance, accès et historique | ok
 2026-12-24 08:21 | jour | 2 veille | ok, veille de 01h20, 8 recherches
 2026-12-24 08:37 | jour | 3-6 plan, images, rédaction, contrôle FR | ok ; C'était mieux avant : démocratie (mortalité des enfants déjà tracée le 19, données mariages illisibles) ; Finance sans courbe faute de série
+2026-12-24 08:40 | jour | 7-10 relecture, traduction, publication, historique | ok ; relance publiée avec --forcer (pt : un fait de 26 mots, un paragraphe de 51 mots) ; Finance sans courbe
