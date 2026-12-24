@@ -328,3 +328,4 @@
 2026-12-24 06:10 | jour | 9-10 publication et historique | ok ; fr 10 rubriques, pt 9 ; 11 recherches web au lieu de 8 (sources secondes manquantes)
 2026-12-24 08:18 | jour | 0-1 relance, accès et historique | ok
 2026-12-24 08:21 | jour | 2 veille | ok, veille de 01h20, 8 recherches
+2026-12-24 08:37 | jour | 3-6 plan, images, rédaction, contrôle FR | ok ; C'était mieux avant : démocratie (mortalité des enfants déjà tracée le 19, données mariages illisibles) ; Finance sans courbe faute de série
