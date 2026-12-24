@@ -1,0 +1,51 @@
+# Programme de la rubrique Patrimoine : une question par jour, dans l'ordre, du plus simple au plus avancé.
+# Prendre la première question qui n'est pas déjà dans `historique.py notions`. Une actualité (taux, loi, krach) passe devant.
+# Arrivé au bout, reprendre au début avec les chiffres de l'année et un angle nouveau.
+
+## Les bases
+Combien faut-il garder de côté avant d'investir, et où le mettre ?
+Livret A, LDDS, LEP : que rapportent-ils vraiment une fois l'inflation retirée ?
+Que font les intérêts composés à 100 euros placés chaque mois pendant 10, 20 et 30 ans ?
+Qu'est-ce que l'inflation fait à 10 000 euros laissés sur un compte courant pendant dix ans ?
+Comment se construit un budget simple, et quelle part de son revenu peut-on épargner ?
+Que couvre la garantie des dépôts de 100 000 euros si une banque fait faillite ?
+
+## La bourse
+Qu'est-ce qu'une action, et d'où vient l'argent qu'elle rapporte ?
+Qu'est-ce qu'une obligation, et pourquoi son prix baisse quand les taux montent ?
+Qu'est-ce qu'un ETF, et pourquoi bat-il la plupart des fonds gérés ?
+PEA, compte-titres, assurance-vie : quelle enveloppe pour quel usage ?
+Comment ouvre-t-on un PEA, et combien coûtent les courtiers ?
+Que veut dire investir un peu chaque mois, et pourquoi cela réduit-il le risque de mal tomber ?
+Combien les actions mondiales ont-elles rapporté sur 30 ans, et avec quelles chutes en route ?
+Que se passe-t-il pour un épargnant pendant un krach, et combien de temps a duré le retour en 2000, 2008 et 2020 ?
+Pourquoi diversifier, et combien de lignes faut-il vraiment ?
+Comment sont imposés les gains en bourse : flat tax, PEA après cinq ans, abattements ?
+Que sont les dividendes, et faut-il les toucher ou les réinvestir ?
+Que valent l'or et le Bitcoin dans une épargne, chiffres de volatilité à l'appui ?
+Quels frais mangent un placement sans qu'on les voie ?
+Quelles arnaques à l'investissement l'AMF signale-t-elle le plus ?
+
+## L'immobilier
+Acheter ou louer sa résidence principale à Paris : à partir de combien d'années l'achat gagne-t-il ?
+Combien peut-on emprunter avec son salaire : taux d'endettement de 35 %, durée, apport ?
+Que contiennent les frais de notaire, et combien pèsent-ils dans l'ancien et dans le neuf ?
+Comment un taux de crédit est-il fixé, et que change un point de taux sur vingt ans ?
+Qu'est-ce que le prêt à taux zéro, et qui y a droit ?
+Que coûte vraiment un appartement une fois acheté : charges, taxe foncière, travaux ?
+Combien rapporte un investissement locatif après charges et impôts ?
+Location nue ou meublée : quelle différence d'impôt ?
+Qu'est-ce qu'une SCPI, et que rapporte-t-elle après frais ?
+Que change le diagnostic de performance énergétique à la valeur et à la location d'un logement ?
+Comment se déroule un achat, du compromis à l'acte, et où peut-on négocier ?
+Que se passe-t-il quand on vend un bien reçu en héritage ou détenu à plusieurs ?
+
+## Protéger et transmettre
+Assurance-vie : comment fonctionne-t-elle, et pourquoi huit ans ?
+Fonds en euros ou unités de compte : que risque-t-on dans chacun ?
+Plan d'épargne retraite : pour qui la déduction d'impôt vaut-elle le blocage ?
+Comment se préparer à une crise : épargne de précaution, dettes, diversification ?
+Comment fonctionne l'impôt sur le revenu : tranches, taux marginal, taux moyen ?
+Que sait-on de sa future retraite à 25 ans, et comment lire son relevé de carrière ?
+Comment sont taxées les donations et les successions en France ?
+Quelles assurances sont utiles, lesquelles font doublon ?

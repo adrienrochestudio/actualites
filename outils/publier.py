@@ -364,7 +364,14 @@ def preparer(ed, genre, dossier_json, site):
     for el in images(ed, genre):
         if el.get("fichier"):
             source = os.path.join(dossier_json, el["fichier"])
-            nom = os.path.basename(el["fichier"])
+            info = images_connues().get(el["fichier"])
+            if info:  # crédit repris de la demande d'images, jamais retapé
+                el["credit"] = credit_de(info)
+            # Nom tiré du contenu : une image différente a toujours une adresse différente. Un nom réutilisé d'un
+            # jour à l'autre (q1-1.jpg) faisait afficher par les apps la photo de la veille gardée en cache.
+            with open(source, "rb") as f:
+                empreinte = hashlib.sha1(f.read()).hexdigest()[:12]
+            nom = f"img-{empreinte}{os.path.splitext(el['fichier'])[1].lower()}"
             shutil.copyfile(source, os.path.join(dossier_img, nom))
             el["src"] = f"{rel}/{nom}"
             el.pop("fichier")
@@ -516,6 +523,10 @@ POURQUOI_MAX, FAIT_MAX, LIMITES_MAX = 30, 25, 70
 FAITS_MIN, FAITS_MAX = 3, 5
 CHIFFRE_MAX, CHIFFRE_TEXTE_MAX = 12, 10
 GRAPHIQUES_PAR_RUBRIQUE = 2
+# Lisibilité (déc. 2026) : les articles étaient devenus des listes de chiffres aux titres à rallonge.
+TITRE_ARTICLE_MAX = 80
+NOMBRES_POUR_100_MOTS = 6
+SANS_STYLE = {"Le chiffre du jour", "O número do dia", "Carte expliquée", "Mapa explicado"}
 MENTIONS_INTERDITES = ("calcul de la rédaction", "calculs de la rédaction", "cálculo da redação",
                        "cálculos da redação", "selon nos calculs", "segundo nossos cálculos")
 FINANCE = {"Finance", "Finanças"}
@@ -725,8 +736,17 @@ def controler_jour(ed):
                 m.append(f"{e} : limites de {mots(r['limites'])} mots, {LIMITES_MAX} au plus")
         if e in IDEES_RECUES and not graphiques:
             m.append(f"{e} : une courbe longue (ou un autre graphique) obligatoire")
-        if r["etiquette"] not in ("Carte expliquée", "Mapa explicado") and len(r.get("sources", [])) < 2:
-            m.append(f"{r['etiquette']} : au moins deux sources")
+        if e not in SANS_STYLE:
+            if len(r["titre"]) > TITRE_ARTICLE_MAX:
+                m.append(f"{e} : titre de {len(r['titre'])} caractères, {TITRE_ARTICLE_MAX} au plus : le raccourcir")
+            if len(NOMBRE.findall(r["titre"])) > 1:
+                m.append(f"{e} : {len(NOMBRE.findall(r['titre']))} nombres dans le titre, un seul au plus")
+            texte_ = " ".join([r.get("pourquoi", ""), *(r.get("faits") or []), r.get("limites", "")]
+                              + [b.get("texte", "") for b in tous_blocs(r["blocs"]) if b["type"] in ("p", "sous_titre")])
+            n_mots, n_nombres = mots(texte_), len(NOMBRE.findall(texte_))
+            if n_mots >= 80 and n_nombres > n_mots * NOMBRES_POUR_100_MOTS / 100:
+                m.append(f"{e} : {n_nombres} nombres pour {n_mots} mots, {int(n_mots * NOMBRES_POUR_100_MOTS / 100)} au plus : "
+                         f"garder ceux qui expliquent, mettre une série dans un graphique, arrondir, couper le reste")
     for el in images(ed, "jour"):
         if el.get("nature") not in NATURES:
             m.append(f"image sans \"nature\" ({', '.join(sorted(NATURES))}) : "
@@ -773,6 +793,40 @@ def controler_ia(ed):
     return m
 
 
+def _racines(texte_):
+    import unicodedata
+    plat = "".join(c for c in unicodedata.normalize("NFD", str(texte_).lower()) if unicodedata.category(c) != "Mn")
+    return {w[:5] for w in re.findall(r"[a-z]{4,}", plat)} - {"photo", "image", "file", "avec", "dans", "pour"}
+
+
+def images_connues():
+    """Images rendues par `veille.py images` (lectures/images.json), par chemin de fichier."""
+    chemin = os.path.join(RACINE, "lectures", "images.json")
+    if not os.path.isfile(chemin):
+        return {}
+    return {x["fichier"]: x for x in json.load(open(chemin, encoding="utf-8"))}
+
+
+def credit_de(info):
+    return {"titre": ", ".join(x for x in (info.get("auteur"), info.get("licence")) if x) or "Wikimedia Commons",
+            "url": info.get("page") or "https://commons.wikimedia.org/"}
+
+
+def controler_images(ed, genre="jour"):
+    """La légende doit avoir un rapport avec l'image demandée (requête, titre et description Commons)."""
+    m = []
+    connues = images_connues()
+    for el in images(ed, genre):
+        info = connues.get(el.get("fichier"))
+        if not info:
+            continue
+        sujet = _racines(" ".join([info.get("requete", ""), info.get("titre", ""), info.get("description", "")]))
+        if not _racines(el.get("legende", "")) & sujet:
+            m.append(f"image sans rapport apparent avec sa légende : « {(el.get('legende') or '')[:60]} » sur "
+                     f"{info.get('titre')} (demandée pour « {info.get('requete')} ») : vérifier le fichier, corriger la légende ou l'image")
+    return m
+
+
 def controler(ed, genre="jour"):
     """Liste des manques d'un contenu (vide si tout va bien)."""
     m = []
@@ -784,6 +838,7 @@ def controler(ed, genre="jour"):
         m += controler_jour(ed) + controler_quiz(ed)
     elif genre == "ia":
         m += controler_ia(ed) + controler_quiz(ed)
+    m += controler_images(ed, genre)
     m += controler_visuels(ed, genre)
     return m
 
@@ -865,7 +920,7 @@ if __name__ == "__main__":
     a.add_argument("--pousser", action="store_true")
     a.add_argument("--texte", action="store_true", help="écrit le .txt à côté du JSON, contrôle et s'arrête")
     a.add_argument("--forcer", action="store_true",
-                   help="publie malgré les manques (seulement après 7h40, heure de Paris)")
+                   help="publie malgré les manques restants, sans attendre (image ou longueur après deux essais)")
     a.add_argument("--site", help="dossier de construction (défaut : _site/ à la racine du dépôt)")
     a.add_argument("--distant", help="dépôt git cible au lieu d'origin (tests)")
     x = a.parse_args()

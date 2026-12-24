@@ -214,6 +214,25 @@ def test_controles():
     m = publier.controler(ed, "jour")
     verifier(any("pourquoi obligatoire" in x for x in m) and any("limites obligatoire" in x for x in m),
              "rubrique d'actualité sans « Pourquoi ça compte » ni « Oui, mais » refusée")
+    # Lisibilité : titre court avec un nombre au plus, pas de liste de chiffres ; image en rapport avec sa légende.
+    ed = copy.deepcopy(jour)
+    ed["rubriques"][0]["titre"] = "Taïwan croît de 13,28 % en 2026, son rythme le plus rapide depuis 1978, porté par l'IA et ses usines"
+    m = publier.controler(ed, "jour")
+    verifier(any("caractères" in x for x in m) and any("nombres dans le titre" in x for x in m),
+             "titre trop long et chargé de nombres refusé")
+    ed = copy.deepcopy(jour)
+    ed["rubriques"][0]["blocs"][0]["texte"] = " ".join(f"{i},5 % en {2000 + i}," for i in range(12))
+    verifier(any("nombres pour" in x for x in publier.controler(ed, "jour")), "article saturé de chiffres refusé")
+    connues = publier.images_connues
+    publier.images_connues = lambda: {"img/batiment.jpg": {"fichier": "img/batiment.jpg", "requete": "Walt Disney Studios",
+                                                           "titre": "File:Walt Disney Studios Burbank.jpg",
+                                                           "description": "Entrance gate", "auteur": "X", "licence": "CC BY 4.0",
+                                                           "page": "https://commons.wikimedia.org/wiki/File:X.jpg"}}
+    ed = copy.deepcopy(jour)
+    verifier(any("sans rapport apparent" in x for x in publier.controler(ed, "jour")),
+             "photo dont la légende parle d'autre chose refusée")
+    publier.images_connues = connues
+
     ed = copy.deepcopy(jour)
     ed["rubriques"][0]["note_sources"] = "Le total est un calcul de la rédaction."
     verifier(any("calcul de la rédaction" in x for x in publier.controler(ed, "jour")),
@@ -282,6 +301,9 @@ def test_construction(tmp):
         verifier(all(b.get("src_large") and b.get("ratio") and b.get("ratio_tel") for b in vis),
                  f"{profil} : src, src_large, ratio et ratio_tel sur les {len(vis)} visuels")
         verifier(ed.get("genre") == "jour" and ed.get("date") == "2026-12-02", f"{profil} : genre et date ajoutés")
+        photos = [s for s in srcs(ed) if "/img/" in s and "/v-" not in s]
+        verifier(photos and all(os.path.basename(s).startswith("img-") for s in photos),
+                 f"{profil} : photos publiées sous un nom tiré de leur contenu ({len(photos)})")
     verifier(not os.path.exists(os.path.join(site, "edition")), "plus de copie racine edition/ (copies_anciennes retiré)")
 
     # profils.py : préparer puis assembler avec une traduction identité (même nombre de textes).

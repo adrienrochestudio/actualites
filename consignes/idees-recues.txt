@@ -1,0 +1,41 @@
+# Programme de la rubrique « C'était mieux avant ? » : une idée reçue par jour, dans l'ordre.
+# Prendre la première qui n'est pas déjà dans `historique.py notions`. Format : idée reçue | donnée longue à tracer | où la trouver.
+# Our World in Data : chercher le graphique sur ourworldindata.org/search?q=<sujet>, puis son CSV filtré (`visuels.md`).
+# Toujours dire ce qui est vrai dans l'idée reçue. Ton calme, jamais méprisant.
+
+« Avant, on vivait plus sainement » | espérance de vie en France depuis 1800 | Our World in Data, life expectancy
+« Avant, les enfants étaient mieux protégés » | mortalité avant cinq ans depuis 1800 | Our World in Data, child mortality
+« Avant, les femmes étaient plus heureuses au foyer » | mortalité maternelle, droit de vote, compte bancaire (1965) | Our World in Data, maternal mortality ; INSEE
+« Le monde est de plus en plus pauvre » | part de la population mondiale sous le seuil d'extrême pauvreté depuis 1820 | Our World in Data, extreme poverty
+« La violence explose » | taux d'homicides en Europe sur plusieurs siècles et en France depuis 1970 | Our World in Data, homicide rate ; ministère de l'Intérieur
+« Avant, on mangeait mieux » | part du budget des ménages consacrée à l'alimentation, famines, taille moyenne | INSEE ; Our World in Data, famines
+« Le niveau scolaire s'effondre depuis toujours » | taux d'alphabétisation et part d'une génération au bac | Our World in Data, literacy ; ministère de l'Éducation nationale
+« Avant, on travaillait moins dur » | heures travaillées par an et par personne depuis 1870 | Our World in Data, working hours
+« Les vaccins ne servent à rien » | cas de rougeole, de polio et de variole avant et après vaccination | Our World in Data, vaccination ; OMS
+« Il n'y a jamais eu autant de guerres » | morts dans des conflits pour 100 000 habitants depuis 1946 | Our World in Data, war and peace
+« Les familles tenaient mieux avant » | mariages, divorces, violences conjugales déclarées, veuvage précoce | INSEE ; INED
+« L'air n'a jamais été aussi pollué en France » | émissions de dioxyde de soufre et particules depuis 1960 | Citepa ; Our World in Data, air pollution
+« Avant, tout le monde avait un toit » | logements sans eau courante ni toilettes en 1954 et aujourd'hui | INSEE, recensements
+« On vivait bien avec un seul salaire » | pouvoir d'achat du salaire ouvrier, équipement des ménages | INSEE
+« Les jeunes ne lisent plus » | pratiques de lecture par génération | ministère de la Culture, enquête Pratiques culturelles
+« Avant, on mourait de vieillesse, pas de cancer » | causes de décès depuis 1900, mortalité par cancer à âge égal | Our World in Data, causes of death ; Santé publique France
+« Le travail des enfants n'a jamais disparu » | part des enfants au travail dans le monde depuis 1950 | Our World in Data, child labor ; OIT
+« La démocratie recule partout depuis toujours » | nombre de démocraties depuis 1800, avec le recul récent | Our World in Data, democracy ; V-Dem
+« Les catastrophes naturelles tuent de plus en plus » | morts par catastrophe naturelle par décennie depuis 1900 | Our World in Data, natural disasters ; EM-DAT
+« Avant, la nourriture était naturelle » | intoxications alimentaires mortelles, pasteurisation, contrôle sanitaire | Santé publique France ; Anses
+« Les médicaments d'avant suffisaient » | mortalité par maladies infectieuses avant et après les antibiotiques | Our World in Data ; INED
+« Il y avait moins d'inégalités » | part du revenu des 10 % les plus riches en France depuis 1900 | World Inequality Database
+« On était plus libres avant » | droits civils : contraception (1967), IVG (1975), dépénalisation de l'homosexualité (1982), mariage pour tous (2013) | Légifrance ; INED
+« L'immigration n'a jamais été aussi forte » | part des immigrés dans la population française depuis 1921 | INSEE
+« La Terre s'est toujours réchauffée comme ça » | température moyenne mondiale depuis 1850 et rythme du réchauffement | Our World in Data, temperature anomaly ; Copernicus
+« Les femmes au travail, c'est récent » | taux d'activité des femmes en France depuis 1900 | INSEE ; Our World in Data, female labor force
+« On ne peut plus rien acheter » | temps de travail nécessaire pour acheter un réfrigérateur, une voiture, un billet d'avion | INSEE ; Our World in Data
+« Avant, l'accouchement se passait bien à la maison » | mortalité maternelle et néonatale en France depuis 1900 | INED ; Our World in Data
+« Les routes étaient plus sûres » | morts sur les routes en France depuis 1972 | ONISR
+« L'électricité coûtait moins cher » | prix de l'électricité et part des foyers raccordés depuis 1920 | INSEE ; Our World in Data, access to electricity
+« La faim progresse dans le monde depuis toujours » | part de la population sous-alimentée depuis 1970, avec la remontée récente | FAO ; Our World in Data, hunger
+« Les gens étaient moins seuls » | personnes vivant seules, isolement déclaré par âge | INSEE ; Fondation de France
+« On respectait les anciens » | pauvreté des plus de 65 ans depuis 1970 | INSEE ; Drees
+« La justice était plus sévère, donc plus efficace » | peine de mort et homicides avant et après 1981 | ministère de la Justice ; Our World in Data
+« On fabriquait tout en France » | part de l'industrie dans l'emploi et production industrielle en volume depuis 1950 | INSEE
+« Les forêts disparaissent en France » | surface de la forêt française depuis 1830 | IGN, inventaire forestier

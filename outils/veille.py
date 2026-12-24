@@ -499,8 +499,16 @@ def demander(urls, images=()):
         if git("show", "FETCH_HEAD:demande.txt", check=False).stdout.split("\n", 1)[0] != f"# {num}":
             continue
         os.makedirs(LECTURES, exist_ok=True)
+        # images.json des demandes précédentes : gardé et fusionné (publier.py y lit les crédits).
+        chemin_images = os.path.join(LECTURES, "images.json")
+        avant = json.load(open(chemin_images, encoding="utf-8")) if os.path.isfile(chemin_images) else []
         archive = subprocess.run(["git", "archive", "FETCH_HEAD"], cwd=RACINE, check=True, capture_output=True).stdout
         subprocess.run(["tar", "-x", "-C", LECTURES], input=archive, check=True)
+        if avant:
+            nouvelles = json.load(open(chemin_images, encoding="utf-8")) if os.path.isfile(chemin_images) else []
+            vus = {x["fichier"] for x in nouvelles}
+            with open(chemin_images, "w", encoding="utf-8") as f:
+                json.dump(nouvelles + [x for x in avant if x["fichier"] not in vus], f, ensure_ascii=False, indent=1)
         print(open(os.path.join(LECTURES, "index.txt"), encoding="utf-8").read())
         return
     sys.exit("pas de réponse de GitHub Actions après 6 minutes : continuer sans ces pages")
@@ -555,6 +563,11 @@ def _image_de_page(requete):
     return None
 
 
+def _sans_accents(t):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", t) if unicodedata.category(c) != "Mn")
+
+
 def _sans_html(t):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", t or ""))).strip()
 
@@ -592,7 +605,9 @@ def chercher_images(requete, dossier, prefixe):
         url = ii.get("thumburl") or ii.get("url")
         ext = os.path.splitext(urllib.parse.urlsplit(url).path)[1].lower()
         ext = ".png" if ext == ".png" else ".jpg"  # les SVG (logos) sont servis en PNG par thumburl
-        nom = f"{prefixe}-{len(sortie) + 1}{ext}"
+        # Nom unique d'une demande à l'autre (sujet + empreinte du fichier Commons) : deux demandes ne s'écrasent plus.
+        sujet = re.sub(r"[^a-z0-9]+", "-", _sans_accents(requete).lower()).strip("-")[:40] or prefixe
+        nom = f"{sujet}-{hashlib.sha1(titre.encode()).hexdigest()[:6]}{ext}"
         try:
             req = urllib.request.Request(url, headers={"User-Agent": AGENT})
             with urllib.request.urlopen(req, timeout=60) as r:

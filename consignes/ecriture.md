@@ -5,13 +5,15 @@ Lues par les trois tâches. Condensé du skill `sans-trace-ia` : ne pas charger 
 ## Ce qu'un article apporte
 
 - Avant d'écrire, une question par article, notée dans `plan.txt` avec l'information centrale qui y répond et la source primaire. Exemple : « Combien un Ghanéen peut-il retirer par jour, et pourquoi ce plafond ? ». Le titre répond à la question, le texte la traite jusqu'au bout.
-- L'information centrale est chiffrée dans les deux premiers paragraphes : le montant, l'ancien et le nouveau niveau, la date, qui décide. Si on ne peut pas la donner, on change de sujet.
-- Chaque paragraphe apporte un fait nouveau (chiffre, date, nom, lieu). Repère de densité : un chiffre sourcé pour 60 mots environ.
-- Au moins une comparaison (dans le temps, avec un autre pays, avec la France) et un ordre de grandeur rendu lisible.
+- Expliquer, pas énumérer. L'article se lit comme l'explication qu'on donnerait à un ami curieux : ce qui s'est passé, pourquoi, ce que ça change, pour qui. En décembre 2026, les articles étaient devenus des relevés de chiffres (« 17,2 % contre 17,1 %, puis 16,7 %, 12,2 %, 11,8 %… ») que le lecteur a cessé de lire.
+- L'information centrale est dite dans les deux premiers paragraphes, avec son chiffre principal. Ensuite, peu de chiffres : au plus 6 nombres pour 100 mots, dates comprises (`publier.py` le contrôle). Garder le chiffre qui fait comprendre, arrondi (« 13 % », pas « 13,28 % » ; « près de 850 milliards », pas « 851,02 milliards »), et mettre une série dans un graphique plutôt que dans une phrase. Une phrase porte un chiffre, rarement deux.
+- Chaque paragraphe fait avancer l'explication : une cause, une conséquence, un acteur et son intérêt, un exemple concret. Un paragraphe qui n'est qu'une liste de valeurs est coupé ou devient un graphique.
+- Au moins une comparaison qui parle (avec la France, avec l'an dernier, avec un objet du quotidien) et un ordre de grandeur rendu lisible.
+- Dire ce que ça change pour le lecteur quand c'est le cas : son épargne, son travail, ses impôts, ses voyages, son vote, le prix de ce qu'il achète.
 - Expliquer le pourquoi : la cause, le mécanisme, qui décide et dans quel intérêt. Des faits sans lien logique n'apprennent rien.
 - Le dernier paragraphe apporte encore un fait : une échéance datée, un chiffre de contexte. Jamais de conclusion générale ni de morale (« l'enjeu dépasse… », « se joue à l'échelle… », « reste à savoir… »).
 - Édition du jour : les longueurs sont des plafonds, couper plutôt qu'allonger (paragraphes de 50 mots au plus). Semaine et IA : la matière fixe la longueur ; pour atteindre une cible, ajouter des faits sourcés dans le corps du texte, jamais un paragraphe de remplissage à la fin.
-- Ne pas dire pourquoi un sujet est important : les faits le montrent.
+- Pas de grande phrase sur l'importance du sujet (« un tournant », « un enjeu majeur ») : le `pourquoi` dit concrètement ce qui est en jeu.
 - Pas de redite : un chiffre n'apparaît qu'une fois par édition (hors Une et quiz), une phrase ne redit pas le titre, le `pourquoi` ni un des `faits`. Un sujet récent n'est repris qu'avec un fait nouveau, dit dans le titre. `historique.py verifier` signale les deux.
 
 ## Regard critique
@@ -46,7 +48,7 @@ Lues par les trois tâches. Condensé du skill `sans-trace-ia` : ne pas charger 
 - « Est », « a » plutôt que « constitue », « se positionne comme », « offre ».
 - Nommer le référent plutôt qu'une anaphore vague (« ici », « dans ce cadre »). Répéter un mot plutôt que chercher un synonyme.
 - Une énumération se présente en `liste`. Le reste s'écrit en paragraphes.
-- Titres : une phrase affirmative qui contient un fait, jamais une question ni une étiquette (seule exception : Le chiffre du jour, dont le titre est le chiffre). Intertitres (`sous_titre`) : une phrase avec sujet et verbe, jamais « Ce que… », « Ce qui… », ni un groupe nominal de un à trois mots (« Les limites »).
+- Titres : une phrase courte et affirmative, 80 caractères au plus, un seul nombre au plus, des mots simples. Le titre dit ce qui se passe et donne envie de lire : « Taïwan connaît sa plus forte croissance depuis 1978 grâce à l'IA », pas « Taïwan croît de 13,28 % en 2026, son rythme le plus rapide depuis 1978, porté par le matériel pour l'IA ». Jamais une question ni une étiquette (exceptions : Le chiffre du jour, dont le titre est le chiffre, et C'était mieux avant ?, dont le titre est l'idée reçue entre guillemets). Intertitres (`sous_titre`) : une phrase courte avec sujet et verbe, jamais « Ce que… », « Ce qui… », ni un groupe nominal de un à trois mots (« Les limites »).
 - Ni alarmiste ni promotionnel, pas de superlatif sans chiffre.
 
 ## Notions techniques (IA, finance, sciences)
