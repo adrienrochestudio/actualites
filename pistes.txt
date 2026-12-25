@@ -1,8 +1,5 @@
 # Sujets de fond repérés pendant la semaine, pour l'édition du dimanche (14 jours)
 # Format : AAAA-MM-JJ | thème | piste | url
-2026-12-10 | Politique du Brésil | Cide-Digital : la taxe de 5 % sur les grandes plateformes numériques au Sénat avant le 23 décembre | https://www12.senado.leg.br/noticias/materias/2026/12/10/aprovado-na-camara-projeto-com-medidas-fiscais-chega-ao-senado
-2026-12-10 | Géopolitique | Irak : le Premier ministre Ali al-Zaidi renonce au départ immédiat d'une milice pro-iranienne de son bastion | https://www.reuters.com/world/middle-east/
-2026-12-10 | Technologie | Micron publie ses résultats le 17 décembre : prix de la mémoire, marge brute visée de 86,25 % | https://www.fxleaders.com/news/2026/12/03/micron-earnings-preview-goldman-sachs-upgrades-mu-stock-to-buy-as-ceo-signals-tight-memory-supply-until-2028/
 2026-12-11 | Géopolitique | Le traité de partage des eaux du Gange entre l'Inde et le Bangladesh expire le 12 décembre ; Dacca veut une clause de garantie | https://riotimesonline.com/asia-intelligence-brief-thursday-december-10-2026
 2026-12-11 | Environnement | Taïwan : le parti au pouvoir renonce à la sortie du nucléaire après le référendum (7,43 millions de oui) | https://riotimesonline.com/asia-intelligence-brief-thursday-december-10-2026
 2026-12-11 | IA | Nscale met en pause son data center phare et Broadcom annonce 22,3 milliards de dollars de revenus de puces IA | https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high
@@ -43,3 +40,5 @@
 2026-12-24 | Environnement | Amazonie : la dégradation forestière multipliée par 24 en novembre selon l'Imazon, portée par les incendies du Pará | https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/queimadas-no-para-impulsionam-degradacao-florestal-na-amazonia
 2026-12-24 | IA | Le Congrès américain vote à l'unanimité des contrôles d'exportation de puces d'IA vers la Chine après le scandale Nvidia ; Trump n'a pas encore signé | https://www1.folha.uol.com.br/mercado/2026/12/eua-e-china-concordam-em-prorrogar-tregua-comercial-por-seis-meses-diz-bessent.shtml
 2026-12-24 | Environnement | Règlement européen sur la déforestation révisé : entrée en vigueur le 30 décembre, délais pour les petits opérateurs | https://www.eubusiness.com/environment/revised-eu-rules-on-deforestation-enter-into-force/
+2026-12-25 | IA | Banque du Japon : Ueda lie le rythme des hausses de taux à la demande mondiale pour l'IA (mémoire, cuivre) | https://c-level.folha.uol.com.br/ia/2026/12/banco-do-japao-diz-que-demanda-por-ia-pressiona-inflacao-e-pode-influenciar-altas-de-juros.shtml
+2026-12-25 | Technologie | Corée du Sud : droits d'auteur pour les chansons créées avec l'IA | https://www.lemonde.fr/international/
