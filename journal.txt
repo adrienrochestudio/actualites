@@ -325,3 +325,4 @@
 2026-12-25 05:54 | jour | 1-2 historique et veille | ok
 2026-12-25 05:58 | jour | 3-4 plan et pistes | ok
 2026-12-25 06:06 | jour | 5bis-7 rédaction, contrôle FR, relecture | ok, en attente des images
+2026-12-25 06:11 | jour | 8 traduction pt | ok
