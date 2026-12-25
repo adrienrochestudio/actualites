@@ -327,3 +327,4 @@
 2026-12-25 06:06 | jour | 5bis-7 rédaction, contrôle FR, relecture | ok, en attente des images
 2026-12-25 06:11 | jour | 8 traduction pt | ok
 2026-12-25 06:12 | jour | 9 publication | ok, fr et pt en ligne ; France et Finance sans photo (aucune image libre trouvée en deux demandes)
+2026-12-25 06:12 | jour | 10 historique | ok
