@@ -1,13 +1,5 @@
 # Historique de la newsletter Actualités (60 derniers jours, une ligne par rubrique)
 # Format : AAAA-MM-JJ | rubrique | sujet | notion expliquée ou villes cartographiées
-2026-10-25 | une | Ebola : Kenya 9 cas, Nigeria, essai Tumaini à Bunia |
-2026-10-25 | monde | Inde « superpuissance du raffinage » (visite Rubio, exportations +37 %) | Jamnagar
-2026-10-25 | chiffre | CNUCED : 3 800 Md$ d'exportations liées à la biodiversité |
-2026-10-25 | comprendre | Fuite vers la qualité, relation prix/rendement des obligations | notions : fuite vers la qualité, coupon, point de base
-2026-10-25 | finance | S&P 500 -0,52 %, WTI 103,58 $, or 4 011 $, CoreWeave |
-2026-10-25 | ia | Claude Duet, Enterprise Chat+Cowork, Claude Security |
-2026-10-25 | ia technique | Le token et la tarification entrée/sortie, cache, lots |
-2026-10-25 | cinema | Box-office 14-20 oct : 3,1 M entrées, Les Misérables en tête |
 2026-10-26 | une | Parcoursup : premières propositions du gouvernement après la concertation tendue |
 2026-10-26 | monde | Le Nigeria rapatrie 2 151 ressortissants d'Afrique du Sud (attaque xénophobe à Durban) | Durban
 2026-10-26 | chiffre | Eurostat : inflation zone euro 3,8 % en septembre (France 3,1 %) |
@@ -778,3 +770,18 @@
 2026-12-24 | Architecture | À Ningbo, Wang Shu a bâti un musée avec les débris des villages démolis |  | aqaba, inde, jordanie, lu ban, ningbo, pritzker, shu, wang shu, zhejiang | 
 2026-12-24 | C'était mieux avant ? | « La démocratie recule partout » |  | berlin, etat, regimes, seconde guerre, v-dem, world | 1800;30%
 2026-12-24 | Carte expliquée | Sept Danois sur dix font confiance aux inconnus, un Français sur quatre |  | bresil, danemark, danois, data, francais, france, norvege, our world, perou, zimbabwe | 
+2026-12-25 | une | Au moins 115 personnes sont mortes à Kinshasa, en République démocratique du Congo, après plusieurs nuits de pluies dilu |  | kinshasa, republique, congo, daniel bumba | 5600
+2026-12-25 | L'événement | Trump renonce à bloquer la loi qui durcit l'exportation des puces vers la Chine |  | chambre, chine, congres, donald trump, japon, nbc news, nvidia, pays-bas, senat, trump | 
+2026-12-25 | Monde | En Libye, le maréchal Haftar confie son armée à son fils Saddam | Benghazi, Tripoli | anl, benghazi, est, haftar, libye, parlement, saddam, saddam haftar, tripoli, washington | 
+2026-12-25 | France | Roissy va bannir ses avions les plus bruyants, en quatre étapes jusqu'en 2033 |  | advocnar, commission, epndb, etat, groupe adp, journal, roissy, transition, transports | 440000;105M;72M
+2026-12-25 | Brésil | La fumée des incendies place Santarém, en Amazonie, en état d'urgence |  | amazonie, campos, el nino, force, mojui, monte alegre, para, paris, santarem, sus | 1176;1,2M
+2026-12-25 | Politique du Brésil | Le parquet demande au président de la Cour suprême de reprendre l'affaire Master |  | banco master, cour, dias toffoli, edson fachin, fachin, kassio nunes marques, master, paulo gonet, police, stf | 
+2026-12-25 | Le chiffre du jour | 4 568 morts : C'est le bilan des inondations d'août au Népal, près de la frontière chinoise, selon l'Autorité nationale de réduction et de gestion des risques de catastrophe, citée jeudi 24 décembre p |  | autorite, nepal, reuters | 4568morts
+2026-12-25 | Comprendre | Six euros sur dix de dette de l'État sont prêtés par des étrangers |  | agence france tresor, banque, etat, etats-unis, francais, france, france tresor, luxembourg, oat, tresor | 100€;60%
+2026-12-25 | Finance | La Banque du Japon fait de l'IA une raison de relever encore ses taux |  | banque, bfm bourse, brent, composite, japon, kazuo ueda, keidanren, noel, ueda | 25187,15;8382,20;7430,93;1,0693$;88,25$;0,15%;0,32%;0,71%;0,6%;0,2%
+2026-12-25 | Patrimoine | En cas de faillite de votre banque, 100 000 euros sont remboursés en sept jours |  | fgdr, fonds, ldds, lep, pea | 100000€;130000€;70000€;80000€;50000
+2026-12-25 | Cinéma | L'Inde bat son record de box-office avant même les films de décembre |  | cinepolis india, inde, new day, ormax, ormax media, pvr inox, spider-man | 1,44Md;1,56Md;16%;11%;24%;10%
+2026-12-25 | Environnement | Les avions et les voitures se sont allégés, mais leurs émissions augmentent |  | co2, conversation, europe, suv | 2,2%;5,4%;15%;10%;40%
+2026-12-25 | Architecture | À Caernarfon, un ascenseur de verre ouvre les tours du King's Gate |  | archdaily, buttress, cadw, caernarfon, galles, gate, journal, unesco | 4000
+2026-12-25 | C'était mieux avant ? | « Il n'y a jamais eu autant de guerres » |  | coree, gaza, rwanda, soudan, tutsi, ukraine, uppsala, vietnam | 100000habitants
+2026-12-25 | Carte expliquée | Huit travailleurs sur dix vivent de la terre au Burundi, à peine 2 % en France |  | afrique, burundi, data, est, france, mozambique, niger, organisation, our world, sahel | 70%;44%
