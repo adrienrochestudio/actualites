@@ -338,3 +338,4 @@
 2026-12-26 08:08 | ia | 8 contrôle et audit | ok
 2026-12-26 08:08 | ia | 9 relecture des faits | ok
 2026-12-26 08:09 | ia | 10 publication | ok
+2026-12-26 08:09 | ia | 11 historique | ok
