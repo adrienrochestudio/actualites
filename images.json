@@ -1,0 +1,26 @@
+[
+ {
+  "requete": "Ethan Mollick (professor)",
+  "fichier": "lectures/images/ethan-mollick-professor-00128e.png",
+  "titre": "File:ChatGPT logo.svg",
+  "trouvee": "fr.wikipedia : ChatGPT dans l'éducation",
+  "page": "https://commons.wikimedia.org/wiki/File:ChatGPT_logo.svg",
+  "auteur": "Original: OpenAI Vector: Zhing Za",
+  "licence": "Public domain",
+  "description": "This is the logo of ChatGPT. I vectorized it before uploading it.",
+  "largeur": 1100,
+  "hauteur": 1100
+ },
+ {
+  "requete": "Wharton School Ethan Mollick",
+  "fichier": "lectures/images/wharton-school-ethan-mollick-00128e.png",
+  "titre": "File:ChatGPT logo.svg",
+  "trouvee": "fr.wikipedia : ChatGPT dans l'éducation",
+  "page": "https://commons.wikimedia.org/wiki/File:ChatGPT_logo.svg",
+  "auteur": "Original: OpenAI Vector: Zhing Za",
+  "licence": "Public domain",
+  "description": "This is the logo of ChatGPT. I vectorized it before uploading it.",
+  "largeur": 1100,
+  "hauteur": 1100
+ }
+]

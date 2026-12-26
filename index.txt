@@ -1,0 +1,6 @@
+image: Ethan R. Mollick
+   échec : aucun résultat
+image: Ethan Mollick (professor)
+   lectures/images/ethan-mollick-professor-00128e.png  1100x1100  File:ChatGPT logo.svg  (Public domain, Original: OpenAI Vector: Zhing Za ; fr.wikipedia : ChatGPT dans l'éducation)
+image: Wharton School Ethan Mollick
+   lectures/images/wharton-school-ethan-mollick-00128e.png  1100x1100  File:ChatGPT logo.svg  (Public domain, Original: OpenAI Vector: Zhing Za ; fr.wikipedia : ChatGPT dans l'éducation)
