@@ -1,13 +1,5 @@
 # Journal d'exécution de la tâche Actualités (30 jours)
 # Format : AAAA-MM-JJ HH:MM (Paris) | étape | état ou cause
-2026-11-25 05:54 | 1 historique | ok
-2026-11-25 05:54 | 2 veille | veille du 24/11 14h31, plus de 12 h : recherches web en complement
-2026-11-25 06:04 | 4-5 base.json | ok, Politique du Bresil omise (plan Moretti deja traite, plus de budget de recherche ; presse et Wikimedia inaccessibles en lecture)
-2026-11-25 06:04 | 3 pistes, 6 preparer | ok
-2026-11-25 06:06 | 7 traduction | ok
-2026-11-25 06:06 | 8 controle pt | ok
-2026-11-25 06:07 | 9 publication | ok, fr et pt en ligne (identite git generique pour le commit pages)
-2026-11-25 06:07 | 10 historique | ok
 2026-11-26 05:54 | 1. Historique | ok
 2026-11-26 05:54 | 2. Veille | veille du 25/11 13h33 (plus de 12 h), complément WebSearch
 2026-11-26 06:00 | 3. Pistes | ok, 3 pistes
@@ -328,3 +320,4 @@
 2026-12-25 06:11 | jour | 8 traduction pt | ok
 2026-12-25 06:12 | jour | 9 publication | ok, fr et pt en ligne ; France et Finance sans photo (aucune image libre trouvée en deux demandes)
 2026-12-25 06:12 | jour | 10 historique | ok
+2026-12-26 05:55 | jour | 1 historique | ok
