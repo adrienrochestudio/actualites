@@ -327,3 +327,4 @@
 2026-12-26 06:05 | jour | 5 rédaction | ok
 2026-12-26 06:07 | jour | 6 contrôle FR | ok
 2026-12-26 06:07 | jour | 7 relecture | ok
+2026-12-26 06:08 | jour | 8 traduction | ok
