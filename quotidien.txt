@@ -1,13 +1,5 @@
 # Historique de la newsletter Actualités (60 derniers jours, une ligne par rubrique)
 # Format : AAAA-MM-JJ | rubrique | sujet | notion expliquée ou villes cartographiées
-2026-10-26 | une | Parcoursup : premières propositions du gouvernement après la concertation tendue |
-2026-10-26 | monde | Le Nigeria rapatrie 2 151 ressortissants d'Afrique du Sud (attaque xénophobe à Durban) | Durban
-2026-10-26 | chiffre | Eurostat : inflation zone euro 3,8 % en septembre (France 3,1 %) |
-2026-10-26 | comprendre | Taux à dix ans américain près de 5 % et prime de terme | notions : prime de terme, taux courts attendus, point de base
-2026-10-26 | finance | Brent 116,72 $, Dow -1,25 %, taux 10 ans 4,99 %, avant la Fed |
-2026-10-26 | ia | Claude sur Google Cloud, Singapour, Frontier Academy, Code Review GA, IA et élection au Brésil |
-2026-10-26 | ia technique | Prefill, décodage, bande passante HBM et cache KV |
-2026-10-26 | ecologie | PNUE Emissions Gap Report 2026 (2,8 °C), COP31 | Antalya
 2026-10-27 | une | Les Israéliens votent ce mardi pour élire les 120 députés de la Knesset, premier scrutin depuis les attaques du 7 octobr |
 2026-10-27 | Monde | Zambie : comment 4,1 milliards de dollars de prêts chinois ont pesé sur la dette du pays | 
 2026-10-27 | France | Les Forges de Tarbes, seul fabricant français de corps d'obus pour le Caesar, en redressement judiciaire | Tarbes
@@ -785,3 +777,16 @@
 2026-12-25 | Architecture | À Caernarfon, un ascenseur de verre ouvre les tours du King's Gate |  | archdaily, buttress, cadw, caernarfon, galles, gate, journal, unesco | 4000
 2026-12-25 | C'était mieux avant ? | « Il n'y a jamais eu autant de guerres » |  | coree, gaza, rwanda, soudan, tutsi, ukraine, uppsala, vietnam | 100000habitants
 2026-12-25 | Carte expliquée | Huit travailleurs sur dix vivent de la terre au Burundi, à peine 2 % en France |  | afrique, burundi, data, est, france, mozambique, niger, organisation, our world, sahel | 70%;44%
+2026-12-26 | une | La Finlande a abattu mercredi 23 décembre, au-dessus du centre du pays, un engin qui était « très probablement » un miss |  | finlande, russie, kh-101, alexander stubb | 1340
+2026-12-26 | L'événement | Washington verrouille ses puces d'IA, et Pékin promet de riposter |  | chambre, chine, commerce, congres, export controls modernization act, pekin, russie, senat, trump, washington | 1,2M;90%
+2026-12-26 | Monde | Le Japon adopte le plus gros budget de son histoire, porté par la défense |  | chine, etat, japon, nikkei, parlement, sanae takaichi, takaichi | 151660Md;66300Md;99760Md;13390Md;14100Md;40000Md;8600Md;24%
+2026-12-26 | France | À Marseille, la cité de la Paternelle sort du trafic de drogue |  | amine kessaci, crs, dz mafia, marseille, marseille habitat, paternelle, yoda | 17M
+2026-12-26 | Brésil | São Paulo vit le Noël le plus chaud de son histoire, à 36,6 °C |  | arboriza ja, etat, mirante, nassif, nino, noel, paulo, santana, sao paulo, sud-est | 35,9;40,5;36,6
+2026-12-26 | Politique du Brésil | Quatre millions de microentrepreneurs verront leurs dettes sociales effacées |  | bresil, das-mei, divida ativa, etat, inss, mei, pgfn, receita federal, regularize, uniao | 
+2026-12-26 | Le chiffre du jour | 3,5 % : Le coût du travail dit si les salaires suivent les prix, et il pèse sur les décisions de la Banque centrale européenne. |  | banque, est, eurostat, france, union | 3,4%;2,4%;3,7%;5,3%;3,5%
+2026-12-26 | Finance | Trafigura triple son bénéfice grâce au chaos du détroit d'Ormuz |  | boursorama, composite, golfe, jones, ormuz, seeking alpha | 50539,15;25187,15;8382,20;7430,93;330,8Md;0,71%;2,7Md;8,3Md;0,63%;0,86%;0,32%;8,9M;2,5%;19%
+2026-12-26 | Patrimoine | Faire son budget de l'année : le passe Navigo passe à 93,40 euros |  | banque, cre, france, ile-de-france, mes, navigo, parisien | 1120,80€;1027,40€;93,40€;3,9%;2,8%;12€
+2026-12-26 | Cinéma | Les distributeurs français renomment les films étrangers pour les vendre |  | cervantes, cnc, don quichotte, france, gouteuses hitler, le assaggiatrici, new york, seule, silvio soldini, vier | 
+2026-12-26 | Environnement | Kigali a enlevé le béton de ses marais pour arrêter les inondations |  | gikondo, kabera, kigali, kinshasa, organisation, rema | 
+2026-12-26 | Architecture | En Émilie-Romagne, une ferme imprimée en 3D teste l'habitat en terre et en chaux |  | danemark, emilie-romagne, itaca, kerakoll, olfattiva, saga space architects, shamballa, wasp | 50000
+2026-12-26 | C'était mieux avant ? | « Avant, les femmes étaient plus heureuses au foyer » |  | avant, etats-unis, france, royaume-uni | 1890;57%;60%;59%
