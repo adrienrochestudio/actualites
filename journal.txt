@@ -328,3 +328,4 @@
 2026-12-26 06:07 | jour | 6 contrôle FR | ok
 2026-12-26 06:07 | jour | 7 relecture | ok
 2026-12-26 06:08 | jour | 8 traduction | ok
+2026-12-26 06:09 | jour | 9 publication | ok, fr et pt en ligne à 06:09 ; Comprendre et Carte expliquée omises faute de matière sourcée, Finance sans courbe
