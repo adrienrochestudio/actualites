@@ -1,8 +1,5 @@
 # Sujets de fond repérés pendant la semaine, pour l'édition du dimanche (14 jours)
 # Format : AAAA-MM-JJ | thème | piste | url
-2026-12-11 | Géopolitique | Le traité de partage des eaux du Gange entre l'Inde et le Bangladesh expire le 12 décembre ; Dacca veut une clause de garantie | https://riotimesonline.com/asia-intelligence-brief-thursday-december-10-2026
-2026-12-11 | Environnement | Taïwan : le parti au pouvoir renonce à la sortie du nucléaire après le référendum (7,43 millions de oui) | https://riotimesonline.com/asia-intelligence-brief-thursday-december-10-2026
-2026-12-11 | IA | Nscale met en pause son data center phare et Broadcom annonce 22,3 milliards de dollars de revenus de puces IA | https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high
 2026-12-12 | IA | SpaceX obtient un premier zonage pour Colossus 3, data center de 6 GW et 50 milliards de dollars dans le comté de Cochise (Arizona), contre l'avis des habitants | https://www.democracynow.org/2026/12/11/headlines
 2026-12-12 | Géopolitique | Le Canada s'est doté de son propre service de renseignement extérieur, annonce Mark Carney | https://www.democracynow.org/2026/12/11/headlines
 2026-12-13 | Architecture | Kigali : Adjaye transforme la prison « 1930 » en cathédrale de 7 360 places et lieu de mémoire | https://www.archdaily.com/1190005/mater-misericordiae-cathedral-by-adjaye-associates-transforms-former-1930-prison-site-in-kigali-rwanda
@@ -42,3 +39,5 @@
 2026-12-24 | Environnement | Règlement européen sur la déforestation révisé : entrée en vigueur le 30 décembre, délais pour les petits opérateurs | https://www.eubusiness.com/environment/revised-eu-rules-on-deforestation-enter-into-force/
 2026-12-25 | IA | Banque du Japon : Ueda lie le rythme des hausses de taux à la demande mondiale pour l'IA (mémoire, cuivre) | https://c-level.folha.uol.com.br/ia/2026/12/banco-do-japao-diz-que-demanda-por-ia-pressiona-inflacao-e-pode-influenciar-altas-de-juros.shtml
 2026-12-25 | Technologie | Corée du Sud : droits d'auteur pour les chansons créées avec l'IA | https://www.lemonde.fr/international/
+2026-12-26 | IA | New York prolonge jusqu'à fin 2027 son moratoire sur les grands data centers et abaisse le seuil de 50 à 36 MW | https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters
+2026-12-26 | Géopolitique | Soudan : les FSR attaquent depuis l'Éthiopie, nouvelle frontière de la guerre civile à Gedaref | https://www1.folha.uol.com.br/mundo/2026/12/exercito-do-sudao-acusa-milicia-de-lancar-ofensiva-a-partir-da-etiopia-e-abrir-nova-frente-na-guerra-civil.shtml
