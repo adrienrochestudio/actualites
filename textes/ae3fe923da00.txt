@@ -1,0 +1,34 @@
+Titre : How US adults used AI for the 2026 midterms
+Source : Epoch AI
+Adresse : https://epoch.ai/publications/how-us-adults-used-ai-2026-midterms
+Date : 2026-12-23
+Mots : 994
+---
+Our key findings
+- 11% of US adults report using an AI chatbot to find information about the midterms. This trails social media (43%) and search engines (33%), but is comparable to online influencers (11%) and podcasts (13%).
+- 27% of US adults used some form of AI to research at least one of the eight midterm-related topics we asked about. The most common were candidates’ positions (10%) and where to vote (9%). Another 7% used AI to research who to vote for.
+- Half of voters who used AI to research the midterms believe it likely influenced their vote. This share rises to 68% for those who used AI to research how to vote, compared with 38% for those who researched only other election-related topics.
+- US adults who used AI to research the midterms reported substantially greater trust in AI as a source of election information. Across the four topics we inquired about, 71–85% of these users said they would trust AI, compared with 30–47% of other respondents.
+How many US adults used AI chatbots for election information?
+About one in nine US adults (11%) used an AI chatbot such as ChatGPT or Claude to find information about the 2026 midterms. This is comparable to the share that got information from online influencers (11%) and podcasts (13%). More adults turned to social media (43%), search engines (33%), or friends, family, and coworkers (32%).
+People who used chatbots were less likely than others to report using a single source for election information. Just 7% of chatbot users named it as their only information source, compared with 19% of search engine users and 18% of social media users.
+About this survey
+The data in this analysis come from an Epoch AI/PF Global survey of an online sample of US adults.
+The survey was fielded November 20–27, 2026, and includes 2,114 US adults.
+Respondents were not selected at random, so the results may not fully represent all US adults. All estimates are weighted to be more representative of US adults by age and gender, state, education level, and race. We removed a small set of respondents who said they used a fictitious AI platform, which we included as an attention check.
+Figures on topics researched and trust among AI users are based on respondents who said they used AI to research at least one midterm topic (n=556). Only respondents who voted were asked whether AI changed how they voted (n=497). All other figures are based on all respondents (n=2,114).
+All measures are self-reported and were collected two to four weeks after the election, so they may be subject to recall error. When asked about sources of midterm information, 11% of US adults selected “AI chatbot”, while 27% reported using “AI” to research at least one of eight specific midterm-related topics. The percentage difference between people who reported using a chatbot and those who reported using AI in some form may be partly due to the broader wording of “AI” in the second question, as well as the possibility that prompting respondents with specific topics aided recall.
+Read more about our methodology.
+Confidence intervals are 90% and are estimated using Wilson score intervals on the effective sample size. The full survey questionnaire, data files, and graphs are available at the polling hub.
+What did US adults research with AI during the midterms?
+When asked about specific topics they researched using AI, 27% of US adults reported using it for at least one of the eight topics we listed. This is more than twice the 11% who reported using an AI chatbot as a source for midterm information. The gap may relate to the wording: “AI” covers more tools than “AI chatbot”, and a list of specific topics may have improved recall.
+Nearly one in five US adults (19%) used AI to research voting procedures, such as how to register, where to vote, what ID to bring, or when to vote. A smaller share (12%) turned to AI for questions about voting decisions, including who to vote for or which topics to vote on.
+Do voters who used AI say it changed how they voted?
+About half of voters who used AI to research the midterms (51%) said it probably or definitely changed how they voted. This was particularly common among respondents who used AI to research voting decisions (68%), compared with those who researched only other election-related topics (38%).
+This is not to say that AI caused them to vote a certain way, but it reflects voters’ assessments of their behavior. The question asked whether AI “changed” how respondents voted, which could mean who they voted for or the way they cast their ballots.
+Do US adults trust AI for election information?
+US adults who used AI to research the midterms were substantially more likely to trust it as a source of election information than other respondents. Across the four topics we asked about, 71–85% of these users said they somewhat or strongly trust AI, compared with 30–47% of other respondents.
+Candidate positions were the most common topic people researched with AI. However, people who used AI to research the midterms were less likely to trust it for information about candidate positions than for any of the other three topics we asked about. Just 24% of them said they would strongly trust AI for information about candidate positions, compared with 41% for information about where to vote.
+Conclusion
+Our findings suggest that AI played a complementary role in how US adults informed themselves about the 2026 midterms. Most chatbot users consulted other sources of election information, and US adults who used AI to research the midterms generally trusted it for that purpose. Half of voters who used AI to research the midterms believe the information they received likely changed how they voted.
+To learn more about how US adults use AI, visit the Polling on Usage explorer for the full survey results, methodology, and interactive visualizations.

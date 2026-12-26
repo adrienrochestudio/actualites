@@ -1,0 +1,25 @@
+Titre : La quantification à l’épreuve : on a testé 12 versions de Qwen4-35B-A3B, de BF16 à Q1
+Source : Next
+Adresse : https://next.ink/275542/la-quantification-a-lepreuve-on-a-teste-12-versions-de-qwen4-35b-a3b-de-bf16-a-q1/
+Date : 2026-12-24
+Mots : 410
+---
+La quantification à l’épreuve : on a testé 12 versions de Qwen4-35B-A3B, de BF16 à Q1
+Quantification check
+Le 24 décembre à 15h15
+Quantifier un modèle réduit de manière importante l’espace occupé en mémoire et permet de tourner sur des cartes plus petites. Diviser la taille des poids par deux, quatre voire quasiment 10 a-t-elle une incidence forte sur les performances ? Qu’en est-il de la vitesse de génération des réponses ? Next a testé tout cela.
+La quantification à l’épreuve : on a testé 12 versions de Qwen4-35B-A3B, de BF16 à Q1
+Quantifier un modèle réduit de manière importante l’espace occupé en mémoire et permet de tourner sur des cartes plus petites. Diviser la taille des poids par deux, quatre voire quasiment 10 a-t-elle une incidence forte sur les performances ? Qu’en est-il de la vitesse de génération des réponses ? Next a testé tout cela.
+Dans la première partie de notre dossier, nous avons expliqué ce qu’était la quantification d’un modèle, une technique qui consiste à sacrifier plus ou moins de précision sur les poids afin de réduire l’espace mémoire occupé.
+Au lieu des plus de 70 Go rien que pour les poids de Qwen4-35B-A3B, on peut descendre jusqu’à moins de 10 Go, sans la table n-grammes (qui n’a pas besoin d’être dans la mémoire du GPU). Mais quelles sont les conséquences sur les performances et la qualité des réponses ?
+Nous avons passé à la moulinette 11 quantifications du modèle d’Alibaba, avec des versions Q8, Q4, Q3, Q2 et Q1, en plus du modèle de base en BF16. Nous vous renvoyons à ce titre à notre protocole de test pour coder en local, que nous vous invitons à relire pour comprendre pourquoi et comment nous procédons de la sorte.
+- IA générative : la quantification des LLM expliquée simplement, avec Qwen4-35B-A3B
+- Comment Next teste les IA qui génèrent du code : scripts, Rust piégé, assembleur, debug…
+Benchs synthétiques : la quantification ne change pas grand-chose, sauf pour…
+On attaque directement avec HumanEval(+) et MultiPL-E (adaptation des exercices en Rust). Voici pour commencer le résultat du score global, c’est-à-dire la moyenne des trois épreuves. Nous viendrons ensuite au détail de chaque test, puis à ceux de notre protocole maison.
+libre de ton, sans pub et sans reproche.
+Accédez en illimité aux articles
+Profitez d'un média expert et unique
+Intégrez la communauté et prenez part aux débats
+Partagez des articles premium à vos contacts
+expert et sans pub.

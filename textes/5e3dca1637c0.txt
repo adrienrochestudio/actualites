@@ -1,0 +1,11 @@
+Titre : At Huawei EV partner Seres, AI is both a selling point and a barrier to going global
+Source : SCMP Tech
+Adresse : https://www.scmp.com/tech/big-tech/article/3379387/huawei-ev-partner-seres-ai-both-selling-point-and-barrier-going-global
+Date : 2026-12-26
+Mots : 199
+---
+At Huawei EV partner Seres, AI is both a selling point and a barrier to going global
+Chinese superfactory spans 1 million square metres, while more than 3,000 robots are tasked with welding, painting and material handling
+China wants to harness “new quality productive forces” to upgrade its vast industrial base. Last month, I saw this attempted upgrading close-up during a tour of a sprawling car factory in the southwestern Chinese city of Chongqing, where Chinese carmaker Seres Group and domestic tech giant Huawei Technologies are applying artificial intelligence and robotics to transform the way cars are manufactured and the experience of driving them.
+Built with an investment exceeding 12.5 billion yuan (US$1.85 billion), Seres’s Longxing superfactory spans nearly 1 million square metres. More than 3,000 robots operate at the facility, with manufacturing processes such as material handling, welding and painting all fully automated.
+When I visited, I saw robotic arms working on partially assembled vehicles suspended from bright yellow overhead carriers. A large screen beside the assembly line displayed a digital replica of the production process unfolding behind it, allowing factory operations for Seres and Huawei’s joint electric vehicle (EV) brand, Aito, to be monitored in real time.

@@ -1,0 +1,118 @@
+Veille IA du 26/12/2026 21h09 (heure de Paris), 168 dernières heures
+
+## Recherche et données
+[1] Will Nvidia’s Rubin accelerate the AI compute buildout? | Epoch AI | 23/12 01h00 | 3 449 mots
+[2] How US adults used AI for the 2026 midterms | Epoch AI | 23/12 01h00 | 994 mots
+[3] Frontier AI performance arrives in laptop-sized open models approximately 11 months later | Epoch AI | 22/12 01h00 | 1 770 mots
+[4] Nvidia’s AI chips are taking up a growing share of the world’s EUV chip-printing capacity | Epoch AI | 22/12 01h00 | 2 370 mots
+[5] Artificial Intelligence and the Brave New World in Finance -- by Markus K. Brunnermeier | NBER | ? | 185 mots
+[6] Where the Young Learn: AI and the Pipeline of Experts -- by Fernando E. Alvarez, Francisco J. Buera, Nicholas Trachter | NBER | ? | 211 mots
+
+## Laboratoires
+[7] Updating Claude’s constitution | Anthropic | 21/12 01h00 | 1 323 mots
+[8] Piloting a speed limit on AI self-improvement | Anthropic | 21/12 01h00 | 2 301 mots
+[9] Animating worlds | OpenAI | 23/12 01h00 | 720 mots
+[10] A Sonnet for Another Machine | OpenAI | 23/12 01h00 | 19 123 mots
+[11] The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra | OpenAI | 22/12 20h00 | 1 252 mots
+[12] An update on OpenAI’s approach to safety cases | OpenAI | 22/12 13h00 | 2 022 mots
+[13] Opening an OpenAI Office in Canada | OpenAI | 22/12 01h00 | 443 mots
+[14] Bringing real-time security oversight to AI agents | Google DeepMind | 22/12 15h02 | sans texte (pas de texte lisible)
+[15] 70 of our most helpful tips and prompts of 2026 | Google AI | 21/12 17h00 | 4 761 mots
+[16] Mistral Discovery: Frontier AI in the hands of scientists | Mistral AI | 22/12 13h00 | 1 575 mots
+[17] Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters | Hugging Face | 21/12 19h12 | 887 mots
+[18] From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano | Hugging Face | 21/12 18h08 | 1 661 mots
+
+## Environnement
+[19] Maroc Telecom to merge Moov Africa and Celtiis in Benin | Data Center Dynamics | 24/12 16h17 | 212 mots
+[20] Megaport in talks to supply $140m worth of AI infrastructure through Latitude.sh | Data Center Dynamics | 24/12 11h57 | 255 mots
+[21] Megaspeed to face criminal charges in Singapore - report | Data Center Dynamics | 24/12 11h51 | 325 mots
+[22] Kioxia studying cosmic radiation fault tolerance firmware for SSDs in low Earth orbit | Data Center Dynamics | 24/12 11h47 | 610 mots
+[23] Out now: The End of Year Supplement 2026 | Data Center Dynamics | 24/12 11h41 | 252 mots
+[24] Could Virginia make data centers pay for their carbon pollution? | Canary Media | 21/12 09h30 | 1 277 mots
+[25] « La première chose que j’ai voulu faire, c’est partir en courant. Mais on s’est endettés, on ne peut pas partir. Et puis, qui voudrait d’un | Le Monde Planète | 24/12 05h45 | sans texte (lecture automatique interdite par le site)
+
+## Prospective
+[26] Majority of Gen Z Remains Anti-AI When It Comes to Content, Survey Finds | Variety | 22/12 13h59 | 455 mots
+[27] Timothée Chalamet’s Anti-AI ‘SNL’ Plea Suggests Hollywood’s Aversion to the Tech Will Carry Into 2027 | Variety | 21/12 23h31 | 883 mots
+[28] Our 2026 Favorites; Anime’s AI Pushback; Christmas Cartoon Curiosities | Cartoon Brew | 22/12 16h36 | 557 mots
+[29] ‘Jujutsu Kaisen,’ ‘One Piece’ Director Yuji Tokuno Says He’ll Stop Making Anime If Fans Keep Making AI Adaptations | Cartoon Brew | 21/12 16h55 | 211 mots
+
+## Finance
+[30] Mexico’s drive to build a chip sector on back of AI boom | Financial Times IA | 26/12 06h00 | sans texte (HTTPError 403)
+[31] US chip controls would cause ‘massive shocks’ to supply chains, warns China | Financial Times IA | 25/12 19h18 | sans texte (HTTPError 403)
+[32] Amazon opens door to AI shopping assistants despite ad revenue threat | Financial Times IA | 25/12 12h00 | sans texte (HTTPError 403)
+[33] ‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks | Financial Times IA | 25/12 06h00 | sans texte (HTTPError 403)
+[34] Small businesses fuel rise in AI slop on the high street | Financial Times IA | 25/12 06h00 | sans texte (HTTPError 403)
+[35] China to Speed Up Data Rules to Back AI Training, CCTV Reports | Bloomberg Technology | 26/12 04h58 | sans texte (HTTPError 403)
+[36] AI on Kubernetes | The Next Platform | 24/12 01h00 | sans texte (pas de texte lisible)
+[37] Memory-Centric Design Helps AI Datacenters Work Smarter, Not Harder | The Next Platform | 22/12 17h00 | sans texte (robots.txt)
+[38] As Goes The HBM Market, So Goes The AI Market | The Next Platform | 21/12 19h09 | sans texte (robots.txt)
+[39] AI companies are raising billions for products few want | Sifted | 23/12 11h00 | 699 mots
+[40] Chips, robots and drones: Europe's breakout tech sectors of 2026, ranked | Sifted | 23/12 06h00 | 74 mots
+[41] SAP to buy agentic AI platform Pigment in reported $3bn deal | Sifted | 22/12 12h23 | 311 mots
+[42] 17 AI manufacturing startups to watch, according to VCs | Sifted | 22/12 06h00 | 1 844 mots
+[43] The most active robotics investors in Europe in 2026 | Sifted | 22/12 06h00 | 1 232 mots
+
+## Fonctionnement
+[44] AMD’s Venice SoC: Navigating the Data Canals | Chips and Cheese | 20/12 01h16 | 1 425 mots
+[45] Is It Still Worth Learning to Code in the Age of AI? | Sebastian Raschka | 22/12 00h10 | 189 mots
+[46] Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap | Sebastian Raschka | 21/12 23h53 | 214 mots
+[47] Power-Hungry Data Centers Welcome Analog Chips in 2027 | IEEE Spectrum IA | 26/12 16h00 | 1 393 mots
+[48] Can Microfluidics Solve the Biggest Data Center Cooling Challenges? | IEEE Spectrum IA | 23/12 13h17 | 2 158 mots
+[49] AI’s Next New Thing Could Be an Old Idea | IEEE Spectrum IA | 22/12 15h00 | 1 912 mots
+[50] The Top 6 Tech Policy Stories of 2026 | IEEE Spectrum IA | 21/12 17h00 | 598 mots
+
+## Actualité
+[51] Bousculé par ChatGPT, Google investit massivement dans l’IA quitte à fragiliser son modèle fondé sur la publicité | Le Monde IA | 26/12 10h00 | sans texte (lecture automatique interdite par le site)
+[52] La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite » | Le Monde IA | 24/12 19h00 | sans texte (lecture automatique interdite par le site)
+[53] En Corée du Sud, bientôt des droits d’auteur pour des chansons créées avec l’IA | Le Monde IA | 24/12 12h26 | sans texte (lecture automatique interdite par le site)
+[54] « L’IA annonce une nouvelle ère dont elle sera la signature, mais l’année 2026 a été celle des avertissements » | Le Monde IA | 24/12 09h59 | sans texte (lecture automatique interdite par le site)
+[55] Singapour : la société Megaspeed bientôt inculpée pour détournement de puces Nvidia vers la Chine | Le Monde IA | 24/12 09h15 | sans texte (lecture automatique interdite par le site)
+[56] Flock : Petit Best-of Vol.1 | Next | 26/12 13h37 | 195 mots
+[57] Next vous souhaite un joyeux réveillon de Noël ! | Next | 24/12 17h17 | 125 mots
+[58] Cyberattaques : au Canada comme en Europe, les autorités conseillent de garder du cash | Next | 24/12 16h06 | 861 mots
+[59] La quantification à l’épreuve : on a testé 12 versions de Qwen4-35B-A3B, de BF16 à Q1 | Next | 24/12 15h15 | 410 mots
+[60] Pays-Bas : la justice interdit à Meta de vendre ses lunettes connectées | Next | 24/12 15h03 | 799 mots
+[61] AI is giving people an extreme case of future shock | MIT Technology Review | 24/12 11h00 | 2 611 mots
+[62] See the data behind our investigation of deaths at the border | MIT Technology Review | 23/12 18h00 | 696 mots
+[63] Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it. | MIT Technology Review | 23/12 18h00 | 3 364 mots
+[64] AI in science: 5 existential questions, answered | MIT Technology Review | 22/12 11h00 | 2 441 mots
+[65] Why biologists sense an AI reckoning ahead | MIT Technology Review | 21/12 20h26 | 1 163 mots
+[66] "Avoid Americanisms": Drowning in AI complaints, UK judge suggests better prompts | Ars Technica IA | 23/12 19h30 | 250 mots
+[67] Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war” | Ars Technica IA | 23/12 18h22 | 389 mots
+[68] US AI regulations, from principles to (a lack of) actions | Ars Technica IA | 23/12 17h01 | 257 mots
+[69] Congress just made it a lot harder for Trump to keep his trade truce with China | Ars Technica IA | 22/12 18h20 | 302 mots
+[70] Vibe coders take on Strava's $80 "Year in Sport" paywall | Ars Technica IA | 21/12 22h44 | 206 mots
+[71] How grassroots workers are taking back AI power | Rest of World | 23/12 12h00 | 1 057 mots
+[72] OpenAI faces first lawsuit over teen suicide outside the U.S. | Rest of World | 21/12 12h00 | 1 083 mots
+[73] At Huawei EV partner Seres, AI is both a selling point and a barrier to going global | SCMP Tech | 26/12 07h38 | 199 mots
+[74] From Xi-Trump-Putin trilateral to AI in maths: top 10 SCMP expert interviews in 2026 | SCMP Tech | 26/12 04h20 | 79 mots
+[75] US-China AI rivalry spreads to training data as American suppliers exit market | SCMP Tech | 25/12 13h30 | 139 mots
+[76] ByteDance’s former AI chief Wu Yonghui has left the company, now in the US: source | SCMP Tech | 25/12 11h07 | 129 mots
+[77] China’s quest to close AI and tech gaps with US – and how far it has come in 2026 | SCMP Tech | 25/12 04h20 | 77 mots
+[78] Zukunft D fragt: Was brauchen Aktive vor Ort? | AlgorithmWatch | 21/12 14h50 | 2 228 mots
+[79] Christmas Open Thread: What Is Your Family Using AI For? | 404 Media | 25/12 18h24 | 118 mots
+[80] Meta Has Created a Circular Dead Internet of AI Advertising Hell | 404 Media | 24/12 15h00 | 1 200 mots
+[81] This Is Where Elon Musk Wants To Put the Next SpaceX Data Center | 404 Media | 23/12 15h41 | 192 mots
+[82] Stop Talking to Me With AI | 404 Media | 22/12 16h07 | 433 mots
+[83] Please Stop Talking to Me with AI | 404 Media | 22/12 15h00 | 579 mots
+[84] Jensen Huang and the dark side of the founder myth | The Verge IA | 25/12 13h00 | 2 255 mots
+[85] Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul | The Verge IA | 24/12 19h00 | 809 mots
+[86] Meta employees knew AI answers might ‘drive traffic away from publishers’ | The Verge IA | 24/12 14h08 | 261 mots
+[87] The night sky is not your server farm | The Verge IA | 24/12 13h00 | 2 156 mots
+[88] OpenAI resumes testing model that wrote poetry and held a wedding | The Verge IA | 24/12 11h50 | 234 mots
+[89] ACE Robotics Unveils XiaoMan, XiaoXin and XiaoTu Robots Built on Dual-Brain Architecture | Pandaily | 26/12 08h11 | 474 mots
+[90] China Unicom Showcases Desktop Version of Its Yuanjing Digital Employee Agent | Pandaily | 26/12 08h11 | 470 mots
+[91] Suzhou's First 8-Inch Silicon Photonics Mass-Production Line Goes Into Operation | Pandaily | 26/12 08h11 | 472 mots
+[92] Ant Group's inclusionAI Open-Sources Ling-3.3-flash, a 560B Multimodal MoE Model | Pandaily | 26/12 08h11 | 444 mots
+[93] DeepSeek Adds Image Search to Its Search API With Text, Image and Region Queries | Pandaily | 26/12 08h11 | 491 mots
+
+## Voix
+[94] Quoting Sholto Douglas, Anthropic | Simon Willison | 26/12 06h10 | 176 mots
+[95] Pelican brass band Christmas carols | Simon Willison | 25/12 16h45 | 113 mots
+[96] How I build and release Datasette plugins (Datasette Advent Day 25) | Simon Willison | 25/12 12h31 | 139 mots
+[97] datasette-sparklines 0.1 | Simon Willison | 25/12 09h57 | 69 mots
+[98] Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) | Simon Willison | 24/12 23h58 | 137 mots
+[99] Machines I Built in My Sleep | Ethan Mollick | 21/12 20h38 | 2 795 mots
+
+99 articles, 83 avec texte intégral, 0 écarté(s) car déjà traités ; flux en échec : Nature Sustainability (HTTPError 503), Nature (HTTPError 503), Reporterre (HTTPError 403), Import AI (HTTPError 403), Gary Marcus (HTTPError 403), ChinAI (Jeffrey Ding) (HTTPError 403)

@@ -1,0 +1,14 @@
+Titre : Out now: The End of Year Supplement 2026
+Source : Data Center Dynamics
+Adresse : https://www.datacenterdynamics.com/en/news/out-now-the-end-of-year-supplement-2026/
+Date : 2026-12-15
+Mots : 252
+---
+The year 2026 has been a mixed one for data centers.
+On the one hand, it is undeniable that the industry continues to grow at a remarkable rate, driven largely by investments made in AI infrastructure. Announcements of multi-billion-dollar cash injections into what purport to be gigawatt-scale projects now barely raise an eyebrow.
+On the other hand, digital infrastructure companies are facing more scrutiny than ever before, and much of it has not been positive. The 2026 US midterm elections saw candidates running on anti-data center platforms score victories in states from Connecticut to California, and protests and petitions seem to attach themselves to every new data center project, in North America and beyond.
+All this is happening against a backdrop of growing skepticism about the financing arrangements of some companies building large data centers, and fears the much-talked-about AI bubble may be on the verge of bursting.
+In our 2026 End of Year Review Supplement, out now, we recap the biggest stories of the last 12 months.
+We focus on the M&A deals that have created new digital infrastructure conglomerates, look at the stories (and scandals) from the world of compute, and look at how the cloud hyperscalers have continued to bankroll the industry with their massive capex investments.
+Plus, we look at the biggest stories in power, cooling, and telecoms, and reflect on a year in networking with our colleagues from SDxCentral.
+To read the End of Year Supplement, free of charge, simply register here or click the link below.

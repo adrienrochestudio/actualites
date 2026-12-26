@@ -1,0 +1,11 @@
+Titre : US-China AI rivalry spreads to training data as American suppliers exit market
+Source : SCMP Tech
+Adresse : https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market
+Date : 2026-12-25
+Mots : 139
+---
+US-China AI rivalry spreads to training data as American suppliers exit market
+Retreat comes as Washington steps up scrutiny of the industry over potential national security concerns
+A growing number of American AI data suppliers are pulling out of China under mounting political pressure, as the technological rivalry between Washington and Beijing spreads beyond advanced chips to the human expertise required to train models.
+US-based artificial intelligence data start-up SourceX told the South China Morning Post that it had stopped business dealings with Chinese companies, joining a group of American suppliers doing the same.
+“Given the regulatory environment, SourceX has decided to halt all discussions and business with Chinese companies,” founder Noah Loal said in a statement on Wednesday. “We had been in conversations with Chinese companies before this decision, and we have notified them that those have ended.”

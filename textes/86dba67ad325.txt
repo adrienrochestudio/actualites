@@ -1,0 +1,10 @@
+Titre : Where the Young Learn: AI and the Pipeline of Experts -- by Fernando E. Alvarez, Francisco J. Buera, Nicholas Trachter
+Source : NBER
+Adresse : https://www.nber.org/papers/w36166
+Date : 2026-12-21
+Mots : 211
+---
+Where the Young Learn: AI and the Pipeline of Experts
+A common concern is that artificial intelligence displaces the junior work through which young workers become experts. We show that, in a model of vintage human capital in which experience is specific to a technology and acquired only by doing junior work, and in which AI changes where the young learn rather than how much, cheaper AI does not erode the value of experience: it raises it. The reason is that AI is a technology of mature vintages. Old technologies pay the highest junior wages, because the skills acquired in them are worth less, so they use AI most intensively. Cheaper AI therefore keeps old technologies in use longer, steepens careers, and raises the lifetime earnings of every worker. This holds as long as experience is not too substitutable for junior work, and fails if it is as substitutable as AI. A single statistic, AI spending relative to labor income by technology, governs these effects. When AI is nearly free and experience is essential, the young train almost exclusively in the newest technology.
+- 
+      Copy CitationFernando E. Alvarez, Francisco J. Buera, and Nicholas Trachter, "Where the Young Learn: AI and the Pipeline of Experts," NBER Working Paper 36166 (2026), https://doi.org/10.3386/w36166.Download Citation

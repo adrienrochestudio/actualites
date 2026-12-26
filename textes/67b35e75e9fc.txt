@@ -1,0 +1,17 @@
+Titre : Megaspeed to face criminal charges in Singapore - report
+Source : Data Center Dynamics
+Adresse : https://www.datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report/
+Date : 2026-12-15
+Mots : 325
+---
+Cloud computing firm Megaspeed, which has been accused of helping to supply banned Nvidia GPUs to Chinese companies, is reportedly set to face criminal charges in Singapore.
+Court documents seen by Reuters show that Singapore-based Megaspeed will face two charges under the city-state’s legislation that targets the proceeds of serious crimes.
+It is not clear which transactions the charges relate to, but they are set to be filed on Monday, December 28, Reuters said.
+Companies convicted under these laws face a maximum fine of S$1 million (US$770,000) or twice the value of the criminal proceeds, whichever is higher.
+News of the possible charges comes days after Singapore appointed a prosecutor to investigate Megaspeed and three other companies potentially involved in supplying Nvidia GPUs to China, in contravention of US export controls.
+Megaspeed hit the headlines in November when Nvidia CEO Jensen Huang admitted to an affair with Megaspeed executive Alice Huang (no relation), who had been accused of spying for the Chinese government and targeting the Nvidia leader.
+Nvidia’s Huang resigned on November 12 after admitting to affairs with Alice Huang and other women, but was reinstated two weeks later after its board deemed his conduct did not pose a security risk.
+Megaspeed had previously been accused of helping ship embargoed Nvidia hardware into China, including in 2025 reporting from the NYT and Bloomberg. It is also alleged to have deployed GPUs in Malaysia and Indonesia that appear to remotely serve customers in China.
+At the time, Megaspeed said that it was “a Singapore-based company, operating fully in compliance with all applicable laws, including US export control regulations.” Nvidia said that its compliance teams found no untoward activity.
+Though it continues to deny any wrongdoing, Megaspeed, which offers cloud services from data centers across Southeast Asia, has been placed on the US government’s trade blacklist, along with its subsidiaries in Thailand and Malaysia
+DCD has contacted Megaspeed for comment on the reports of criminal charges.

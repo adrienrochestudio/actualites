@@ -1,0 +1,14 @@
+Titre : Is It Still Worth Learning to Code in the Age of AI?
+Source : Sebastian Raschka
+Adresse : https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42
+Date : 2026-12-21
+Mots : 189
+---
+I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”
+Now, I’m always a bit hesitant to give advice. What worked for me when I learned to program doesn’t necessarily apply to someone starting out today. (I guess what I’m trying to say is that I’m afraid of giving bad advice.)
+In this particular case, though, my answer is yes. And I use coding agents all the time myself, for example, when I update my website.
+For one thing, I find it very useful to be able to read other people’s code. And as much as I like drawing LLM architecture figures, sometimes the few lines of code that implement an attention sink tell me more than a whole page of text and a figure.
+- My short note on learning to code with agents
+- Build a Reasoning Model (From Scratch)
+- Subscribe to Ahead of AI
+If you have any questions or feedback, feel free to leave a comment on this episode’s Substack page.

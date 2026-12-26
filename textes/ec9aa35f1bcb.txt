@@ -1,0 +1,15 @@
+Titre : Ant Group's inclusionAI Open-Sources Ling-3.3-flash, a 560B Multimodal MoE Model
+Source : Pandaily
+Adresse : https://pandaily.com/ant-group-inclusionai-ling-3-3-flash-multimodal-moe-open-source
+Date : 2026-08-28
+Mots : 444
+---
+Ant Group's inclusionAI Open-Sources Ling-3.3-flash, a 560B Multimodal MoE Model
+Ant Group's inclusionAI open-sources Ling-3.3-flash, a native multimodal MoE model with 560B total and 25B active parameters, a 1M-token context and an MIT license.
+Ant Group's inclusionAI released and open-sourced Ling-3.3-flash on December 26, Chinese financial outlet Wallstreetcn reported. The new Flash model keeps the same scale as its predecessor, with 560 billion total parameters and 25 billion activated per token, and supports a context window of 1 million tokens. Wallstreetcn said the model improves on complex agent tasks, multimodal understanding and inference efficiency.
+The model card on Hugging Face describes Ling-3.3-flash as a native multimodal mixture-of-experts model that accepts text, image and video inputs. The repository is released under the MIT license and is also listed on ModelScope. Its weights are stored mainly in FP8 format, and the repository lists about 564 billion parameters in total.
+According to the model card, Ling-3.3-flash uses a hybrid-linear MoE architecture with 72 Transformer layers. The attention layers combine 63 KDA layers and 9 CSA layers, a 7:1 ratio, and the model has 4 dense layers. The MoE layers contain 512 routed experts and 1 shared expert, with 8 experts activated per token. Other listed specifications include 64 attention heads, a hidden size of 4,096 and a vocabulary of 157,184 tokens.
+inclusionAI reports that Ling-3.3-flash scores 41 on the Artificial Analysis Intelligence Index v5.1.1, up 11 points from the 30 scored by Ling-3.2-flash at the same parameter scale. The company also reports gains on several evaluations compared with Ling-3.2-flash: Terminal-Bench-Science 0.1 rose from 19.1% to 39.0%, HLE Diamond from 18.5 to 37.1, and AutomationBench-AA from 64.4 to 78.7. On GDP.pdf, the share of tasks where the model meets every requirement rose from 24.8% to 38.0%. On AA-Omniscience, inclusionAI says the hallucination rate fell 40%, from 34.7% to 20.8%, while accuracy rose from 31.8% to 34.0%.
+The model card notes that some benchmark setups were modified by the team. For SkillsBench, inclusionAI says it improved 32 of 87 tasks by refining scoring rubrics or correcting instructions and materials, and for Toolathlon it says it added safeguards against benchmark hacking and improved 28 of 108 tasks. FrontierCode-AA 2.0 results are marked as evaluated by Artificial Analysis.
+For deployment, the model card provides SGLang instructions, including a dedicated Docker image. It says standard serving with the native 1 million token context runs on eight GPUs of the 141GB class, such as H200 or B200, and that a four-GPU GB300 configuration has been verified. A separate draft model, Ling-3.3-flash-dspark, supports DSpark speculative decoding. Thinking is enabled by default in the chat template and can be turned off per request.
+SEE ALSO
