@@ -336,3 +336,4 @@
 2026-12-26 08:01 | ia | 6 recherche complémentaire | ok
 2026-12-26 08:07 | ia | 7 rédaction | ok
 2026-12-26 08:08 | ia | 8 contrôle et audit | ok
+2026-12-26 08:08 | ia | 9 relecture des faits | ok
