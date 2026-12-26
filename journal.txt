@@ -325,3 +325,4 @@
 2026-12-26 05:59 | jour | 3 plan | ok
 2026-12-26 06:02 | jour | 4 pistes | ok, 2 pistes
 2026-12-26 06:05 | jour | 5 rédaction | ok
+2026-12-26 06:07 | jour | 6 contrôle FR | ok
