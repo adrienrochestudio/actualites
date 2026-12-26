@@ -331,3 +331,4 @@
 2026-12-26 06:09 | jour | 9 publication | ok, fr et pt en ligne à 06:09 ; Comprendre et Carte expliquée omises faute de matière sourcée, Finance sans courbe
 2026-12-26 06:09 | jour | 10 historique | ok
 2026-12-26 07:52 | ia | 0 démarrage, accès git | ok
+2026-12-26 07:53 | ia | 1-3 date, historique, veille (06h51, fraîche) | ok
