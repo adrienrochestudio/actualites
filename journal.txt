@@ -337,3 +337,4 @@
 2026-12-27 06:07 | jour | 6-7 contrôle et relecture | ok
 2026-12-27 06:09 | jour | 8 traduction pt | ok
 2026-12-27 06:10 | jour | 9 publication | ok, fr et pt en ligne
+2026-12-27 06:10 | jour | 10 historique | ok
