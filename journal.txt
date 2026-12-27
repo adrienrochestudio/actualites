@@ -336,3 +336,4 @@
 2026-12-27 06:06 | jour | 5 bis rédaction | ok, Finance et Comprendre omises (données de marché et sources inaccessibles), Cinéma omis (fréquentation CNC déjà traitée le 2 décembre)
 2026-12-27 06:07 | jour | 6-7 contrôle et relecture | ok
 2026-12-27 06:09 | jour | 8 traduction pt | ok
+2026-12-27 06:10 | jour | 9 publication | ok, fr et pt en ligne
