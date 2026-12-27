@@ -339,3 +339,4 @@
 2026-12-27 06:10 | jour | 9 publication | ok, fr et pt en ligne
 2026-12-27 06:10 | jour | 10 historique | ok
 2026-12-27 06:10 | jour | semaine | laissée à la tâche Actualités semaine
+2026-12-27 06:10 | jour | fin | édition fr et pt en ligne à 6h12 ; Finance et Comprendre omises (données de marché stooq et AMF injoignables), Cinéma omis (CNC novembre déjà traité le 2/12) ; Patrimoine écrit sans lecture de l'AMF (503), chiffres fiscaux repris des éditions vérifiées du 16 et 20/12
