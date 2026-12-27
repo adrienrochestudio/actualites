@@ -332,3 +332,4 @@
 2026-12-26 08:09 | ia | 10 publication | ok
 2026-12-26 08:09 | ia | 11 historique | ok
 2026-12-27 05:54 | jour | 1-2 historique et veille | ok (veille 00h40, 157 articles)
+2026-12-27 05:58 | jour | 3 plan | ok
