@@ -345,3 +345,4 @@
 2026-12-27 07:59 | semaine | choix des sujets | ok, 8 dossiers : technologie retirée faute de matière sourcée (budget de lectures épuisé)
 2026-12-27 08:13 | semaine | redaction et controle FR | ok, 8 dossiers, audit fr sans alerte rouge sauf terme technique ratio de levier
 2026-12-27 08:15 | semaine | traduction pt | ok, audit pt : 2 alertes rouges justifiées (citation, jornada de trabalho)
+2026-12-27 08:17 | semaine | relecture des faits | ok
