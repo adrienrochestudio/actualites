@@ -338,3 +338,4 @@
 2026-12-27 08:17 | semaine | relecture des faits | ok
 2026-12-27 08:18 | semaine | publication | ok, fr 6 dossiers, pt 5
 2026-12-28 05:54 | jour | 0. Accès | ok
+2026-12-28 05:57 | jour | 1-3. Historique, veille, plan | ok
