@@ -342,3 +342,4 @@
 2026-12-28 06:04 | jour | 5-6. Images, rédaction, contrôle FR | ok (Brésil sans image : aucune photo libre trouvée en deux demandes ; Finance en barres faute de série)
 2026-12-28 06:05 | jour | 7. Relecture des faits | ok (France omise : BHV déjà traité le 27, pas d'autre sujet sourcé)
 2026-12-28 06:08 | jour | 8-9. Traduction et publication | ok, fr et pt en ligne (--forcer : Brésil sans image, petits dépassements pt)
+2026-12-28 06:08 | jour | 10. Historique | ok
