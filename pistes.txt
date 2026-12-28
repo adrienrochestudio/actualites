@@ -1,7 +1,5 @@
 # Sujets de fond repérés pendant la semaine, pour l'édition du dimanche (14 jours)
 # Format : AAAA-MM-JJ | thème | piste | url
-2026-12-13 | Architecture | Kigali : Adjaye transforme la prison « 1930 » en cathédrale de 7 360 places et lieu de mémoire | https://www.archdaily.com/1190005/mater-misericordiae-cathedral-by-adjaye-associates-transforms-former-1930-prison-site-in-kigali-rwanda
-2026-12-13 | Géopolitique | Serbie : l'usine d'explosifs Prva Iskra de Barič, fournisseur de la chaîne de défense européenne, après les explosions du 12 décembre | https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications
 2026-12-14 | IA | Corée du Sud : le service public gratuit « AI for Everyone » confié à Kakao, KT et SK Telecom, lancé le 15 décembre | https://asia.nikkei.com/spotlight/your-week-in-asia/asia-s-policy-rate-decisions-g20-in-miami-sara-duterte-s-verdict
 2026-12-14 | Finance | Semaine des banques centrales : la Banque du Japon vers 1,5 %, BCE et Banque d'Angleterre le 17 décembre, compte rendu du Copom le 15 | https://www.riotimesonline.com/brazil-central-bank-minutes-rate-week-december-2026/
 2026-12-14 | Environnement | Pérou : les bofedales, zones humides d'altitude, comme réserve d'eau après la fonte des glaciers | https://www.infobae.com/peru/2026/12/12/la-crisis-blanca-de-los-andes-peru-ha-perdido-cerca-del-60-de-sus-glaciares-y-enfrenta-una-severa-amenaza-hidrica/
@@ -41,3 +39,5 @@
 2026-12-26 | Géopolitique | Soudan : les FSR attaquent depuis l'Éthiopie, nouvelle frontière de la guerre civile à Gedaref | https://www1.folha.uol.com.br/mundo/2026/12/exercito-do-sudao-acusa-milicia-de-lancar-ofensiva-a-partir-da-etiopia-e-abrir-nova-frente-na-guerra-civil.shtml
 2026-12-27 | Géopolitique | Bras de fer Hezbollah-État libanais sur le désarmement, un mois de blocage de Beyrouth | https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire
 2026-12-27 | IA | L'IA peut aggraver la crise climatique plutôt que la contenir (Folha Ambiente) | https://www1.folha.uol.com.br/ambiente/
+2026-12-28 | Finance | SMFG veut porter sa part dans Yes Bank au-delà de 51 %, conseil le 30 décembre | https://www.businesstoday.in/latest/corporate/story/japans-smfg-wants-to-double-stake-in-yes-bank-to-over-51-percent-infuse-up-to-rs-40000-crore-report-575648-2026-12-25
+2026-12-28 | IA | DeepSeek et Moonshot AI passent aux puces Huawei pour réduire leur dépendance à Nvidia | https://asia.nikkei.com/
