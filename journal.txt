@@ -1,15 +1,5 @@
 # Journal d'exécution de la tâche Actualités (30 jours)
 # Format : AAAA-MM-JJ HH:MM (Paris) | étape | état ou cause
-2026-11-27 05:54 | 0 accès | ok
-2026-11-27 05:54 | 1 historique | ok
-2026-11-27 05:54 | 2 veille | branche veille du 26/11 13h12, plus de 12 h : complément par WebSearch
-2026-11-27 05:59 | 2 veille | veille du 26/11 13h12 (plus de 12 h) : 18 recherches WebSearch extended ; Le Monde, Folha, Wikimedia, OWID, CNC injoignables par WebFetch
-2026-11-27 05:59 | 3 pistes | ok
-2026-11-27 06:06 | 4-5 rédaction et contrôle FR | ok (portraits/logos : URLs Wikimedia non vérifiables, Commons injoignable)
-2026-11-27 06:08 | 6-7 préparation et traduction | ok
-2026-11-27 06:08 | 8 contrôle pt | ok
-2026-11-27 06:09 | 9 publication | ok, fr et pt en ligne (images Wikimedia et OWID laissées distantes)
-2026-11-27 06:09 | 10 historique | ok
 2026-11-28 05:54 | 1. Historique | ok
 2026-11-28 05:54 | 2. Veille | branche veille datée du 27/11 12h59 (plus de 12 h) : recherches WebSearch extended, veille en complément
 2026-11-28 05:59 | 3. Pistes | ok, 3 pistes ; WebFetch refusé sur presque tous les sites (lemonde, bbc, dezeen, wikimedia, owid, insee, ibge) : contenu et images pris par WebSearch, 21 recherches au lieu de 18
@@ -347,3 +337,4 @@
 2026-12-27 08:15 | semaine | traduction pt | ok, audit pt : 2 alertes rouges justifiées (citation, jornada de trabalho)
 2026-12-27 08:17 | semaine | relecture des faits | ok
 2026-12-27 08:18 | semaine | publication | ok, fr 6 dossiers, pt 5
+2026-12-28 05:54 | jour | 0. Accès | ok
