@@ -343,3 +343,4 @@
 2026-12-29 06:06 | jour | 7 relecture des faits | ok
 2026-12-29 06:08 | jour | 8 traduction pt | ok, audit pt 100/100
 2026-12-29 06:09 | jour | 9 publication | ok, fr et pt en ligne ; L'événement sans image (port de La Havane introuvable après deux demandes)
+2026-12-29 06:09 | jour | 10 historique | ok
