@@ -341,3 +341,4 @@
 2026-12-29 06:02 | jour | 5 images | ok, 10 couvertures ; L'événement sans image (port de La Havane introuvable après deux demandes)
 2026-12-29 06:06 | jour | 6 contrôle fr | ok, 0 manque sauf image de L'événement, audit sans rouge
 2026-12-29 06:06 | jour | 7 relecture des faits | ok
+2026-12-29 06:08 | jour | 8 traduction pt | ok, audit pt 100/100
