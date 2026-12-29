@@ -1,8 +1,5 @@
 # Sujets de fond repérés pendant la semaine, pour l'édition du dimanche (14 jours)
 # Format : AAAA-MM-JJ | thème | piste | url
-2026-12-14 | IA | Corée du Sud : le service public gratuit « AI for Everyone » confié à Kakao, KT et SK Telecom, lancé le 15 décembre | https://asia.nikkei.com/spotlight/your-week-in-asia/asia-s-policy-rate-decisions-g20-in-miami-sara-duterte-s-verdict
-2026-12-14 | Finance | Semaine des banques centrales : la Banque du Japon vers 1,5 %, BCE et Banque d'Angleterre le 17 décembre, compte rendu du Copom le 15 | https://www.riotimesonline.com/brazil-central-bank-minutes-rate-week-december-2026/
-2026-12-14 | Environnement | Pérou : les bofedales, zones humides d'altitude, comme réserve d'eau après la fonte des glaciers | https://www.infobae.com/peru/2026/12/12/la-crisis-blanca-de-los-andes-peru-ha-perdido-cerca-del-60-de-sus-glaciares-y-enfrenta-una-severa-amenaza-hidrica/
 2026-12-15 | Finance | Banques systémiques : le FSB maintient 29 G-SIB, deux changent de catégorie de surcharge | https://www.fsb.org/press/press-releases/
 2026-12-15 | IA | G20 de Miami : Burnham pousse un accord sur l'IA, États-Unis et Chine réticents | https://www.theguardian.com/world
 2026-12-15 | Environnement | AOP (champagne, comté) demandent d'assouplir leurs cahiers des charges face au réchauffement | https://www.lemonde.fr/planete/
@@ -41,3 +38,6 @@
 2026-12-27 | IA | L'IA peut aggraver la crise climatique plutôt que la contenir (Folha Ambiente) | https://www1.folha.uol.com.br/ambiente/
 2026-12-28 | Finance | SMFG veut porter sa part dans Yes Bank au-delà de 51 %, conseil le 30 décembre | https://www.businesstoday.in/latest/corporate/story/japans-smfg-wants-to-double-stake-in-yes-bank-to-over-51-percent-infuse-up-to-rs-40000-crore-report-575648-2026-12-25
 2026-12-28 | IA | DeepSeek et Moonshot AI passent aux puces Huawei pour réduire leur dépendance à Nvidia | https://asia.nikkei.com/
+2026-12-29 | Géopolitique | Bangladesh : le retour avorté de Sheikh Hasina et le pari de l'Inde sur Dacca | https://www.bbc.co.uk/news/articles/c68jj8vmkvpko
+2026-12-29 | Environnement | L'UE bannit le GNL russe : ce que cela coûte à l'Europe et à TotalEnergies | https://www.lemonde.fr/planete/
+2026-12-29 | IA | Megaspeed, soupçonnée d'avoir détourné des puces Nvidia vers la Chine, inculpée à Singapour | https://www.lemonde.fr/international/
