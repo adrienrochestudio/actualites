@@ -1,19 +1,5 @@
 # Historique de la newsletter Actualités (60 derniers jours, une ligne par rubrique)
 # Format : AAAA-MM-JJ | rubrique | sujet | notion expliquée ou villes cartographiées
-2026-10-30 | une | Binance, la première plateforme d'échange de cryptomonnaies au monde, a suspendu jeudi tous les dépôts et retraits après |
-2026-10-30 | Monde | À Moscou, la Russie propose aux pays africains de cartographier leur sous-sol | Bamako
-2026-10-30 | France | En Guyane, la sécheresse coupe les fleuves et l'armée ravitaille 40 000 habitants par avion | Maripasoula
-2026-10-30 | Brésil | Le Pix a fait entrer le Nord du Brésil dans les banques plus vite que le reste du pays | 
-2026-10-30 | Politique du Brésil | Paris sportifs : le juge Fux maintient l'interdiction et convoque tout le secteur le 3 novembre | 
-2026-10-30 | Le chiffre du jour | 450 millions de tonnes | 
-2026-10-30 | Comprendre | Taxer les superprofits : comment on mesure un bénéfice « exceptionnel » | 
-2026-10-30 | Finance | Alphabet vit la pire séance de son histoire, la BCE attend décembre | 
-2026-10-30 | Intelligence artificielle | Anthropic fait concevoir des anticorps à Claude et rachète une biotech | 
-2026-10-30 | IA, technique | La quantification, ou comment faire tenir un grand modèle d'IA dans moins de mémoire | 
-2026-10-30 | Architecture | À Abrantes, Carrilho da Graça a logé un musée archéologique dans un couvent du XVIe siècle | 
-2026-10-30 | Cinéma | Le CNC a 80 ans et revient sur le système qui finance le cinéma français | 
-2026-10-30 | Environnement | Arrêter les éoliennes certaines nuits divise par cinq la mortalité des chauves-souris | 
-2026-10-30 | Carte expliquée | Où sont les forêts du monde, et pourquoi le Suriname et le Gabon en sont couverts | 
 2026-10-31 | une | Une nouvelle journée de mobilisation contre la vie chère a lieu ce samedi en France. Le ministère de l'Intérieur déploie |
 2026-10-31 | Monde | L'ONU accorde trois ans de plus au Bangladesh et au Népal avant de quitter le statut de pays les moins avancés | Katmandou
 2026-10-31 | France | Le PIB français recule de 0,1 % au troisième trimestre, plombé par les exportations | 
@@ -791,3 +777,17 @@
 2026-12-29 | Architecture | À São Paulo, le premier temple ésotérique d'Amérique latine attend ses travaux |  | alexandre franco martins, amerique, circulo esoterico, comunhao, conpresp, etat, gilberto gullo, liberdade, pensamento, sao paulo | 500000reais;56000
 2026-12-29 | C'était mieux avant ? | « Avant, les familles tenaient mieux » |  | avant, france, insee | 30000;30,5
 2026-12-29 | Carte expliquée | La moitié des Japonais ont plus de 49 ans, la moitié des Nigériens moins de 16 |  | asie, coree, data, est, europe, italie, japonais, nations, nigeriens, our world | 30,4
+2026-12-30 | une | Les États-Unis se sont retrouvés seuls, mardi 29 décembre à New York, lors de la réunion d'urgence du Conseil de sécurit |  | etats-unis, new york, conseil, onu, la havane, chine | 
+2026-12-30 | L'événement | À l'ONU, Washington défend seul sa frappe sur Cuba |  | charte, conseil, cuba, etats-unis, guterres, havane, nations, onu, waltz, washington | 90000
+2026-12-30 | Monde | La Mongolie intronise un garçon de 11 ans que Pékin refuse de reconnaître |  | affaires, bogd, chine, etats-unis, gandantegchinlen oulan-bator, inde, jebtsundamba khutuktu, mongolie, pekin, russie | 
+2026-12-30 | France | Huawei met en vente son usine d'Alsace avant de l'avoir ouverte |  | alsace, brumath, cbre, etats, europe, huawei, journal, le monde, union | 300emplois;52000;200M
+2026-12-30 | Brésil | São Paulo bat son record de chaleur de l'année, et le pire est attendu jeudi |  | bresiliens, el nino, etats, mirante, nouvel an, paulo, rio, santana, sao paulo, sud-est | 39000;36,6;37,2;30%
+2026-12-30 | Politique du Brésil | Alcolumbre double l'aide au logement des sénateurs avant sa réélection |  | alcolumbre, amazonas, brasilia, chambre, rogerio marinho, senat, tereza cristina | 10500reais;9800reais;5500;19%;90%
+2026-12-30 | Le chiffre du jour | 52,1 milliards de reais : C'est ce que l'État brésilien a versé en subventions aux carburants en 2026, au 27 décembre, selon le Trésor national. |  | daniel cardoso leal, etat, moyen-orient, tresor | 58,4Md;52,1Md;47Md;93%;89%
+2026-12-30 | Comprendre | Wall Street affiche une croix de la mort, un signal qui trompe souvent |  | bourse, dow jones, s&p, street, thestreet pro, wall street | 100€;1,9%;90€
+2026-12-30 | Finance | Le taux d'emprunt de l'État américain finit l'année au-dessus de 5 % |  | composite, etat, euronext, fed, jones, noel, nouvel an, reserve, thestreet, trading economics | 24936,33;50455,94;7393,40;8396,09;0,06%;5,10%;5,31%;5,07%;44Md;0,3%;0,6%;0,1%
+2026-12-30 | Patrimoine | Le même gain en actions paie presque deux fois moins d'impôt dans un PEA |  | pea | 150000€;20000€;3720€;31,4%;4595€;18,6%;6280€
+2026-12-30 | Environnement | Les requins ont fait des plateformes pétrolières australiennes leur récif |  | conrad speed, earth melbourne, etat, exxonmobil, friends, gippsland, institut, nopsema, victoria, woodside | 60000t
+2026-12-30 | Architecture | À Brême, un grand magasin sera remplacé par un quartier de petits immeubles |  | breme, hanseatenhof, horten, schmidt hammer lassen, stadtstuck, topotek, werner sobek | 
+2026-12-30 | C'était mieux avant ? | « Avant, on vivait bien avec un seul salaire » |  | avant, insee, trente glorieuses | 13,1%;0,5%;2,0%;4,3%
+2026-12-30 | Carte expliquée | Le Salvador emprisonne treize fois plus que la France |  | bresil, data, etats-unis, france, inde, japon, nayib bukele, our world, salvador, world prison brief | 100000habitants;1659
