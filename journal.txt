@@ -1,19 +1,5 @@
 # Journal d'exécution de la tâche Actualités (30 jours)
 # Format : AAAA-MM-JJ HH:MM (Paris) | étape | état ou cause
-2026-11-29 05:54 | 1 historique | ok
-2026-11-29 05:57 | 2 veille | ok, veille de 17 h et WebFetch refusé sur presse et Wikimedia : contenu par WebSearch extended
-2026-11-29 05:57 | 3 pistes | ok
-2026-11-29 06:03 | 4 rédaction | ok
-2026-11-29 06:06 | 5 contrôle FR | ok, audit 97/100
-2026-11-29 06:06 | 6 préparer | ok, 178 textes
-2026-11-29 06:08 | 7 traduction | ok
-2026-11-29 06:09 | 8 contrôle PT | ok, restent 6 alertes sur le nom propre Pilar
-2026-11-29 06:09 | 9 publication | ok, fr et pt en ligne
-2026-11-29 06:09 | 10 historique | ok
-2026-11-29 06:20 | hebdo 7 contrôle FR | ok
-2026-11-29 06:24 | hebdo 8 traduction et contrôle PT | ok
-2026-11-29 06:25 | hebdo 9 publication | ok, fr et pt
-2026-11-29 06:25 | hebdo 10 historique | ok
 2026-11-30 05:54 | 1. Historique | ok
 2026-11-30 05:54 | 2. Veille | branche veille du 29/11 12h46, plus de 12 h : recherche WebSearch extended en complément
 2026-11-30 05:58 | 3. Pistes | ok (WebFetch bloqué sur tous les sites : contenu tiré de WebSearch extended, 21 recherches)
@@ -344,3 +330,4 @@
 2026-12-29 06:08 | jour | 8 traduction pt | ok, audit pt 100/100
 2026-12-29 06:09 | jour | 9 publication | ok, fr et pt en ligne ; L'événement sans image (port de La Havane introuvable après deux demandes)
 2026-12-29 06:09 | jour | 10 historique | ok
+2026-12-30 05:55 | jour | 1-2 historique et veille | ok, veille de 23h15
