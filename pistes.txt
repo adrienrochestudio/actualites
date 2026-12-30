@@ -1,8 +1,5 @@
 # Sujets de fond repérés pendant la semaine, pour l'édition du dimanche (14 jours)
 # Format : AAAA-MM-JJ | thème | piste | url
-2026-12-15 | Finance | Banques systémiques : le FSB maintient 29 G-SIB, deux changent de catégorie de surcharge | https://www.fsb.org/press/press-releases/
-2026-12-15 | IA | G20 de Miami : Burnham pousse un accord sur l'IA, États-Unis et Chine réticents | https://www.theguardian.com/world
-2026-12-15 | Environnement | AOP (champagne, comté) demandent d'assouplir leurs cahiers des charges face au réchauffement | https://www.lemonde.fr/planete/
 2026-12-16 | Géopolitique | Sous-préfectures : la Cour des comptes veut resserrer d'ici 2028 un réseau de 232 sites figé depuis 1926 | https://www.lemonde.fr/economie-francaise/
 2026-12-16 | IA | Commission européenne : le Quality Jobs Act interdit le licenciement décidé par un algorithme (48 millions de travailleurs sous gestion algorithmique) | https://www.eubusiness.com/employment/algorithmic-sacking-to-be-banned-under-eus-new-quality-jobs-act/
 2026-12-16 | Finance | Banque de France et Euroclear lancent le 15 décembre une infrastructure pour les titres de dette à court terme | https://www.titrespresse.com/33006902603/reseau-siecle-cour
@@ -41,3 +38,6 @@
 2026-12-29 | Géopolitique | Bangladesh : le retour avorté de Sheikh Hasina et le pari de l'Inde sur Dacca | https://www.bbc.co.uk/news/articles/c68jj8vmkvpko
 2026-12-29 | Environnement | L'UE bannit le GNL russe : ce que cela coûte à l'Europe et à TotalEnergies | https://www.lemonde.fr/planete/
 2026-12-29 | IA | Megaspeed, soupçonnée d'avoir détourné des puces Nvidia vers la Chine, inculpée à Singapour | https://www.lemonde.fr/international/
+2026-12-30 | Finance | L'ONU prépare une convention fiscale mondiale : ce qu'elle changerait pour l'impôt des multinationales | https://theconversation.com/
+2026-12-30 | Géopolitique | Espagne : Feijóo chargé de former un gouvernement, négociation avec Vox | https://www.lemonde.fr/international/
+2026-12-30 | IA | Un pirate a copié le code de modèles d'IA de Google | https://www1.folha.uol.com.br/mercado/
