@@ -333,3 +333,4 @@
 2026-12-30 05:55 | jour | 1-2 historique et veille | ok, veille de 23h15
 2026-12-30 06:00 | jour | 3-4 plan et pistes | ok, Cinéma omise faute de sujet sourcé
 2026-12-30 06:03 | jour | 5 images | ok, 8 couvertures ; Brésil et Architecture sans image (rien de libre trouvé en trois demandes)
+2026-12-30 06:05 | jour | 6-7 contrôle fr et relecture | ok, audit sans rouge ; Brésil, Environnement, Architecture sans image
