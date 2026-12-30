@@ -335,3 +335,4 @@
 2026-12-30 06:03 | jour | 5 images | ok, 8 couvertures ; Brésil et Architecture sans image (rien de libre trouvé en trois demandes)
 2026-12-30 06:05 | jour | 6-7 contrôle fr et relecture | ok, audit sans rouge ; Brésil, Environnement, Architecture sans image
 2026-12-30 06:06 | jour | 8 traduction pt | ok, audit pt sans rouge
+2026-12-30 06:07 | jour | 9 publication | ok, fr et pt en ligne (--forcer : Brésil, Environnement, Architecture sans image ; Finance sans courbe ; Cinéma omise)
