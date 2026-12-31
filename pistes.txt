@@ -1,8 +1,5 @@
 # Sujets de fond repérés pendant la semaine, pour l'édition du dimanche (14 jours)
 # Format : AAAA-MM-JJ | thème | piste | url
-2026-12-16 | Géopolitique | Sous-préfectures : la Cour des comptes veut resserrer d'ici 2028 un réseau de 232 sites figé depuis 1926 | https://www.lemonde.fr/economie-francaise/
-2026-12-16 | IA | Commission européenne : le Quality Jobs Act interdit le licenciement décidé par un algorithme (48 millions de travailleurs sous gestion algorithmique) | https://www.eubusiness.com/employment/algorithmic-sacking-to-be-banned-under-eus-new-quality-jobs-act/
-2026-12-16 | Finance | Banque de France et Euroclear lancent le 15 décembre une infrastructure pour les titres de dette à court terme | https://www.titrespresse.com/33006902603/reseau-siecle-cour
 2026-12-17 | IA | Un vice-président de la Fed alerte sur le risque de l'essor de l'IA pour la stabilité financière | https://www1.folha.uol.com.br/mercado/
 2026-12-17 | Géopolitique | L'ONU sans successeur désigné à Guterres : impasse historique du Conseil de sécurité | https://www1.folha.uol.com.br/mundo/
 2026-12-17 | Géopolitique | L'ONU ne parvient pas à désigner le successeur d'Antonio Guterres, une impasse inédite | https://www1.folha.uol.com.br/mundo/2026/12/em-impasse-historico-onu-nao-consegue-eleger-proximo-secretario-geral.shtml
@@ -41,3 +38,6 @@
 2026-12-30 | Finance | L'ONU prépare une convention fiscale mondiale : ce qu'elle changerait pour l'impôt des multinationales | https://theconversation.com/
 2026-12-30 | Géopolitique | Espagne : Feijóo chargé de former un gouvernement, négociation avec Vox | https://www.lemonde.fr/international/
 2026-12-30 | IA | Un pirate a copié le code de modèles d'IA de Google | https://www1.folha.uol.com.br/mercado/
+2026-12-31 | Géopolitique | Italie : suspension des livraisons d'armes à l'Ukraine, ce que pèse l'aide italienne | https://www.lemonde.fr/international/
+2026-12-31 | IA | Les minutes de la Fed attribuent l'inflation à l'investissement dans les centres de données IA | https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm
+2026-12-31 | Environnement | Santarém : 302 µg/m3 de particules fines, fumée des incendies en Amazonie | https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/protesto-em-santarem-cobra-medidas-urgentes-contra-queimadas-e-fumaca
