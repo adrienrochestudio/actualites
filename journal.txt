@@ -331,3 +331,4 @@
 2026-12-30 06:07 | jour | 9 publication | ok, fr et pt en ligne (--forcer : Brésil, Environnement, Architecture sans image ; Finance sans courbe ; Cinéma omise)
 2026-12-30 06:07 | jour | 10 historique | ok
 2026-12-31 05:53 | jour | 0 acces | ok
+2026-12-31 05:53 | jour | 1 historique | ok
