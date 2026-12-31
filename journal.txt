@@ -336,3 +336,4 @@
 2026-12-31 06:01 | jour | 3-5 plan, pistes, images | ok, image Fed introuvable
 2026-12-31 06:05 | jour | 5bis-7 rédaction, contrôle, relecture | ok, audit fr 0 rouge
 2026-12-31 06:07 | jour | 8 traduction | ok, audit pt 0 rouge
+2026-12-31 06:07 | jour | 9 publication | ok, fr et pt publiées avec --forcer (pas d'image libre du siège de la Fed ; Finance sans courbe, pas de série sourcée)
