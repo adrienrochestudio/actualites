@@ -1,19 +1,5 @@
 # Historique de la newsletter Actualités (60 derniers jours, une ligne par rubrique)
 # Format : AAAA-MM-JJ | rubrique | sujet | notion expliquée ou villes cartographiées
-2026-11-01 | une | Depuis minuit, la mission de l'ONU au Sahara occidental, la Minurso, n'a plus de mandat. Vendredi, le Conseil de sécurit |
-2026-11-01 | Monde | Au Suriname, le chantier pétrolier GranMorgu garde le cap d'un premier baril en 2028 | Paramaribo
-2026-11-01 | France | L'État retire 100 millions d'euros à cinq programmes de rénovation destinés aux ménages modestes | 
-2026-11-01 | Brésil | La Bourse de São Paulo perd 18 % en une semaine et le dollar gagne 9 % face au real | 
-2026-11-01 | Politique du Brésil | Le gouvernement veut faire voter avant décembre la loi qui confie les grandes plateformes au Cade | 
-2026-11-01 | Le chiffre du jour | 18,8 % | 
-2026-11-01 | Comprendre | Perspective négative : ce que Fitch a vraiment changé pour la dette française | 
-2026-11-01 | Finance | Les obligations américaines finissent octobre sur leur meilleur mois depuis deux ans | 
-2026-11-01 | Intelligence artificielle | Une fausse extension Claude Code a ouvert une porte dérobée chez des utilisateurs de Cursor | 
-2026-11-01 | IA, technique | Calculer en orbite : ce qu'il faut résoudre pour mettre un serveur d'IA dans l'espace | Svalbard
-2026-11-01 | Architecture | Avant le stade de Foster, San Siro, trois stades empilés en soixante-quatre ans | 
-2026-11-01 | Cinéma | Le CNC fait de l'auteur humain une condition de ses aides | 
-2026-11-01 | Environnement | À Erevan, la COP17 de la biodiversité s'achève sur un accord sans argent neuf | Erevan
-2026-11-01 | Carte expliquée | Qui utilise Internet : six milliards de personnes en ligne, 2,2 milliards hors ligne | 
 2026-11-02 | une | Iliana Iotova a remporté dimanche le second tour de l'élection présidentielle bulgare avec environ 58 % des voix, selon  |
 2026-11-02 | Monde | En Inde, l'opposition réclame le départ du chef de la Commission électorale après 130 millions de radiations | 
 2026-11-02 | France | Accidents du travail : les indemnités journalières plafonnées à 1,8 Smic depuis le 1er novembre | 
@@ -791,3 +777,18 @@
 2026-12-31 | Architecture | Le plus vieux phare du continent australien est restauré sous une bâche |  | austral, bass, cataraqui, etat, king, otway, paques, victoria | 400morts;95000;2,4M;1848;1889
 2026-12-31 | C'était mieux avant ? | « Avant, il y avait moins d'inégalités » : En 1910, les 10 % de Français les plus riches recevaient plus de la moitié des revenus avant impôts, selon la World Inequality Database. |  | avant, francais, france, thomas piketty, trente glorieuses, world inequality database | 34,4%;10%
 2026-12-31 | Carte expliquée | Un Singapourien produit 128 fois plus de richesse qu'un Burundais |  | banque, burundais, data, france, irlande, luxembourg, our world, pib, royaume-uni, singapourien | 17500$;1500$
+2027-01-01 | une | Donald Trump a signé jeudi 31 décembre une proclamation qui porte de 25 % à 35 % les droits de douane américains sur les |  | trump, canada, federal register, premier, mark carney | 25%;35%;50%
+2027-01-01 | L'événement | Trump taxe à 35 % les voitures canadiennes, au risque de ses propres usines |  | canada, etats-unis, federal register, honda, maison blanche, mark carney, mexique, ontario, ottawa, premier | 125000;800000;80Md;20Md;159M;2200;5,4%;50%;25%;35%
+2027-01-01 | Monde | La Turquie renvoie ses missiles russes pour récupérer ses F-35 |  | ankara, congres, defense, etats-unis, f-35, moscou, otan, s-400, turquie, washington | 
+2027-01-01 | France | Travailler à la retraite coûtera la moitié de ce qui dépasse 7 000 euros |  | smic | 1000€;2000€;9000€;7000€;583€
+2027-01-01 | Brésil | Le fisc brésilien trouve 38 milliards de reais blanchis via des fonds |  | banque, cvm, finances, flavio dino, receita federal, stf | 38,3Md;38Md;7300
+2027-01-01 | Politique du Brésil | Lula confie plus d'investissements au centrão qu'au PT, et ses alliés protestent |  | congres, geraldo alckmin, gilberto kassab, lula, mdb, podemos, psd, securite, transports, villes | 33,1Md;2200Md;26,4Md;159,4M;12,9Md;18,4M;352M;23,2;29Md
+2027-01-01 | Le chiffre du jour | 64 homicides : C'est le nombre de personnes tuées volontairement dans la ville de São Paulo en novembre 2026, selon les données publiées jeudi 31 décembre par le secrétariat à la Sécurité publique de  |  | etat, sao paulo, securite, ssp | 475morts;4,5%;2168;42%
+2027-01-01 | Comprendre | Un bon du Trésor égyptien à 26 % rapporte bien moins à un étranger |  | banque, bourse, capmas, egypte, etat, tresor | 163,96Md;26,376%;26,517%;5,42Md;53,27;14,3%;12640;11430;10000;150Md;26%
+2027-01-01 | Finance | Le cuivre bondit à New York après un droit de douane américain de 15 % |  | comex, etats-unis, londres, maison blanche, motley fool, new york, rio tinto, wieland, xu wanqiu, zhongliang futures | 13029,50$;24493,17;49520,78;3586,20$;7265,61;49101$;5,06%;8,5%;6,1%;0,9%;4,2%;1,5%;1,0%;30%;14%
+2027-01-01 | Patrimoine | Un logement vide depuis un an en zone tendue paie 17 % de sa valeur locative |  |  | 1200€;2400€;1360€;4000€;680€;30%;17%;34%;60%
+2027-01-01 | Cinéma | Un documentaire sur Theranos rapporte vingt fois son budget |  | can see everything, elizabeth holmes, etats-unis, fahrenheit, france, lance oppenheim, michael moore, nathan fielder, oscar, theranos | 367spectateurs;137M;4,3;15M
+2027-01-01 | Environnement | Marina Silva part après la plus faible déforestation mesurée en Amazonie |  | acre, amazonie, bresil, congres, el nino, environnement, ibama, jorge viana, marina silva, silva | 41,8%;23,8%;4571;3335;5517
+2027-01-01 | Architecture | À La Havane, des employés de bureau ont bâti eux-mêmes des quartiers entiers |  | cuba, etat, la havane | 
+2027-01-01 | C'était mieux avant ? | « Le travail des enfants n'a jamais disparu » |  | afrique, angleterre, bureau, data, etats-unis, italie, our world | 1881;1861
+2027-01-01 | Carte expliquée | Le commerce pèse 25 % du PIB américain, trois fois moins qu'au Mexique |  | banque, canada, data, etats-unis, irlande, luxembourg, mexique, our world, pib, venezuela | 100%;38%;25%;67%
