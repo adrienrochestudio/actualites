@@ -334,3 +334,4 @@
 2027-01-01 05:57 | jour | 1-2 historique et veille | ok
 2027-01-01 06:07 | jour | 3-5 plan, pistes, images | ok
 2027-01-01 06:08 | jour | 5bis-7 rédaction, contrôle, relecture | ok (Patrimoine sans image, Finance sans courbe)
+2027-01-01 06:10 | jour | 8 traduction pt | ok
