@@ -325,3 +325,4 @@
 2027-01-02 06:08 | jour | 10 historique | ok
 2027-01-02 07:52 | ia | 1 date | ok samedi 2 janvier 2027
 2027-01-02 07:52 | ia | 2 historique | ok
+2027-01-02 08:01 | ia | 3 veille et 4 plan | ok veille 07h05, lectures en cours
