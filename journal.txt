@@ -323,3 +323,4 @@
 2027-01-02 06:08 | jour | 8 traduction pt | ok, densité de nombres pt due au format 41.188
 2027-01-02 06:08 | jour | 9 publication | ok, fr et pt en ligne (pt forcée : densité de nombres)
 2027-01-02 06:08 | jour | 10 historique | ok
+2027-01-02 07:52 | ia | 1 date | ok samedi 2 janvier 2027
