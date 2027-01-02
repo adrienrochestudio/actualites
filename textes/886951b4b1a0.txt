@@ -1,0 +1,10 @@
+Titre : When Does AI's Bitter Lesson Hold? -- by Joshua S. Gans
+Source : NBER
+Adresse : https://www.nber.org/papers/w36172
+Date : 2026-12-28
+Mots : 122
+---
+When Does AI's Bitter Lesson Hold?
+Sutton's bitter lesson holds that built-in knowledge helps AI at first but later hinders it. We ask when. Expert rules work in ordinary contexts but can err in rare ones; when a rare context changes which signals matter, dropping the rule and learning its decision fixes the errors. Keeping it caps performance and hides what learning would gain. Cheaper compute retires such rules, not knowledge applicable in every context. Because a firm sees what dropping a rule gains only by dropping it, its records never correct pessimism, and cheaper learning of one decision can delay the first drop.
+- 
+      Copy CitationJoshua S. Gans, "When Does AI's Bitter Lesson Hold?," NBER Working Paper 36172 (2026), https://doi.org/10.3386/w36172.Download Citation

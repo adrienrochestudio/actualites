@@ -1,0 +1,12 @@
+Titre : Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal
+Source : Data Center Dynamics
+Adresse : https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/
+Date : 2026-12-15
+Mots : 168
+---
+US utility Xcel Energy has disclosed a 20-year electric service agreement with an unnamed hyperscaler.
+The data center will be supported by approximately 4,400MW of new generation resources, 3,000MW of which will be company-owned and 1,400MW from power purchase agreements.
+The 4.4GW supply will require an incremental capital investment of approximately $8 billion, with the hyperscaler responsible for those costs for the duration of the agreement "with relevant credit protections, consistent with applicable regulatory requirements."
+Xcel revealed the deal in an SEC filing, which said it expected to seek regulatory approval of the Electric Service Agreement and associated generation resources in 2027.
+Prior to this new deal, Xcel had in November revealed plans to spend $7 billion through to 2031 to serve contracted data centers. It said that it had 2GW of data center capacity contracted or under construction.
+The company did not disclose the service area of the 4.4GW data center, but it operates in Colorado, Michigan, Minnesota, New Mexico, North Dakota, South Dakota, Texas, and Wisconsin.

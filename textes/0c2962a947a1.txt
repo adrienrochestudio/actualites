@@ -1,0 +1,21 @@
+Titre : In 2026, Americans soured on data centers and their energy demands
+Source : Canary Media
+Adresse : https://www.canarymedia.com/articles/data-centers/americans-soured-on-data-centers
+Date : 2026-12-28
+Mots : 512
+---
+Next Upcoming
+Virtual event
+California Wire’s ‘Ask Me Anything’ live!
+By Canary Media
+If 2026 was a popularity contest, data centers lost. Badly. That growing public backlash promises to influence the scale of the AI buildout — and where it gets its energy from.
+It’s not that data centers were well-liked to begin with. I mean, they’re giant, drab warehouses that run AI, a technology many fear will take their job or, um, exterminate humanity. Lots of data centers are leaning heavily on fossil-fueled generation that spews noise and air pollution into nearby communities. They also threaten to spike already high electricity bills.
+But people are definitely more fed up with data centers than they were before. Polling from Heatmap News is telling: In August 2025, 42% of respondents said they would oppose a data center being built near them. That figure jumped to 75% by August 2026. This translated into a growing number of local bans on development, and even a couple of states hitting pause so that they could figure out regulations or audit the project pipeline.
+Then in November’s midterm elections, voters gave data centers the middle finger. Americans overwhelmingly selected Democratic candidates who campaigned against the facilities, and approved dozens of local ballot measures that curb development.
+This all sends a clear message to leaders that Americans want more rules around the data center boom.
+Congress got the memo, at least partially: The new permitting reform law, signed by President Donald Trump in December, aims to prevent data centers from raising utility bills by imposing strict requirements that developers pay for their own grid upgrades.
+But while that provision helps address energy-affordability concerns, it doesn’t directly tackle the vast amounts of pollution associated with the industry. In fact, many environmental advocates argue the legislation will turbocharge a dirty data center buildout by speeding up permitting for fossil fuel infrastructure.
+State leaders could take it into their own hands to make data centers use cleaner power. Already, some are crafting policies that encourage developers to do so. Meanwhile, newly elected regulators might push utilities to rethink the massive fossil fuel expansions they are planning to meet forecast AI power needs. That’s certainly possible in Georgia, where for the first time in 30 years Democrats will hold a majority of seats on the commission that oversees utilities.
+The tone shift among the public may also pressure data center developers to collaborate more closely with nearby communities.
+Local governments can use that leverage to secure commitments to invest in clean energy that benefits nearby residents. A tiny North Carolina town offers a potential model: In Enfield, leaders are trying to leverage a legally binding community benefits agreement to get a nearby data center developer to fund a $16.2 million clean energy plan. They’d also like the data center to make its waste heat available for a zero-emissions thermal energy network that would warm and cool buildings in town.
+It’s clear the public wants data centers to be better neighbors. We’ll see if lawmakers keep pushing to make that happen in 2027.

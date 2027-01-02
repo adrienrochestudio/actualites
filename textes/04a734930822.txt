@@ -1,0 +1,16 @@
+Titre : US AI models are pulling ahead, but Beijing still has an edge
+Source : SCMP Tech
+Adresse : https://www.scmp.com/opinion/china-opinion/article/3379798/us-ai-models-are-pulling-ahead-beijing-still-has-edge
+Date : 2027-01-01
+Mots : 184
+---
+Advertisement
+US AI models are pulling ahead, but Beijing still has an edge
+Shared computing power would let smaller labs experiment, while China’s vast manufacturing base can pinpoint the problems that matter – and pay for the answers
+3-MIN READ3-MIN
+4
+ Listen
+Tan Poh Hwee is president of the Asia Academy of Digital Economics, a Singapore-based non-profit, and a corresponding fellow of the National Academy of Artificial Intelligence. 
+AI models from the US are again pulling ahead of their Chinese counterparts.
+Two years ago, DeepSeek made headlines around the world when its R1 model matched OpenAI’s o1 on several reasoning tests. By July 2026, the strongest Chinese model (Moonshot AI’s Kimi K3) was within three points of the leader (Claude Fable 5) on the Artificial Analysis Intelligence Index. Three months later, the highest-ranked Chinese model (Kimi K3.1 Pro) was ninth.
+In December, a separate assessment by the China Academy of Information and Communications Technology placed MiniMax’s M4 at No 10 – the only Chinese entry in the top 10. Release schedules can move rankings sharply. Even allowing for that, American developers had regained ground.

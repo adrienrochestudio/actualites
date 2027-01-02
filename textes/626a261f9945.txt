@@ -1,0 +1,19 @@
+Titre : Reproducibility and Model Evaluation Practices in Machine Learning Research on Building Energy Systems
+Source : arXiv cs.LG
+Adresse : https://arxiv.org/abs/2612.50230
+Date : 2026-12-31
+Mots : 280
+---
+Computer Science > Machine Learning
+Title:Reproducibility and Model Evaluation Practices in Machine Learning Research on Building Energy Systems
+View PDF HTML (experimental)
+            Abstract:Machine learning (ML) is widely used in research on building energy systems, but little is known about reproducibility and model evaluation practices in this field. Using a structured checklist, we assessed a stratified random sample of 215 journal articles published between 2017 and 2026 that applied supervised ML to building energy systems. Only 4% of articles openly shared their source code, 4% shared their own data, and 2% shared both. None of the nine code repositories provided instructions for reproducing the reported results. Although 59% of articles compared the proposed method with another statistical or ML model, only 6% included a na\"ıve baseline. Uncertainty in individual model performance was reported in 19% of articles, uncertainty in performance differences in 1%, and a statistical test of performance differences in 3%. We found little evidence of systematic differences between open-access and closed-access articles. Journals should require authors to share data, code, and supporting documentation wherever possible and to report appropriate baseline comparisons and uncertainty estimates.
+    
+Bibliographic and Citation Tools
+Code, Data and Media Associated with this Article
+Demos
+Recommenders and Search Tools
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.

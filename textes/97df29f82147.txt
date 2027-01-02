@@ -1,0 +1,10 @@
+Titre : Data-Center Backlash and Political Risk to the AI Build-Out -- by Junho Choi, Harrison Hong
+Source : NBER
+Adresse : https://www.nber.org/papers/w36180
+Date : 2026-12-28
+Mots : 134
+---
+Data-Center Backlash and Political Risk to the AI Build-Out
+Community opposition to data centers poses political risk to the AI build-out. Where county boards decide land use, we compare members’ electoral prospects with other county officials’, in matched counties with and without 2024–2025 data-center proposals, across two election cycles using county-by-cycle fixed effects. Members of counties entertaining data centers were 24–38 percentage points less likely to seek re-election or lost primary votes in 2026. Consistent with these consequences, boards facing voters adopted moratoria that year eleven times as often as others. As moratorium counties hold significant shares of proposed capacity and the best remaining sites, stocks of developers building there underperform.
+- 
+      Copy CitationJunho Choi and Harrison Hong, "Data-Center Backlash and Political Risk to the AI Build-Out," NBER Working Paper 36180 (2026), https://doi.org/10.3386/w36180.Download Citation

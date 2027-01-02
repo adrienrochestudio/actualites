@@ -1,0 +1,20 @@
+Titre : Effective climate simulations underpin AI-based ENSO prediction
+Source : arXiv cs.LG
+Adresse : https://arxiv.org/abs/2612.49687
+Date : 2026-12-31
+Mots : 321
+---
+Physics > Atmospheric and Oceanic Physics
+Title:Effective climate simulations underpin AI-based ENSO prediction
+View PDF
+            Abstract:Artificial intelligence models for climate prediction increasingly rely on large archives of climate simulations, implicitly assuming that more training data yield better forecasts. Yet archive size alone does not determine how much forecast-relevant information can be transferred to the observed climate system. Here, we address this problem for El Niño-Southern Oscillation (ENSO) prediction by developing an observation-constrained framework that attributes forecast-relevant knowledge to individual climate simulations. Applied to a 21-simulation multi-model archive, the framework reveals a highly uneven distribution of predictive knowledge. Neural networks trained using only the three highest-contribution simulations can recover the forecast skill of the full archive, including at long lead times across the boreal spring predictability barrier. In contrast, equally sized low-contribution subsets perform substantially worse, and removing these three simulations causes a loss of long-lead skill that cannot be recovered by training on the remaining 18. Independent physical diagnostics show that the emerged simulations more coherently preserve the progression from upper-ocean heat precursors to subsequent surface ENSO development. These results show that archive expansion improves climate prediction not simply by adding samples, but by increasing the coverage of effective and transferable predictive knowledge. They provide a basis for designing climate-AI training datasets around information content and dynamical fidelity rather than data volume alone.
+    
+Current browse context:
+Bibliographic and Citation Tools
+Code, Data and Media Associated with this Article
+Demos
+Recommenders and Search Tools
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.

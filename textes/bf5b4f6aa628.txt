@@ -1,0 +1,10 @@
+Titre : The Limits of AI Trading -- by Winston Wei Dou, Itay Goldstein, Zigang Li, Liyan Yang
+Source : NBER
+Adresse : https://www.nber.org/papers/w36170
+Date : 2026-12-28
+Mots : 129
+---
+The Limits of AI Trading
+We study competitive financial markets in which AI traders learn from realized profits through Q-learning, while human traders use level-k reasoning to infer how prices form. We establish algorithmic herding among AI traders with different learning rates and exploration intensities. Although their realized trades may differ, the average demand schedule implied by their policies converges to the rational-expectations benchmark. Yet rational price inference does not guarantee superior profits. Without private signals, AI traders underperform even naive humans when supply volatility is high or human signal precision lies outside an intermediate range. Training with less sophisticated humans reduces AI traders’ sophistication.
+- 
+      Copy CitationWinston Wei Dou, Itay Goldstein, Zigang Li, and Liyan Yang, "The Limits of AI Trading," NBER Working Paper 36170 (2026), https://doi.org/10.3386/w36170.Download Citation

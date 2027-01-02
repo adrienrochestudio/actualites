@@ -1,0 +1,21 @@
+Titre : My AI Predictions for 2027
+Source : Sebastian Raschka
+Adresse : https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756
+Date : 2027-01-02
+Mots : 195
+---
+Happy New Year!
+My annual State of LLMs 2026 article got a bit out of hand this time. I ended up with 12,000 words and 48 figures, and I could probably spend several hours talking about all the technical developments from last year.
+So, for this 20-minute episode, I thought it would be more fun to focus on the predictions.
+I spend the first few minutes grading my 5 predictions for 2026 (I was fairly generous with the partial credit) and the remainder of the episode on my 5 predictions for 2027.
+These range from fairly specific predictions about LLM architectures and the open-weight gap to some more speculative ones about software development, robotics, and AI fatigue.
+Resources mentioned in this episode
+- The State of LLMs 2026 (full article)
+- My original predictions for 2026
+- OpenAI’s comparison of pretraining losses
+- LLM Architecture Gallery
+- A closer look at Inkling 2 Mini and looped transformers
+- The research checkpoint I used for my MATH-500 experiment
+- Open-weight gap tracker
+- Subscribe to Ahead of AI
+If you have any questions or feedback, feel free to leave a comment on this episode’s Substack page.

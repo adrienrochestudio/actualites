@@ -1,0 +1,22 @@
+Titre : Sur Spotify, les « artistes » IA ont perdu des millions d’auditeurs
+Source : Next
+Adresse : https://next.ink/276471/sur-spotify-les-artistes-ia-ont-perdu-des-millions-dauditeurs/
+Date : 2026-12-31
+Mots : 640
+---
+Sur Spotify, les « artistes » IA ont perdu des millions d’auditeurs
+Slopify
+Le 31 décembre 2026 à 16h07
+Les « artistes » IA ont perdu des millions d’auditeurs sur Spotify en l’espace de six mois. Si le public s’est peut-être lassé de ces productions, la plateforme de streaming a elle aussi fait le nécessaire pour qu’on les entende beaucoup moins.
+Sur Spotify, les « artistes » IA ont perdu des millions d’auditeurs
+Les « artistes » IA ont perdu des millions d’auditeurs sur Spotify en l’espace de six mois. Si le public s’est peut-être lassé de ces productions, la plateforme de streaming a elle aussi fait le nécessaire pour qu’on les entende beaucoup moins.
+Les « artistes » IA n’ont plus la cote sur Spotify. Le site Soulless Music a mesuré une chute spectaculaire du nombre d’auditeurs mensuels pour les 18 plus importants d’entre eux : une chute combinée de 66 %, avec 4,9 millions d’auditeurs chaque mois fin décembre, contre 14,3 millions fin juin. Tout le monde dégringole, avec des dégringolades vertigineuses pour certains artistes :- 87 % pour VAELORA,- 81 % pour Red Village,- 79 % pour Enlly… Sur la période, seul Enlly Blue enregistre une hausse de 30 %.
+Des chiffres à prendre avec des pincettes
+La méthodologie du site prend en compte le nombre d’auditeurs, pas le volume des écoutes. Ces derniers peuvent ainsi écouter 50 fois (ou plus !) le même morceau, et un même utilisateur peut aussi être comptabilisé chez plusieurs artistes. Impossible donc de mesurer l’évolution des écoutes.
+Le système de comptage de Soulless Music repose sur un outil de détection open source sous licence MIT reposant sur quatre détecteurs, et qui relève également des critères comme l’ancienneté de l’artiste et sa fréquence de publication. Le site reconnait que son infrastructure n’est pas infaillible : plusieurs morceaux de Miles Davis ont ainsi été catégorisés comme étant générés par IA.
+À la suite de la remarque d’un lecteur, Soulless Music a précisé après publication avoir exclu de son calcul mikeeysmind, de loin l’artiste IA le plus populaire du classement, dont l’essentiel de l’audience provient d’une reprise de « Papaoutai » de Stromae. Son propre détecteur le classe d’ailleurs dans la catégorie « incertain ». En réintégrant cet artiste dans le calcul, la chute d’audience est moins spectaculaire, mais elle reste conséquente :- 42 %, de 30,3 à 17,6 millions d’auditeurs mensuels.
+Les algorithmes ont changé de disque
+Plus intéressant et probablement plus représentatif, le site fournit également une comparaison sur un échantillon plus large composé d’artistes comptant au moins 10 000 auditeurs mensuels en juin. Les 72 artistes IA qui entrent dans ce critère ont enregistré une baisse de 47 % de leur audience, contre un recul de 19 % pour les artistes considérés comme humains (ils étaient initialement soupçonnés par Soulless d’utiliser de l’IA). 32 artistes IA ont perdu au moins la moitié de leur audience, contre 2 seulement chez les humains.
+Avec ses échantillons limités et une représentativité loin d’être parfaitement établie, on prendra ce bilan avec des pincettes. Néanmoins, il décrit une tendance qui semble assez claire : une forte désaffection pour plusieurs des artistes IA les plus populaires de Spotify.
+La plateforme de streaming a pris ces derniers mois plusieurs mesures visant à réduire la place de la musique 100 % générée par IA. En août, Spotify annonçait la mise en place d’un badge pour identifier les artistes IA et l’exclusion de leurs morceaux des recommandations algorithmiques. En octobre, l’entreprise indiquait avoir procédé à de nombreuses modifications pour favoriser les artistes humains.
+Si les auditeurs se sont manifestement lassés de la musique générée par IA – Deezer nous avait expliqué cet été que ces chansons sont très peu écoutées –, les différentes initiatives de Spotify pour réduire leur place dans ses rayons ont aussi beaucoup compté dans cette désaffection.

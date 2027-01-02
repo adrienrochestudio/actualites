@@ -1,0 +1,117 @@
+Titre : Predictions Scorecard, 2027, January 01
+Source : Rodney Brooks
+Adresse : https://rodneybrooks.com/predictions-scorecard-2027-january-01/
+Date : 2027-01-01
+Mots : 25239
+---
+[You can follow me on social media: @rodneyabrooks.bsky.social and see my publications etc., at https://people.csail.mit.edu/brooks]
+Boom and Doom
+One way or another I have been working full time in Artificial Intelligence and Robotics, since January 1976. Fifty one years today! AI was an obscure backwater then. It was largely unknown by anyone in positions of government or corporate power. It was easily dismissed and treated as an obsession of a small number of misfits (an accurate description of the few hundred of us around the world) by people who did know about it, from academics, to government research funders, to people working on the backbone of what has become the digital age. That obscurity has clearly now changed.
+With that change has come increased scrutiny. And it has lead to a bifurcation both within the ranks of people working in AI and robotics, and in the world at large, to the point that it there are competing forces in AI and robotics in world geopolitics, and in local politics, and in people’s fears and hopes for the future.
+I characterize that bifurcation as between boomers and doomers. There are people who think that AI is inevitably leading to the greatest leap in history for human freedoms and wealth, the boomers [I’m not using that term in the sense of people my age, but as a “boom” in everything good], and there are people who think that AI is inevitably leading to the end of humanity, the doomers.
+Neither boomer nor doomer I be. And I hope to convey that sentiment in this post of analysis of what is going on in the world of AI and robotics and other areas of technology that happen to interest me. I think of myself as both a pragmatist and a realist.
+So from where does this split between boomers and doomers come? I think there are two sources.
+First, there are reasonably plausible, and multiple, paths to good things happening from AI and robotics, and multiple paths to bad things happening. But each individual one of these plausible paths has a probability much less than one, as we really don’t understand all the details of almost any of the steps along those paths.
+The boomers and doomers feel that all the things they cheer or fear, respectively, will come to pass. Boomers think that all good things will happen and hardly any bad ones. Doomers think that all bad things will happen and hardly any good ones.
+Second, the press, the hype machine, and then boomers and doomers, see something happening in AI and robotics. But they also see appropriate plausible developments in other fields, correlating in things to cheer or things to fear, and come up with even more implausible conjunctions to get to bigger boom or bigger doom.
+In 2026 I wrote two blog posts which were all about pushing back on the natural tendencies of both boomers and doomers, and all other humans. It was about overestimating things in the short term (ignoring for now the underestimating in the longer term that is also an inherent part of human psychology).
+(1) In Four Time Scales for Technology Development and Deployment I was pushing back against both boomers and doomers who mistake lab demos for immediate large scale deployment of new technology. Certainly the world of physical artifacts, and even the world of digital artifacts, have much more impedance to change at scale and in quick timescales than most people believe.
+(2) In Does until it doesn’t and doesn’t until it does I was pushing back on thinking you can estimate where things are going and how quickly by looking at a little snippet of time and measuring the improvement or stasis of some technical idea over that period and thinking you understand its potential for the next few years. There I used the examples of the two main forms of learning that have lead to the modern era of AI, so-called neural networks, and reinforcement learning, and how their fortunes each ebbed and flowed for sixty years. Hundreds of other AI technologies have also ebbed and flowed in similar ways, but only those two have had their recent firehose flow.
+There will be good things that come, unexpected bounty. And there will be accidents and bad social effects that will need to be fixed. Neither side will “win”. As always has happened in history we will end up plodding somewhere down the middle. This is not unique to AI and robotics. It is how most things have panned out in the history of humanity.
+Is there any thing that I think has bigger promise for humanity? Yes. I think modern medicine, with or without AI, is going to lead to better health for us all when it is applied equally and fairly and not withheld due to superstitions.
+Is there any thing that I think has bigger danger for humanity? Yes. I think climate change will manage to force some irreversible consequences for us.
+Cheer medicine. Fear climate change. AI and robotics? Meh. We’ll manage.
+Last word. If you want to be inspired by deep questions take a look at these 100 unanswered questions from academics, gathered late in 2026 by the New York Times. Here is one example from the list: “Why do we sleep?”. Many are eternal questions about us humans, others are about the Universe. Read them. If they don’t inspire you with awe, then you and I would quickly get bored talking with each other in person. Big questions. And, so far, we have no reason to believe that AI is going to be the key to answering any of them.
+Really last word. Apart from implicitly via using search engines I did not use any Large Language Models to help me write the text below, nor to edit it for brevity and understandability. That is why I think it is so good. Others might think that it is why it is so bad. I always try to embrace the dichotomy…
+TABLE OF CONTENTS (WITH INTERNAL LINKS)
+A Short Essay on Boom and Doom (above)
+TOC (this)
+Introduction PART I. Score Card on Old Predictions (from January 1st, 2018) 1. Self Driving Cars Predictions
+Why the predictions?
+How the meaning of "self driving" has morphed Updated Table 1
+Deployed self-driving taxi services in the US
+How are Waymo and Zoox performing?
+Why am I still hemming and hawing over prediction (1-K)?
+Solving the problems Electric cars Flying cars
+Explanation of other predictions 2. Robotics, AI, and Machine Learning Predictions
+Summary and forward pointers to Part II Updated Table 2 3. Human Space Flight Predictions
+NASA's Artemis II loop around the Moon
+The Moon prize
+Orbital crewed flights
+Suborbital tourist flights
+Updated Table 3
+Boeing's Starliner
+SpaceX Falcon 9 SpaceX Starship Blue Origin Blues PART II. Score Card on New Predictions (from March 26th, 2025) N1. Quantum Computers
+Preamble
+Where things have been stuck for a while
+Where progress is happening
+Cryptography scare (late November, early December)
+Big bets N2. Self Driving Cars
+Worse case scenarios
+The unanswered questions for #3 N3. Humanoid Robots
+Dexterity
+Walking humanoids and safety
+Wheels N4. Neural Computation
+Smaller models
+New learning representations N5. LLMs
+Coding
+Mathematics
+Does this mean LLMs will be good at robotics?
+AI Alignment; I got it wrong
+Alignment in opposition to usefulness and trustworthiness
+A framework for AI safety standards?
+Language is not all you need, it turns out...
+INTRODUCTION
+This is my ninth annual update on how my dated predictions from January 1st, 2018 concerning (1) self driving cars, (2) robotics, AI , and machine learning, and (3) human space travel, have held up. I promised then to review them at the start of the year, every year, until 2050 (right after my 95th birthday), thirty two years in total. The idea was to hold myself accountable for those predictions. How right or wrong was I? Part I of this post is that yearly update on what has happened in the technology world around those three sets of specifically dated predictions. Most of the dated items were fairly early in the thirty two year prediction range, so in a sense my annual scorecard had less and less to discuss (though I do admit my posts are getting longer and longer…)
+The acronyms I used for predictions in my original post were as follows.
+NET year means it will not happen before that year (No Earlier Than)
+BY year means I predict that it will happen by that year.
+NIML, Not In My Lifetime, i.e., not before 2050.
+As time passes mentioned years I color then as accurate, too pessimistic, or too optimistic.
+Two years ago I added hemming and hawing. This is for when something looks very similar to what I said would take a lot longer, but is seems to have already happened. In multiple cases the underlying achievement is not what everyone expected, and is not what was delivered. This “out” on my part is mostly about an AI system doing something with a person in the loop where the companies both promised and present it as fully autonomous. [Spoiler alert: this is true of “self-drving” taxi services, food delivery robots, and most humanoid robot videos of supposed autonomous work capabilities.]
+On March 26th, 2025, I skeeted out five short (none more than fifty words long) technology predictions, talking about developments over the next ten years through January 1st, 2036. Three weeks later I included them in a blog post. These predictions were not so much about specific dates within that ten year time frame, but rather the general way in which the five technologies would unfold. That has given me a new basis on which to annually discuss developments and deployments in quantum computers, self driving cars, humanoid robots, neural computation, and LLMs. Those are the topics of Part II of this post.
+I. SCORECARD ON MY OLD PREDICTIONS
+1. Self Driving Cars
+My self driving car predictions included how quickly battery electric cars would grow in the US as a percentage of total car sales, and also how flying cars would become available. I talk about those in some detail at the end of this section after the updated predictions table.
+Why the predictions?
+Here I am going to talk briefly about what drove my predictions, how they were aimed at a much more difficult goal than what has been delivered, how other routes to the future that I foresaw were not taken up at all, and how my predictions for the harder goal were largely more optimistic in schedule than as turned out even for easier less capable reality that has occurred.
+By 2017 there was a lot of hype about when normal automobiles would reach “level 4” self driving capabilities, and how soon that would happen. Back in 1987 I had seen a presentation by Ernst Dickmanns showing video of his self driving car on a Bavarian autobahn. Based on the thirty years it had already taken I thought the publicly announced schedules in 2017 were way too optimistic.
+First, here is a reminder of what levels 0 through 5 for driving automation entail.
+Level 4 driving requires no human in the loop at all, but there may be geographies or weather conditions, where a human driver could operate but where this autonomous system cannot trusted to operate. Level 5 driving removes those exceptions–it is as good as a normal human driver under all conditions.
+Here is what industry executives were predicting in 2017, with a screen shot I took then. The dates in blue are the predicted years when the prophecy would happen, and I have highlighted in pink the dates that have passed and where the prediction did not come to pass. For all the dates that were 2025 or earlier the auto industry executives’ predictions have still not happened, and it is now 2027. The years in parentheses are when the predictions were made, and I have placed orange arrows to the ones of those for which I noticed that the company in question had changed their predictions at a later date.
+Note that these predictions, other than the first, do not mention an explicit level of autonomy as described in the previous graphic. I think it is reasonable to assume they all meant at least level 4. I certainly meant my predictions to be talking about level 4.
+How the meaning of “self driving” has morphed
+I thought level 4 was going to be hard to get to, and I still think that. None of the deployed self-driving taxi services in the US are level 4. However the companies present them as though they are level 4 or even level 5. In reality there are human operators (often in another country) who intervene when one of the driverless cars realizes that it needs help. And, as I will talk about below, we have seen failures for Waymos in San Francisco over the last 13 months which have graphically illustrated that they are even further off being at level 5 driving than people may have assume. On multiple occasions the Waymo service has been partially or fully shut down due to driving conditions, or even worse the Waymos have so failed that they have caused city-wide grid-lock.
+Here is what I wrote in my original predictions in 2018:
+I think the under discussed reality of how driverless cars will get adopted is through geo fencing of where certain activities of those cars can take place, without any human driven cars in that vicinity. Furthermore applications of driverless cars will initially be restricted to certain cities and even areas within those cities, and perhaps even certain times of day and in certain weather conditions.
+I was completely wrong in that this gradualism is not how the self-driving taxi service companies decided to proceed. Instead Cruise, Waymo, and later Zoox all decided to have their cars interact with cars driven my regular people. Those regular people have no particular knowledge of how driverless cars sense the world, nor even that some cars around them had no human in them at all. That made my predictions (1-D) and (1-E) irrelevant (though not wrong, as both were “no earlier than” predictions rather saying when these things would happen by). I no longer think they are going to happen. Likewise I think that my expectations of banning people from driving in our downtowns to let the driverless vehicles provide a safer experience (predictions (1-M) and (1-N)) are irrelevant and off the table. I think it will be a long, long, time until people agree to that. Remember, however, that our cities have constantly gotten changed and reinvented by changing technologies. The first underground train systems, such as in London, where operated using coal burning steam locomotives. We would not stand for that today. So long after I am gone some of these ideas (D, E, M, and N) may resurface.
+In retrospect I should have realized gradualism would not play out. Afterall, back in April 2012 I had taken a ride in a Google X driverless car from a company parking lot on surface streets and then onto a freeway in Mountain View, California. There was no one driving though there was someone sitting in the driver’s seat to take over if necessary. That project at Google turned into the company Waymo. And way back then none of the people driving other cars on those same roads had any idea that it was a robot car driving just feet away from them.
+The above text in orange rehashed exactly from my nine years ago predictions was the first part of a paragraph that continued:
+It may be that for quite a while the cars for the first mobility as a service driverless cars (e.g., for Uber and Lyft like services) will only operate in a driverless mode some of the time, and at other times will need to have hired human drivers.
+That part has turned out to be more like how things are done. Rather than having hired human drivers sitting in the cars some of the time there are always human operators, able to change the behavior of the cars, telling them to go around some obstacle, that an intersection has traffic lights that are not working but is OK to treat it like a four way stop sign intersection, or where to back up to and what new direction to go to get out of a pickle. That is what we have rather than level 4 autonomous driving. However there is no time for a remote operator to intercede if the car is not already stopped, so on freeways it is level 4 autonomy, just as I experienced in person back in 2012. It is city surface street driving where there is such a long tail of exceptions that a remote human operator is needed.
+For my predictions I am going to be lenient (mostly) with the driverless taxi companies and treat them as though they do have level 4 autonomous driving when in reality they have something else that is not in the SAE chart showed above. It is level 4 autonomy with occasional problem solving provided by a remote human when the car has decided not to move at all as it does not know what to do.
+With or without that re-interpretation, predictions (1-F) and (1-G) were both correct in that neither happened in 2021, or 2025 respectively. But under my slightly more liberal allowance they each happened in the following year, so they are staying green and will never turn blue.
+Note that this year I have labeled the rows in this table so that I can refer to explicit predictions in the text, as I have above. The middle column is the predictions exactly as written nine years ago today, while the right column is also as originally written, but the colors have appeared over the last nine years.
+|  | Prediction [Self Driving Cars] | Date | 
+|---|---|---|
+| 1-A | A flying car can be purchased by any US resident if they have enough money. | NET 2036 | 
+| 1-B | Flying cars reach 0.01% of US total cars. | NET 2042 | 
+| 1-C | Flying cars reach 0.1% of US total cars. | NIML | 
+| 1-D | First dedicated lane where only cars in truly driverless mode are allowed on a public freeway. | NET 2021 | 
+| 1-E | Such a dedicated lane where the cars communicate and drive with reduced spacing at higher speed than people are allowed to drive | NET 2024 | 
+| 1-F | First driverless "taxi" service in a major US city, with dedicated pick up and drop off points, and restrictions on weather and time of day. | NET 2021 | 
+| 1-G | Such "taxi" services where the cars are also used with drivers at other times and with extended geography, in 10 major US cities | NET 2025 | 
+| 1-H | Such "taxi" service as above in 50 of the 100 biggest US cities. | NET 2028 | 
+| 1-I | Dedicated driverless package delivery vehicles in very restricted geographies of a major US city. | NET 2023 | 
+| 1-J | A (profitable) parking garage where certain brands of cars can be left and picked up at the entrance and they will go park themselves in a human free environment. | NET 2023 | 
+| 1-K | A driverless "taxi" service in a major US city with arbitrary pick and drop off locations, even in a restricted geographical area. | NET 2032 | 
+| 1-L | Driverless taxi services operating on all streets in Cambridgeport, MA, and Greenwich Village, NY. | NET 2035 | 
+| 1-M | A major city bans parking and cars with drivers from a non-trivial portion of a city so that driverless cars have free reign in that area. | NET 2027 BY 2031 | 
+| 1-N | The majority of US cities have the majority of their downtown under such rules. | NET 2045 | 
+| 1-O | Electric cars hit 30% of US car sales. | NET 2027 | 
+| 1-P | Electric car sales in the US make up essentially 100% of the sales. | NET 2038 | 
+| 1-Q | Individually owned cars can go underground onto a pallet and be whisked underground to another location in a city at more than 100mph. | NIML | 
+| 1-R | First time that a car equipped with some version of a solution for the trolley problem is involved in an accident where it is practically invoked. | NIML | 
+Deployed self-driving taxi services in the US
+My predictions about autonomous cars have been about how they perform, not about the particular AI and other engineering elements which make them operate and reach that performance. Nevertheless, there have been three generations of how they operate over the last 20 years (and others in the previous 20 years of self-driving cars on public roads). There is a good very recent overview of this evolution in “The safety and scalability trade-off over 20 years of autonomous driving”, by Henry X. Liu, et al, in Nature, Dec 10 2026, Volume
+[texte coupé]

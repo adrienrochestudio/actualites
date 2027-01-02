@@ -1,0 +1,10 @@
+Titre : ‘Rice of electronics’ faces mixed fortunes in 2027 as AI server demand grows
+Source : SCMP Tech
+Adresse : https://www.scmp.com/tech/tech-trends/article/3379974/rice-electronics-faces-mixed-fortunes-2027-ai-server-demand-grows
+Date : 2026-12-31
+Mots : 110
+---
+‘Rice of electronics’ faces mixed fortunes in 2027 as AI server demand grows
+Global shipments of multilayer ceramic capacitors are projected to fall 1 per cent next year, but production value could rise 10 per cent, new data shows
+Global shipment volumes of multilayer ceramic capacitors (MLCCs) – critical parts that regulate electrical currents in products ranging from smartphones to data centres – are projected to edge down 1 per cent year on year in 2027, TrendForce data released on Wednesday showed.
+The total value of MLCC production, however, was forecast to jump more than 10 per cent, driven by a surge in pricier, high-end parts used in AI infrastructure.

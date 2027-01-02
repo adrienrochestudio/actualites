@@ -1,0 +1,100 @@
+Veille IA du 02/01/2027 13h26 (heure de Paris), 168 dernières heures
+
+## Recherche et données
+[1] Reproducibility and Model Evaluation Practices in Machine Learning Research on Building Energy Systems | arXiv cs.LG | 02/01 06h00 | 280 mots
+[2] Generative Energy-Based Models via Attractor Modeling | arXiv cs.LG | 02/01 06h00 | 274 mots
+[3] Effective climate simulations underpin AI-based ENSO prediction | arXiv cs.LG | 02/01 06h00 | 321 mots
+[4] Reconstruction of cosmic-ray direction and energy in radio arrays using deep ensemble graph neural networks | arXiv cs.LG | 02/01 06h00 | 295 mots
+[5] Automated Pre-Inspection of Building Energy Efficiency from Street-View Imagery | arXiv cs.LG | 02/01 06h00 | 305 mots
+[6] Three techno-economic scopes of orbital data centers | Joule | 28/12 01h00 | sans texte (HTTPError 403)
+[7] The Limits of AI Trading -- by Winston Wei Dou, Itay Goldstein, Zigang Li, Liyan Yang | NBER | ? | 129 mots
+[8] When Does AI's Bitter Lesson Hold? -- by Joshua S. Gans | NBER | ? | 122 mots
+[9] Data-Center Backlash and Political Risk to the AI Build-Out -- by Junho Choi, Harrison Hong | NBER | ? | 134 mots
+[10] AI for Scientific Discovery: How Researchers Use Claude -- by Johannes Hermle, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, | NBER | ? | 288 mots
+[11] Revisiting Results on Historical Immigrant Assimilation and Mobility with New Data and Linking Algorithms -- by Ran Abramitzky, Leah Platt B | NBER | ? | 219 mots
+
+## Laboratoires
+[12] Dedicated cryptanalysis safeguards for Gemini | Google DeepMind | 27/12 15h50 | sans texte (pas de texte lisible)
+[13] 60 of our biggest announcements in 2026 | Google AI | 29/12 16h00 | 1 053 mots
+[14] The latest AI news we announced in December 2026 | Google AI | 29/12 16h00 | 1 460 mots
+[15] 6 ways to stick to your 2027 resolutions with Search | Google AI | 28/12 17h00 | 624 mots
+[16] Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data | Hugging Face | 31/12 01h00 | 1 604 mots
+
+## Environnement
+[17] Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026 | Carbon Brief | 01/01 07h00 | 1 861 mots
+[18] US to set 15% tariff on refined copper imports | Data Center Dynamics | 31/12 23h30 | 104 mots
+[19] Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal | Data Center Dynamics | 31/12 18h03 | 168 mots
+[20] SpaceX files with FCC for 605 satellite 'Lunarlink' deployment for Moon network | Data Center Dynamics | 31/12 17h46 | 258 mots
+[21] NeuralSat contracts EnduroSat on Neuron-0 orbital compute relay network | Data Center Dynamics | 31/12 09h00 | 527 mots
+[22] The AI boom is creating a new opportunity in urban mining | Data Center Dynamics | 30/12 16h30 | 1 162 mots
+[23] In 2026, Americans soured on data centers and their energy demands | Canary Media | 28/12 09h30 | 512 mots
+[24] Des peluches dopées à l'IA pour les tout-petits ? Une idée très dangereuse, met en garde un collectif de chercheurs | Reporterre | 31/12 18h10 | sans texte (robots.txt)
+
+## Prospective
+[25] Snap to Pay up to $500 Million to Settle States’ Claims Regarding Children’s Use of Snapchat, Will Update App to Automatically Blur Out Nude | Variety | 30/12 15h46 | 877 mots
+[26] Elon Musk Misses His Own Deadline to Release a Full-Length AI ‘Odyssey’ Movie | The Hollywood Reporter | 01/01 10h00 | 339 mots
+[27] Sony’s AI-nime Takedown; 2027 Series Preview; Christmas Box Office Blues | Cartoon Brew | 29/12 17h40 | 432 mots
+[28] With ‘Fans’ Like These, Who Needs Enemies? Sony Takes Down ‘Demon Slayer’ AI Slop Knockoff | Cartoon Brew | 29/12 15h26 | 403 mots
+[29] Sony Pulls Down AI-Generated, Fan-Made ‘Demon Slayer’ Movie Due to Copyright Violation | Animation Magazine | 29/12 18h43 | sans texte (pas de texte lisible)
+
+## Finance
+[30] The art of insulting robots | Financial Times IA | 02/01 06h00 | sans texte (HTTPError 403)
+[31] Martha Lane Fox: what novels have taught me about business | Financial Times IA | 02/01 06h00 | sans texte (HTTPError 403)
+[32] Gen Z at 30: the new economics of growing up | Financial Times IA | 02/01 06h00 | sans texte (HTTPError 403)
+[33] Brands and political groups turn to AI to predict consumer sentiment | Financial Times IA | 02/01 06h00 | sans texte (HTTPError 403)
+[34] Brussels set to shake up EU copyright laws for the age of AI | Financial Times IA | 02/01 06h00 | sans texte (HTTPError 403)
+[35] Anthropic Apologizes for Sharing Claude Chat and Location Data | Bloomberg Technology | 01/01 21h12 | sans texte (HTTPError 403)
+[36] Top Democrat Jeffries Calls for AI Development Pause, FT Says | Bloomberg Technology | 01/01 18h38 | sans texte (HTTPError 403)
+
+## Fonctionnement
+[37] Qualcomm’s SME Implementation | Chips and Cheese | 02/01 05h56 | 2 012 mots
+[38] My AI Predictions for 2027 | Sebastian Raschka | 02/01 06h12 | 195 mots
+[39] The State of LLMs 2026: What Changed, What Worked, and What’s Next | Sebastian Raschka | 31/12 13h06 | 11 341 mots
+[40] Here’s to a Year of Innovating Interestingly | IEEE Spectrum IA | 31/12 15h00 | 618 mots
+[41] Top Tech 2027 | IEEE Spectrum IA | 30/12 14h51 | 139 mots
+[42] AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause | IEEE Spectrum IA | 30/12 00h09 | 3 589 mots
+[43] The Top 5 AI Stories of 2026 | IEEE Spectrum IA | 29/12 15h00 | 729 mots
+[44] Brain-Like Computing Is Coming to Consumers in 2027 | IEEE Spectrum IA | 28/12 16h00 | 949 mots
+
+## Actualité
+[45] « Avec l’IA, c’est la première fois que la machine élabore elle-même, de façon largement autonome, sa stratégie de recherche » | Le Monde IA | 02/01 11h30 | sans texte (lecture automatique interdite par le site)
+[46] Nouriel Roubini, économiste : « Que penserait Marx de l’IA ? Deux de ses célèbres idées nous offrent des indices » | Le Monde IA | 02/01 06h25 | sans texte (lecture automatique interdite par le site)
+[47] « Le droit de la responsabilité civile ne peut pas, à lui seul, encadrer l’IA » | Le Monde IA | 01/01 10h00 | sans texte (lecture automatique interdite par le site)
+[48] IA : les sociétés modernes jouent aux « somnambules », comme à l’aube de la première guerre mondiale | Le Monde IA | 31/12 11h00 | sans texte (lecture automatique interdite par le site)
+[49] A Ulanqab, dans la capitale chinoise des centres de données : « On ne parle plus que d’IA en ce moment » | Le Monde IA | 31/12 06h00 | sans texte (lecture automatique interdite par le site)
+[50] Toute l’équipe de Next vous souhaite une excellente année 2027 ! | Next | 31/12 17h25 | 177 mots
+[51] Les États-Unis interdisent les paris sur la guerre et la mort | Next | 31/12 16h44 | 630 mots
+[52] Sur Spotify, les « artistes » IA ont perdu des millions d’auditeurs | Next | 31/12 16h07 | 640 mots
+[53] Les tops 2026 de Next ! | Next | 31/12 15h52 | 928 mots
+[54] [Màj] Parcoursup et ANTS (encore) piratés : nous avons analysé les données publiées | Next | 31/12 15h17 | 1 268 mots
+[55] Physical AI’s big year came with warning signs of a possible slowdown | Ars Technica IA | 01/01 13h00 | 331 mots
+[56] 2026 was the year that AI changed security forever | Ars Technica IA | 28/12 14h00 | 267 mots
+[57] When glaciers collapse, minutes matter. Can AI improve disaster warnings? | Rest of World | 30/12 12h00 | 1 047 mots
+[58] China’s AI data center boom is drawing in non-tech companies — and debt | Rest of World | 28/12 12h00 | 816 mots
+[59] China’s robotics industry eyes its ‘ChatGPT moment’ in 2027 as AI breakthroughs accelerate | SCMP Tech | 02/01 07h00 | 178 mots
+[60] US AI models are pulling ahead, but Beijing still has an edge | SCMP Tech | 01/01 13h30 | 184 mots
+[61] China’s lifestyle app Rednote quietly makes AI push with Dots models | SCMP Tech | 01/01 09h00 | 119 mots
+[62] Capex trend: Will Chinese tech giants keep going with their massive AI spending in 2027? | SCMP Tech | 01/01 02h00 | 82 mots
+[63] ‘Rice of electronics’ faces mixed fortunes in 2027 as AI server demand grows | SCMP Tech | 31/12 14h30 | 110 mots
+[64] No needle needed! Play your records with an iPhone camera and GPT instead | The Register IA | 31/12 20h42 | sans texte (robots.txt)
+[65] Plaud says a hacker may have accessed your private recordings and conversations | The Verge IA | 01/01 22h08 | 395 mots
+[66] Anthropic says it ‘unintentionally’ sent chat and location data to a third party | The Verge IA | 01/01 17h56 | 374 mots
+[67] Meet the new tech laws of 2027 | The Verge IA | 01/01 14h00 | 1 049 mots
+[68] 2026’s biggest power play | The Verge IA | 31/12 13h00 | 2 076 mots
+[69] Google’s Gemini AI code breach is being investigated by the FBI | The Verge IA | 30/12 15h28 | 413 mots
+[70] China Unicom Connects Yuanjing Computing to Tencent WorkBuddy Without Separate API Setup | Pandaily | 02/01 13h07 | 485 mots
+[71] Loongson Publicly Shows 3B6600 Desktop CPU, Citing 15th-Gen Core-Level Performance | Pandaily | 02/01 13h06 | 465 mots
+[72] Ant Group Open-Sources LLaDA3.0-Live, a Full-Duplex Speech Model That Delegates Tasks | Pandaily | 02/01 02h55 | 486 mots
+[73] METASTONE Open-Sources Meta-Infer, a Long-Context Inference Engine for PCIe GPU Clusters | Pandaily | 02/01 02h55 | 464 mots
+[74] Huawei Cloud Unveils RSI for Infra, Using AI Agents to Tune Ascend Operators | Pandaily | 02/01 02h55 | 485 mots
+
+## Voix
+[75] No more trivial problems | Simon Willison | 02/01 10h01 | 107 mots
+[76] 2026 in LLMs: The year of tools in a loop | Simon Willison | 02/01 00h58 | 5 079 mots
+[77] Quoting Ben Collins | Simon Willison | 01/01 02h39 | 155 mots
+[78] unkernel | Simon Willison | 01/01 00h47 | 242 mots
+[79] Grok 5 and River-1-Base | Simon Willison | 01/01 00h33 | 450 mots
+[80] 2026 Interconnects year in review | Interconnects (Nathan Lambert) | 29/12 22h40 | 2 141 mots
+[81] Predictions Scorecard, 2027, January 01 | Rodney Brooks | 01/01 06h02 | 25 239 mots
+
+81 articles, 64 avec texte intégral, 0 écarté(s) car déjà traités ; flux en échec : Import AI (HTTPError 403), Gary Marcus (HTTPError 403), ChinAI (Jeffrey Ding) (HTTPError 403)

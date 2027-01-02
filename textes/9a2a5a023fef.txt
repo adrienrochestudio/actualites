@@ -1,0 +1,19 @@
+Titre : Automated Pre-Inspection of Building Energy Efficiency from Street-View Imagery
+Source : arXiv cs.LG
+Adresse : https://arxiv.org/abs/2612.48949
+Date : 2026-12-30
+Mots : 305
+---
+Computer Science > Computer Vision and Pattern Recognition
+Title:Automated Pre-Inspection of Building Energy Efficiency from Street-View Imagery
+View PDF HTML (experimental)
+            Abstract:Maintaining national housing stocks at scale is constrained by the cost of in-person Energy Performance Certificate (EPC) inspections. Image-based methods cannot replace formal EPC assessment, since attributes such as insulation and building services are not visible from the exterior. However, the visible component of energy efficiency provides a strong signal for automated pre-inspection. This paper presents HOVE, a multi-modal framework that predicts EPC-aligned efficiency ratings from street-view imagery by fusing supervised visual features with semantic attributes extracted by a vision-language model (VLM). HOVE introduces observability-aware gating, which weights each attribute by its facade visibility, and hierarchical dual-head classification with a Kullback-Leibler consistency loss. On the dataset of 3,912 UK buildings, HOVE outperforms same-backbone visual-only baselines by 0.9 to 1.9 macro-F1 points, consistently over 10 training seeds and under leave-one-city-out evaluation, and exceeds zero-shot and LoRA-tuned VLM baselines by larger margins. Beyond the label, HOVE reports for each building the extracted facade attributes behind the prediction, which a visual-only classifier cannot provide. A VLM used directly as a classifier offers similar output, but at far lower accuracy. These properties support scalable retrofit prioritisation as a complement to formal EPC inspection.
+    
+Bibliographic and Citation Tools
+Code, Data and Media Associated with this Article
+Demos
+Recommenders and Search Tools
+arXivLabs: experimental projects with community collaborators
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.

@@ -1,0 +1,15 @@
+Titre : SpaceX files with FCC for 605 satellite 'Lunarlink' deployment for Moon network
+Source : Data Center Dynamics
+Adresse : https://www.datacenterdynamics.com/en/news/spacex-files-with-fcc-for-605-satellite-lunarlink-deployment-for-moon-network/
+Date : 2026-12-15
+Mots : 258
+---
+SpaceX has filed an application with the US FCC for 605 satellites to provide connectivity to the Moon.
+The company plans to deploy 288 in lunar orbit and 317 in cislunar space, in a variety of different cislunar orbital families, including supersynchronous Earth orbits, cycler orbits between the Earth and the Moon, distant retrograde orbits around the Moon, and at Earth-Moon Lagrange points L1, L2, L4, and L5.
+Connectivity will be routed back through Earth-orbit Starlink satellites on optical links.
+"The cities on the Moon will need communications and positioning (GPS)," company head Elon Musk said.
+More immediately, the system would help provide connectivity and positioning for lunar missions.
+In its FCC filing, the company said that "Lunar mass drivers will use the Moon's lower gravity to rapidly deploy sustainable compute and send spacecraft toward other stars and planets."
+It added: "A university team could use Lunarlink to seamlessly establish communications and navigate a lunar rover as easily as readers today could set up Starlink on their trucks. Furthermore, a world with abundant lunar communications will include humans working with superintelligent agents for space and medical research, safety service deployment, city planning, and more."
+The project would be the most aggressive effort to provide broad connectivity for the Moon. Under the European Space Agency's Moonlight Programme, 2027 will see the Lunar Pathfinder satellite launched as a first step in building a connectivity and positioning network.
+NASA has similarly developed the LunaNet program as a broader framework for connectivity providers on and around the Moon to work together towards.

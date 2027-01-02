@@ -1,0 +1,10 @@
+Titre : Revisiting Results on Historical Immigrant Assimilation and Mobility with New Data and Linking Algorithms -- by Ran Abramitzky, Leah Platt Boustan, Katherine Eriksson, Mi Liu
+Source : NBER
+Adresse : https://www.nber.org/papers/w36208
+Date : 2026-12-28
+Mots : 219
+---
+Revisiting Results on Historical Immigrant Assimilation and Mobility with New Data and Linking Algorithms
+We revisit two papers on immigrant assimilation and mobility (Abramitzky et al., 2014, 2021b) incorporating recently available full-count US census data, new linking algorithms, and improved income score measures. The conclusions in Abramitzky et al. (2014) hold: cross-sectional data overstate immigrant assimilation, linked panel data show less earnings catch-up between immigrant and US-born workers, later arrival cohorts hold lower-paying occupations, and return migrants appear negatively selected. Quantitatively, estimates of immigrants’ initial advantage and the degree of catch up vary with new data, income measure, and linking algorithm, although the qualitative conclusions remain unchanged. Abramitzky et al. (2021b) documented a mobility advantage for the sons of immigrants relative to the sons of US-born fathers raised at the same point in the income distribution. The income gap and its main source, childhood location, replicate qualitatively although estimated magnitudes vary across linking algorithms and after incorporating IPUMS’ occupation code revisions. In the process, we also document and correct a few inconsistencies in the original codes. We conclude with suggestions for future replications in economic history.
+- 
+      Copy CitationRan Abramitzky, Leah Platt Boustan, Katherine Eriksson, and Mi Liu, "Revisiting Results on Historical Immigrant Assimilation and Mobility with New Data and Linking Algorithms," NBER Working Paper 36208 (2026), https://doi.org/10.3386/w36208.Download Citation
