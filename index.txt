@@ -1,0 +1,26 @@
+image: Rodney Brooks
+   lectures/images/rodney-brooks-532635.jpg  1100x1758  File:Rodney Brooks in 2021.jpg  (CC BY-SA 4.0, Christopher Michel ; en.wikipedia : Rodney Brooks)
+   lectures/images/rodney-brooks-3b191c.jpg  1100x736  File:Rodney Brooks ML40 2.tif  (CC BY-SA 3.0, Staff photographer ; recherche Commons)
+   lectures/images/rodney-brooks-4b4567.jpg  1100x837  File:Rodney Brooks ML40.jpg  (CC BY-SA 3.0, Staff photographer ; recherche Commons)
+image: Erik Brynjolfsson
+   lectures/images/erik-brynjolfsson-f814a4.jpg  1100x1419  File:Erik Brynjolfsson at MIT Sloan CIO Symposium 2013 (cropped).jpg  (CC BY-SA 2.0, Gordon Haff ; fr.wikipedia : Erik Brynjolfsson)
+image: Sift Science
+   lectures/images/sift-science-9fb570.jpg  1100x1448  File:Matching of two images using the SIFT method.jpg  (CC BY-SA 3.0, Indif ; fr.wikipedia : Scale-invariant feature transform)
+image: Xcel Energy
+   lectures/images/xcel-energy-c21a07.jpg  1100x1467  File:ExcelEnergyDenver.jpg  (CC0, Trueshow111 ; en.wikipedia : Xcel Energy)
+image: Hornsea Wind Farm
+   lectures/images/hornsea-wind-farm-9e2f0a.jpg  1100x1467  File:Kentish Flats 185488383 b48a2c2dcf o.jpg  (CC BY 2.0, Phil Hollman from London, UK ; fr.wikipedia : Liste des fermes éoliennes en mer)
+image: Slough Trading Estate
+   lectures/images/slough-trading-estate-6b0d96.jpg  1100x968  File:Aerial View of Slough Trading Estate.JPG  (CC BY 3.0, Sloughmani ; fr.wikipedia : Slough)
+image: Huawei Ascend 910
+   lectures/images/huawei-ascend-910-697cb4.png  1100x688  File:Hisilicon logo.png  (Public domain, HiSilicon ; fr.wikipedia : HiSilicon)
+image: Banque de France
+   lectures/images/banque-de-france-179172.jpg  1100x1065  File:Paris BdF.jpg  (CC0, Boubloub ; fr.wikipedia : Banque de France)
+   lectures/images/banque-de-france-90defb.jpg  1100x1379  File:FRA-78-Banque de France-100 Francs (1927).jpg  (Public domain, National Museum of American History ; recherche Commons)
+   lectures/images/banque-de-france-75c3d0.jpg  1100x825  File:Brest - banque de France.jpg  (CC BY-SA 4.0, Fab5669 ; recherche Commons)
+image: Ulanqab
+   lectures/images/ulanqab-4dd5b5.png  1100x853  File:Location of Ulaan Chab Prefecture within Inner Mongolia (China).png  (CC BY 3.0, Croquant ; fr.wikipedia : Ulaan Chab)
+image: Plant Vogtle
+   lectures/images/plant-vogtle-d47d0d.jpg  1100x880  File:VogtleCoolingTowers-3.jpg  (Public domain, VogtleCoolingTowers.jpg: Goodmapd at en. ; fr.wikipedia : Centrale nucléaire de Vogtle)
+image: Deezer
+   échec : aucun résultat
