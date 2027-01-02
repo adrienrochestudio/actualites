@@ -329,3 +329,4 @@
 2027-01-02 08:10 | ia | 7 rédaction | ok
 2027-01-02 08:11 | ia | 8 contrôle | ok, zéro manque, audit 0 rouge
 2027-01-02 08:12 | ia | 9 relecture | ok
+2027-01-02 08:12 | ia | 10 publication | ok
