@@ -1,0 +1,12 @@
+# 20270102070157-08fb0c
+image: Rodney Brooks
+image: Erik Brynjolfsson
+image: Sift Science
+image: Xcel Energy
+image: Hornsea Wind Farm
+image: Slough Trading Estate
+image: Huawei Ascend 910
+image: Banque de France
+image: Ulanqab
+image: Plant Vogtle
+image: Deezer
