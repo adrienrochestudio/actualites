@@ -1,17 +1,5 @@
 # Historique de la newsletter Actualités (60 derniers jours, une ligne par rubrique)
 # Format : AAAA-MM-JJ | rubrique | sujet | notion expliquée ou villes cartographiées
-2026-11-02 | une | Iliana Iotova a remporté dimanche le second tour de l'élection présidentielle bulgare avec environ 58 % des voix, selon  |
-2026-11-02 | Monde | En Inde, l'opposition réclame le départ du chef de la Commission électorale après 130 millions de radiations | 
-2026-11-02 | France | Accidents du travail : les indemnités journalières plafonnées à 1,8 Smic depuis le 1er novembre | 
-2026-11-02 | Brésil | L'Anvisa autorise cinq nouveaux stylos contre le diabète et l'obésité, vingt depuis janvier | 
-2026-11-02 | Politique du Brésil | Budget 2027 : les services du Congrès demandent de revoir le projet du gouvernement | 
-2026-11-02 | Le chiffre du jour | 61 % | 
-2026-11-02 | Comprendre | Piratage de Binance : comment une plateforme rembourse 6,3 milliards de dollars volés | Pyongyang
-2026-11-02 | Finance | Les valeurs de l'IA font reculer Wall Street, l'or connaît sa pire semaine depuis un an | 
-2026-11-02 | Intelligence artificielle | Anthropic confie son standard Agent Skills à une fondation neutre, l'Agentic AI Foundation | 
-2026-11-02 | IA, technique | Le mélange d'experts, ou pourquoi un modèle d'IA n'utilise qu'une petite partie de ses paramètres | 
-2026-11-02 | Cinéma | En Chine, le premier long métrage entièrement généré par IA attire peu de spectateurs | 
-2026-11-02 | Environnement | En Guyane, la sécheresse arrête la navigation sur le Maroni et déclenche un plan d'urgence pour l'eau | Maripasoula
 2026-11-03 | une | Les Américains votent ce mardi pour renouveler les 435 sièges de la Chambre des représentants et 35 des 100 sièges du Sé |
 2026-11-03 | Monde | L'Ouganda commence à retirer de Somalie les soldats qu'il y entretient depuis 2007 | Afgooye
 2026-11-03 | France | Près de 3 000 docteurs juniors en médecine générale commencent à exercer, 80 % dans les zones sous-dotées | Guéret
@@ -792,3 +780,18 @@
 2027-01-01 | Architecture | À La Havane, des employés de bureau ont bâti eux-mêmes des quartiers entiers |  | cuba, etat, la havane | 
 2027-01-01 | C'était mieux avant ? | « Le travail des enfants n'a jamais disparu » |  | afrique, angleterre, bureau, data, etats-unis, italie, our world | 1881;1861
 2027-01-01 | Carte expliquée | Le commerce pèse 25 % du PIB américain, trois fois moins qu'au Mexique |  | banque, canada, data, etats-unis, irlande, luxembourg, mexique, our world, pib, venezuela | 100%;38%;25%;67%
+2027-01-02 | une | La tempête Éric a privé d'électricité 550 000 foyers en France vendredi 1er janvier, selon le bilan d'Enedis à 19 heures |  | eric, france, enedis, bretagne, gironde, landes | 550000;90000
+2027-01-02 | L'événement | Les Britanniques nés depuis 2009 ne pourront jamais acheter de cigarettes |  | adam smith, angleterre, britanniques, europe, nhs, nouvelle-zelande, ons, research uk, rishi sunak, royaume-uni | 155000morts;64000morts;9,8%;9,9%;8,7%
+2027-01-02 | Monde | Les casques bleus commencent à quitter le sud du Liban après 48 ans |  | conseil, finul, force, hezbollah, houla, israel, khiam, liban, nations, sud | 1701;7500
+2027-01-02 | France | Une voiture neuve sur trois vendue en France en 2026 est électrique |  | france, le monde, ormuz, pfa, plateforme, tesla model | 1739059;607155;70773;47,2%;35%;20%;47%;43%;86%
+2027-01-02 | Brésil | À Rio, 41 000 logements commencent l'année sans électricité en pleine canicule |  | copacabana, defenseure, etat, light, rio, rodrigo brandao | 500000reais;41000;18883;41188;10Md
+2027-01-02 | Politique du Brésil | Lula refuse que le Congrès et les juges échappent aux gels de dépenses |  | congres, constitution, embrapa, etat, judiciaire, ldo, legislatif, stf | 
+2027-01-02 | Le chiffre du jour | 49 % : C'est la part des énergies renouvelables dans l'électricité du Royaume-Uni en 2026, un record, selon l'analyse annuelle de Carbon Brief, site spécialisé dans le climat, fondée sur les données d |  | carbon brief, lcp delta, neso, royaume-uni | 94twh;1,5%;60%;28%;49%;83%;95%
+2027-01-02 | Comprendre | L'Europe cesse d'acheter du gaz liquéfié russe, même sous contrat |  | arctique, etats-unis, europeens, gnl, razom we stand, russie, ukraine, union, yamal | 10,3Md;54,74%;3,5%;17Md;40M;63%;15%
+2027-01-02 | Finance | Wall Street n'a gagné que 6 % l'an dernier, freinée par le pétrole et les taux |  | bourse, bourses, brent, cnn, fed, jones, new york, s&p, street, wall street | 6,14%;3600$;3,03%;5,38%;0,9%;133%;44%;28%;48%;17%
+2027-01-02 | Patrimoine | Investir la même somme chaque mois évite de tout placer au plus haut |  | amf, dca, pea, wall street | 100€;300€;50€
+2027-01-02 | Cinéma | Les salles françaises vivent leur meilleure année depuis 2019 |  | bataille de gaulle, christopher nolan, cnc, hollywood, marsupilami, new day, odyssee, olivier henrard | 190M;20M;40%;19%
+2027-01-02 | Environnement | Le Pérou déclare l'urgence dans 1 296 communes face à un El Niño très fort |  | amazonie, arequipa, bresil, el nino, nino, noaa, perou, regina rodrigues, santa catarina, sud-est | 2500;1296;92%
+2027-01-02 | Architecture | À Montréal, une exposition montre comment Álvaro Siza répare les villes |  | alvaro siza, bresil, cca, centre, giovanna borasi, ibere camargo, laura aparicio llorente, montreal, pritzker, siza | 
+2027-01-02 | C'était mieux avant ? | « La Terre s'est toujours réchauffée comme ça » |  | la terre, soleil, xixe, xxe | 0,03;1850;1,53;0,2
+2027-01-02 | Carte expliquée | Une Coréenne a moins d'un enfant, une Nigérienne plus de six |  | asie, chine, coreenne, data, est, japon, nations, nigerienne, our world, taiwan | 1,17;1,64;2,83;6,13;1,21;6,05;1,65;0,87;1,62;4,48;1,0;2,1;1,5;1,3;1,2
