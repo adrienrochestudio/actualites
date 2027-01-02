@@ -1,8 +1,5 @@
 # Sujets de fond repérés pendant la semaine, pour l'édition du dimanche (14 jours)
 # Format : AAAA-MM-JJ | thème | piste | url
-2026-12-18 | IA | Newsweek poursuit OpenAI pour avoir entraîné ses modèles sur ses articles | https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models
-2026-12-18 | Technologie | Washington soumet à licence l'export d'équipements d'informatique quantique depuis le 15 décembre | https://www.moneyvox.fr/bourse/actualites/111784/cac-40-en-hausse-oreal-carry-trade-le-journal-de-la-bourse-du-jeudi-17-decembre-2026
-2026-12-18 | Environnement | Murujuga : 375 000 pétroglyphes peut-être abîmés par les émissions industrielles du Pilbara | https://www.abc.net.au/news/2026-12-18/archeologist-warns-rock-carvings-impacted-industrial-emissions/107514338
 2026-12-19 | Géopolitique | Japon : refonte de la politique de sécurité présentée comme défensive (déc. 2026) | https://www.lemonde.fr/international/
 2026-12-19 | Environnement | Fonds pertes et dommages : premiers financements, 84 millions de dollars pour cinq pays | https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261218-changement-climatique-les-premiers-financements-du-fonds-pertes-et-dommages-sont-une-goutte-d-eau
 2026-12-19 | IA | Fisc Brasil : l'UFMG simule la propagation des incendies avec le supercalculateur Soberano | https://www1.folha.uol.com.br/ambiente/2026/12/nova-plataforma-permite-identificar-incendios-florestais-no-pais-em-tempo-real.shtml
@@ -40,3 +37,6 @@
 2026-12-31 | Environnement | Santarém : 302 µg/m3 de particules fines, fumée des incendies en Amazonie | https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/protesto-em-santarem-cobra-medidas-urgentes-contra-queimadas-e-fumaca
 2027-01-01 | Géopolitique | Bagdad accentue la pression sur les milices pro-iraniennes pour en reprendre le contrôle | https://www.lemonde.fr/international/
 2027-01-01 | Environnement | Traité mondial sur les plastiques : les limites à la production pourraient être exclues | https://asia.nikkei.com/
+2027-01-02 | IA | Des chercheurs mettent en garde contre les peluches à IA pour les tout-petits | https://reporterre.net/
+2027-01-02 | Géopolitique | La Chine fait des ponts une vitrine en Afrique, pont de 2,2 km à Zanzibar inauguré le 4 janvier | https://www.rfi.fr/fr/afrique/
+2027-01-02 | Politique du Brésil | Fux propose de supprimer les turmas du STF et de confier l'exécution des peines à la première instance | https://www1.folha.uol.com.br/poder/
